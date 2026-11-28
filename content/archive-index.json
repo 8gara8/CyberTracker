@@ -3,9 +3,9 @@
   "editions": [
     {
       "date": "2026-11-29",
-      "edition": "data_only",
-      "published_at": "2026-11-29T04:31:09+08:00",
-      "item_count": 1,
+      "edition": "full",
+      "published_at": "2026-11-29T04:38:12+08:00",
+      "item_count": 5,
       "corrected": false
     },
     {
@@ -2243,8 +2243,7 @@
     "https://cve.org/CVERecord?id=CVE-2026-136716": {
       "first_cited": "2026-11-28",
       "item_ids": [
-        "2026-11-28/cve-2026-136716",
-        "2026-11-29/cve-2026-136716"
+        "2026-11-28/cve-2026-136716"
       ],
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-28T04:39:16+08:00",
@@ -2421,7 +2420,9 @@
     },
     "https://therecord.media/japan-education-ministry-cyberattack": {
       "first_cited": "2026-11-28",
-      "item_ids": [],
+      "item_ids": [
+        "2026-11-29/inc-government-jp-2026-11"
+      ],
       "sha256": null,
       "hashed_at": null,
       "last_check": {
@@ -2462,6 +2463,81 @@
         "result": "ok",
         "http": 200
       }
+    },
+    "https://geoserver.org/vulnerability/2026/11/23/cve-update.html": {
+      "first_cited": "2026-11-29",
+      "item_ids": [],
+      "sha256": "e4dd698bf95717f37d492e0b35936ec4a0ef32635f84d649469ec0c97d26498d",
+      "hashed_at": "2026-11-29T04:33:49+08:00",
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat": {
+      "first_cited": "2026-11-29",
+      "item_ids": [
+        "2026-11-29/sc-software-global-2026-11"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html": {
+      "first_cited": "2026-11-29",
+      "item_ids": [
+        "2026-11-29/sc-software-global-2026-11"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/180862": {
+      "first_cited": "2026-11-29",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes": {
+      "first_cited": "2026-11-29",
+      "item_ids": [
+        "2026-11-29/inc-education-us-2026-11"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-135788": {
+      "first_cited": "2026-11-29",
+      "item_ids": [
+        "2026-11-29/cve-2026-135788"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://security-next.com/193439": {
+      "first_cited": "2026-11-29",
+      "item_ids": [
+        "2026-11-29/inc-government-jp-2026-11"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/180866": {
+      "first_cited": "2026-11-29",
+      "item_ids": [
+        "2026-11-29/inc-retail-tw-2026-11"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html": {
+      "first_cited": "2026-11-29",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
     }
   }
 }

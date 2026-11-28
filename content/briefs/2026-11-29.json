@@ -1,14 +1,38 @@
 {
   "schema_version": 1,
   "date": "2026-11-29",
-  "edition": "data_only",
-  "generated_at": "2026-11-29T04:30:51+08:00",
-  "published_at": "2026-11-29T04:31:09+08:00",
+  "edition": "full",
+  "generated_at": "2026-11-29T04:40:00+08:00",
+  "published_at": "2026-11-29T04:38:12+08:00",
   "data_only_published_at": "2026-11-29T04:31:09+08:00",
   "late": false,
   "data_cutoff_utc": "2026-11-27",
-  "lead": [],
-  "angle": null,
+  "lead": [
+    {
+      "text": "BleepingComputer reports that official downloads of the Q-Dir and DesktopOK Windows utilities were tampered with to deliver Python-based remote access malware.",
+      "item_ids": [
+        "sc-software-global-2026-11"
+      ],
+      "gap": false
+    },
+    {
+      "text": "College Board confirmed a breach after students saw unexpected password changes, BleepingComputer reports.",
+      "item_ids": [
+        "inc-education-us-2026-11"
+      ],
+      "gap": false
+    }
+  ],
+  "angle": {
+    "text": "CISA took a median 14 days to list flaws not already exploited at disclosure, in the 26 weeks to 27 Nov.",
+    "source_id": null,
+    "metric_path": "window.w26.after_disclosure_median_days",
+    "as_of": "2026-11-27",
+    "counterpoint": "none found",
+    "counterpoint_source_ids": [],
+    "claim_id": "SB-05",
+    "claim_text": "Exploitation speeds up: at the end of 2027 the whole 80% range of the 26-week median days from disclosure to CISA's exploited list is under 15 days (13 to 22 on 8 Nov 2026; 2023 to 2024: 15 to 36)."
+  },
   "regions": {
     "rows": [
       {
@@ -75,19 +99,19 @@
   },
   "items": [
     {
-      "id": "cve-2026-136716",
-      "kind": "exploited_flaw",
-      "headline": "CISA lists CVE-2026-136716 in Drupal Core as exploited",
-      "summary": "CISA added CVE-2026-136716, a flaw in Drupal Core, to its list of exploited flaws on 27 Nov 2026 (US date). The CVE record was published on 26 Nov 2026.",
-      "why_it_matters": null,
-      "severity": null,
+      "id": "sc-software-global-2026-11",
+      "kind": "supply_chain",
+      "headline": "Official Q-Dir and DesktopOK downloads were trojanised to push remote access malware",
+      "summary": "BleepingComputer reports that official distribution channels for the Q-Dir and DesktopOK utilities delivered trojanised installers carrying Python-based remote access malware. The Hacker News says files on the official SoftwareOK website were tampered with.",
+      "why_it_matters": "Trusted download sites became the delivery route; the sources seen do not say how many users installed the files.",
+      "severity": "elevated",
       "landmark": false,
-      "ai_role": "unassessed",
+      "ai_role": "none",
       "ai_role_secondary": null,
       "ai_confidence": null,
       "ai_claimant": null,
       "ai_evidence": [],
-      "claim_type": "government",
+      "claim_type": "independent",
       "regions": [
         "GLOBAL"
       ],
@@ -95,99 +119,275 @@
       "attribution": [],
       "actor_nexus": null,
       "incident": null,
-      "cve_ids": [
-        "CVE-2026-136716"
-      ],
+      "cve_ids": [],
       "release_id": null,
       "flaw_evidence": [],
       "exploit_reported_in_sources": null,
       "exposure": null,
       "standing_story": null,
       "source_ids": [
-        "s1"
+        "s3",
+        "s4"
       ],
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-29",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-education-us-2026-11",
+      "kind": "breach",
+      "headline": "College Board confirms breach after students report unexpected password changes",
+      "summary": "BleepingComputer reports College Board confirmed a breach after students saw unexpected password changes; attackers reached registration and financial aid systems.",
+      "why_it_matters": "The excerpt seen does not say what data was taken, so the scale of harm is unknown.",
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "US"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "College Board",
+        "description": "a US education non-profit",
+        "sector": "education",
+        "country": "US",
+        "impact": "Unauthorised password changes; registration and financial aid systems accessed",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s6"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s6"
+      ],
+      "first_seen": "2026-11-29",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-135788",
+      "kind": "critical_flaw",
+      "headline": "D-Link DIR-X1860 router flaw has a public exploit; no vendor advisory seen",
+      "summary": "A CVE record describes a remotely reachable command injection in D-Link's DIR-X1860, firmware 4.5.2, and says the exploit is public. No vendor advisory seen.",
+      "why_it_matters": "A Taiwanese vendor's router has a public exploit but no vendor fix seen, so owners have no confirmed remedy yet.",
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "TW"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-135788"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": true,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s7"
+      ],
+      "first_seen": "2026-11-29",
       "vendor": {
-        "id": "drupal",
-        "name": "Drupal",
-        "country": null
+        "id": "d-link",
+        "name": "D-Link",
+        "country": "TW"
       },
       "cves": [
         {
-          "cve_id": "CVE-2026-136716",
-          "date_published": "2026-11-26",
+          "cve_id": "CVE-2026-135788",
+          "date_published": "2026-11-24",
           "date_updated": "2026-11-28",
-          "assigner": "drupal",
+          "assigner": "VulDB",
           "vendor": {
-            "id": "drupal",
-            "name": "Drupal",
-            "country": null
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
           },
-          "product": "Core",
-          "title": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
+          "product": "DIR-X1860",
+          "title": "D-Link DIR-X1860 anweb os command injection",
           "cvss": {
-            "score": 9.8,
-            "version": "3.1",
-            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-            "scorer": "cisa_adp"
+            "score": 9.4,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
           },
           "epss": {
-            "score": 0.05461,
-            "percentile": 0.93526,
+            "score": 0.02643,
+            "percentile": 0.86341,
             "date": "2026-11-28"
           },
           "ssvc": {
-            "exploitation": "active",
-            "automatable": "yes",
+            "exploitation": "poc",
+            "automatable": "no",
             "technical_impact": "total",
-            "date": "2026-11-27"
+            "date": "2026-11-28"
           },
-          "kev": {
-            "date_added": "2026-11-27",
-            "due_date": "2026-11-30",
-            "ransomware": "unknown",
-            "catalog_version": "2026.11.27"
-          },
+          "kev": null,
           "credits": [
-            "Andrew Berry (deviantintegral)",
-            "Tim Hestenes Lehnen (hestenet)",
-            "Dave Long (longwave)",
-            "James Sherwin (very_random_man)",
-            "Cathy Theys (yesct)",
-            "Alex Pott (alexpott)",
-            "catch (catch)",
-            "Mohit Aghera (mohit_aghera)",
-            "Jess (xjm)",
-            "Bram Driesen (bramdriesen)"
+            "nenghun (VulDB User)"
           ],
           "ai_credit": null,
           "discovery_credit": "human",
           "advisory_date": null,
           "patch": null,
-          "exploitation_evidence": [
-            {
-              "date": "2026-11-27",
-              "basis": "kev_listed",
-              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-136716"
-            }
-          ],
-          "exploit_reference": false,
-          "vendor_confirmed": true,
-          "vendor_confirmed_by": "vendor_cna",
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
           "ghsa_ids": [],
-          "captured_at": "2026-11-29T04:31:09+08:00"
+          "captured_at": "2026-11-29T04:38:12+08:00"
         }
       ],
       "release": null,
-      "public_exploit": "no",
+      "public_exploit": "yes",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-government-jp-2026-11",
+      "kind": "breach",
+      "headline": "Japan's education ministry discloses breach of its government procurement system",
+      "summary": "Japan's education ministry disclosed a breach of its government procurement system; business information, email addresses and possibly personal data may have been exposed.",
+      "why_it_matters": null,
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "JP"
+      ],
+      "topics": [
+        "government"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "Japan's Ministry of Education, Culture, Sports, Science and Technology",
+        "description": "Japan's education ministry",
+        "sector": "government",
+        "country": "JP",
+        "impact": "Business information and email addresses possibly exposed",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s8",
+          "s9"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s8",
+        "s9"
+      ],
+      "first_seen": "2026-11-14",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-retail-tw-2026-11",
+      "kind": "breach",
+      "headline": "Taiwanese online retailer reports attack on its shopping system",
+      "summary": "A Taiwanese online retailer told members on 27 Nov of an attack. Member and order data may have leaked; no financial data found.",
+      "why_it_matters": null,
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "TW"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": null,
+        "description": "a Taiwanese online retailer",
+        "sector": "retail",
+        "country": "TW",
+        "impact": "Member and order data possibly exposed; no financial data found",
+        "disruption": true,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s10"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s10"
+      ],
+      "first_seen": "2026-11-29",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
       "anthropic_disclosure": false,
       "withheld": null
     }
   ],
   "actors_seen": [],
   "taiwan_lens": {
-    "analysis": "",
-    "item_ids": [],
+    "analysis": "A Taiwanese online retailer told members of an attack on its shopping system, with member and order data possibly exposed. A D-Link router flaw with a public exploit is on the Taiwan-vendor watch. The sources seen today show no election-day cyber development.",
+    "item_ids": [
+      "inc-retail-tw-2026-11",
+      "cve-2026-135788"
+    ],
     "source_ids": [],
     "rows": [
       {
@@ -198,8 +398,10 @@
       },
       {
         "row": "home_vendors",
-        "text": null,
-        "item_ids": [],
+        "text": "A CVE record says a public exploit exists for the D-Link DIR-X1860 command injection. No exploitation report or vendor advisory was seen.",
+        "item_ids": [
+          "cve-2026-135788"
+        ],
         "source_ids": []
       },
       {
@@ -228,8 +430,10 @@
       }
     ],
     "japan": {
-      "text": null,
-      "item_ids": [],
+      "text": "The burger chain's third-party incidents and the education ministry's procurement-system breach are Japan's main items today.",
+      "item_ids": [
+        "inc-government-jp-2026-11"
+      ],
       "source_ids": []
     },
     "kev_lines": {
@@ -265,66 +469,213 @@
   },
   "week_in_review": null,
   "corrections": [],
-  "elsewhere": [],
-  "epss_movers": [
+  "elsewhere": [
     {
-      "cve_id": "CVE-2026-16232",
-      "score": 0.78945,
-      "delta_7d": 0.75428,
-      "percentile": 0.99718
+      "title": "CISA adds two OSGeo GeoServer flaws to its exploited list, 27 Nov US date",
+      "source_id": "s1"
     },
     {
-      "cve_id": "CVE-2026-48939",
-      "score": 0.91199,
-      "delta_7d": 0.7113,
-      "percentile": 0.99876
+      "title": "Cacti zero-day with public proof of concept disclosed; fix merged into maintenance branch",
+      "source_id": "s11"
     },
     {
-      "cve_id": "CVE-2026-56291",
-      "score": 0.81423,
-      "delta_7d": 0.66569,
-      "percentile": 0.99753
-    },
-    {
-      "cve_id": "CVE-2024-23624",
-      "score": 0.69534,
-      "delta_7d": 0.62389,
-      "percentile": 0.9954
-    },
-    {
-      "cve_id": "CVE-2024-23625",
-      "score": 0.69534,
-      "delta_7d": 0.62242,
-      "percentile": 0.9954
+      "title": "SOCRadar details suspected Vietnam-linked espionage against Southeast Asian targets",
+      "source_id": "s12"
     }
   ],
+  "epss_movers": [],
   "feeds_stale": [],
   "sources": [
     {
       "id": "s1",
-      "title": "CVE-2026-136716",
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CISA",
+      "url": "https://cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "source_type": "government",
+      "published_at": "2026-11-27T20:00:00+08:00",
+      "publisher": "cisa",
+      "publisher_name": "CISA",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s2",
+      "title": "GeoServer vulnerability update",
+      "title_en": null,
+      "language": "en",
+      "outlet": "GeoServer (OSGeo)",
+      "url": "https://geoserver.org/vulnerability/2026/11/23/cve-update.html",
+      "source_type": "other",
+      "published_at": "2026-11-23",
+      "publisher": "host:geoserver.org",
+      "publisher_name": "geoserver.org",
+      "tier": 3,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s3",
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat",
+      "source_type": "press",
+      "published_at": "2026-11-28T23:32:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s4",
+      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
+      "source_type": "press",
+      "published_at": "2026-11-27T17:29:00+08:00",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s5",
+      "title": "日本摩斯漢堡不到一個月揭露5起資安事件,皆涉及第三方服務",
+      "title_en": "Japan's Mos Burger discloses 5 security incidents in under a month, all involving third-party services",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/180862",
+      "source_type": "press",
+      "published_at": "2026-11-27T21:26:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s6",
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes",
+      "source_type": "press",
+      "published_at": "2026-11-29T01:45:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s7",
+      "title": "D-Link DIR-X1860 anweb os command injection",
       "title_en": null,
       "language": "en",
       "outlet": "CVE Program",
-      "url": "https://www.cve.org/CVERecord?id=CVE-2026-136716",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-135788",
       "source_type": "cve_record",
-      "published_at": "2026-11-26",
+      "published_at": "2026-11-24",
       "publisher": "cve-org",
       "publisher_name": "CVE Program",
       "tier": 1,
       "state_label": null,
       "seen_as": "pack"
+    },
+    {
+      "id": "s8",
+      "title": "Japan’s education ministry discloses breach of government procurement system",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/japan-education-ministry-cyberattack",
+      "source_type": "press",
+      "published_at": "2026-11-27T22:15:00+08:00",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s9",
+      "title": "政府調達情報システムのサーバから個人情報流出か - 文科省",
+      "title_en": "Personal information possibly leaked from government procurement system server, MEXT",
+      "language": "ja",
+      "outlet": "Security NEXT",
+      "url": "https://security-next.com/193439",
+      "source_type": "press",
+      "published_at": "2026-11-27T20:12:00+08:00",
+      "publisher": "security-next",
+      "publisher_name": "Security NEXT",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s10",
+      "title": "萬家福網購系統遭攻擊,會員及訂單資料恐外洩,目前未發現金融資料外洩",
+      "title_en": "Wanjiafu online shopping system attacked; member and order data may have leaked, no financial data found",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/180866",
+      "source_type": "press",
+      "published_at": "2026-11-28T16:16:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s11",
+      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution",
+      "source_type": "press",
+      "published_at": "2026-11-28T01:06:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s12",
+      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
+      "source_type": "press",
+      "published_at": "2026-11-28T00:36:00+08:00",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
     }
   ],
   "computed": {
-    "word_count": 476,
-    "reading_minutes": 2,
-    "item_count": 1,
+    "word_count": 828,
+    "reading_minutes": 4,
+    "item_count": 5,
     "ai_linked": {
       "linked": 0,
-      "total": 1
+      "total": 5
     },
-    "source_count": 1,
-    "publisher_count": 1
+    "source_count": 12,
+    "publisher_count": 8
   }
 }
