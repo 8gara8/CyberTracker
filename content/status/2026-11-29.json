@@ -7,10 +7,10 @@
       "trigger": "schedule",
       "attempt": 1,
       "started_at": "2026-11-29T04:30:44+08:00",
-      "finished_at": null,
-      "outcome": null,
+      "finished_at": "2026-11-29T04:34:52+08:00",
+      "outcome": "published_data_only",
       "edition": "data_only",
-      "error_code": null,
+      "error_code": "E_VALIDATION",
       "code_commit": "5ebeb6bb69d5025d4487fb34edac35c7e0c00a6d",
       "data_cutoff_utc": "2026-11-27",
       "data_only_published_at": "2026-11-29T04:31:09+08:00",
@@ -42,8 +42,630 @@
           "id": "data_only",
           "status": "ok",
           "started_at": "2026-11-29T04:31:08+08:00",
+          "ended_at": "2026-11-29T04:31:13+08:00",
+          "note": null
+        },
+        {
+          "id": "draft",
+          "status": "ok",
+          "started_at": "2026-11-29T04:31:15+08:00",
+          "ended_at": "2026-11-29T04:33:48+08:00",
+          "note": null
+        },
+        {
+          "id": "validate",
+          "status": "failed",
+          "started_at": "2026-11-29T04:33:48+08:00",
+          "ended_at": "2026-11-29T04:34:52+08:00",
+          "note": "The draft still had 1 validation error after 2 repairs and 1 attempt."
+        },
+        {
+          "id": "publish",
+          "status": "skipped",
+          "started_at": null,
           "ended_at": null,
           "note": null
+        },
+        {
+          "id": "deploy",
+          "status": "skipped",
+          "started_at": null,
+          "ended_at": null,
+          "note": null
+        },
+        {
+          "id": "recheck",
+          "status": "ok",
+          "started_at": "2026-11-29T04:31:13+08:00",
+          "ended_at": "2026-11-29T04:31:15+08:00",
+          "note": null
+        },
+        {
+          "id": "links",
+          "status": "skipped",
+          "started_at": null,
+          "ended_at": null,
+          "note": null
+        }
+      ],
+      "feeds": [
+        {
+          "id": "kev",
+          "status": "ok",
+          "newest": "2026-11-27T18:03:12Z",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 3,
+          "note": null
+        },
+        {
+          "id": "cvelist",
+          "status": "ok",
+          "newest": "2026-11-28T20:30:39Z",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 19,
+          "note": null
+        },
+        {
+          "id": "epss",
+          "status": "ok",
+          "newest": "2026-11-28T12:00:21Z",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 12,
+          "note": null
+        },
+        {
+          "id": "ghsa",
+          "status": "ok",
+          "newest": "2026-11-28",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "nvd",
+          "status": "ok",
+          "newest": null,
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "myjvn",
+          "status": "ok",
+          "newest": "2026-11-27T03:15:00Z",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "anthropic-cvd",
+          "status": "ok",
+          "newest": "2026-11-02",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "exchange-tw",
+          "status": "ok",
+          "newest": "2026-11-27T13:27:58Z",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "exchange-tpex",
+          "status": "ok",
+          "newest": "2026-11-27T13:11:11Z",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "therecord",
+          "status": "ok",
+          "newest": "2026-11-27T14:15:00Z",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "bleepingcomputer",
+          "status": "ok",
+          "newest": "2026-11-28T17:45:59Z",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "securityweek",
+          "status": "ok",
+          "newest": "2026-11-27T11:00:00Z",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "krebs",
+          "status": "ok",
+          "newest": "2026-11-21T00:36:39Z",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "thehackernews",
+          "status": "ok",
+          "newest": "2026-11-28T08:08:11Z",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "techcrunch-security",
+          "status": "stale",
+          "newest": "2026-11-25T18:49:52Z",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": "2026-11-29",
+          "records": 0,
+          "note": "Stale: newest entry 2026-11-25."
+        },
+        {
+          "id": "cisa-advisories",
+          "status": "ok",
+          "newest": "2026-10-19T19:18:07Z",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "cisa-alerts",
+          "status": "ok",
+          "newest": "2026-11-27T12:00:00Z",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "gtig",
+          "status": "ok",
+          "newest": "2026-11-19T14:00:00Z",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "msft-security",
+          "status": "ok",
+          "newest": "2026-11-25T18:09:06Z",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "unit42",
+          "status": "ok",
+          "newest": "2026-11-25T15:00:09Z",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "volexity",
+          "status": "ok",
+          "newest": "2026-10-16T18:27:25Z",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "project-zero",
+          "status": "ok",
+          "newest": "2026-11-23T08:00:00Z",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "google-security",
+          "status": "ok",
+          "newest": "2026-11-19T17:00:00Z",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "openai-news",
+          "status": "ok",
+          "newest": "2026-11-24T13:00:00Z",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "ncsc-uk",
+          "status": "ok",
+          "newest": "2026-11-24T12:00:00Z",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "cert-eu",
+          "status": "ok",
+          "newest": "2026-11-18T17:30:42Z",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "bsi",
+          "status": "ok",
+          "newest": "2026-11-26T09:00:00Z",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "cert-fr",
+          "status": "ok",
+          "newest": "2026-11-27T00:00:00Z",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "twcert-tvn",
+          "status": "ok",
+          "newest": "2026-11-27T02:04:00Z",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "focustaiwan",
+          "status": "ok",
+          "newest": "2026-11-28T16:23:26Z",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "taipeitimes",
+          "status": "ok",
+          "newest": "2026-11-29T00:00:00Z",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "cna",
+          "status": "ok",
+          "newest": "2026-11-27T02:55:21Z",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "ithome-security",
+          "status": "ok",
+          "newest": "2026-11-28T08:16:00Z",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "jpcert",
+          "status": "ok",
+          "newest": "2026-11-26T00:24:00Z",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "ipa",
+          "status": "ok",
+          "newest": "2026-11-23T15:00:00Z",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "security-next",
+          "status": "ok",
+          "newest": "2026-11-27T14:05:36Z",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "nhk",
+          "status": "ok",
+          "newest": "2026-11-28T19:53:20Z",
+          "checked_at": "2026-11-29T04:30:51+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "q-reuters",
+          "status": "skipped",
+          "newest": null,
+          "checked_at": "2026-11-29T04:31:07+08:00",
+          "stale_since": null,
+          "records": null,
+          "note": null
+        },
+        {
+          "id": "q-ap",
+          "status": "skipped",
+          "newest": null,
+          "checked_at": "2026-11-29T04:31:07+08:00",
+          "stale_since": null,
+          "records": null,
+          "note": null
+        },
+        {
+          "id": "q-anthropic-red",
+          "status": "skipped",
+          "newest": null,
+          "checked_at": "2026-11-29T04:31:07+08:00",
+          "stale_since": null,
+          "records": null,
+          "note": null
+        },
+        {
+          "id": "q-enisa",
+          "status": "skipped",
+          "newest": null,
+          "checked_at": "2026-11-29T04:31:07+08:00",
+          "stale_since": null,
+          "records": null,
+          "note": null
+        },
+        {
+          "id": "q-acs-tw",
+          "status": "skipped",
+          "newest": null,
+          "checked_at": "2026-11-29T04:31:07+08:00",
+          "stale_since": null,
+          "records": null,
+          "note": null
+        },
+        {
+          "id": "q-mjib-tw",
+          "status": "skipped",
+          "newest": null,
+          "checked_at": "2026-11-29T04:31:07+08:00",
+          "stale_since": null,
+          "records": null,
+          "note": null
+        },
+        {
+          "id": "q-nsb-tw",
+          "status": "skipped",
+          "newest": null,
+          "checked_at": "2026-11-29T04:31:07+08:00",
+          "stale_since": null,
+          "records": null,
+          "note": null
+        },
+        {
+          "id": "q-nco-jp",
+          "status": "skipped",
+          "newest": null,
+          "checked_at": "2026-11-29T04:31:07+08:00",
+          "stale_since": null,
+          "records": null,
+          "note": null
+        },
+        {
+          "id": "q-npa-jp",
+          "status": "skipped",
+          "newest": null,
+          "checked_at": "2026-11-29T04:31:07+08:00",
+          "stale_since": null,
+          "records": null,
+          "note": null
+        },
+        {
+          "id": "q-nikkei",
+          "status": "skipped",
+          "newest": null,
+          "checked_at": "2026-11-29T04:31:07+08:00",
+          "stale_since": null,
+          "records": null,
+          "note": null
+        },
+        {
+          "id": "q-prc-state",
+          "status": "skipped",
+          "newest": null,
+          "checked_at": "2026-11-29T04:31:07+08:00",
+          "stale_since": null,
+          "records": null,
+          "note": null
+        }
+      ],
+      "budgets": {
+        "agent_seconds": 215,
+        "web_fetches": 7,
+        "web_searches": 2,
+        "repair_rounds": 2,
+        "tokens_in": 1467034,
+        "tokens_out": 27963,
+        "usage": {
+          "window": "seven_day",
+          "utilization": 0.58
+        },
+        "safety_stops": 0
+      },
+      "candidates": {
+        "ranked": 57,
+        "kept": 40,
+        "deep_read": 15
+      },
+      "validation": {
+        "errors": 1,
+        "warnings": 1,
+        "codes": [
+          "SOURCE_TIER",
+          "VENDOR_CONFIRMED"
+        ]
+      },
+      "soft_gates": {
+        "checked": 7,
+        "dropped": 0,
+        "by_code": {}
+      },
+      "deploy": {
+        "triggered": false,
+        "ready_at": null,
+        "shows_date": null,
+        "shows_edition": null
+      },
+      "recheck": {
+        "from": "2026-11-15",
+        "to": "2026-11-28",
+        "items_checked": 64,
+        "flagged": [
+          {
+            "item_id": "cve-2026-76466",
+            "edition_date": "2026-11-21",
+            "flag": "source_changed",
+            "detail": "s6 (tier 1) changed since it was cited.",
+            "correction_id": null
+          },
+          {
+            "item_id": "cve-2026-123890",
+            "edition_date": "2026-11-21",
+            "flag": "source_changed",
+            "detail": "s2 (tier 1) changed since it was cited.",
+            "correction_id": null
+          },
+          {
+            "item_id": "cve-2026-123890",
+            "edition_date": "2026-11-21",
+            "flag": "source_changed",
+            "detail": "s3 (tier 1) changed since it was cited.",
+            "correction_id": null
+          },
+          {
+            "item_id": "cve-2024-10441",
+            "edition_date": "2026-11-20",
+            "flag": "kev_changed",
+            "detail": "CVE-2024-10441: KEV ransomware use Unknown → Known.",
+            "correction_id": null
+          },
+          {
+            "item_id": "cve-2026-123890",
+            "edition_date": "2026-11-20",
+            "flag": "source_changed",
+            "detail": "s9 (tier 1) changed since it was cited.",
+            "correction_id": null
+          },
+          {
+            "item_id": "cve-2026-123007",
+            "edition_date": "2026-11-20",
+            "flag": "source_missing",
+            "detail": "s15 could not be reached on 2026-11-28.",
+            "correction_id": null
+          },
+          {
+            "item_id": "sc-web-platform-global-2026-11",
+            "edition_date": "2026-11-19",
+            "flag": "source_changed",
+            "detail": "s1 (tier 1) changed since it was cited.",
+            "correction_id": null
+          },
+          {
+            "item_id": "camp-espionage-us-2026-11",
+            "edition_date": "2026-11-19",
+            "flag": "source_changed",
+            "detail": "s8 (tier 1) changed since it was cited.",
+            "correction_id": null
+          }
+        ]
+      },
+      "links": null
+    },
+    {
+      "run_id": "20261129-043452",
+      "trigger": "retry",
+      "attempt": 2,
+      "started_at": "2026-11-29T04:34:52+08:00",
+      "finished_at": null,
+      "outcome": null,
+      "edition": null,
+      "error_code": null,
+      "code_commit": "5ebeb6bb69d5025d4487fb34edac35c7e0c00a6d",
+      "data_cutoff_utc": "2026-11-27",
+      "data_only_published_at": null,
+      "full_published_at": null,
+      "late": false,
+      "stages": [
+        {
+          "id": "preflight",
+          "status": "skipped",
+          "started_at": null,
+          "ended_at": null,
+          "note": "Reused from run 20261129-043044."
+        },
+        {
+          "id": "collect",
+          "status": "skipped",
+          "started_at": null,
+          "ended_at": null,
+          "note": "Reused from run 20261129-043044."
+        },
+        {
+          "id": "metrics",
+          "status": "skipped",
+          "started_at": null,
+          "ended_at": null,
+          "note": "Reused from run 20261129-043044."
+        },
+        {
+          "id": "data_only",
+          "status": "skipped",
+          "started_at": null,
+          "ended_at": null,
+          "note": "Reused from run 20261129-043044."
         },
         {
           "id": "draft",
@@ -78,7 +700,7 @@
           "status": "skipped",
           "started_at": null,
           "ended_at": null,
-          "note": null
+          "note": "Reused from run 20261129-043044."
         },
         {
           "id": "links",
@@ -545,7 +1167,69 @@
         "shows_date": null,
         "shows_edition": null
       },
-      "recheck": null,
+      "recheck": {
+        "from": "2026-11-15",
+        "to": "2026-11-28",
+        "items_checked": 64,
+        "flagged": [
+          {
+            "item_id": "cve-2026-76466",
+            "edition_date": "2026-11-21",
+            "flag": "source_changed",
+            "detail": "s6 (tier 1) changed since it was cited.",
+            "correction_id": null
+          },
+          {
+            "item_id": "cve-2026-123890",
+            "edition_date": "2026-11-21",
+            "flag": "source_changed",
+            "detail": "s2 (tier 1) changed since it was cited.",
+            "correction_id": null
+          },
+          {
+            "item_id": "cve-2026-123890",
+            "edition_date": "2026-11-21",
+            "flag": "source_changed",
+            "detail": "s3 (tier 1) changed since it was cited.",
+            "correction_id": null
+          },
+          {
+            "item_id": "cve-2024-10441",
+            "edition_date": "2026-11-20",
+            "flag": "kev_changed",
+            "detail": "CVE-2024-10441: KEV ransomware use Unknown → Known.",
+            "correction_id": null
+          },
+          {
+            "item_id": "cve-2026-123890",
+            "edition_date": "2026-11-20",
+            "flag": "source_changed",
+            "detail": "s9 (tier 1) changed since it was cited.",
+            "correction_id": null
+          },
+          {
+            "item_id": "cve-2026-123007",
+            "edition_date": "2026-11-20",
+            "flag": "source_missing",
+            "detail": "s15 could not be reached on 2026-11-28.",
+            "correction_id": null
+          },
+          {
+            "item_id": "sc-web-platform-global-2026-11",
+            "edition_date": "2026-11-19",
+            "flag": "source_changed",
+            "detail": "s1 (tier 1) changed since it was cited.",
+            "correction_id": null
+          },
+          {
+            "item_id": "camp-espionage-us-2026-11",
+            "edition_date": "2026-11-19",
+            "flag": "source_changed",
+            "detail": "s8 (tier 1) changed since it was cited.",
+            "correction_id": null
+          }
+        ]
+      },
       "links": null
     }
   ]
