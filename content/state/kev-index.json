@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-26",
-  "catalog_version": "2026.11.25",
+  "updated_at": "2026-11-27",
+  "catalog_version": "2026.11.27",
   "entries": [
     [
       "CVE-2010-5326",
@@ -16246,6 +16246,33 @@
       "Xen Orchestra",
       "2026-11-23",
       "GitHub_M",
+      "unknown"
+    ],
+    [
+      "CVE-2026-120705",
+      "2026-11-27",
+      "OSGeo",
+      "GeoServer",
+      null,
+      null,
+      "unknown"
+    ],
+    [
+      "CVE-2026-129243",
+      "2026-11-27",
+      "OSGeo",
+      "GeoServer",
+      null,
+      null,
+      "unknown"
+    ],
+    [
+      "CVE-2026-136716",
+      "2026-11-27",
+      "Drupal",
+      "Core",
+      "2026-11-26",
+      "drupal",
       "unknown"
     ]
   ]

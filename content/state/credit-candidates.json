@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-11-27",
   "prefilter_sha256": "4d13c88890d20a99cad542683a02c59381dab4e72378caa5b4f6d116983ee58b",
   "candidates": [
     [
@@ -11468,6 +11468,108 @@
       "2026-11-26",
       "cna.credits",
       "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-137905",
+      "2026-11-27",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-137906",
+      "2026-11-27",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-137907",
+      "2026-11-27",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-137908",
+      "2026-11-27",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-137909",
+      "2026-11-27",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-137910",
+      "2026-11-27",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-137911",
+      "2026-11-27",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-137936",
+      "2026-11-27",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-137937",
+      "2026-11-27",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-137938",
+      "2026-11-27",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-137939",
+      "2026-11-27",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-137940",
+      "2026-11-27",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-137942",
+      "2026-11-27",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-137943",
+      "2026-11-27",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-137977",
+      "2026-11-27",
+      "cna.credits",
+      "Zach Hanley (Horizon3.ai)"
+    ],
+    [
+      "CVE-2026-137978",
+      "2026-11-27",
+      "cna.credits",
+      "Zach Hanley (Horizon3.ai)"
+    ],
+    [
+      "CVE-2026-137979",
+      "2026-11-27",
+      "cna.credits",
+      "Zach Hanley (Horizon3.ai)"
     ]
   ]
 }

@@ -2,6 +2,13 @@
   "schema_version": 1,
   "editions": [
     {
+      "date": "2026-11-29",
+      "edition": "data_only",
+      "published_at": "2026-11-29T04:31:09+08:00",
+      "item_count": 1,
+      "corrected": false
+    },
+    {
       "date": "2026-11-28",
       "edition": "full",
       "published_at": "2026-11-28T04:39:11+08:00",
@@ -2236,7 +2243,8 @@
     "https://cve.org/CVERecord?id=CVE-2026-136716": {
       "first_cited": "2026-11-28",
       "item_ids": [
-        "2026-11-28/cve-2026-136716"
+        "2026-11-28/cve-2026-136716",
+        "2026-11-29/cve-2026-136716"
       ],
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-28T04:39:16+08:00",
