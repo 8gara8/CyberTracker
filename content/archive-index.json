@@ -3,9 +3,9 @@
   "editions": [
     {
       "date": "2026-11-30",
-      "edition": "data_only",
-      "published_at": "2026-11-30T04:31:14+08:00",
-      "item_count": 0,
+      "edition": "full",
+      "published_at": "2026-11-30T04:33:01+08:00",
+      "item_count": 2,
       "corrected": false
     },
     {
@@ -2581,6 +2581,146 @@
         "result": "ok",
         "http": 200
       }
+    },
+    "https://bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records": {
+      "first_cited": "2026-11-30",
+      "item_ids": [
+        "2026-11-30/inc-retail-jp-2026-11"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-138290": {
+      "first_cited": "2026-11-30",
+      "item_ids": [
+        "2026-11-30/cve-2026-138290"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-138289": {
+      "first_cited": "2026-11-30",
+      "item_ids": [
+        "2026-11-30/cve-2026-138290"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-138288": {
+      "first_cited": "2026-11-30",
+      "item_ids": [
+        "2026-11-30/cve-2026-138290"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-138287": {
+      "first_cited": "2026-11-30",
+      "item_ids": [
+        "2026-11-30/cve-2026-138290"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-138279": {
+      "first_cited": "2026-11-30",
+      "item_ids": [
+        "2026-11-30/cve-2026-138290"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-138278": {
+      "first_cited": "2026-11-30",
+      "item_ids": [
+        "2026-11-30/cve-2026-138290"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-138227": {
+      "first_cited": "2026-11-30",
+      "item_ids": [
+        "2026-11-30/cve-2026-138290"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-138226": {
+      "first_cited": "2026-11-30",
+      "item_ids": [
+        "2026-11-30/cve-2026-138290"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-138225": {
+      "first_cited": "2026-11-30",
+      "item_ids": [
+        "2026-11-30/cve-2026-138290"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-138201": {
+      "first_cited": "2026-11-30",
+      "item_ids": [
+        "2026-11-30/cve-2026-138290"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-138199": {
+      "first_cited": "2026-11-30",
+      "item_ids": [
+        "2026-11-30/cve-2026-138290"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-138165": {
+      "first_cited": "2026-11-30",
+      "item_ids": [
+        "2026-11-30/cve-2026-138290"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-138102": {
+      "first_cited": "2026-11-30",
+      "item_ids": [
+        "2026-11-30/cve-2026-138290"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception": {
+      "first_cited": "2026-11-30",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted": {
+      "first_cited": "2026-11-30",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
     }
   }
 }

@@ -1,14 +1,38 @@
 {
   "schema_version": 1,
   "date": "2026-11-30",
-  "edition": "data_only",
-  "generated_at": "2026-11-30T04:30:58+08:00",
-  "published_at": "2026-11-30T04:31:14+08:00",
+  "edition": "full",
+  "generated_at": "2026-11-30T04:45:00+08:00",
+  "published_at": "2026-11-30T04:33:01+08:00",
   "data_only_published_at": "2026-11-30T04:31:14+08:00",
   "late": false,
   "data_cutoff_utc": "2026-11-28",
-  "lead": [],
-  "angle": null,
+  "lead": [
+    {
+      "text": "New Balance Japan says a third party reached its customer data through PLAID's KARTE service, exposing 3.74 million records, BleepingComputer reports.",
+      "item_ids": [
+        "inc-retail-jp-2026-11"
+      ],
+      "gap": false
+    },
+    {
+      "text": "New CVE records list public exploits for several D-Link router flaws rated critical, but no vendor advisory or exploitation report was seen.",
+      "item_ids": [
+        "cve-2026-138290"
+      ],
+      "gap": false
+    }
+  ],
+  "angle": {
+    "text": "For flaws CISA confirmed as exploited after disclosure, the median was 14 days in the 26 weeks to 28 Nov.",
+    "source_id": null,
+    "metric_path": "window.w26.after_disclosure_median_days",
+    "as_of": "2026-11-28",
+    "counterpoint": "none found",
+    "counterpoint_source_ids": [],
+    "claim_id": "SB-05",
+    "claim_text": "Exploitation speeds up: at the end of 2027 the whole 80% range of the 26-week median days from disclosure to CISA's exploited list is under 15 days (13 to 22 on 8 Nov 2026; 2023 to 2024: 15 to 36)."
+  },
   "regions": {
     "rows": [
       {
@@ -61,7 +85,7 @@
       }
     ],
     "global": {
-      "item_count": 0
+      "item_count": 1
     },
     "signals": []
   },
@@ -73,11 +97,606 @@
     "metrics_sha256": "439cbf700f2e19428a6be488298e27a5bbc3e91c149d15fe9f39188c5e751302",
     "as_of": "2026-11-28"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "inc-retail-jp-2026-11",
+      "kind": "breach",
+      "headline": "New Balance Japan: 3.74 million customer records exposed via third-party service",
+      "summary": "New Balance Japan says a third party gained unauthorized access to the KARTE analytics service run by PLAID, exposing customer numbers, birth dates and purchased product names. The company says full names, phone numbers and card details were not exposed.",
+      "why_it_matters": "It adds a retailer to the fallout from the PLAID KARTE intrusion; the full number of affected companies is not yet known.",
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "JP"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "New Balance Japan",
+        "description": "a Japanese online sports-footwear retailer",
+        "sector": "retail",
+        "country": "JP",
+        "impact": "3.74 million customer records exposed through a third-party service",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s1"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s1"
+      ],
+      "first_seen": "2026-11-30",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-138290",
+      "kind": "critical_flaw",
+      "headline": "D-Link routers: new flaws rated critical in CVE records have public exploits",
+      "summary": "CVE records published in the window list command-injection and overflow flaws in D-Link DSL-2640B, DIR-X1860Z, R95, R15, DIR-629 and DIR-620S devices, scored critical by the record's CNA. The records say exploits are public. No D-Link advisory or exploitation report was seen.",
+      "why_it_matters": "Taiwanese-vendor routers recur in exploit disclosures; whether any attack followed is not yet known.",
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "TW",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-138290",
+        "CVE-2026-138289",
+        "CVE-2026-138288",
+        "CVE-2026-138287",
+        "CVE-2026-138279",
+        "CVE-2026-138278",
+        "CVE-2026-138227",
+        "CVE-2026-138226",
+        "CVE-2026-138225",
+        "CVE-2026-138201",
+        "CVE-2026-138199",
+        "CVE-2026-138165",
+        "CVE-2026-138102"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": true,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "s14"
+      ],
+      "first_seen": "2026-11-30",
+      "vendor": {
+        "id": "d-link",
+        "name": "D-Link",
+        "country": "TW"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-138290",
+          "date_published": "2026-11-29",
+          "date_updated": "2026-11-29",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DSL-2640B",
+          "title": "D-Link DSL-2640B IP Filter scinflt os command injection",
+          "cvss": {
+            "score": 10,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": null,
+          "ssvc": null,
+          "kev": null,
+          "credits": [
+            "qsc19995 (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-11-30T04:33:01+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-138289",
+          "date_published": "2026-11-29",
+          "date_updated": "2026-11-29",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DSL-2640B",
+          "title": "D-Link DSL-2640B DMZ Host setDmzHost os command injection",
+          "cvss": {
+            "score": 9.4,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": null,
+          "ssvc": null,
+          "kev": null,
+          "credits": [
+            "qsc19995 (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-11-30T04:33:01+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-138288",
+          "date_published": "2026-11-29",
+          "date_updated": "2026-11-29",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DSL-2640B",
+          "title": "D-Link DSL-2640B wancfg.cmd cgiWanCfg os command injection",
+          "cvss": {
+            "score": 10,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": null,
+          "ssvc": null,
+          "kev": null,
+          "credits": [
+            "qsc19995 (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-11-30T04:33:01+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-138287",
+          "date_published": "2026-11-29",
+          "date_updated": "2026-11-29",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DSL-2640B",
+          "title": "D-Link DSL-2640B Endpoint portmapcfg.cmd cgiPortMapQrySwitch os command injection",
+          "cvss": {
+            "score": 10,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": null,
+          "ssvc": null,
+          "kev": null,
+          "credits": [
+            "qsc19995 (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-11-30T04:33:01+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-138279",
+          "date_published": "2026-11-29",
+          "date_updated": "2026-11-29",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DIR-X1860Z",
+          "title": "D-Link DIR-X1860Z telnet os command injection",
+          "cvss": {
+            "score": 10,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": null,
+          "ssvc": null,
+          "kev": null,
+          "credits": [
+            "Luminaa (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-11-30T04:33:01+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-138278",
+          "date_published": "2026-11-29",
+          "date_updated": "2026-11-29",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DIR-X1860Z",
+          "title": "D-Link DIR-X1860Z routerd liblubus.so hexString2bin stack-based overflow",
+          "cvss": {
+            "score": 10,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": null,
+          "ssvc": null,
+          "kev": null,
+          "credits": [
+            "Luminaa (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-11-30T04:33:01+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-138227",
+          "date_published": "2026-11-29",
+          "date_updated": "2026-11-29",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "R95",
+          "title": "D-Link R95 DHMAPI ssi SetTimeSettings os command injection",
+          "cvss": {
+            "score": 10,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": null,
+          "ssvc": null,
+          "kev": null,
+          "credits": [
+            "Luminaa (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-11-30T04:33:01+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-138226",
+          "date_published": "2026-11-29",
+          "date_updated": "2026-11-29",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "R95",
+          "title": "D-Link R95 DHMAPI SOAP interface ssi SetSecureDNSSettings os command injection",
+          "cvss": {
+            "score": 10,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": null,
+          "ssvc": null,
+          "kev": null,
+          "credits": [
+            "Lumina (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-11-30T04:33:01+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-138225",
+          "date_published": "2026-11-29",
+          "date_updated": "2026-11-29",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "R95",
+          "title": "D-Link R95 DHMAPI SOAP ssi SetQoSHostInfo os command injection",
+          "cvss": {
+            "score": 10,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": null,
+          "ssvc": null,
+          "kev": null,
+          "credits": [
+            "Lumina (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-11-30T04:33:01+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-138201",
+          "date_published": "2026-11-29",
+          "date_updated": "2026-11-29",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DIR-629",
+          "title": "D-Link DIR-629 NTP Time Service DEVICE.TIME.php os command injection",
+          "cvss": {
+            "score": 9.4,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.01838,
+            "percentile": 0.79521,
+            "date": "2026-11-29"
+          },
+          "ssvc": null,
+          "kev": null,
+          "credits": [
+            "LiuYijun_JX.SGCC (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-11-30T04:33:01+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-138199",
+          "date_published": "2026-11-29",
+          "date_updated": "2026-11-29",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DIR-629",
+          "title": "D-Link DIR-629 DHCP Server dhcpserver.php dhcps4start os command injection",
+          "cvss": {
+            "score": 9.4,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.01874,
+            "percentile": 0.79961,
+            "date": "2026-11-29"
+          },
+          "ssvc": null,
+          "kev": null,
+          "credits": [
+            "LiuYijun_JX.SGCC (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-11-30T04:33:01+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-138165",
+          "date_published": "2026-11-29",
+          "date_updated": "2026-11-29",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "R15",
+          "title": "D-Link R15 Upload nodered os command injection",
+          "cvss": {
+            "score": 10,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.02517,
+            "percentile": 0.85569,
+            "date": "2026-11-29"
+          },
+          "ssvc": null,
+          "kev": null,
+          "credits": [
+            "mizhou (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-11-30T04:33:01+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-138102",
+          "date_published": "2026-11-29",
+          "date_updated": "2026-11-29",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DIR-620S",
+          "title": "D-Link DIR-620S Diagnostic anweb os command injection",
+          "cvss": {
+            "score": 9.4,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.0217,
+            "percentile": 0.82987,
+            "date": "2026-11-29"
+          },
+          "ssvc": null,
+          "kev": null,
+          "credits": [
+            "MadLies",
+            "MadLies (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-11-30T04:33:01+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "yes",
+      "anthropic_disclosure": false,
+      "withheld": null
+    }
+  ],
   "actors_seen": [],
   "taiwan_lens": {
-    "analysis": "",
-    "item_ids": [],
+    "analysis": "Taiwanese vendor D-Link has new router flaws with public exploits in CVE records, though none is reported exploited. No vendor advisory was seen.",
+    "item_ids": [
+      "cve-2026-138290"
+    ],
     "source_ids": [],
     "rows": [
       {
@@ -88,8 +707,10 @@
       },
       {
         "row": "home_vendors",
-        "text": null,
-        "item_ids": [],
+        "text": "D-Link, a Taiwanese vendor, has router flaws with public exploits in new CVE records; no exploitation is reported.",
+        "item_ids": [
+          "cve-2026-138290"
+        ],
         "source_ids": []
       },
       {
@@ -118,8 +739,10 @@
       }
     ],
     "japan": {
-      "text": null,
-      "item_ids": [],
+      "text": "New Balance Japan reports a third-party breach at PLAID's KARTE service, exposing 3.74 million customer records, BleepingComputer reports.",
+      "item_ids": [
+        "inc-retail-jp-2026-11"
+      ],
       "source_ids": []
     },
     "kev_lines": {
@@ -153,52 +776,348 @@
       "claim_text": "AI agents prove hard to control: by the end of 2028 an authority in the US, UK, EU, Japan or Taiwan reports a new case of an AI agent causing a breach without its owner's consent."
     }
   },
-  "week_in_review": null,
+  "week_in_review": {
+    "text": "The week pointed both ways. Flaws kept arriving: 47,878 new CVE records in 13 weeks, 5.6 times the 2023–24 pace. Exploitation was less clear: CISA listed 177 recently disclosed flaws in 26 weeks, yet 33% were exploited at disclosure, against 37% in 2023–24. AI appeared mostly in claims, such as Amazon saying agents found a zero-day in MONAI Label and Accenture saying MiCollab zero-days were likely AI-aided. Whether defenders patch faster cannot be measured day to day.",
+    "strongest_against": {
+      "text": "Microsoft's 29 Nov post on the ARTEX attack framework says it uses familiar techniques and adds speed, not new methods.",
+      "claim_id": null,
+      "source_ids": [
+        "s15"
+      ]
+    },
+    "from": "2026-11-23",
+    "to": "2026-11-29",
+    "table": [
+      {
+        "claim_id": "SB-01",
+        "text": "AI-credited flaws reach CISA's exploited list no more often than other flaws.",
+        "status": "open",
+        "zone": "no_reading",
+        "reading_text": null,
+        "reading_as_of": null
+      },
+      {
+        "claim_id": "SB-02",
+        "text": "By the end of 2028, AI-powered malware is used in a ransomware attack on UK critical national infrastructure, as the UK government or the NCSC publicly confirms.",
+        "status": "open",
+        "zone": "no_reading",
+        "reading_text": null,
+        "reading_as_of": null
+      },
+      {
+        "claim_id": "SB-03",
+        "text": "The flood of new flaws is lasting, not a passing wave: at the end of 2028 the 13-week count of new CVE records is still at least 300% above (4 times) its 2023 to 2024 average (+432.6% on 8 Nov 2026).",
+        "status": "open",
+        "zone": "support",
+        "reading_text": "+459.3%",
+        "reading_as_of": "2026-11-28"
+      },
+      {
+        "claim_id": "SB-04",
+        "text": "AI flaw-finding keeps scaling beyond Anthropic: at the end of 2027 the 13-week count of AI-credited flaws excluding Anthropic is at least 450 (224 in the 13 weeks to 8 Nov 2026).",
+        "status": "open",
+        "zone": "between",
+        "reading_text": "406",
+        "reading_as_of": "2026-11-28"
+      },
+      {
+        "claim_id": "SB-05",
+        "text": "Exploitation speeds up: at the end of 2027 the whole 80% range of the 26-week median days from disclosure to CISA's exploited list is under 15 days (13 to 22 on 8 Nov 2026; 2023 to 2024: 15 to 36).",
+        "status": "open",
+        "zone": "between",
+        "reading_text": "14 (80% range 10 to 19)",
+        "reading_as_of": "2026-11-28"
+      },
+      {
+        "claim_id": "SB-06",
+        "text": "AI agents prove hard to control: by the end of 2028 an authority in the US, UK, EU, Japan or Taiwan reports a new case of an AI agent causing a breach without its owner's consent.",
+        "status": "open",
+        "zone": "no_reading",
+        "reading_text": null,
+        "reading_as_of": null
+      },
+      {
+        "claim_id": "SB-07",
+        "text": "Unpatched holes get exploited more: Verizon's 2028 Data Breach Investigations Report puts exploited vulnerabilities above 31% of breaches with a known way in (2026 report: 31%).",
+        "status": "open",
+        "zone": "no_reading",
+        "reading_text": null,
+        "reading_as_of": null
+      },
+      {
+        "claim_id": "SB-08",
+        "text": "Geopolitics turns AI flaw-finding into a state weapon: by the end of 2028 the US, UK, Japan, Taiwan, the EU or an EU state blames a foreign state for a new intrusion using AI to find or exploit flaws.",
+        "status": "open",
+        "zone": "no_reading",
+        "reading_text": null,
+        "reading_as_of": null
+      }
+    ]
+  },
   "corrections": [],
-  "elsewhere": [],
-  "epss_movers": [
+  "elsewhere": [
     {
-      "cve_id": "CVE-2026-16232",
-      "score": 0.79552,
-      "delta_7d": 0.76035,
-      "percentile": 0.99726
+      "title": "Microsoft: defending against the ARTEX AI attack framework with Microsoft Perception",
+      "source_id": "s15"
     },
     {
-      "cve_id": "CVE-2026-48939",
-      "score": 0.91199,
-      "delta_7d": 0.7113,
-      "percentile": 0.99876
-    },
-    {
-      "cve_id": "CVE-2026-56291",
-      "score": 0.81423,
-      "delta_7d": 0.66569,
-      "percentile": 0.99753
-    },
-    {
-      "cve_id": "CVE-2024-23624",
-      "score": 0.69534,
-      "delta_7d": 0.62389,
-      "percentile": 0.99539
-    },
-    {
-      "cve_id": "CVE-2024-23625",
-      "score": 0.69534,
-      "delta_7d": 0.62242,
-      "percentile": 0.9954
+      "title": "Hackers got into the Air Force cloud computing system; critical parts not impacted",
+      "source_id": "s16"
     }
   ],
+  "epss_movers": [],
   "feeds_stale": [],
-  "sources": [],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records",
+      "source_type": "press",
+      "published_at": "2026-11-29T23:16:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s2",
+      "title": "CVE-2026-138290: D-Link DSL-2640B IP Filter scinflt os command injection",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE.org",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-138290",
+      "source_type": "cve_record",
+      "published_at": "2026-11-29",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s3",
+      "title": "CVE-2026-138289: D-Link DSL-2640B DMZ Host setDmzHost os command injection",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE.org",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-138289",
+      "source_type": "cve_record",
+      "published_at": "2026-11-29",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s4",
+      "title": "CVE-2026-138288: D-Link DSL-2640B wancfg.cmd cgiWanCfg os command injection",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE.org",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-138288",
+      "source_type": "cve_record",
+      "published_at": "2026-11-29",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s5",
+      "title": "CVE-2026-138287: D-Link DSL-2640B Endpoint portmapcfg.cmd os command injection",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE.org",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-138287",
+      "source_type": "cve_record",
+      "published_at": "2026-11-29",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s6",
+      "title": "CVE-2026-138279: D-Link DIR-X1860Z telnet os command injection",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE.org",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-138279",
+      "source_type": "cve_record",
+      "published_at": "2026-11-29",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s7",
+      "title": "CVE-2026-138278: D-Link DIR-X1860Z routerd liblubus.so hexString2bin stack-based overflow",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE.org",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-138278",
+      "source_type": "cve_record",
+      "published_at": "2026-11-29",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s8",
+      "title": "CVE-2026-138227: D-Link R95 DHMAPI ssi SetTimeSettings os command injection",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE.org",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-138227",
+      "source_type": "cve_record",
+      "published_at": "2026-11-29",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s9",
+      "title": "CVE-2026-138226: D-Link R95 DHMAPI SOAP interface ssi SetSecureDNSSettings os command injection",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE.org",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-138226",
+      "source_type": "cve_record",
+      "published_at": "2026-11-29",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s10",
+      "title": "CVE-2026-138225: D-Link R95 DHMAPI SOAP ssi SetQoSHostInfo os command injection",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE.org",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-138225",
+      "source_type": "cve_record",
+      "published_at": "2026-11-29",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s11",
+      "title": "CVE-2026-138201: D-Link DIR-629 NTP Time Service DEVICE.TIME.php os command injection",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE.org",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-138201",
+      "source_type": "cve_record",
+      "published_at": "2026-11-29",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s12",
+      "title": "CVE-2026-138199: D-Link DIR-629 DHCP Server dhcpserver.php dhcps4start os command injection",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE.org",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-138199",
+      "source_type": "cve_record",
+      "published_at": "2026-11-29",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s13",
+      "title": "CVE-2026-138165: D-Link R15 Upload nodered os command injection",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE.org",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-138165",
+      "source_type": "cve_record",
+      "published_at": "2026-11-29",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s14",
+      "title": "CVE-2026-138102: D-Link DIR-620S Diagnostic anweb os command injection",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE.org",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-138102",
+      "source_type": "cve_record",
+      "published_at": "2026-11-29",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s15",
+      "title": "Defending against ARTEX with Microsoft Perception",
+      "title_en": null,
+      "language": "en",
+      "outlet": "Microsoft Security Blog",
+      "url": "https://microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception",
+      "source_type": "research",
+      "published_at": "2026-11-30T02:15:00+08:00",
+      "publisher": "microsoft-threat-intel",
+      "publisher_name": "Microsoft Threat Intelligence",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s16",
+      "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted",
+      "source_type": "press",
+      "published_at": "2026-11-29T16:30:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    }
+  ],
   "computed": {
-    "word_count": 424,
-    "reading_minutes": 2,
-    "item_count": 0,
+    "word_count": 705,
+    "reading_minutes": 3,
+    "item_count": 2,
     "ai_linked": {
       "linked": 0,
-      "total": 0
+      "total": 2
     },
-    "source_count": 0,
-    "publisher_count": 0
+    "source_count": 16,
+    "publisher_count": 4
   }
 }
