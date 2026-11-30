@@ -1,14 +1,38 @@
 {
   "schema_version": 1,
   "date": "2026-12-01",
-  "edition": "data_only",
-  "generated_at": "2026-12-01T04:30:59+08:00",
-  "published_at": "2026-12-01T04:31:17+08:00",
+  "edition": "full",
+  "generated_at": "2026-12-01T04:45:00+08:00",
+  "published_at": "2026-12-01T04:33:51+08:00",
   "data_only_published_at": "2026-12-01T04:31:17+08:00",
   "late": false,
   "data_cutoff_utc": "2026-11-29",
-  "lead": [],
-  "angle": null,
+  "lead": [
+    {
+      "text": "The UK government says the cyberattack on its pensions department was AI-enabled, TechCrunch reports.",
+      "item_ids": [
+        "inc-government-gb-2026-11"
+      ],
+      "gap": false
+    },
+    {
+      "text": "The College Board says attackers used sophisticated AI tools against user accounts.",
+      "item_ids": [
+        "inc-education-us-2026-11"
+      ],
+      "gap": false
+    }
+  ],
+  "angle": {
+    "text": "34% of recently disclosed flaws on CISA's list in the 26 weeks to 29 Nov were already exploited when disclosed.",
+    "source_id": null,
+    "metric_path": "window.w26.at_disclosure_share",
+    "as_of": "2026-11-29",
+    "counterpoint": "none found",
+    "counterpoint_source_ids": [],
+    "claim_id": null,
+    "claim_text": null
+  },
   "regions": {
     "rows": [
       {
@@ -61,7 +85,7 @@
       }
     ],
     "global": {
-      "item_count": 0
+      "item_count": 2
     },
     "signals": []
   },
@@ -73,11 +97,463 @@
     "metrics_sha256": "e3f8d61ea63a77e5be8360e073d8512c7f5b3026524adac47bdc0c0873a7d335",
     "as_of": "2026-11-29"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "inc-government-gb-2026-11",
+      "kind": "breach",
+      "headline": "UK government says cyberattack on pensions department was AI-enabled",
+      "summary": "The UK government says the cyberattack on the Department for Work and Pensions was AI-enabled, TechCrunch reports. SecurityWeek reports the department took its systems offline after a deliberate attack. The data affected and the tools used have not been published.",
+      "why_it_matters": "It is a government statement, not yet backed by technical detail, that AI tools played a role in an attack.",
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "ai_weapon",
+      "ai_role_secondary": null,
+      "ai_confidence": "reported",
+      "ai_claimant": null,
+      "ai_evidence": [
+        {
+          "source_id": "s1",
+          "quote": "UK says cyberattack on pensions department was ‘AI-enabled’",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [
+        "government"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "UK Department for Work and Pensions",
+        "description": "a UK government department",
+        "sector": "government",
+        "country": "GB",
+        "impact": "Systems taken offline after a deliberate cyberattack",
+        "disruption": true,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s2"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "first_seen": "2026-12-01",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-education-us-2026-11",
+      "kind": "breach",
+      "headline": "College Board says attackers used AI tools to breach user accounts",
+      "summary": "The College Board, which runs the SAT and AP exams, says attackers used “sophisticated AI tools” against user accounts, The Record reports. SecurityWeek reports they reached account-creation and financial aid systems and started password resets in some cases.",
+      "why_it_matters": "This is a victim's own AI claim, with no independent technical confirmation yet.",
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "ai_weapon",
+      "ai_role_secondary": null,
+      "ai_confidence": "reported",
+      "ai_claimant": null,
+      "ai_evidence": [
+        {
+          "source_id": "s3",
+          "quote": "sophisticated AI tools",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "independent",
+      "regions": [
+        "US"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "College Board",
+        "description": "a US education nonprofit",
+        "sector": "education",
+        "country": "US",
+        "impact": "Accounts accessed, some passwords reset",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s3",
+          "s4"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "first_seen": "2026-11-29",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-government-cz-2026-11",
+      "kind": "breach",
+      "headline": "Czechia takes government portals and digital ID offline after cyberattack",
+      "summary": "Czech authorities took three digital government services offline after an attempted cyberattack, The Record reports. No attacker or method is named.",
+      "why_it_matters": "Taking state services offline shows how one attempted attack can cut citizens' access to government.",
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "EU"
+      ],
+      "topics": [
+        "government"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": null,
+        "description": "Czech government portals and digital ID service",
+        "sector": "government",
+        "country": "CZ",
+        "impact": "Three services taken offline after attempted attack",
+        "disruption": true,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s7"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s7"
+      ],
+      "first_seen": "2026-12-01",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-138366",
+      "kind": "critical_flaw",
+      "headline": "More D-Link R18 router flaws rated critical in CVE records, public exploits noted",
+      "summary": "Four new CVE records describe remotely reachable stack overflows in D-Link R18 routers, with public exploits noted. No vendor advisory was seen.",
+      "why_it_matters": null,
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "TW",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-138366",
+        "CVE-2026-138365",
+        "CVE-2026-138362",
+        "CVE-2026-138361"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": true,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s9",
+        "s10",
+        "s11",
+        "s12"
+      ],
+      "first_seen": "2026-12-01",
+      "vendor": {
+        "id": "d-link",
+        "name": "D-Link",
+        "country": "TW"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-138366",
+          "date_published": "2026-11-30",
+          "date_updated": "2026-11-30",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "R18 A1",
+          "title": "D-Link R18 A1 httpd GetDeviceSettings_put stack-based overflow",
+          "cvss": {
+            "score": 10,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.01002,
+            "percentile": 0.61873,
+            "date": "2026-11-30"
+          },
+          "ssvc": {
+            "exploitation": "poc",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-11-30"
+          },
+          "kev": null,
+          "credits": [
+            "Legion_TL (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-01T04:33:51+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-138365",
+          "date_published": "2026-11-30",
+          "date_updated": "2026-11-30",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "R18 A1",
+          "title": "D-Link R18 A1 httpd is_session_valid stack-based overflow",
+          "cvss": {
+            "score": 10,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.01002,
+            "percentile": 0.61873,
+            "date": "2026-11-30"
+          },
+          "ssvc": {
+            "exploitation": "poc",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-11-30"
+          },
+          "kev": null,
+          "credits": [
+            "Legion_TL (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-01T04:33:51+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-138362",
+          "date_published": "2026-11-30",
+          "date_updated": "2026-11-30",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "R18 A1",
+          "title": "D-Link R18 A1 httpd GetDeviceSettings stack-based overflow",
+          "cvss": {
+            "score": 10,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.00897,
+            "percentile": 0.5762,
+            "date": "2026-11-30"
+          },
+          "ssvc": {
+            "exploitation": "poc",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-11-30"
+          },
+          "kev": null,
+          "credits": [
+            "Luminaa (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-01T04:33:51+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-138361",
+          "date_published": "2026-11-30",
+          "date_updated": "2026-11-30",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "R18",
+          "title": "D-Link R18 DHMAPI httpd is_session_valid stack-based overflow",
+          "cvss": {
+            "score": 10,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.00897,
+            "percentile": 0.5762,
+            "date": "2026-11-30"
+          },
+          "ssvc": {
+            "exploitation": "poc",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-11-30"
+          },
+          "kev": null,
+          "credits": [
+            "Luminaa (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-01T04:33:51+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "yes",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-energy-jp-2026-11",
+      "kind": "breach",
+      "headline": "Japan's JERA power company says an unauthorized party accessed its systems",
+      "summary": "JERA, a Japanese power generator, said an unauthorized party accessed its systems, The Record reports. Impact is not known.",
+      "why_it_matters": null,
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "JP"
+      ],
+      "topics": [
+        "ot_cni"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "JERA",
+        "description": "a Japanese power generation company",
+        "sector": "energy",
+        "country": "JP",
+        "impact": "Unauthorized access to systems; impact unknown",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s8"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s8"
+      ],
+      "first_seen": "2026-12-01",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    }
+  ],
   "actors_seen": [],
   "taiwan_lens": {
-    "analysis": "",
-    "item_ids": [],
+    "analysis": "D-Link, a Taiwanese vendor, has more router flaws in CVE records with public exploits noted, none confirmed exploited. See the D-Link item.",
+    "item_ids": [
+      "cve-2026-138366"
+    ],
     "source_ids": [],
     "rows": [
       {
@@ -88,8 +564,10 @@
       },
       {
         "row": "home_vendors",
-        "text": null,
-        "item_ids": [],
+        "text": "D-Link R18 flaws carry public exploit notes in CVE records. No vendor advisory or exploitation report was seen.",
+        "item_ids": [
+          "cve-2026-138366"
+        ],
         "source_ids": []
       },
       {
@@ -118,8 +596,10 @@
       }
     ],
     "japan": {
-      "text": null,
-      "item_ids": [],
+      "text": "JERA, Japan's largest power generation company, said an unauthorized party accessed its systems, The Record reports. Impact is not yet known.",
+      "item_ids": [
+        "inc-energy-jp-2026-11"
+      ],
       "source_ids": []
     },
     "kev_lines": {
@@ -156,49 +636,199 @@
   "week_in_review": null,
   "corrections": [],
   "elsewhere": [],
-  "epss_movers": [
+  "epss_movers": [],
+  "feeds_stale": [],
+  "sources": [
     {
-      "cve_id": "CVE-2026-16232",
-      "score": 0.79552,
-      "delta_7d": 0.76035,
-      "percentile": 0.99726
+      "id": "s1",
+      "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
+      "title_en": null,
+      "language": "en",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled",
+      "source_type": "press",
+      "published_at": "2026-12-01T01:28:00+08:00",
+      "publisher": "techcrunch",
+      "publisher_name": "TechCrunch",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
     },
     {
-      "cve_id": "CVE-2026-48939",
-      "score": 0.91199,
-      "delta_7d": 0.7113,
-      "percentile": 0.99876
+      "id": "s2",
+      "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack",
+      "source_type": "press",
+      "published_at": "2026-11-30T16:22:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
     },
     {
-      "cve_id": "CVE-2026-56291",
-      "score": 0.81423,
-      "delta_7d": 0.66569,
-      "percentile": 0.99752
+      "id": "s3",
+      "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/cyberattack-college-board-ai",
+      "source_type": "press",
+      "published_at": "2026-12-01T00:45:00+08:00",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
     },
     {
-      "cve_id": "CVE-2024-23624",
-      "score": 0.69534,
-      "delta_7d": 0.62389,
-      "percentile": 0.99539
+      "id": "s4",
+      "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack",
+      "source_type": "press",
+      "published_at": "2026-12-01T02:27:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
     },
     {
-      "cve_id": "CVE-2024-23625",
-      "score": 0.69534,
-      "delta_7d": 0.62242,
-      "percentile": 0.99539
+      "id": "s5",
+      "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted",
+      "source_type": "press",
+      "published_at": "2026-11-29T16:30:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s6",
+      "title": "美國官員證實空軍雲端平臺Cloud One遭駭,可能危及軍事戰術、人員與後勤資料",
+      "title_en": "US officials confirm Air Force cloud platform Cloud One was hacked, possibly endangering tactical, personnel and logistics data",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome 資安",
+      "url": "https://ithome.com.tw/news/180885",
+      "source_type": "press",
+      "published_at": "2026-11-30T10:15:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s7",
+      "title": "Czechia suspends government portals, digital ID service after cyberattack",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/czechia-cyberattack-europe-hackers",
+      "source_type": "press",
+      "published_at": "2026-11-30T21:15:00+08:00",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s8",
+      "title": "Japan’s JERA power company says it was hacked",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/japan-jera-cyberattack-energy",
+      "source_type": "press",
+      "published_at": "2026-11-30T21:30:00+08:00",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s9",
+      "title": "CVE-2026-138366 D-Link R18 A1 httpd GetDeviceSettings_put stack-based overflow",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-138366",
+      "source_type": "cve_record",
+      "published_at": "2026-11-30",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s10",
+      "title": "CVE-2026-138365 D-Link R18 A1 httpd is_session_valid stack-based overflow",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-138365",
+      "source_type": "cve_record",
+      "published_at": "2026-11-30",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s11",
+      "title": "CVE-2026-138362 D-Link R18 A1 httpd GetDeviceSettings stack-based overflow",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-138362",
+      "source_type": "cve_record",
+      "published_at": "2026-11-30",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s12",
+      "title": "CVE-2026-138361 D-Link R18 DHMAPI httpd is_session_valid stack-based overflow",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-138361",
+      "source_type": "cve_record",
+      "published_at": "2026-11-30",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
     }
   ],
-  "feeds_stale": [],
-  "sources": [],
   "computed": {
-    "word_count": 424,
-    "reading_minutes": 2,
-    "item_count": 0,
+    "word_count": 812,
+    "reading_minutes": 4,
+    "item_count": 5,
     "ai_linked": {
-      "linked": 0,
-      "total": 0
+      "linked": 2,
+      "total": 5
     },
-    "source_count": 0,
-    "publisher_count": 0
+    "source_count": 12,
+    "publisher_count": 5
   }
 }
