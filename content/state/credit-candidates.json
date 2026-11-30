@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-11-29",
   "prefilter_sha256": "4d13c88890d20a99cad542683a02c59381dab4e72378caa5b4f6d116983ee58b",
   "candidates": [
     [
@@ -10538,6 +10538,12 @@
       "2026-11-20",
       "cna.credits",
       "Discovered independently by Aisle Research (Dmitrijs Trizna, Luigino Camastra, Ze Sheng (O2Lab & TAMU), Igor Morgenstern) and Jaish Smael"
+    ],
+    [
+      "CVE-2026-130477",
+      "2026-11-29",
+      "cna.credits",
+      "Claude Mythos 5.2 (claude-mythos-5-2), with the security-dive analysis tooling"
     ],
     [
       "CVE-2026-130762",
