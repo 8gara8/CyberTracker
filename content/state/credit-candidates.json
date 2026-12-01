@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "prefilter_sha256": "4d13c88890d20a99cad542683a02c59381dab4e72378caa5b4f6d116983ee58b",
   "candidates": [
     [
@@ -4114,6 +4114,12 @@
       "Zach Hanley (@hacks_zach) of Horizon3.ai, in collaboration with Claude and Anthropic Research"
     ],
     [
+      "CVE-2026-63271",
+      "2026-11-30",
+      "cna.credits",
+      "Claude, found by Anthropic using agents to study the security of open-source projects"
+    ],
+    [
       "CVE-2026-63272",
       "2026-09-22",
       "cna.credits",
@@ -6052,6 +6058,12 @@
       "Claude Opus 5 (1M context)"
     ],
     [
+      "CVE-2026-86459",
+      "2026-11-30",
+      "cna.credits",
+      "MopMonk AI"
+    ],
+    [
       "CVE-2026-86469",
       "2026-09-07",
       "cna.credits",
@@ -7690,6 +7702,12 @@
       "Claude Code"
     ],
     [
+      "CVE-2026-103873",
+      "2026-11-30",
+      "cna.credits",
+      "Claude Security"
+    ],
+    [
       "CVE-2026-103877",
       "2026-10-02",
       "cna.credits",
@@ -8684,6 +8702,12 @@
       "2026-10-26",
       "cna.credits",
       "Submersion AI - Security Research Team (SRT) (@SRTSubmersionAI)"
+    ],
+    [
+      "CVE-2026-115422",
+      "2026-11-30",
+      "cna.credits",
+      "Red Hat would like to thank Dave Aitel (OpenAI) for reporting this issue."
     ],
     [
       "CVE-2026-115541",
@@ -10762,6 +10786,24 @@
       "Khaled Suliman of AISLE Research"
     ],
     [
+      "CVE-2026-133637",
+      "2026-11-30",
+      "cna.credits",
+      "Adam Korczynski of Ada Logics, for Anthropic"
+    ],
+    [
+      "CVE-2026-133638",
+      "2026-11-30",
+      "cna.credits",
+      "Adam Korczynski of Ada Logics, for Anthropic"
+    ],
+    [
+      "CVE-2026-133639",
+      "2026-11-30",
+      "cna.credits",
+      "Claude and Ada Logics"
+    ],
+    [
       "CVE-2026-133987",
       "2026-11-25",
       "cna.credits",
@@ -11576,6 +11618,18 @@
       "2026-11-27",
       "cna.credits",
       "Zach Hanley (Horizon3.ai)"
+    ],
+    [
+      "CVE-2026-139844",
+      "2026-11-30",
+      "cna.credits",
+      "This issue was discovered by Found by AISLE in partnership with Red Hat."
+    ],
+    [
+      "CVE-2026-139990",
+      "2026-11-30",
+      "cna.credits",
+      "parameter-ai-security"
     ]
   ]
 }
