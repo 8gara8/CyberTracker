@@ -3,9 +3,9 @@
   "editions": [
     {
       "date": "2026-12-02",
-      "edition": "data_only",
-      "published_at": "2026-12-02T04:31:25+08:00",
-      "item_count": 2,
+      "edition": "full",
+      "published_at": "2026-12-02T04:35:20+08:00",
+      "item_count": 7,
       "corrected": false
     },
     {
@@ -2941,7 +2941,62 @@
         "http": 200
       }
     },
-    "https://cve.org/CVERecord?id=CVE-2026-125160": {
+    "https://cve.org/CVERecord?id=CVE-2026-61500": {
+      "first_cited": "2026-12-02",
+      "item_ids": [
+        "2026-12-02/cve-2026-61500"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog": {
+      "first_cited": "2026-12-02",
+      "item_ids": [
+        "2026-12-02/cve-2026-61500",
+        "2026-12-02/cve-2026-125160"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday": {
+      "first_cited": "2026-12-02",
+      "item_ids": [
+        "2026-12-02/cve-2026-61500"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://jpcert.or.jp/at/2026/at260036.html": {
+      "first_cited": "2026-12-02",
+      "item_ids": [
+        "2026-12-02/cve-2026-125615"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000184.html": {
+      "first_cited": "2026-12-02",
+      "item_ids": [
+        "2026-12-02/cve-2026-125615"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://security-next.com/193580": {
+      "first_cited": "2026-12-02",
+      "item_ids": [
+        "2026-12-02/cve-2026-125615"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/typo3-cms-vulnerability-exploited-in-attacks": {
       "first_cited": "2026-12-02",
       "item_ids": [
         "2026-12-02/cve-2026-125160"
@@ -2950,10 +3005,119 @@
       "hashed_at": null,
       "last_check": null
     },
-    "https://cve.org/CVERecord?id=CVE-2026-61500": {
+    "https://news.typo3.com/security/advisory/typo3-core-sa-2026-029": {
       "first_cited": "2026-12-02",
       "item_ids": [
-        "2026-12-02/cve-2026-61500"
+        "2026-12-02/cve-2026-125160"
+      ],
+      "sha256": "674182f2c9489f87fdf0d7d99b0dcf4f7c2dafa3ce01d5bcd26350ebafd139f3",
+      "hashed_at": "2026-12-02T04:34:35+08:00",
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system": {
+      "first_cited": "2026-12-02",
+      "item_ids": [
+        "2026-12-02/inc-government-ca-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline": {
+      "first_cited": "2026-12-02",
+      "item_ids": [
+        "2026-12-02/inc-government-ca-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/180911": {
+      "first_cited": "2026-12-02",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/180932": {
+      "first_cited": "2026-12-02",
+      "item_ids": [
+        "2026-12-02/camp-credential-theft-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation": {
+      "first_cited": "2026-12-02",
+      "item_ids": [
+        "2026-12-02/camp-credential-theft-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks": {
+      "first_cited": "2026-12-02",
+      "item_ids": [
+        "2026-12-02/ai-agentic-offensive-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs": {
+      "first_cited": "2026-12-02",
+      "item_ids": [
+        "2026-12-02/ai-agentic-offensive-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc": {
+      "first_cited": "2026-12-02",
+      "item_ids": [
+        "2026-12-02/ai-pqc-cryptanalysis-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic": {
+      "first_cited": "2026-12-02",
+      "item_ids": [
+        "2026-12-02/ai-pqc-cryptanalysis-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html": {
+      "first_cited": "2026-12-02",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response": {
+      "first_cited": "2026-12-02",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/180935": {
+      "first_cited": "2026-12-02",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/180936": {
+      "first_cited": "2026-12-02",
+      "item_ids": [
+        "2026-12-02/ai-pqc-cryptanalysis-global-2026-12"
       ],
       "sha256": null,
       "hashed_at": null,

@@ -1,14 +1,47 @@
 {
   "schema_version": 1,
   "date": "2026-12-02",
-  "edition": "data_only",
-  "generated_at": "2026-12-02T04:31:03+08:00",
-  "published_at": "2026-12-02T04:31:25+08:00",
+  "edition": "full",
+  "generated_at": "2026-12-02T04:45:00+08:00",
+  "published_at": "2026-12-02T04:35:20+08:00",
   "data_only_published_at": "2026-12-02T04:31:25+08:00",
   "late": false,
   "data_cutoff_utc": "2026-11-30",
-  "lead": [],
-  "angle": null,
+  "lead": [
+    {
+      "text": "CISA says attackers are using agentic AI frameworks to speed up and scale intrusions, and Canada reports a suspected AI-assisted breach of its export permit system.",
+      "item_ids": [
+        "ai-agentic-offensive-global-2026-12",
+        "inc-government-ca-2026-12"
+      ],
+      "gap": false
+    },
+    {
+      "text": "Rejetto HFS joined CISA's exploited list, and JPCERT/CC reports attacks on Movable Type.",
+      "item_ids": [
+        "cve-2026-61500",
+        "cve-2026-125615"
+      ],
+      "gap": false
+    },
+    {
+      "text": "In the 26 weeks to 30 Nov, 181 recently disclosed flaws reached CISA's list, more than twice the 2023–24 pace.",
+      "item_ids": [],
+      "gap": true
+    }
+  ],
+  "angle": {
+    "text": "34% of recently disclosed flaws on CISA's list were already exploited at disclosure, in the 26 weeks to 30 Nov.",
+    "source_id": null,
+    "metric_path": "window.w26.at_disclosure_share",
+    "as_of": "2026-11-30",
+    "counterpoint": "CISA says agentic frameworks speed intrusions but do not change attackers' tactics or the flaws they exploit, so the share alone cannot show an AI speed-up.",
+    "counterpoint_source_ids": [
+      "s14"
+    ],
+    "claim_id": null,
+    "claim_text": null
+  },
   "regions": {
     "rows": [
       {
@@ -54,23 +87,35 @@
         "previous_level": "baseline",
         "change": "up",
         "rule_id": "agency-alert",
-        "reason": "JPCERT/CC emergency alert: 注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性(CVE-2026-125615)に関する注意喚起 (公開)",
-        "item_ids": [],
+        "reason": "JPCERT/CC emergency alert: Alert: OS command injection vulnerability in Movable Type (CVE-2026-125615)",
+        "item_ids": [
+          "cve-2026-125615"
+        ],
         "fired": [
           {
             "rule_id": "agency-alert",
             "level": "high",
-            "item_ids": [],
+            "item_ids": [
+              "cve-2026-125615"
+            ],
             "signal_ids": [
               "sig-20261202-1"
             ]
+          },
+          {
+            "rule_id": "home-cert-exploitation",
+            "level": "elevated",
+            "item_ids": [
+              "cve-2026-125615"
+            ],
+            "signal_ids": []
           }
         ],
         "raised": null
       }
     ],
     "global": {
-      "item_count": 2
+      "item_count": 6
     },
     "signals": [
       {
@@ -97,121 +142,21 @@
   },
   "items": [
     {
-      "id": "cve-2026-125160",
-      "kind": "exploited_flaw",
-      "headline": "CISA lists CVE-2026-125160 in TYPO3 TYPO3 CMS as exploited",
-      "summary": "CISA added CVE-2026-125160, a flaw in TYPO3 TYPO3 CMS, to its list of exploited flaws on 30 Nov 2026 (US date). The CVE record was published on 17 Nov 2026.",
-      "why_it_matters": null,
-      "severity": null,
-      "landmark": false,
-      "ai_role": "unassessed",
-      "ai_role_secondary": null,
-      "ai_confidence": null,
-      "ai_claimant": null,
-      "ai_evidence": [],
-      "claim_type": "government",
-      "regions": [
-        "GLOBAL"
-      ],
-      "topics": [],
-      "attribution": [],
-      "actor_nexus": null,
-      "incident": null,
-      "cve_ids": [
-        "CVE-2026-125160"
-      ],
-      "release_id": null,
-      "flaw_evidence": [],
-      "exploit_reported_in_sources": null,
-      "exposure": null,
-      "standing_story": null,
-      "source_ids": [
-        "s1"
-      ],
-      "first_seen": "2026-12-02",
-      "vendor": {
-        "id": null,
-        "name": "TYPO3",
-        "country": null
-      },
-      "cves": [
-        {
-          "cve_id": "CVE-2026-125160",
-          "date_published": "2026-11-17",
-          "date_updated": "2026-12-01",
-          "assigner": "TYPO3",
-          "vendor": {
-            "id": null,
-            "name": "TYPO3",
-            "country": null
-          },
-          "product": "TYPO3 CMS",
-          "title": "TYPO3 CMS Information Disclosure Vulnerability",
-          "cvss": {
-            "score": 6.3,
-            "version": "4.0",
-            "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:A",
-            "scorer": "cna"
-          },
-          "epss": {
-            "score": 0.01119,
-            "percentile": 0.67056,
-            "date": "2026-12-01"
-          },
-          "ssvc": {
-            "exploitation": "active",
-            "automatable": "no",
-            "technical_impact": "partial",
-            "date": "2026-11-30"
-          },
-          "kev": {
-            "date_added": "2026-11-30",
-            "due_date": "2026-12-14",
-            "ransomware": "unknown",
-            "catalog_version": "2026.11.30"
-          },
-          "credits": [
-            "Torben Hansen",
-            "Andreas Kienast"
-          ],
-          "ai_credit": null,
-          "discovery_credit": "human",
-          "advisory_date": null,
-          "patch": null,
-          "exploitation_evidence": [
-            {
-              "date": "2026-11-30",
-              "basis": "kev_listed",
-              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-125160"
-            }
-          ],
-          "exploit_reference": false,
-          "vendor_confirmed": false,
-          "vendor_confirmed_by": null,
-          "ghsa_ids": [],
-          "captured_at": "2026-12-02T04:31:25+08:00"
-        }
-      ],
-      "release": null,
-      "public_exploit": "no",
-      "anthropic_disclosure": false,
-      "withheld": null
-    },
-    {
       "id": "cve-2026-61500",
       "kind": "exploited_flaw",
-      "headline": "CISA lists CVE-2026-61500 in Rejetto HTTP File Server (HFS) as exploited",
-      "summary": "CISA added CVE-2026-61500, a flaw in Rejetto HTTP File Server (HFS), to its list of exploited flaws on 30 Nov 2026 (US date). The CVE record was published on 13 Jul 2026.",
-      "why_it_matters": null,
-      "severity": null,
+      "headline": "Rejetto HFS flaw added to CISA's exploited list",
+      "summary": "CISA added a flaw in Rejetto HTTP File Server 3.0.0 to 3.2.0 to its exploited list on 30 Nov (US date). An unauthenticated attacker can forge an admin session and run code.",
+      "why_it_matters": "A narrow product, but it is exploited without needing a login; federal agencies must patch by 3 Dec.",
+      "severity": "high",
       "landmark": false,
-      "ai_role": "unassessed",
+      "ai_role": "none",
       "ai_role_secondary": null,
       "ai_confidence": null,
       "ai_claimant": null,
       "ai_evidence": [],
-      "claim_type": "government",
+      "claim_type": "independent",
       "regions": [
+        "US",
         "GLOBAL"
       ],
       "topics": [],
@@ -222,12 +167,25 @@
         "CVE-2026-61500"
       ],
       "release_id": null,
-      "flaw_evidence": [],
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-61500",
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-11-30",
+          "source_id": "s1"
+        }
+      ],
       "exploit_reported_in_sources": null,
-      "exposure": null,
+      "exposure": {
+        "text": "over 900 exposed instances, as reported by Shadowserver via BleepingComputer",
+        "source_id": "s2"
+      },
       "standing_story": null,
       "source_ids": [
-        "s2"
+        "s1",
+        "s2",
+        "s3"
       ],
       "first_seen": "2026-12-02",
       "vendor": {
@@ -291,38 +249,522 @@
               "date": "2026-11-30",
               "basis": "kev_listed",
               "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-61500"
+            },
+            {
+              "date": "2026-11-30",
+              "basis": "cert_confirmed",
+              "source_url": "https://cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"
             }
           ],
           "exploit_reference": false,
           "vendor_confirmed": false,
           "vendor_confirmed_by": null,
           "ghsa_ids": [],
-          "captured_at": "2026-12-02T04:31:25+08:00"
+          "captured_at": "2026-12-02T04:35:20+08:00"
         }
       ],
       "release": null,
       "public_exploit": "no",
       "anthropic_disclosure": true,
       "withheld": null
+    },
+    {
+      "id": "cve-2026-125615",
+      "kind": "exploited_flaw",
+      "headline": "JPCERT/CC says Movable Type command-injection flaw is under attack",
+      "summary": "JPCERT/CC says, citing Six Apart, that attacks exploiting CVE-2026-125615 in Movable Type have been observed. Fixed versions are 9.3.2, 9.0.12 and 8.8.8. End-of-support versions are also affected.",
+      "why_it_matters": "Six Apart is a Japanese vendor, and end-of-support versions are affected, so some sites may stay exposed.",
+      "severity": "high",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "JP"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-125615"
+      ],
+      "release_id": null,
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-125615",
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-12-01",
+          "source_id": "s4"
+        }
+      ],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "first_seen": "2026-12-02",
+      "vendor": {
+        "id": null,
+        "name": "Six Apart Ltd.",
+        "country": null
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-125615",
+          "date_published": "2026-12-01",
+          "date_updated": "2026-12-01",
+          "assigner": "jpcert",
+          "vendor": {
+            "id": null,
+            "name": "Six Apart Ltd.",
+            "country": null
+          },
+          "product": "Movable Type",
+          "title": "Movable Type contains an OS command injection vulnerability. Arbitrary OS commands may be executed by sending a specially crafted request to mt-wizard.cgi.",
+          "cvss": {
+            "score": 9.3,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.0213,
+            "percentile": 0.82474,
+            "date": "2026-12-01"
+          },
+          "ssvc": null,
+          "kev": null,
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-01",
+              "basis": "cert_confirmed",
+              "source_url": "https://jpcert.or.jp/at/2026/at260036.html"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-02T04:35:20+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-125160",
+      "kind": "exploited_flaw",
+      "headline": "TYPO3 CMS information-disclosure flaw added to CISA's exploited list",
+      "summary": "CISA added a TYPO3 CMS flaw to its exploited list on 30 Nov (US date). An unauthenticated attacker can learn where form uploads are stored, which may enable cross-site scripting. The vendor has published an advisory.",
+      "why_it_matters": "A medium-severity bug on CISA's list shows exploitation is not limited to the highest-scored flaws.",
+      "severity": "high",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-125160"
+      ],
+      "release_id": null,
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-125160",
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-11-30",
+          "source_id": "s1"
+        }
+      ],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s1",
+        "s7",
+        "s8"
+      ],
+      "first_seen": "2026-12-02",
+      "vendor": {
+        "id": null,
+        "name": "TYPO3",
+        "country": null
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-125160",
+          "date_published": "2026-11-17",
+          "date_updated": "2026-12-01",
+          "assigner": "TYPO3",
+          "vendor": {
+            "id": null,
+            "name": "TYPO3",
+            "country": null
+          },
+          "product": "TYPO3 CMS",
+          "title": "TYPO3 CMS Information Disclosure Vulnerability",
+          "cvss": {
+            "score": 6.3,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:A",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.01119,
+            "percentile": 0.67056,
+            "date": "2026-12-01"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "no",
+            "technical_impact": "partial",
+            "date": "2026-11-30"
+          },
+          "kev": {
+            "date_added": "2026-11-30",
+            "due_date": "2026-12-14",
+            "ransomware": "unknown",
+            "catalog_version": "2026.11.30"
+          },
+          "credits": [
+            "Torben Hansen",
+            "Andreas Kienast"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-11-30",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-125160"
+            },
+            {
+              "date": "2026-11-30",
+              "basis": "cert_confirmed",
+              "source_url": "https://cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-02T04:35:20+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-government-ca-2026-12",
+      "kind": "breach",
+      "headline": "Canada says suspected AI-enabled attack hit its export permit system",
+      "summary": "Canada says weeks of unauthorized activity appear to involve AI-enabled tools. Global Affairs took its export permit portal offline; data impact is unknown.",
+      "why_it_matters": null,
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "ai_weapon",
+      "ai_role_secondary": null,
+      "ai_confidence": "reported",
+      "ai_claimant": null,
+      "ai_evidence": [
+        {
+          "source_id": "s9",
+          "quote": "hackers breached it using AI-powered tools",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [
+        "government"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "Global Affairs Canada",
+        "description": "Canadian foreign ministry export permit portal",
+        "sector": "government",
+        "country": "CA",
+        "impact": "Export permit system breached; data access unknown",
+        "disruption": true,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s9",
+          "s10"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s9",
+        "s10"
+      ],
+      "first_seen": "2026-12-02",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "ai-agentic-offensive-global-2026-12",
+      "kind": "ai_capability",
+      "headline": "CISA says attackers use agentic AI frameworks to speed and scale intrusions",
+      "summary": "CISA says attackers use LLM-driven agentic frameworks such as ARTEX and Cairn against federal, state and critical-infrastructure targets, and it is responding to numerous incidents.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": true,
+      "ai_role": "ai_weapon",
+      "ai_role_secondary": null,
+      "ai_confidence": "confirmed",
+      "ai_claimant": null,
+      "ai_evidence": [
+        {
+          "source_id": "s14",
+          "quote": "increase the speed and scale of intrusions relative to traditional offensive cyber campaigns",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "government",
+      "regions": [
+        "US",
+        "GLOBAL"
+      ],
+      "topics": [
+        "government"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s14",
+        "s15"
+      ],
+      "first_seen": "2026-12-02",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "ai-pqc-cryptanalysis-global-2026-12",
+      "kind": "ai_capability",
+      "headline": "Anthropic says AI found a theoretical weakness in post-quantum cryptography maths",
+      "summary": "Anthropic says an unreleased AI model found a theoretical attack on the maths behind ML-KEM and ML-DSA. BleepingComputer reports backlash over how it was disclosed.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "ai_found",
+      "ai_role_secondary": null,
+      "ai_confidence": "claimed",
+      "ai_claimant": "Anthropic",
+      "ai_evidence": [
+        {
+          "source_id": "s16",
+          "quote": "The AI-found quantum attack on the math behind ML-KEM and ML-DSA is theoretical",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "self_reported",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s16",
+        "s17",
+        "s22"
+      ],
+      "first_seen": "2026-12-02",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": true,
+      "withheld": null
+    },
+    {
+      "id": "camp-credential-theft-global-2026-12",
+      "kind": "campaign",
+      "headline": "CloudSEK says React2Keys campaign stole 50,000 credentials via React2Shell",
+      "summary": "CloudSEK says an automated campaign exploited React2Shell (CVE-2025-55182) to steal over 50,000 credentials from over 400 organizations, including AI service keys.",
+      "why_it_matters": null,
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "ai_weapon",
+      "ai_role_secondary": null,
+      "ai_confidence": "claimed",
+      "ai_claimant": "CloudSEK",
+      "ai_evidence": [
+        {
+          "source_id": "s12",
+          "quote": "React2Shell漏洞被用於AI協助的自動化攻擊,駭客竊得逾5萬組憑證",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "self_reported",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2025-55182"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s12",
+        "s13"
+      ],
+      "first_seen": "2026-12-02",
+      "vendor": {
+        "id": "meta",
+        "name": "Meta",
+        "country": "US"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2025-55182",
+          "date_published": "2025-12-03",
+          "date_updated": "2026-10-07",
+          "assigner": "Meta",
+          "vendor": {
+            "id": "meta",
+            "name": "Meta",
+            "country": "US"
+          },
+          "product": "React Server Components",
+          "title": "Meta React Server Components Remote Code Execution Vulnerability",
+          "cvss": {
+            "score": 10,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.99731,
+            "percentile": 0.99951,
+            "date": "2026-12-01"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-08-04"
+          },
+          "kev": {
+            "date_added": "2025-12-05",
+            "due_date": "2025-12-12",
+            "ransomware": "known",
+            "catalog_version": "2026.11.30"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2025-12-05",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-55182"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-02T04:35:20+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
     }
   ],
   "actors_seen": [],
   "taiwan_lens": {
-    "analysis": "",
+    "analysis": "iThome reports that 中華電信 (Chunghwa Telecom) found an AI-assisted intrusion that may have exposed past prize-draw records. Taiwan-based searches were not run this morning, so the empty rows reflect the source pack only.",
     "item_ids": [],
-    "source_ids": [],
+    "source_ids": [
+      "s11"
+    ],
     "rows": [
       {
         "row": "gov_infra",
-        "text": null,
+        "text": "iThome reports Taiwan's cyber agency audited 60 agencies and found 100% had not applied IoT device security settings.",
         "item_ids": [],
-        "source_ids": []
+        "source_ids": [
+          "s20"
+        ]
       },
       {
         "row": "home_vendors",
-        "text": null,
+        "text": "CVE records rate a D-Link router flaw as critical, with a public exploit noted; no D-Link advisory seen.",
         "item_ids": [],
-        "source_ids": []
+        "source_ids": [
+          "s21"
+        ]
       },
       {
         "row": "chips_defence",
@@ -350,8 +792,10 @@
       }
     ],
     "japan": {
-      "text": null,
-      "item_ids": [],
+      "text": "JPCERT/CC reports attacks on Movable Type, made by Japanese vendor Six Apart.",
+      "item_ids": [
+        "cve-2026-125615"
+      ],
       "source_ids": []
     },
     "kev_lines": {
@@ -387,63 +831,56 @@
   },
   "week_in_review": null,
   "corrections": [],
-  "elsewhere": [],
-  "epss_movers": [
+  "elsewhere": [
     {
-      "cve_id": "CVE-2026-63030",
-      "score": 0.96261,
-      "delta_7d": 0.85612,
-      "percentile": 0.99876
+      "title": "Google and Anthropic AI independently found an 18-year-old UEFI Secure Boot flaw, CVE-2026-97631",
+      "source_id": "s18"
     },
     {
-      "cve_id": "CVE-2026-15409",
-      "score": 0.91485,
-      "delta_7d": 0.8469,
-      "percentile": 0.99812
-    },
-    {
-      "cve_id": "CVE-2026-60137",
-      "score": 0.89128,
-      "delta_7d": 0.83805,
-      "percentile": 0.9978
-    },
-    {
-      "cve_id": "CVE-2026-86060",
-      "score": 0.88696,
-      "delta_7d": 0.82304,
-      "percentile": 0.99773
-    },
-    {
-      "cve_id": "CVE-2026-16232",
-      "score": 0.79552,
-      "delta_7d": 0.76035,
-      "percentile": 0.99607
+      "title": "NCSC UK: a major step change in AI's offensive cyber capability demands a response",
+      "source_id": "s19"
     }
   ],
+  "epss_movers": [],
   "feeds_stale": [],
   "sources": [
     {
       "id": "s1",
-      "title": "CVE-2026-125160",
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
       "title_en": null,
       "language": "en",
-      "outlet": "CVE Program",
-      "url": "https://www.cve.org/CVERecord?id=CVE-2026-125160",
-      "source_type": "cve_record",
-      "published_at": "2026-11-17",
-      "publisher": "cve-org",
-      "publisher_name": "CVE Program",
+      "outlet": "CISA",
+      "url": "https://cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "source_type": "government",
+      "published_at": "2026-11-30T20:00:00+08:00",
+      "publisher": "cisa",
+      "publisher_name": "CISA",
       "tier": 1,
       "state_label": null,
       "seen_as": "pack"
     },
     {
       "id": "s2",
-      "title": "CVE-2026-61500",
+      "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday",
+      "source_type": "press",
+      "published_at": "2026-12-01T21:08:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s3",
+      "title": "Rejetto HFS < 3.2.1 Session Forgery via Predictable Signing Key",
       "title_en": null,
       "language": "en",
       "outlet": "CVE Program",
-      "url": "https://www.cve.org/CVERecord?id=CVE-2026-61500",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-61500",
       "source_type": "cve_record",
       "published_at": "2026-07-13",
       "publisher": "cve-org",
@@ -451,17 +888,302 @@
       "tier": 1,
       "state_label": null,
       "seen_as": "pack"
+    },
+    {
+      "id": "s4",
+      "title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性(CVE-2026-125615)に関する注意喚起 (公開)",
+      "title_en": "Alert: OS command injection vulnerability in Movable Type (CVE-2026-125615)",
+      "language": "ja",
+      "outlet": "JPCERT/CC",
+      "url": "https://jpcert.or.jp/at/2026/at260036.html",
+      "source_type": "government",
+      "published_at": "2026-12-01",
+      "publisher": "jpcert",
+      "publisher_name": "JPCERT/CC",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s5",
+      "title": "Movable TypeにおけるOSコマンドインジェクションの脆弱性",
+      "title_en": "OS command injection vulnerability in Movable Type",
+      "language": "ja",
+      "outlet": "JVN iPedia",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000184.html",
+      "source_type": "cve_record",
+      "published_at": "2026-12-01",
+      "publisher": "jvn",
+      "publisher_name": "JVN",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s6",
+      "title": "「Movable Type」に深刻な脆弱性 - すでに攻撃も",
+      "title_en": "Serious Movable Type vulnerability, attacks already seen",
+      "language": "ja",
+      "outlet": "Security NEXT",
+      "url": "https://security-next.com/193580",
+      "source_type": "press",
+      "published_at": "2026-12-01T14:20:00+08:00",
+      "publisher": "security-next",
+      "publisher_name": "Security NEXT",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s7",
+      "title": "Typo3 CMS Vulnerability Exploited in Attacks",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/typo3-cms-vulnerability-exploited-in-attacks",
+      "source_type": "press",
+      "published_at": "2026-12-01T21:27:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s8",
+      "title": "TYPO3-CORE-SA-2026-029",
+      "title_en": null,
+      "language": "en",
+      "outlet": "TYPO3",
+      "url": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-029",
+      "source_type": "other",
+      "published_at": null,
+      "publisher": "host:news.typo3.com",
+      "publisher_name": "news.typo3.com",
+      "tier": 3,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s9",
+      "title": "Canada says AI-driven attack breached its export permit system",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system",
+      "source_type": "press",
+      "published_at": "2026-12-02T02:07:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s10",
+      "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline",
+      "source_type": "press",
+      "published_at": "2026-12-01T19:11:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s11",
+      "title": "中華電信遭駭客利用AI攻擊,4.6萬筆抽獎個資疑遭未經授權存取",
+      "title_en": "Chunghwa Telecom hit by hackers using AI; 46,000 prize-draw records suspected accessed",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/180911",
+      "source_type": "press",
+      "published_at": "2026-12-01T10:33:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s12",
+      "title": "React2Shell漏洞被用於AI協助的自動化攻擊,駭客竊得逾5萬組憑證",
+      "title_en": "React2Shell flaw used in AI-assisted automated attacks; hackers stole over 50,000 credentials",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/180932",
+      "source_type": "press",
+      "published_at": "2026-12-01T17:17:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s13",
+      "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation",
+      "source_type": "press",
+      "published_at": "2026-12-01T19:22:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s14",
+      "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CISA",
+      "url": "https://cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+      "source_type": "government",
+      "published_at": "2026-11-30T20:00:00+08:00",
+      "publisher": "cisa",
+      "publisher_name": "CISA",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s15",
+      "title": "CISA responding to 'numerous' AI attacks on federal, state agencies",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
+      "source_type": "press",
+      "published_at": "2026-12-02T00:59:00+08:00",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s16",
+      "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc",
+      "source_type": "press",
+      "published_at": "2026-12-01T21:17:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s17",
+      "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic",
+      "source_type": "press",
+      "published_at": "2026-12-02T01:50:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s18",
+      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+      "source_type": "press",
+      "published_at": "2026-12-02T00:31:00+08:00",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s19",
+      "title": "A major step change in AI's offensive cyber capability demands a response",
+      "title_en": null,
+      "language": "en",
+      "outlet": "NCSC UK",
+      "url": "https://ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+      "source_type": "government",
+      "published_at": "2026-12-01T20:00:00+08:00",
+      "publisher": "ncsc-uk",
+      "publisher_name": "NCSC (UK)",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s20",
+      "title": "60場機關資安稽核揭露四大面向六大缺失,物聯網安全設定問題最普遍",
+      "title_en": "60 agency security audits reveal six common failings; IoT security settings most widespread",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/180935",
+      "source_type": "press",
+      "published_at": "2026-12-01T19:35:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s21",
+      "title": "D-Link DSL-2640B Endpoint portmapcfg.cmd cgiPortMapQrySwitch os command injection",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-138287",
+      "source_type": "cve_record",
+      "published_at": "2026-11-29",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s22",
+      "title": "Anthropic揭露後量子密碼學潛在弱點,專家籲加速標準多元化",
+      "title_en": "Anthropic discloses potential post-quantum cryptography weakness; experts urge diversifying standards",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/180936",
+      "source_type": "press",
+      "published_at": "2026-12-01T20:28:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
     }
   ],
   "computed": {
-    "word_count": 554,
-    "reading_minutes": 3,
-    "item_count": 2,
+    "word_count": 1062,
+    "reading_minutes": 5,
+    "item_count": 7,
     "ai_linked": {
-      "linked": 0,
-      "total": 2
+      "linked": 4,
+      "total": 7
     },
-    "source_count": 2,
-    "publisher_count": 1
+    "source_count": 22,
+    "publisher_count": 12
   }
 }
