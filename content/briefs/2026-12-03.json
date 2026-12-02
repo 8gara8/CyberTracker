@@ -1,0 +1,259 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-03",
+  "edition": "data_only",
+  "generated_at": "2026-12-03T04:31:03+08:00",
+  "published_at": "2026-12-03T04:31:20+08:00",
+  "data_only_published_at": "2026-12-03T04:31:20+08:00",
+  "late": false,
+  "data_cutoff_utc": "2026-12-01",
+  "lead": [],
+  "angle": null,
+  "regions": {
+    "rows": [
+      {
+        "code": "US",
+        "level": "baseline",
+        "computed_level": "baseline",
+        "previous_level": "baseline",
+        "change": "same",
+        "rule_id": null,
+        "reason": "No rule fired.",
+        "item_ids": [],
+        "fired": [],
+        "raised": null
+      },
+      {
+        "code": "EU",
+        "level": "high",
+        "computed_level": "high",
+        "previous_level": "baseline",
+        "change": "up",
+        "rule_id": "agency-alert",
+        "reason": "ANSSI and CERT-FR emergency alert: Multiples vulnérabilités dans Mitel MiCollab (02 décembre 2026)",
+        "item_ids": [],
+        "fired": [
+          {
+            "rule_id": "agency-alert",
+            "level": "high",
+            "item_ids": [],
+            "signal_ids": [
+              "sig-20261203-1"
+            ]
+          }
+        ],
+        "raised": null
+      },
+      {
+        "code": "TW",
+        "level": "baseline",
+        "computed_level": "baseline",
+        "previous_level": "baseline",
+        "change": "same",
+        "rule_id": null,
+        "reason": "No rule fired.",
+        "item_ids": [],
+        "fired": [],
+        "raised": null
+      },
+      {
+        "code": "JP",
+        "level": "high",
+        "computed_level": "high",
+        "previous_level": "high",
+        "change": "same",
+        "rule_id": "agency-alert",
+        "reason": "JPCERT/CC emergency alert: Alert: OS command injection vulnerability in Movable Type (CVE-2026-125615)",
+        "item_ids": [
+          "cve-2026-125615"
+        ],
+        "fired": [
+          {
+            "rule_id": "agency-alert",
+            "level": "high",
+            "item_ids": [
+              "cve-2026-125615"
+            ],
+            "signal_ids": [
+              "sig-20261202-1"
+            ]
+          },
+          {
+            "rule_id": "home-cert-exploitation",
+            "level": "elevated",
+            "item_ids": [
+              "cve-2026-125615"
+            ],
+            "signal_ids": []
+          }
+        ],
+        "raised": null
+      }
+    ],
+    "global": {
+      "item_count": 0
+    },
+    "signals": [
+      {
+        "id": "sig-20261202-1",
+        "type": "agency_alert",
+        "region": "JP",
+        "date": "2026-12-01",
+        "publisher": "jpcert",
+        "url": "https://jpcert.or.jp/at/2026/at260036.html",
+        "title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性(CVE-2026-125615)に関する注意喚起 (公開)",
+        "cve_ids": [
+          "CVE-2026-125615"
+        ]
+      },
+      {
+        "id": "sig-20261203-1",
+        "type": "agency_alert",
+        "region": "EU",
+        "date": "2026-12-02",
+        "publisher": "anssi",
+        "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018",
+        "title": "Multiples vulnérabilités dans Mitel MiCollab (02 décembre 2026)",
+        "cve_ids": [
+          "CVE-2026-133275"
+        ]
+      }
+    ]
+  },
+  "gap": {
+    "headline": "33% of recently disclosed flaws on CISA's exploited list were already being exploited when disclosed (2023–24: 37%, no clear change). For the rest, CISA confirmed exploitation after a median 14 days (2023–24: 21, faster). 180 such flaws were listed in 26 weeks, more than twice the 2023–24 pace (all CISA listings: 2.2 times).",
+    "second_line": "Flood: 49,360 new CVE records in 13 weeks, 5.8 times the 2023–24 pace (5.5 times excluding the Linux kernel). AI-credited: 845 in 13 weeks, 409 excluding Anthropic (a lower bound).",
+    "status": "ok",
+    "metrics_file": "metrics/2026-12-03.json",
+    "metrics_sha256": "4e7d873033110669e823a48aa62057da65e40d012713416180b13ad235e2f671",
+    "as_of": "2026-12-01"
+  },
+  "items": [],
+  "actors_seen": [],
+  "taiwan_lens": {
+    "analysis": "",
+    "item_ids": [],
+    "source_ids": [],
+    "rows": [
+      {
+        "row": "gov_infra",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "home_vendors",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "chips_defence",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "cables_telecom",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "influence_ops",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "china_axis",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      }
+    ],
+    "japan": {
+      "text": null,
+      "item_ids": [],
+      "source_ids": []
+    },
+    "kev_lines": {
+      "tw": {
+        "d30_n": 1,
+        "d90_n": 2,
+        "text": "KEV additions for Taiwanese vendors: 1 in 30 days, 2 in 90, to 1 Dec (US date)."
+      },
+      "jp": {
+        "d30_n": 0,
+        "d90_n": 0,
+        "text": "KEV additions for Japanese vendors: 0 in 30 days, 0 in 90, to 1 Dec (US date)."
+      }
+    },
+    "kev_note": "Absence from CISA's list does not mean not exploited.",
+    "watch_windows": [
+      {
+        "id": "taiwan-local-elections-2026",
+        "title": "Taiwan local elections, 28 November 2026",
+        "start": "2026-11-08",
+        "end": "2026-12-05"
+      }
+    ]
+  },
+  "scoreboard": {
+    "entries": [],
+    "last": {
+      "entry_id": "SE-0005",
+      "date": "2026-11-18",
+      "claim_id": "SB-06",
+      "claim_text": "AI agents prove hard to control: by the end of 2028 an authority in the US, UK, EU, Japan or Taiwan reports a new case of an AI agent causing a breach without its owner's consent."
+    }
+  },
+  "week_in_review": null,
+  "corrections": [],
+  "elsewhere": [],
+  "epss_movers": [
+    {
+      "cve_id": "CVE-2026-43284",
+      "score": 0.99224,
+      "delta_7d": 0.96754,
+      "percentile": 0.99935
+    },
+    {
+      "cve_id": "CVE-2025-49706",
+      "score": 0.99863,
+      "delta_7d": 0.96459,
+      "percentile": 0.99961
+    },
+    {
+      "cve_id": "CVE-2025-6218",
+      "score": 0.98795,
+      "delta_7d": 0.96018,
+      "percentile": 0.99926
+    },
+    {
+      "cve_id": "CVE-2023-2442",
+      "score": 0.96058,
+      "delta_7d": 0.95139,
+      "percentile": 0.99873
+    },
+    {
+      "cve_id": "CVE-2022-2024",
+      "score": 0.97839,
+      "delta_7d": 0.93617,
+      "percentile": 0.99906
+    }
+  ],
+  "feeds_stale": [],
+  "sources": [],
+  "computed": {
+    "word_count": 451,
+    "reading_minutes": 2,
+    "item_count": 0,
+    "ai_linked": {
+      "linked": 0,
+      "total": 0
+    },
+    "source_count": 0,
+    "publisher_count": 0
+  }
+}

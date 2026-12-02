@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-01",
   "finders_version": 2,
   "finders_sha256": "11ec6fdba9ed5b9980d4ebcae3e08f6791f286a6843b980a3a2d0b94a29409bb",
   "matches": [
@@ -13830,6 +13830,105 @@
       "AISLE",
       "pattern",
       "2026-11-30"
+    ],
+    [
+      "CVE-2026-115530",
+      "2026-12-01",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cna.credits",
+      "Project Glasswing",
+      "pattern",
+      "2026-12-01"
+    ],
+    [
+      "CVE-2026-115531",
+      "2026-12-01",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cna.credits",
+      "Project Glasswing",
+      "pattern",
+      "2026-12-01"
+    ],
+    [
+      "CVE-2026-115532",
+      "2026-12-01",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cna.credits",
+      "Project Glasswing",
+      "pattern",
+      "2026-12-01"
+    ],
+    [
+      "CVE-2026-120665",
+      "2026-12-01",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cna.credits",
+      "Anthropic",
+      "lab_context",
+      "2026-12-01"
+    ],
+    [
+      "CVE-2026-123780",
+      "2026-12-01",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cna.credits",
+      "Anthropic",
+      "lab_context",
+      "2026-12-01"
+    ],
+    [
+      "CVE-2026-140038",
+      "2026-12-01",
+      "aisle",
+      "other",
+      "ai_system",
+      "cna.credits",
+      "AISLE",
+      "pattern",
+      "2026-12-01"
+    ],
+    [
+      "CVE-2026-140039",
+      "2026-12-01",
+      "aisle",
+      "other",
+      "ai_system",
+      "cna.credits",
+      "AISLE",
+      "pattern",
+      "2026-12-01"
+    ],
+    [
+      "CVE-2026-140063",
+      "2026-12-01",
+      "aisle",
+      "other",
+      "ai_system",
+      "cna.credits",
+      "AISLE",
+      "pattern",
+      "2026-12-01"
+    ],
+    [
+      "CVE-2026-140124",
+      "2026-12-01",
+      "aisle",
+      "other",
+      "ai_system",
+      "cna.credits",
+      "AISLE",
+      "pattern",
+      "2026-12-01"
     ]
   ]
 }

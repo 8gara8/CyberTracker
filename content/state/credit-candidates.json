@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-01",
   "prefilter_sha256": "4d13c88890d20a99cad542683a02c59381dab4e72378caa5b4f6d116983ee58b",
   "candidates": [
     [
@@ -8710,6 +8710,30 @@
       "Red Hat would like to thank Dave Aitel (OpenAI) for reporting this issue."
     ],
     [
+      "CVE-2026-115423",
+      "2026-12-01",
+      "cna.credits",
+      "Red Hat would like to thank Dave Aitel (OpenAI) for reporting this issue."
+    ],
+    [
+      "CVE-2026-115530",
+      "2026-12-01",
+      "cna.credits",
+      "Project Glasswing"
+    ],
+    [
+      "CVE-2026-115531",
+      "2026-12-01",
+      "cna.credits",
+      "Project Glasswing"
+    ],
+    [
+      "CVE-2026-115532",
+      "2026-12-01",
+      "cna.credits",
+      "Project Glasswing"
+    ],
+    [
       "CVE-2026-115541",
       "2026-11-03",
       "cna.credits",
@@ -9274,6 +9298,24 @@
       "MopMonk-AI"
     ],
     [
+      "CVE-2026-120665",
+      "2026-12-01",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-120665",
+      "2026-12-01",
+      "cna.credits",
+      "Igor Morgenstern (Aisle Research)"
+    ],
+    [
+      "CVE-2026-120665",
+      "2026-12-01",
+      "cna.credits",
+      "Khaled Suliman (Aisle Research)"
+    ],
+    [
       "CVE-2026-121482",
       "2026-11-18",
       "cna.credits",
@@ -9368,6 +9410,12 @@
       "2026-11-06",
       "cna.credits",
       "Claude Opus 5"
+    ],
+    [
+      "CVE-2026-123780",
+      "2026-12-01",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
     ],
     [
       "CVE-2026-123829",
@@ -11630,6 +11678,72 @@
       "2026-11-30",
       "cna.credits",
       "parameter-ai-security"
+    ],
+    [
+      "CVE-2026-140038",
+      "2026-12-01",
+      "cna.credits",
+      "This issue was discovered by Found by AISLE in partnership with Red Hat."
+    ],
+    [
+      "CVE-2026-140039",
+      "2026-12-01",
+      "cna.credits",
+      "This issue was discovered by Found by AISLE in partnership with Red Hat."
+    ],
+    [
+      "CVE-2026-140063",
+      "2026-12-01",
+      "cna.credits",
+      "This issue was discovered by Found by AISLE in partnership with Red Hat."
+    ],
+    [
+      "CVE-2026-140124",
+      "2026-12-01",
+      "cna.credits",
+      "This issue was discovered by Found by AISLE in partnership with Red Hat."
+    ],
+    [
+      "CVE-2026-141281",
+      "2026-12-01",
+      "cna.credits",
+      "Anthropic, PBC"
+    ],
+    [
+      "CVE-2026-141283",
+      "2026-12-01",
+      "cna.credits",
+      "Anthropic, PBC"
+    ],
+    [
+      "CVE-2026-141285",
+      "2026-12-01",
+      "cna.credits",
+      "Anthropic, PBC"
+    ],
+    [
+      "CVE-2026-141287",
+      "2026-12-01",
+      "cna.credits",
+      "Anthropic, PBC"
+    ],
+    [
+      "CVE-2026-141289",
+      "2026-12-01",
+      "cna.credits",
+      "Anthropic, PBC"
+    ],
+    [
+      "CVE-2026-141291",
+      "2026-12-01",
+      "cna.credits",
+      "Anthropic, PBC"
+    ],
+    [
+      "CVE-2026-141294",
+      "2026-12-01",
+      "cna.credits",
+      "Anthropic, PBC"
     ]
   ]
 }
