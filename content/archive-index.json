@@ -3,9 +3,9 @@
   "editions": [
     {
       "date": "2026-12-03",
-      "edition": "data_only",
-      "published_at": "2026-12-03T04:31:20+08:00",
-      "item_count": 0,
+      "edition": "full",
+      "published_at": "2026-12-03T04:33:43+08:00",
+      "item_count": 3,
       "corrected": false
     },
     {
@@ -3213,6 +3213,95 @@
         "result": "ok",
         "http": 200
       }
+    },
+    "https://bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million": {
+      "first_cited": "2026-12-03",
+      "item_ids": [
+        "2026-12-03/inc-electronics-tw-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/accenture-foxconn-ransomware-cyber": {
+      "first_cited": "2026-12-03",
+      "item_ids": [
+        "2026-12-03/inc-electronics-tw-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike": {
+      "first_cited": "2026-12-03",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data": {
+      "first_cited": "2026-12-03",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/uk-aisi-security-tests-openai-gpt6-astra-gpt6-2-astra": {
+      "first_cited": "2026-12-03",
+      "item_ids": [
+        "2026-12-03/ai-cyber-range-gb-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round": {
+      "first_cited": "2026-12-03",
+      "item_ids": [
+        "2026-12-03/ai-cyber-range-gb-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://psirt.watchguard.com/CVE-2026-138716": {
+      "first_cited": "2026-12-03",
+      "item_ids": [
+        "2026-12-03/cve-2026-138716"
+      ],
+      "sha256": "01d5b3b4eb1dae7a10b6519f3b97fb3678ed8bd9e03d89cdf3c0f18477eb867b",
+      "hashed_at": "2026-12-03T04:33:16+08:00",
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-138716": {
+      "first_cited": "2026-12-03",
+      "item_ids": [
+        "2026-12-03/cve-2026-138716"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/180954": {
+      "first_cited": "2026-12-03",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals": {
+      "first_cited": "2026-12-03",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/chrome-158-update-patches-229-vulnerabilities": {
+      "first_cited": "2026-12-03",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
     }
   }
 }

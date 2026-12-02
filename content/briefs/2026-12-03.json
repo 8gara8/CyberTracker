@@ -1,14 +1,38 @@
 {
   "schema_version": 1,
   "date": "2026-12-03",
-  "edition": "data_only",
-  "generated_at": "2026-12-03T04:31:03+08:00",
-  "published_at": "2026-12-03T04:31:20+08:00",
+  "edition": "full",
+  "generated_at": "2026-12-03T04:45:00+08:00",
+  "published_at": "2026-12-03T04:33:43+08:00",
   "data_only_published_at": "2026-12-03T04:31:20+08:00",
   "late": false,
   "data_cutoff_utc": "2026-12-01",
-  "lead": [],
-  "angle": null,
+  "lead": [
+    {
+      "text": "Foxconn says its servers were breached after the WhiteArmor group claimed 55 GB of stolen data.",
+      "item_ids": [
+        "inc-electronics-tw-2026-12"
+      ],
+      "gap": false
+    },
+    {
+      "text": "The UK AI Security Institute says two OpenAI models solved its hardest cyber range in every completed run.",
+      "item_ids": [
+        "ai-cyber-range-gb-2026-12"
+      ],
+      "gap": false
+    }
+  ],
+  "angle": {
+    "text": "CISA confirmed exploitation a median 14 days after disclosure for flaws not already exploited, in the 26 weeks to 1 Dec.",
+    "source_id": null,
+    "metric_path": "window.w26.after_disclosure_median_days",
+    "as_of": "2026-12-01",
+    "counterpoint": "none found",
+    "counterpoint_source_ids": [],
+    "claim_id": "SB-05",
+    "claim_text": "Exploitation speeds up: at the end of 2027 the whole 80% range of the 26-week median days from disclosure to CISA's exploited list is under 15 days (13 to 22 on 8 Nov 2026; 2023 to 2024: 15 to 36)."
+  },
   "regions": {
     "rows": [
       {
@@ -91,7 +115,7 @@
       }
     ],
     "global": {
-      "item_count": 0
+      "item_count": 1
     },
     "signals": [
       {
@@ -128,11 +152,202 @@
     "metrics_sha256": "4e7d873033110669e823a48aa62057da65e40d012713416180b13ad235e2f671",
     "as_of": "2026-12-01"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "inc-electronics-tw-2026-12",
+      "kind": "breach",
+      "headline": "Foxconn confirms breach after WhiteArmor claims theft of 55 GB",
+      "summary": "Foxconn told BleepingComputer its servers were compromised and have been secured, with no encryption detected and operations normal. The WhiteArmor group claims 55 GB of stolen data and demanded $15 million, BleepingComputer reports. Foxconn has not confirmed what was taken.",
+      "why_it_matters": "A claimed leak of supplier and factory records at a key electronics maker would matter to the wider supply chain.",
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "TW"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "Foxconn",
+        "description": "a Taiwanese electronics maker",
+        "sector": "manufacturing",
+        "country": "TW",
+        "impact": "Servers breached; Foxconn says operations normal",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s1",
+          "s2"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "first_seen": "2026-12-03",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "ai-cyber-range-gb-2026-12",
+      "kind": "ai_capability",
+      "headline": "UK AI Security Institute says OpenAI models beat its hardest cyber range",
+      "summary": "The UK AI Security Institute says OpenAI's GPT-6 Astra and GPT-6.2 Astra solved its hardest cyber range in every completed run. The institute notes the models had an unintended advantage, faced no human defenders and had safeguards disabled.",
+      "why_it_matters": "It shows how fast tested offensive skill is rising, though lab conditions overstate real-world performance.",
+      "severity": null,
+      "landmark": true,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "EU",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "first_seen": "2026-12-03",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-138716",
+      "kind": "critical_flaw",
+      "headline": "WatchGuard fixes critical buffer overflow in Endpoint Security POP3 parser",
+      "summary": "WatchGuard's own advisory rates a POP3 parser buffer overflow in Endpoint Security as critical and fixes it in 8.00.26.00013; exploitation is not stated.",
+      "why_it_matters": "A patch exists, so the open question is how quickly organisations apply it; no exploitation is reported.",
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "US"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-138716"
+      ],
+      "release_id": null,
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-138716",
+          "kind": "patched",
+          "basis": "vendor_advisory",
+          "date": "2026-12-02",
+          "source_id": "s7"
+        }
+      ],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s7",
+        "s8"
+      ],
+      "first_seen": "2026-12-03",
+      "vendor": {
+        "id": "watchguard",
+        "name": "WatchGuard",
+        "country": "US"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-138716",
+          "date_published": "2026-12-02",
+          "date_updated": "2026-12-02",
+          "assigner": "WatchGuard",
+          "vendor": {
+            "id": "watchguard",
+            "name": "WatchGuard",
+            "country": "US"
+          },
+          "product": "Endpoint Security",
+          "title": "WatchGuard Endpoint Security Stack Buffer Overflow in POP3 Parser Allows Remote Code Execution",
+          "cvss": {
+            "score": 9,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+            "scorer": "cna"
+          },
+          "epss": null,
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-02"
+          },
+          "kev": null,
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": "2026-12-02",
+          "patch": {
+            "date": "2026-12-02",
+            "basis": "vendor_advisory",
+            "source_url": "https://psirt.watchguard.com/CVE-2026-138716"
+          },
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-03T04:33:43+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    }
+  ],
   "actors_seen": [],
   "taiwan_lens": {
-    "analysis": "",
-    "item_ids": [],
+    "analysis": "Foxconn, the Taiwanese electronics maker, says its servers were breached and operations remain normal. The attacker's claim of stolen supplier and factory records is unverified.",
+    "item_ids": [
+      "inc-electronics-tw-2026-12"
+    ],
     "source_ids": [],
     "rows": [
       {
@@ -149,8 +364,10 @@
       },
       {
         "row": "chips_defence",
-        "text": null,
-        "item_ids": [],
+        "text": "Foxconn's breach touches a major electronics supplier; the attacker, not Foxconn, claims supplier and factory access records were taken.",
+        "item_ids": [
+          "inc-electronics-tw-2026-12"
+        ],
         "source_ids": []
       },
       {
@@ -173,9 +390,11 @@
       }
     ],
     "japan": {
-      "text": null,
+      "text": "The Japan-Taiwan Exchange Association says its website was accessed illegally, exposing about 50,000 personal records, iThome reports.",
       "item_ids": [],
-      "source_ids": []
+      "source_ids": [
+        "s9"
+      ]
     },
     "kev_lines": {
       "tw": {
@@ -210,50 +429,194 @@
   },
   "week_in_review": null,
   "corrections": [],
-  "elsewhere": [],
-  "epss_movers": [
+  "elsewhere": [
     {
-      "cve_id": "CVE-2026-43284",
-      "score": 0.99224,
-      "delta_7d": 0.96754,
-      "percentile": 0.99935
+      "title": "Osaic Wealth data breach affects 3.3 million individuals",
+      "source_id": "s10"
     },
     {
-      "cve_id": "CVE-2025-49706",
-      "score": 0.99863,
-      "delta_7d": 0.96459,
-      "percentile": 0.99961
-    },
-    {
-      "cve_id": "CVE-2025-6218",
-      "score": 0.98795,
-      "delta_7d": 0.96018,
-      "percentile": 0.99926
-    },
-    {
-      "cve_id": "CVE-2023-2442",
-      "score": 0.96058,
-      "delta_7d": 0.95139,
-      "percentile": 0.99873
-    },
-    {
-      "cve_id": "CVE-2022-2024",
-      "score": 0.97839,
-      "delta_7d": 0.93617,
-      "percentile": 0.99906
+      "title": "Chrome 158 update patches 229 vulnerabilities",
+      "source_id": "s11"
     }
   ],
+  "epss_movers": [],
   "feeds_stale": [],
-  "sources": [],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Foxconn confirms security breach after hackers demand $15 million",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million",
+      "source_type": "press",
+      "published_at": "2026-12-03T03:28:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s2",
+      "title": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/accenture-foxconn-ransomware-cyber",
+      "source_type": "press",
+      "published_at": "2026-12-03T02:30:00+08:00",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s3",
+      "title": "Threat actors use AI-assisted framework to target Linux systems",
+      "title_en": null,
+      "language": "en",
+      "outlet": "Microsoft Security Blog",
+      "url": "https://microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike",
+      "source_type": "research",
+      "published_at": "2026-12-02T06:34:00+08:00",
+      "publisher": "microsoft-threat-intel",
+      "publisher_name": "Microsoft Threat Intelligence",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s4",
+      "title": "AI pentest tool used to breach ISP's Linux servers, steal customer data",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data",
+      "source_type": "press",
+      "published_at": "2026-12-03T03:30:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s5",
+      "title": "AI cyberattacks are getting more capable, warns UK security institute",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/uk-aisi-security-tests-openai-gpt6-astra-gpt6-2-astra",
+      "source_type": "press",
+      "published_at": "2026-12-02T22:02:00+08:00",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s6",
+      "title": "UK's Hardest AI Hacking Test Doesn't Survive Its First Round",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round",
+      "source_type": "press",
+      "published_at": "2026-12-02T18:47:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s7",
+      "title": "WatchGuard Endpoint Security Stack Buffer Overflow in POP3 Parser Allows Remote Code Execution (CVE-2026-138716)",
+      "title_en": null,
+      "language": "en",
+      "outlet": "WatchGuard PSIRT",
+      "url": "https://psirt.watchguard.com/CVE-2026-138716",
+      "source_type": "vendor_advisory",
+      "published_at": "2026-12-02",
+      "publisher": "vendor:watchguard",
+      "publisher_name": "WatchGuard",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s8",
+      "title": "CVE-2026-138716",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-138716",
+      "source_type": "cve_record",
+      "published_at": "2026-12-02",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s9",
+      "title": "日本台灣交流協會網站遭非法存取,約5萬筆個資外洩,包含身分證及護照號碼",
+      "title_en": "Japan-Taiwan Exchange Association website illegally accessed, about 50,000 personal records leaked",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/180954",
+      "source_type": "press",
+      "published_at": "2026-12-02T15:12:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s10",
+      "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals",
+      "source_type": "press",
+      "published_at": "2026-12-02T16:15:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s11",
+      "title": "Chrome 158 Update Patches 229 Vulnerabilities",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/chrome-158-update-patches-229-vulnerabilities",
+      "source_type": "press",
+      "published_at": "2026-12-02T21:59:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    }
+  ],
   "computed": {
-    "word_count": 451,
-    "reading_minutes": 2,
-    "item_count": 0,
+    "word_count": 772,
+    "reading_minutes": 4,
+    "item_count": 3,
     "ai_linked": {
       "linked": 0,
-      "total": 0
+      "total": 3
     },
-    "source_count": 0,
-    "publisher_count": 0
+    "source_count": 11,
+    "publisher_count": 7
   }
 }
