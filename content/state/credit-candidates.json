@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "prefilter_sha256": "4d13c88890d20a99cad542683a02c59381dab4e72378caa5b4f6d116983ee58b",
   "candidates": [
     [
@@ -8302,6 +8302,18 @@
       "Red Hat would like to thank Aisle Research for reporting this issue."
     ],
     [
+      "CVE-2026-109905",
+      "2026-12-02",
+      "cna.credits",
+      "Dirk Mueller at SUSE via AI"
+    ],
+    [
+      "CVE-2026-109906",
+      "2026-12-02",
+      "cna.credits",
+      "Dirk Mueller of SUSE by AI"
+    ],
+    [
       "CVE-2026-110036",
       "2026-10-13",
       "cna.credits",
@@ -8702,6 +8714,12 @@
       "2026-10-26",
       "cna.credits",
       "Submersion AI - Security Research Team (SRT) (@SRTSubmersionAI)"
+    ],
+    [
+      "CVE-2026-115220",
+      "2026-12-02",
+      "cna.credits",
+      "Red Hat would like to thank Aisle Research (Aisle Research) and DERISK.AI (DERISK.AI) for reporting this issue."
     ],
     [
       "CVE-2026-115422",
@@ -10444,6 +10462,12 @@
       "Ada Logics in collaboration with Anthropic"
     ],
     [
+      "CVE-2026-127929",
+      "2026-12-02",
+      "cna.credits",
+      "OpenAI"
+    ],
+    [
       "CVE-2026-127960",
       "2026-11-19",
       "cna.credits",
@@ -11744,6 +11768,222 @@
       "2026-12-01",
       "cna.credits",
       "Anthropic, PBC"
+    ],
+    [
+      "CVE-2026-142057",
+      "2026-12-02",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-142059",
+      "2026-12-02",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-142060",
+      "2026-12-02",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-142061",
+      "2026-12-02",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-142062",
+      "2026-12-02",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-142063",
+      "2026-12-02",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-142064",
+      "2026-12-02",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-142065",
+      "2026-12-02",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-142066",
+      "2026-12-02",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-142067",
+      "2026-12-02",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-142068",
+      "2026-12-02",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-142069",
+      "2026-12-02",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-142070",
+      "2026-12-02",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-142071",
+      "2026-12-02",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-142072",
+      "2026-12-02",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-142083",
+      "2026-12-02",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-142084",
+      "2026-12-02",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-142085",
+      "2026-12-02",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-142086",
+      "2026-12-02",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-142087",
+      "2026-12-02",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-142088",
+      "2026-12-02",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-142089",
+      "2026-12-02",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-142090",
+      "2026-12-02",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-142136",
+      "2026-12-02",
+      "cna.credits",
+      "Red Hat would like to thank Bruno Oliveira - abstractj (in collaboration with OpenAI) for reporting this issue."
+    ],
+    [
+      "CVE-2026-142493",
+      "2026-12-02",
+      "cna.credits",
+      "Bartłomiej Dmitruk (striga.ai)"
+    ],
+    [
+      "CVE-2026-142494",
+      "2026-12-02",
+      "cna.credits",
+      "Bartłomiej Dmitruk (striga.ai)"
+    ],
+    [
+      "CVE-2026-142495",
+      "2026-12-02",
+      "cna.credits",
+      "Bartłomiej Dmitruk (striga.ai)"
+    ],
+    [
+      "CVE-2026-142496",
+      "2026-12-02",
+      "cna.credits",
+      "Bartłomiej Dmitruk (striga.ai)"
+    ],
+    [
+      "CVE-2026-142497",
+      "2026-12-02",
+      "cna.credits",
+      "Bartłomiej Dmitruk (striga.ai)"
+    ],
+    [
+      "CVE-2026-142498",
+      "2026-12-02",
+      "cna.credits",
+      "Bartłomiej Dmitruk (striga.ai)"
+    ],
+    [
+      "CVE-2026-142499",
+      "2026-12-02",
+      "cna.credits",
+      "Bartłomiej Dmitruk (striga.ai)"
+    ],
+    [
+      "CVE-2026-142500",
+      "2026-12-02",
+      "cna.credits",
+      "Bartłomiej Dmitruk (striga.ai)"
+    ],
+    [
+      "CVE-2026-142501",
+      "2026-12-02",
+      "cna.credits",
+      "Bartłomiej Dmitruk (striga.ai)"
+    ],
+    [
+      "CVE-2026-142502",
+      "2026-12-02",
+      "cna.credits",
+      "Bartłomiej Dmitruk (striga.ai)"
+    ],
+    [
+      "CVE-2026-142503",
+      "2026-12-02",
+      "cna.credits",
+      "Bartłomiej Dmitruk (striga.ai)"
+    ],
+    [
+      "CVE-2026-142504",
+      "2026-12-02",
+      "cna.credits",
+      "Bartłomiej Dmitruk (striga.ai)"
     ]
   ]
 }
