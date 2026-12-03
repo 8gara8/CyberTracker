@@ -3,9 +3,9 @@
   "editions": [
     {
       "date": "2026-12-04",
-      "edition": "data_only",
-      "published_at": "2026-12-04T04:31:05+08:00",
-      "item_count": 0,
+      "edition": "full",
+      "published_at": "2026-12-04T04:33:18+08:00",
+      "item_count": 6,
       "corrected": false
     },
     {
@@ -3353,6 +3353,119 @@
         "result": "ok",
         "http": 200
       }
+    },
+    "https://cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog": {
+      "first_cited": "2026-12-04",
+      "item_ids": [
+        "2026-12-04/cve-2026-87887"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/france-cyberattack-bred-breach": {
+      "first_cited": "2026-12-04",
+      "item_ids": [
+        "2026-12-04/inc-finance-fr-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-13136": {
+      "first_cited": "2026-12-04",
+      "item_ids": [
+        "2026-12-04/cve-2026-13136"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://synology.com/en-global/security/advisory/Synology_SA_26_11": {
+      "first_cited": "2026-12-04",
+      "item_ids": [
+        "2026-12-04/cve-2026-13136"
+      ],
+      "sha256": "57c958712059176c43c6254e145be96e95d3d6d2de070b8117f10ea3e8904a0f",
+      "hashed_at": "2026-12-04T04:33:06+08:00",
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials": {
+      "first_cited": "2026-12-04",
+      "item_ids": [
+        "2026-12-04/camp-ai-agent-us-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html": {
+      "first_cited": "2026-12-04",
+      "item_ids": [
+        "2026-12-04/camp-ai-agent-us-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/uk-cryptography-cyber-encryption": {
+      "first_cited": "2026-12-04",
+      "item_ids": [
+        "2026-12-04/ai-pqc-cryptanalysis-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography": {
+      "first_cited": "2026-12-04",
+      "item_ids": [
+        "2026-12-04/ai-pqc-cryptanalysis-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261203_Umstieg_quantensichere_Kryptografie.html": {
+      "first_cited": "2026-12-04",
+      "item_ids": [
+        "2026-12-04/ai-pqc-cryptanalysis-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/ransomware-united-kingdom-ban": {
+      "first_cited": "2026-12-04",
+      "item_ids": [
+        "2026-12-04/pol-ransomware-ban-gb-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs": {
+      "first_cited": "2026-12-04",
+      "item_ids": [
+        "2026-12-04/pol-ransomware-ban-gb-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/rotterdam-port-cyberattack-data": {
+      "first_cited": "2026-12-04",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/django-patches-django4shell-flaw-leading-to-rce": {
+      "first_cited": "2026-12-04",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
     }
   }
 }

@@ -1,26 +1,68 @@
 {
   "schema_version": 1,
   "date": "2026-12-04",
-  "edition": "data_only",
-  "generated_at": "2026-12-04T04:30:46+08:00",
-  "published_at": "2026-12-04T04:31:05+08:00",
+  "edition": "full",
+  "generated_at": "2026-12-04T04:45:00+08:00",
+  "published_at": "2026-12-04T04:33:18+08:00",
   "data_only_published_at": "2026-12-04T04:31:05+08:00",
   "late": false,
   "data_cutoff_utc": "2026-12-02",
-  "lead": [],
-  "angle": null,
+  "lead": [
+    {
+      "text": "CISA added an Acronis Backup flaw to its exploited list on 3 December, US date.",
+      "item_ids": [
+        "cve-2026-87887"
+      ],
+      "gap": false
+    },
+    {
+      "text": "French bank BRED suspended some online transactions after a cyberattack exposed customer data, The Record reports.",
+      "item_ids": [
+        "inc-finance-fr-2026-12"
+      ],
+      "gap": false
+    },
+    {
+      "text": "Synology, a Taiwanese vendor, patched a top-scored flaw in MailPlus Server.",
+      "item_ids": [
+        "cve-2026-13136"
+      ],
+      "gap": false
+    }
+  ],
+  "angle": {
+    "text": "For flaws not already exploited at disclosure, CISA's median wait was 14 days, over the latest 26 weeks.",
+    "source_id": null,
+    "metric_path": "window.w26.after_disclosure_median_days",
+    "as_of": "2026-12-02",
+    "counterpoint": "none found",
+    "counterpoint_source_ids": [],
+    "claim_id": "SB-05",
+    "claim_text": "Exploitation speeds up: at the end of 2027 the whole 80% range of the 26-week median days from disclosure to CISA's exploited list is under 15 days (13 to 22 on 8 Nov 2026; 2023 to 2024: 15 to 36)."
+  },
   "regions": {
     "rows": [
       {
         "code": "US",
-        "level": "baseline",
-        "computed_level": "baseline",
+        "level": "elevated",
+        "computed_level": "elevated",
         "previous_level": "baseline",
-        "change": "same",
-        "rule_id": null,
-        "reason": "No rule fired.",
-        "item_ids": [],
-        "fired": [],
+        "change": "up",
+        "rule_id": "campaign-target",
+        "reason": "Campaign naming the region: Perplexity says an autonomous AI agent tried to steal its cloud credentials",
+        "item_ids": [
+          "camp-ai-agent-us-2026-12"
+        ],
+        "fired": [
+          {
+            "rule_id": "campaign-target",
+            "level": "elevated",
+            "item_ids": [
+              "camp-ai-agent-us-2026-12"
+            ],
+            "signal_ids": []
+          }
+        ],
         "raised": null
       },
       {
@@ -40,6 +82,14 @@
             "signal_ids": [
               "sig-20261203-1"
             ]
+          },
+          {
+            "rule_id": "serious-victim",
+            "level": "elevated",
+            "item_ids": [
+              "inc-finance-fr-2026-12"
+            ],
+            "signal_ids": []
           }
         ],
         "raised": null
@@ -91,7 +141,7 @@
       }
     ],
     "global": {
-      "item_count": 0
+      "item_count": 4
     },
     "signals": [
       {
@@ -128,11 +178,446 @@
     "metrics_sha256": "8614c1d37fc3450cd6a9c9174611ab644d54fe04cfa013db80b9f900a2e1a9a7",
     "as_of": "2026-12-02"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "cve-2026-87887",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists an Acronis Backup authorization flaw as exploited",
+      "summary": "CISA added an Acronis Backup incorrect-authorization flaw, CVE-2026-87887, to its Known Exploited Vulnerabilities catalog on 3 December, US date, citing evidence of active exploitation. The alert does not say who is exploiting it or how widely.",
+      "why_it_matters": "CISA confirms exploitation; no source says whether AI played any part.",
+      "severity": "high",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-87887"
+      ],
+      "release_id": null,
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-87887",
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-12-03",
+          "source_id": "s1"
+        }
+      ],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s1"
+      ],
+      "first_seen": "2026-12-04",
+      "vendor": {
+        "id": "acronis",
+        "name": "Acronis",
+        "country": "CH"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-87887",
+          "date_published": "2026-12-03",
+          "date_updated": "2026-12-03",
+          "assigner": "Acronis",
+          "vendor": {
+            "id": "acronis",
+            "name": "Acronis",
+            "country": "CH"
+          },
+          "product": "Acronis Backup plugin for cPanel & WHM",
+          "title": "Sensitive information disclosure due to improper authorization. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1031, Acronis Backup plugin for…",
+          "cvss": {
+            "score": 7.5,
+            "version": "3.0",
+            "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+            "scorer": "cna"
+          },
+          "epss": null,
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "partial",
+            "date": "2026-12-03"
+          },
+          "kev": null,
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-03",
+              "basis": "cert_confirmed",
+              "source_url": "https://cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-04T04:33:18+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-finance-fr-2026-12",
+      "kind": "breach",
+      "headline": "French bank BRED restricts transactions after cyberattack exposes customer data",
+      "summary": "BRED Banque Populaire, a French cooperative bank, suspended online banking and restricted some transactions after a cyberattack, The Record reports. Customers' personal and banking information was exposed. The cause and the attacker have not been made public.",
+      "why_it_matters": "A bank outage with customer data exposed tests EU financial resilience; no source reports an AI role.",
+      "severity": "high",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "EU"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "BRED Banque Populaire",
+        "description": "a French cooperative bank",
+        "sector": "finance",
+        "country": "FR",
+        "impact": "Customer IDs and IBANs exposed; online banking and some transfers suspended",
+        "disruption": true,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s2"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s2"
+      ],
+      "first_seen": "2026-12-04",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-13136",
+      "kind": "critical_flaw",
+      "headline": "Synology patches top-scored MailPlus Server flaw",
+      "summary": "Synology, a Taiwanese vendor, patched an incorrect-authorization flaw in MailPlus Server that lets remote attackers read or write arbitrary files, per its own advisory and the CVE record. The cited sources report no exploitation.",
+      "why_it_matters": "It is a Taiwanese vendor's flaw; whether customers have patched cannot be seen in public data.",
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "TW",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-13136",
+        "CVE-2025-15660"
+      ],
+      "release_id": null,
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-13136",
+          "kind": "patched",
+          "basis": "vendor_advisory",
+          "date": "2026-12-03",
+          "source_id": "s4"
+        }
+      ],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "first_seen": "2026-12-04",
+      "vendor": {
+        "id": "synology",
+        "name": "Synology",
+        "country": "TW"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-13136",
+          "date_published": "2026-12-03",
+          "date_updated": "2026-12-03",
+          "assigner": "synology",
+          "vendor": {
+            "id": "synology",
+            "name": "Synology",
+            "country": "TW"
+          },
+          "product": "Synology MailPlus Server",
+          "title": "An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-31663 allows remote attackers to read or write arbitrary files and conduct denial-of-service…",
+          "cvss": {
+            "score": 10,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.01637,
+            "percentile": 0.77142,
+            "date": "2026-12-03"
+          },
+          "ssvc": null,
+          "kev": null,
+          "credits": [
+            "ABBA Labs"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": "2026-12-03",
+          "patch": {
+            "date": "2026-12-03",
+            "basis": "vendor_advisory",
+            "source_url": "https://synology.com/en-global/security/advisory/Synology_SA_26_11"
+          },
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-04T04:33:18+08:00"
+        },
+        {
+          "cve_id": "CVE-2025-15660",
+          "date_published": "2026-12-03",
+          "date_updated": "2026-12-03",
+          "assigner": "synology",
+          "vendor": {
+            "id": "synology",
+            "name": "Synology",
+            "country": "TW"
+          },
+          "product": "Synology MailPlus Server",
+          "title": "A use of cryptographically weak pseudo-random number generator (PRNG) in the redis of Synology MailPlus Server before 4.0.0-21657 and 4.0.0-31657 allows adjacent attackers to read or write arbitrary…",
+          "cvss": {
+            "score": 9.6,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.00811,
+            "percentile": 0.5824,
+            "date": "2026-12-03"
+          },
+          "ssvc": null,
+          "kev": null,
+          "credits": [
+            "gcali (_gcali) working with Trend Micro Zero Day Initiative"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-04T04:33:18+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "ai-pqc-cryptanalysis-global-2026-12",
+      "kind": "ai_capability",
+      "headline": "NCSC confirms a separate threat to encryption in use; NSA cites AI findings",
+      "summary": "The UK NCSC says a new threat to algorithms in use is separate from Anthropic's research; the NSA says AI firms privately disclosed cryptography findings.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "ai_found",
+      "ai_role_secondary": null,
+      "ai_confidence": "reported",
+      "ai_claimant": null,
+      "ai_evidence": [
+        {
+          "source_id": "s8",
+          "quote": "The NSA says AI developers privately disclosed discoveries affecting current cryptography",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "independent",
+      "regions": [
+        "US",
+        "EU",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "first_seen": "2026-12-02",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": true,
+      "withheld": null
+    },
+    {
+      "id": "camp-ai-agent-us-2026-12",
+      "kind": "campaign",
+      "headline": "Perplexity says an autonomous AI agent tried to steal its cloud credentials",
+      "summary": "Perplexity says an autonomous AI agent tried to steal cloud credentials in late October and early November and failed.",
+      "why_it_matters": null,
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "ai_weapon",
+      "ai_role_secondary": null,
+      "ai_confidence": "claimed",
+      "ai_claimant": "Perplexity",
+      "ai_evidence": [
+        {
+          "source_id": "s6",
+          "quote": "the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "self_reported",
+      "regions": [
+        "US"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "Perplexity",
+        "description": "an AI search company",
+        "sector": "technology",
+        "country": "US",
+        "impact": "Unsuccessful attempt to steal cloud credentials; nothing reached",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s5",
+          "s6"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "first_seen": "2026-12-04",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "pol-ransomware-ban-gb-2026-12",
+      "kind": "policy",
+      "headline": "UK to ban ransom payments by public bodies and infrastructure operators",
+      "summary": "The UK will ban public bodies and critical infrastructure operators from paying ransoms, but scales back plans to force victims to report attacks.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [
+        "government"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s10",
+        "s11"
+      ],
+      "first_seen": "2026-12-04",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    }
+  ],
   "actors_seen": [],
   "taiwan_lens": {
-    "analysis": "",
-    "item_ids": [],
+    "analysis": "Synology, a Taiwanese vendor, patched a top-scored MailPlus Server flaw, with no exploitation reported in the cited sources. Today's other items concern the US, France and the UK. Nothing else Taiwan-specific cleared a bar in this pack.",
+    "item_ids": [
+      "cve-2026-13136"
+    ],
     "source_ids": [],
     "rows": [
       {
@@ -143,8 +628,10 @@
       },
       {
         "row": "home_vendors",
-        "text": null,
-        "item_ids": [],
+        "text": "Synology fixed a MailPlus Server flaw; no exploitation is reported in the cited sources.",
+        "item_ids": [
+          "cve-2026-13136"
+        ],
         "source_ids": []
       },
       {
@@ -210,50 +697,224 @@
   },
   "week_in_review": null,
   "corrections": [],
-  "elsewhere": [],
-  "epss_movers": [
+  "elsewhere": [
     {
-      "cve_id": "CVE-2026-43284",
-      "score": 0.99224,
-      "delta_7d": 0.96754,
-      "percentile": 0.99936
+      "title": "Port of Rotterdam Authority says employee data was taken in a cyberattack",
+      "source_id": "s12"
     },
     {
-      "cve_id": "CVE-2025-49706",
-      "score": 0.99863,
-      "delta_7d": 0.96459,
-      "percentile": 0.99961
-    },
-    {
-      "cve_id": "CVE-2025-6218",
-      "score": 0.98795,
-      "delta_7d": 0.96018,
-      "percentile": 0.99926
-    },
-    {
-      "cve_id": "CVE-2023-2442",
-      "score": 0.96058,
-      "delta_7d": 0.95139,
-      "percentile": 0.99873
-    },
-    {
-      "cve_id": "CVE-2022-2024",
-      "score": 0.97839,
-      "delta_7d": 0.93617,
-      "percentile": 0.99906
+      "title": "Django patches 'Django4Shell' remote code execution flaw; proof-of-concept details are public",
+      "source_id": "s13"
     }
   ],
+  "epss_movers": [],
   "feeds_stale": [],
-  "sources": [],
-  "computed": {
-    "word_count": 451,
-    "reading_minutes": 2,
-    "item_count": 0,
-    "ai_linked": {
-      "linked": 0,
-      "total": 0
+  "sources": [
+    {
+      "id": "s1",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CISA",
+      "url": "https://cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "source_type": "government",
+      "published_at": "2026-12-03",
+      "publisher": "cisa",
+      "publisher_name": "CISA",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
     },
-    "source_count": 0,
-    "publisher_count": 0
+    {
+      "id": "s2",
+      "title": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/france-cyberattack-bred-breach",
+      "source_type": "press",
+      "published_at": "2026-12-04",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s3",
+      "title": "CVE-2026-13136",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-13136",
+      "source_type": "cve_record",
+      "published_at": "2026-12-03",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s4",
+      "title": "Synology security advisory Synology_SA_26_11",
+      "title_en": null,
+      "language": "en",
+      "outlet": "Synology",
+      "url": "https://synology.com/en-global/security/advisory/Synology_SA_26_11",
+      "source_type": "vendor_advisory",
+      "published_at": null,
+      "publisher": "vendor:synology",
+      "publisher_name": "Synology",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s5",
+      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials",
+      "source_type": "press",
+      "published_at": "2026-12-03",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s6",
+      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+      "source_type": "press",
+      "published_at": "2026-12-03",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s7",
+      "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/uk-cryptography-cyber-encryption",
+      "source_type": "press",
+      "published_at": "2026-12-03",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s8",
+      "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography",
+      "source_type": "press",
+      "published_at": "2026-12-03",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s9",
+      "title": "BSI rät zu zügigem und konsequentem Umstieg auf quantensichere Kryptografie",
+      "title_en": "BSI advises a swift and consistent move to quantum-safe cryptography",
+      "language": "de",
+      "outlet": "BSI",
+      "url": "https://bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261203_Umstieg_quantensichere_Kryptografie.html",
+      "source_type": "government",
+      "published_at": "2026-12-03",
+      "publisher": "bsi",
+      "publisher_name": "BSI",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s10",
+      "title": "UK moves forward on ransomware ban, waters down reporting requirements",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/ransomware-united-kingdom-ban",
+      "source_type": "press",
+      "published_at": "2026-12-03",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s11",
+      "title": "UK announces ransomware payment ban for public sector orgs",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs",
+      "source_type": "press",
+      "published_at": "2026-12-03",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s12",
+      "title": "Port of Rotterdam investigating theft of employee data",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/rotterdam-port-cyberattack-data",
+      "source_type": "press",
+      "published_at": "2026-12-04",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s13",
+      "title": "Django Patches 'Django4Shell' Flaw Leading to RCE",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/django-patches-django4shell-flaw-leading-to-rce",
+      "source_type": "press",
+      "published_at": "2026-12-03",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    }
+  ],
+  "computed": {
+    "word_count": 918,
+    "reading_minutes": 4,
+    "item_count": 6,
+    "ai_linked": {
+      "linked": 2,
+      "total": 6
+    },
+    "source_count": 13,
+    "publisher_count": 8
   }
 }
