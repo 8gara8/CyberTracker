@@ -7,8 +7,8 @@
       "trigger": "schedule",
       "attempt": 1,
       "started_at": "2026-12-04T04:30:38+08:00",
-      "finished_at": null,
-      "outcome": null,
+      "finished_at": "2026-12-04T04:34:06+08:00",
+      "outcome": "published_full",
       "edition": "full",
       "error_code": null,
       "code_commit": "dcd16bc0d798235a2c10b75a1ad1ea816bf1bc87",
@@ -63,14 +63,14 @@
           "id": "publish",
           "status": "ok",
           "started_at": "2026-12-04T04:33:17+08:00",
-          "ended_at": null,
+          "ended_at": "2026-12-04T04:33:22+08:00",
           "note": null
         },
         {
           "id": "deploy",
-          "status": "skipped",
-          "started_at": null,
-          "ended_at": null,
+          "status": "ok",
+          "started_at": "2026-12-04T04:33:22+08:00",
+          "ended_at": "2026-12-04T04:34:06+08:00",
           "note": null
         },
         {
@@ -82,9 +82,9 @@
         },
         {
           "id": "links",
-          "status": "skipped",
-          "started_at": null,
-          "ended_at": null,
+          "status": "ok",
+          "started_at": "2026-12-04T04:33:23+08:00",
+          "ended_at": "2026-12-04T04:33:48+08:00",
           "note": null
         }
       ],
@@ -551,10 +551,10 @@
         "by_code": {}
       },
       "deploy": {
-        "triggered": false,
-        "ready_at": null,
-        "shows_date": null,
-        "shows_edition": null
+        "triggered": true,
+        "ready_at": "2026-12-04T04:34:06+08:00",
+        "shows_date": "2026-12-04",
+        "shows_edition": "full"
       },
       "recheck": {
         "from": "2026-11-20",
@@ -626,7 +626,70 @@
           }
         ]
       },
-      "links": null
+      "links": {
+        "checked_at": "2026-12-04T04:33:48+08:00",
+        "checked": 159,
+        "ok": 134,
+        "unknown": 17,
+        "broken": [
+          {
+            "url": "https://microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike",
+            "item_id": "sources",
+            "edition_date": "2026-12-03",
+            "result": "changed",
+            "http": 200
+          },
+          {
+            "url": "https://jpcert.or.jp/at/2026/at260036.html",
+            "item_id": "cve-2026-125615",
+            "edition_date": "2026-12-02",
+            "result": "broken",
+            "http": null
+          },
+          {
+            "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000184.html",
+            "item_id": "cve-2026-125615",
+            "edition_date": "2026-12-02",
+            "result": "broken",
+            "http": 404
+          },
+          {
+            "url": "https://microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception",
+            "item_id": "week_in_review",
+            "edition_date": "2026-11-30",
+            "result": "changed",
+            "http": 200
+          },
+          {
+            "url": "https://drupal.org/sa-core-2026-019",
+            "item_id": "cve-2026-136716",
+            "edition_date": "2026-11-28",
+            "result": "changed",
+            "http": 200
+          },
+          {
+            "url": "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere",
+            "item_id": "cve-2026-123890",
+            "edition_date": "2026-11-21",
+            "result": "changed",
+            "http": 200
+          },
+          {
+            "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39495",
+            "item_id": "cve-2026-123890",
+            "edition_date": "2026-11-21",
+            "result": "changed",
+            "http": 200
+          },
+          {
+            "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vcs-static-cred-hr7EWZ8t",
+            "item_id": "cve-2026-76466",
+            "edition_date": "2026-11-21",
+            "result": "changed",
+            "http": 200
+          }
+        ]
+      }
     }
   ]
 }

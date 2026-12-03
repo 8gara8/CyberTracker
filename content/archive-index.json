@@ -917,7 +917,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-18T04:34:09+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -931,7 +931,7 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "hashed_at": "2026-11-18T04:34:02+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -1424,7 +1424,7 @@
       "sha256": "61fef1cd6108043429ab338a89791f3553c30ffe77ebd3a1cc21e6493d7f62f6",
       "hashed_at": "2026-11-20T04:34:09+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "changed",
         "http": 200
       }
@@ -1451,7 +1451,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-20T04:34:10+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -1585,7 +1585,7 @@
       "sha256": "1ab2c2c8020c89db5cc75eca3797bc4f661e56deb8f55ca87fd50a6512aaa3e0",
       "hashed_at": "2026-11-21T04:37:27+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -1598,7 +1598,7 @@
       "sha256": "c550d0e3b465cf01ffb15fc7c9336f04b6e9121345c5286e728f8ddfdde34d8c",
       "hashed_at": "2026-11-21T04:33:41+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "changed",
         "http": 200
       }
@@ -1611,7 +1611,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "unknown",
         "http": 429
       }
@@ -1624,7 +1624,7 @@
       "sha256": "405d4d504ec214b4d9aa2cdd2a88d6234fe0b6a5f354d741e28e5170f922b786",
       "hashed_at": "2026-11-21T04:33:42+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "changed",
         "http": 200
       }
@@ -1637,7 +1637,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -1650,7 +1650,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-21T04:37:28+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -1663,7 +1663,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-21T04:37:28+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -1676,7 +1676,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "unknown",
         "http": 429
       }
@@ -1687,7 +1687,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -1698,7 +1698,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "unknown",
         "http": 429
       }
@@ -1709,7 +1709,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -1720,7 +1720,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -1731,7 +1731,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -1744,7 +1744,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "unknown",
         "http": 429
       }
@@ -1757,7 +1757,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "unknown",
         "http": 429
       }
@@ -1770,7 +1770,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -1783,7 +1783,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-22T04:33:51+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -1796,7 +1796,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "unknown",
         "http": 429
       }
@@ -1809,7 +1809,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -1822,7 +1822,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-22T04:33:51+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -1835,7 +1835,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -1846,7 +1846,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -1857,7 +1857,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "unknown",
         "http": null
       }
@@ -1868,7 +1868,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "unknown",
         "http": null
       }
@@ -1879,7 +1879,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "unknown",
         "http": 429
       }
@@ -1890,7 +1890,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -1901,7 +1901,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -1914,7 +1914,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -1927,9 +1927,9 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
-        "result": "unknown",
-        "http": 429
+        "date": "2026-12-04",
+        "result": "ok",
+        "http": 200
       }
     },
     "https://bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach": {
@@ -1940,7 +1940,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "unknown",
         "http": 429
       }
@@ -1953,9 +1953,9 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
-        "result": "unknown",
-        "http": 429
+        "date": "2026-12-04",
+        "result": "ok",
+        "http": 200
       }
     },
     "https://cve.org/CVERecord?id=CVE-2026-115560": {
@@ -1966,7 +1966,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-23T04:33:53+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -1979,7 +1979,7 @@
       "sha256": "1eddbe93edb3e3163b3ffd94245fe194dbd45a46773d5f35ba4645e78e439c4c",
       "hashed_at": "2026-11-23T04:33:42+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -1992,7 +1992,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-23T04:33:53+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2005,7 +2005,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-23T04:33:53+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2018,7 +2018,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-23T04:33:53+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2031,7 +2031,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2042,7 +2042,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2053,7 +2053,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2064,7 +2064,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "unknown",
         "http": 429
       }
@@ -2075,7 +2075,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2088,7 +2088,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-25T04:33:43+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2101,7 +2101,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-25T04:33:43+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2114,7 +2114,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-25T04:33:43+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2127,7 +2127,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-27T04:35:13+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2140,7 +2140,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-27T04:35:12+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2153,7 +2153,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-27T04:35:13+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2166,7 +2166,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-27T04:35:12+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2179,7 +2179,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-27T04:35:12+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2192,7 +2192,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-27T04:35:12+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2205,7 +2205,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-27T04:35:13+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2218,7 +2218,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-27T04:35:13+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2231,7 +2231,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-27T04:35:13+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2244,7 +2244,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-27T04:35:13+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2257,7 +2257,7 @@
       "sha256": "577add9aa9196cba102e016522379406f658660a326aba8770dd2c0b69e2d6d1",
       "hashed_at": "2026-11-28T04:39:16+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2270,7 +2270,7 @@
       "sha256": "99e35c3b6a57090aef0860f6ed6a0bf0b68cfa5128083b42591028e39fd7ea6b",
       "hashed_at": "2026-11-28T04:33:32+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "changed",
         "http": 200
       }
@@ -2283,7 +2283,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-28T04:39:16+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2296,7 +2296,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "unknown",
         "http": 429
       }
@@ -2307,7 +2307,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2320,7 +2320,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2333,7 +2333,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2346,7 +2346,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2359,7 +2359,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2372,7 +2372,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2385,7 +2385,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2398,7 +2398,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-28T04:39:17+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2411,7 +2411,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-28T04:39:17+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2424,7 +2424,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2437,7 +2437,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2448,7 +2448,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2461,7 +2461,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2472,9 +2472,9 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
-        "result": "unknown",
-        "http": 429
+        "date": "2026-12-04",
+        "result": "ok",
+        "http": 200
       }
     },
     "https://therecord.media/uk-department-work-pensions-cyber-incident": {
@@ -2483,7 +2483,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2494,7 +2494,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2505,7 +2505,7 @@
       "sha256": "e4dd698bf95717f37d492e0b35936ec4a0ef32635f84d649469ec0c97d26498d",
       "hashed_at": "2026-11-29T04:33:49+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2518,9 +2518,9 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
-        "result": "unknown",
-        "http": 429
+        "date": "2026-12-04",
+        "result": "ok",
+        "http": 200
       }
     },
     "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html": {
@@ -2531,7 +2531,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2542,7 +2542,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2555,7 +2555,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2568,7 +2568,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-29T04:38:18+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2581,7 +2581,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "unknown",
         "http": null
       }
@@ -2594,7 +2594,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2605,7 +2605,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2618,7 +2618,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2631,7 +2631,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-30T04:33:08+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2644,7 +2644,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-30T04:33:08+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2657,7 +2657,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-30T04:33:08+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2670,7 +2670,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-30T04:33:08+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2683,7 +2683,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-30T04:33:08+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2696,7 +2696,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-30T04:33:08+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2709,7 +2709,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-30T04:33:08+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2722,7 +2722,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-30T04:33:08+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2735,7 +2735,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-30T04:33:09+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2748,7 +2748,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-30T04:33:09+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2761,7 +2761,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-30T04:33:09+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2774,7 +2774,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-30T04:33:09+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2787,7 +2787,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-11-30T04:33:09+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2798,7 +2798,7 @@
       "sha256": "8c1ae135e7e34798fb546f02331ef725bab383f85cfec2d55fc3310edd9b4a62",
       "hashed_at": "2026-11-30T04:33:08+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "changed",
         "http": 200
       }
@@ -2809,7 +2809,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2822,7 +2822,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2835,7 +2835,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2848,7 +2848,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2861,7 +2861,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2872,7 +2872,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2885,7 +2885,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2898,7 +2898,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2911,7 +2911,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-12-01T04:33:57+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2924,7 +2924,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-12-01T04:33:57+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2937,7 +2937,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-12-01T04:33:57+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2950,7 +2950,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-12-01T04:33:57+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2963,7 +2963,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-12-02T04:35:27+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2977,7 +2977,7 @@
       "sha256": "655203a9713b180969bbd4eb0d45fe61f924ed337e555cac70447a74a38dc602",
       "hashed_at": "2026-12-02T04:35:27+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -2990,7 +2990,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -3003,7 +3003,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "broken",
         "http": null
       }
@@ -3016,7 +3016,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "broken",
         "http": 404
       }
@@ -3029,7 +3029,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "unknown",
         "http": null
       }
@@ -3042,7 +3042,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -3055,7 +3055,7 @@
       "sha256": "674182f2c9489f87fdf0d7d99b0dcf4f7c2dafa3ce01d5bcd26350ebafd139f3",
       "hashed_at": "2026-12-02T04:34:35+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -3068,9 +3068,9 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
-        "result": "ok",
-        "http": 200
+        "date": "2026-12-04",
+        "result": "unknown",
+        "http": 429
       }
     },
     "https://securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline": {
@@ -3081,7 +3081,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -3092,7 +3092,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -3105,7 +3105,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -3118,7 +3118,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -3131,7 +3131,7 @@
       "sha256": "57cbcb13f8bfa645fd0c94f7218285bdec8b46a088af8a1cad92578574471ea0",
       "hashed_at": "2026-12-02T04:35:27+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -3144,7 +3144,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -3157,7 +3157,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -3170,9 +3170,9 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
-        "result": "ok",
-        "http": 200
+        "date": "2026-12-04",
+        "result": "unknown",
+        "http": 429
       }
     },
     "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html": {
@@ -3181,7 +3181,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -3192,7 +3192,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "unknown",
         "http": null
       }
@@ -3203,7 +3203,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -3216,7 +3216,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -3229,7 +3229,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -3242,7 +3242,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -3253,8 +3253,8 @@
       "sha256": "d1bbe12b5d4908719396d575d6b68a9b59d0f36a38aee5e9d0a9c22781b5f387",
       "hashed_at": "2026-12-03T04:33:49+08:00",
       "last_check": {
-        "date": "2026-12-03",
-        "result": "ok",
+        "date": "2026-12-04",
+        "result": "changed",
         "http": 200
       }
     },
@@ -3264,7 +3264,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -3277,7 +3277,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -3290,7 +3290,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -3303,7 +3303,7 @@
       "sha256": "01d5b3b4eb1dae7a10b6519f3b97fb3678ed8bd9e03d89cdf3c0f18477eb867b",
       "hashed_at": "2026-12-03T04:33:16+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -3316,7 +3316,7 @@
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-12-03T04:33:49+08:00",
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -3327,7 +3327,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -3338,7 +3338,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -3349,7 +3349,7 @@
       "sha256": null,
       "hashed_at": null,
       "last_check": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "result": "ok",
         "http": 200
       }
@@ -3359,9 +3359,13 @@
       "item_ids": [
         "2026-12-04/cve-2026-87887"
       ],
-      "sha256": null,
-      "hashed_at": null,
-      "last_check": null
+      "sha256": "0e1621c86e033b75c0cc1a642d643198804a0df4b17e67a47abc83a67746af7b",
+      "hashed_at": "2026-12-04T04:33:23+08:00",
+      "last_check": {
+        "date": "2026-12-04",
+        "result": "ok",
+        "http": 200
+      }
     },
     "https://therecord.media/france-cyberattack-bred-breach": {
       "first_cited": "2026-12-04",
@@ -3370,16 +3374,24 @@
       ],
       "sha256": null,
       "hashed_at": null,
-      "last_check": null
+      "last_check": {
+        "date": "2026-12-04",
+        "result": "ok",
+        "http": 200
+      }
     },
     "https://cve.org/CVERecord?id=CVE-2026-13136": {
       "first_cited": "2026-12-04",
       "item_ids": [
         "2026-12-04/cve-2026-13136"
       ],
-      "sha256": null,
-      "hashed_at": null,
-      "last_check": null
+      "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
+      "hashed_at": "2026-12-04T04:33:24+08:00",
+      "last_check": {
+        "date": "2026-12-04",
+        "result": "ok",
+        "http": 200
+      }
     },
     "https://synology.com/en-global/security/advisory/Synology_SA_26_11": {
       "first_cited": "2026-12-04",
@@ -3388,7 +3400,11 @@
       ],
       "sha256": "57c958712059176c43c6254e145be96e95d3d6d2de070b8117f10ea3e8904a0f",
       "hashed_at": "2026-12-04T04:33:06+08:00",
-      "last_check": null
+      "last_check": {
+        "date": "2026-12-04",
+        "result": "ok",
+        "http": 200
+      }
     },
     "https://bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials": {
       "first_cited": "2026-12-04",
@@ -3397,7 +3413,11 @@
       ],
       "sha256": null,
       "hashed_at": null,
-      "last_check": null
+      "last_check": {
+        "date": "2026-12-04",
+        "result": "ok",
+        "http": 200
+      }
     },
     "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html": {
       "first_cited": "2026-12-04",
@@ -3406,7 +3426,11 @@
       ],
       "sha256": null,
       "hashed_at": null,
-      "last_check": null
+      "last_check": {
+        "date": "2026-12-04",
+        "result": "ok",
+        "http": 200
+      }
     },
     "https://therecord.media/uk-cryptography-cyber-encryption": {
       "first_cited": "2026-12-04",
@@ -3415,7 +3439,11 @@
       ],
       "sha256": null,
       "hashed_at": null,
-      "last_check": null
+      "last_check": {
+        "date": "2026-12-04",
+        "result": "ok",
+        "http": 200
+      }
     },
     "https://securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography": {
       "first_cited": "2026-12-04",
@@ -3424,16 +3452,24 @@
       ],
       "sha256": null,
       "hashed_at": null,
-      "last_check": null
+      "last_check": {
+        "date": "2026-12-04",
+        "result": "ok",
+        "http": 200
+      }
     },
     "https://bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261203_Umstieg_quantensichere_Kryptografie.html": {
       "first_cited": "2026-12-04",
       "item_ids": [
         "2026-12-04/ai-pqc-cryptanalysis-global-2026-12"
       ],
-      "sha256": null,
-      "hashed_at": null,
-      "last_check": null
+      "sha256": "a0b5f7b3c34ad2b53b1be12c25eec41c66bb7b4224be92cf80d844f281e86a9f",
+      "hashed_at": "2026-12-04T04:33:28+08:00",
+      "last_check": {
+        "date": "2026-12-04",
+        "result": "ok",
+        "http": 200
+      }
     },
     "https://therecord.media/ransomware-united-kingdom-ban": {
       "first_cited": "2026-12-04",
@@ -3442,7 +3478,11 @@
       ],
       "sha256": null,
       "hashed_at": null,
-      "last_check": null
+      "last_check": {
+        "date": "2026-12-04",
+        "result": "ok",
+        "http": 200
+      }
     },
     "https://bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs": {
       "first_cited": "2026-12-04",
@@ -3451,21 +3491,33 @@
       ],
       "sha256": null,
       "hashed_at": null,
-      "last_check": null
+      "last_check": {
+        "date": "2026-12-04",
+        "result": "ok",
+        "http": 200
+      }
     },
     "https://therecord.media/rotterdam-port-cyberattack-data": {
       "first_cited": "2026-12-04",
       "item_ids": [],
       "sha256": null,
       "hashed_at": null,
-      "last_check": null
+      "last_check": {
+        "date": "2026-12-04",
+        "result": "ok",
+        "http": 200
+      }
     },
     "https://securityweek.com/django-patches-django4shell-flaw-leading-to-rce": {
       "first_cited": "2026-12-04",
       "item_ids": [],
       "sha256": null,
       "hashed_at": null,
-      "last_check": null
+      "last_check": {
+        "date": "2026-12-04",
+        "result": "ok",
+        "http": 200
+      }
     }
   }
 }
