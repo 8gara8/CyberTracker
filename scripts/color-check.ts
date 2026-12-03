@@ -15,10 +15,14 @@ import { fileURLToPath } from "node:url";
 
 // ── Scopes ───────────────────────────────────────────────────────────────────────────────────────────
 
-/** The token blocks read, in cascade order: the paper page (JL's pick in P4, A.6) and the Gap panel. */
-export const BLOCKS: readonly string[] = [":root", ".night"];
+/**
+ * The token blocks read, in cascade order: the paper page (JL's pick in P4, A.6). The Gap's dark ".night"
+ * panel went in §0.4 row 187, so there is no panel scope; scopesOf() still nests PANEL in each look when a
+ * block list names it (the tests do).
+ */
+export const BLOCKS: readonly string[] = [":root"];
 
-/** The Gap panel's scope: nested inside each page look, never a look of its own (A.2). */
+/** A panel scope's selector: nested inside each page look, never a look of its own (A.2). None is read now. */
 export const PANEL = ".night";
 
 export type ScopeKind = "page" | "panel";
@@ -75,7 +79,7 @@ const pairs = (fg: string, bgs: string[], need: Need, use: string, where?: Scope
 
 /** A.5's pairs and every chip foreground on its background (A.3), in each scope where it applies. */
 export const PAIRS: readonly Pair[] = [
-  // Text, in every scope (the paper page and the Gap panel).
+  // Text, in every scope.
   ...pairs("--ink", ["--bg", "--card", "--bg-deep"], "text", "text-fg on the page, cards (bg-panel) and bg-deep (the siblings' tab-hover surface, kept for parity, not drawn)"),
   ...pairs("--bg", ["--ink"], "text", "bg-fg text-bg: active tab, stale banner, skip link"),
   ...pairs("--fg", ["--panel"], "text", "the siblings' aliases --fg on --panel"),
@@ -105,8 +109,8 @@ export const PAIRS: readonly Pair[] = [
 export const EXEMPT: readonly Exempt[] = [
   { fg: "--ink-mute", bg: "--bg-deep", reason: "bg-deep is kept for parity and not drawn; were it drawn, its text is ink (A.5)" },
   { fg: "--border", bg: "--card", reason: "chart gridlines, decorative: the axis text and table carry the values (A.2)" },
-  { fg: "--border", bg: "--bg", reason: "gridlines on --bg, where the Gap panel's charts sit, decorative" },
-  { fg: "--rule-soft", bg: "--bg", reason: "border-line hairlines and link underlines (the text is ink); the Gap's panel border (A.5)" },
+  { fg: "--border", bg: "--bg", reason: "gridlines on --bg, decorative (the Gap's charts sit on cards, --card)" },
+  { fg: "--rule-soft", bg: "--bg", reason: "border-line hairlines and link underlines (the text is ink); the chart cards' border (A.5)" },
   { fg: "--rule-soft", bg: "--card", reason: "border-line hairlines on cards, decorative" },
   { fg: "--sev-high-bg", bg: "--bg", where: "page", reason: "HIGH chip tint: its box is the 1px --sev-high-border" },
   { fg: "--ink-mute@30%", bg: "--badge-neutral", where: "page", reason: "Tag border, a 30% color-mix: the word and square carry the Tag" },

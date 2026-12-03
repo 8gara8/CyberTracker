@@ -57,7 +57,7 @@ export interface PageBrief {
 /**
  * The one-line texts BriefView shows in place of an empty section (§7 "BriefView and section order").
  * `no_elsewhere` and §09's `not_data_only` sit after the Taiwan Lens, so they are never counted;
- * §06's and the Lens analysis's `not_data_only`, and the others, are.
+ * §04's and the Lens analysis's `not_data_only`, and the others, are.
  */
 export const EMPTY_LINES = {
   no_items: "No item cleared the bar today.",
@@ -96,8 +96,8 @@ export function mastheadLine(brief: Pick<PageBrief, "edition" | "published_at" |
 }
 
 /**
- * `gap.headline` as stored, as the masthead shows it (§5.8: the Gap panel does not repeat it); null when
- * EditionMasthead hides it: the Gap is missing, or the brief failed GAP_MATCH (`gapOk` false).
+ * `gap.headline` as stored, as the Gap section's first line shows it (§5.8, §0.4 row 187: it moved from the
+ * masthead); null when GapPanel hides it: the Gap is missing, or the brief failed GAP_MATCH (`gapOk` false).
  */
 export function gapHeadlineLine(brief: Pick<PageBrief, "gap">, gapOk = true): string | null {
   if (!gapOk || brief.gap.status === "missing" || !brief.gap.headline) return null;
@@ -357,26 +357,26 @@ function itemParts(brief: Pick<PageBrief, "date" | "items">): (string | null)[] 
 
 /**
  * Every counted script string the page shows from the masthead to the end of the Taiwan Lens, in page
- * order, nulls dropped (§4.12 word table, §7): the masthead line, Gap headline and edition notice; each
- * region row's head and reason; the Gap panel (second line, notices, captions, fix-side lines, footer) or
- * EMPTY_LINES.gap_missing when `metrics` is null, the Gap is missing or `gapOk` is false; each top story's
- * and Also-today row's kicker and CVE timeline or release line (or the empty lines); §06's empty or
- * data-only line; the Lens's data-only line and its KEV lines. Not here: model fields (the words rule adds
+ * order, nulls dropped (§4.12 word table, §7): the masthead line and edition notice; each top story's and
+ * Also-today row's kicker and CVE timeline or release line (or the empty lines); §04's empty or data-only
+ * line; each region row's head and reason; the Gap headline, then the Gap section (second line, notices,
+ * captions, fix-side lines, footer) or EMPTY_LINES.gap_missing when `metrics` is null, the Gap is missing or
+ * `gapOk` is false; the Lens's data-only line and its KEV lines. The order is §0.4 row 187's; the set, and
+ * so every count, is the same as before it. Not here: model fields (the words rule adds
  * those), section titles, datelines, chips and labels built outside this file, and anything after the Lens.
  */
 export function scriptParts(brief: PageBrief, metrics: Metrics | null, opts: ScriptOptions = {}): string[] {
   const gapOk = opts.gapOk ?? true;
   const dataOnly = brief.edition === "data_only";
   const gapShown = gapOk && metrics !== null && brief.gap.status !== "missing";
-  const parts: (string | null)[] = [
-    mastheadLine(brief),
-    gapHeadlineLine(brief, gapOk),
-    editionNotice(brief),
-    ...brief.regions.rows.flatMap((row) => {
-      const s = regionSummary(row);
-      return [s.head, s.reason];
-    }),
-  ];
+  const parts: (string | null)[] = [mastheadLine(brief), editionNotice(brief)];
+  parts.push(...itemParts(brief));
+  parts.push(dataOnly ? EMPTY_LINES.not_data_only : brief.actors_seen.length ? null : EMPTY_LINES.no_actors);
+  parts.push(...brief.regions.rows.flatMap((row) => {
+    const s = regionSummary(row);
+    return [s.head, s.reason];
+  }));
+  parts.push(gapHeadlineLine(brief, gapOk));
   if (gapShown) {
     const c = chartCaptions(metrics);
     parts.push(
@@ -389,8 +389,6 @@ export function scriptParts(brief: PageBrief, metrics: Metrics | null, opts: Scr
   } else {
     parts.push(EMPTY_LINES.gap_missing);
   }
-  parts.push(...itemParts(brief));
-  parts.push(dataOnly ? EMPTY_LINES.not_data_only : brief.actors_seen.length ? null : EMPTY_LINES.no_actors);
   parts.push(dataOnly ? EMPTY_LINES.not_data_only : null, ...lensKevLines(brief.taiwan_lens));
   return parts.filter((p): p is string => typeof p === "string" && p.length > 0);
 }

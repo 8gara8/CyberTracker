@@ -1,10 +1,11 @@
 // SPEC §7 "BriefView and section order". Inside <article>, in order: StaleBanner (when isLatest) and
-// EditionMasthead (id="top"); §01 lead; §02 regions; §03 gap (GapPanel, the gap lane's); §04 top-stories
-// (ItemCard × up to 3); §05 also-today (ItemRows under the HEADS; data-only adds EpssMovers); §06 actors; §07
-// taiwan; §08 scoreboard; §09 elsewhere; the foot blocks corrections (omitted when empty) and sources; BRIEF_END
-// and <nav aria-label="Other editions">. Numbers are fixed and an empty section shows its one line. The empty
-// lines scriptParts() counts (no_items, no_rows, §06's) carry `data-words`; §09's lines and the data-only Lead
-// line do not (§4.12, lib/page-text.ts EMPTY_LINES).
+// EditionMasthead (id="top"); §01 lead; §02 top-stories (ItemCard × up to 3); §03 also-today (ItemRows under
+// the HEADS; data-only adds EpssMovers); §04 actors; §05 regions; §06 gap (GapPanel, the gap lane's); §07
+// taiwan; §08 scoreboard; §09 elsewhere; the foot blocks corrections (omitted when empty) and sources;
+// BRIEF_END and <nav aria-label="Other editions">. Today's news comes first and the slow-moving Gap after it
+// (§0.4 row 187). Numbers are fixed and an empty section shows its one line. The empty lines scriptParts()
+// counts (no_items, no_rows, §04's) carry `data-words`; §09's lines and the data-only Lead line do not (§4.12,
+// lib/page-text.ts EMPTY_LINES).
 import Link from "next/link";
 import { longDate } from "@/lib/format";
 import { TOP_STORY_COUNT, rowsByHead } from "@/lib/items";
@@ -60,7 +61,7 @@ export function BriefView({ brief, metrics, gapOk, annotations, correctionsByIte
     <article>
       <div id="top">
         {isLatest ? <StaleBanner lastDate={brief.date} lastPublishedAt={brief.published_at} staleAfter={STALE_AFTER} /> : null}
-        <EditionMasthead brief={brief} gapOk={gapOk} />
+        <EditionMasthead brief={brief} />
       </div>
 
       <Section id="lead" number={1} title="The Lead">
@@ -74,20 +75,11 @@ export function BriefView({ brief, metrics, gapOk, annotations, correctionsByIte
         )}
       </Section>
 
-      <Section id="regions" number={2} title="Regions">
-        <div className="border-t border-dotted border-line">
-          {brief.regions.rows.map((row) => <RegionRow key={row.code} row={row} itemsById={itemsById} earlierItems={earlierItems} />)}
-          <GlobalRow itemCount={brief.regions.global.item_count} />
-        </div>
-      </Section>
-
-      <GapPanel gap={brief.gap} metrics={metrics} gapOk={gapOk} annotations={annotations} editionDate={brief.date} />
-
-      <Section id="top-stories" number={4} title="Top stories">
+      <Section id="top-stories" number={2} title="Top stories">
         {top.length ? top.map((item) => <ItemCard key={item.id} {...cardProps(item)} />) : <Empty><Counted text={EMPTY_LINES.no_items} /></Empty>}
       </Section>
 
-      <Section id="also-today" number={5} title="Also today">
+      <Section id="also-today" number={3} title="Also today">
         {heads.length ? (
           heads.map((g) => (
             <div key={g.head} className="mb-5 last:mb-0">
@@ -103,7 +95,7 @@ export function BriefView({ brief, metrics, gapOk, annotations, correctionsByIte
         {dataOnly ? <EpssMovers movers={brief.epss_movers} /> : null}
       </Section>
 
-      <Section id="actors" number={6} title="Actors seen today">
+      <Section id="actors" number={4} title="Actors seen today">
         {dataOnly ? (
           <Empty><Counted text={EMPTY_LINES.not_data_only} /></Empty>
         ) : brief.actors_seen.length ? (
@@ -112,6 +104,15 @@ export function BriefView({ brief, metrics, gapOk, annotations, correctionsByIte
           <Empty><Counted text={EMPTY_LINES.no_actors} /></Empty>
         )}
       </Section>
+
+      <Section id="regions" number={5} title="Regions">
+        <div className="border-t border-dotted border-line">
+          {brief.regions.rows.map((row) => <RegionRow key={row.code} row={row} itemsById={itemsById} earlierItems={earlierItems} />)}
+          <GlobalRow itemCount={brief.regions.global.item_count} />
+        </div>
+      </Section>
+
+      <GapPanel gap={brief.gap} metrics={metrics} gapOk={gapOk} annotations={annotations} editionDate={brief.date} />
 
       <Section id="taiwan" number={7} title="Taiwan Lens">
         <TaiwanLens lens={brief.taiwan_lens} edition={brief.edition} editionDate={brief.date} index={index} itemsById={itemsById} />

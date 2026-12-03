@@ -1,14 +1,16 @@
-// SPEC §7 "GapPanel and charts": the Gap, the one dark surface on a paper page (<section id="gap" class="night">,
-// Appendix A.2), edge to edge below 640px. Top to bottom: "§03 THE GAP" with "DATA TO <shortDate(data_cutoff_utc)>
-// UTC" on the right; gap.second_line; gapNotices() (role="note"); the three charts, each with its
-// chartCaptions() entry under it (a null block shows only that entry, "<Chart name> is not available today.");
-// the FixSideStrip; gapFooter(). With metrics null, status "missing" or gapOk false: the header and
-// EMPTY_LINES.gap_missing only. Every lib/page-text.ts output here is one counted string, marked once with
-// data-words, exactly the Gap part of scriptParts() (§4.12), so the page counts what the validator counts; the
-// header and everything components/charts/ draws are never marked. Owner: gap lane.
+// SPEC §7 "GapPanel and charts": the Gap, a paper section like the rest of the page (<section id="gap">, §0.4
+// row 187: it was the one dark panel until JL asked for charts that match the siblings'). Top to bottom: "§06
+// THE GAP" with "DATA TO <shortDate(data_cutoff_utc)> UTC" on the right; gap.headline (gapHeadlineLine(),
+// Newsreader 19px, moved here from the masthead); gap.second_line; gapNotices() (role="note"); the three charts,
+// each a card (ChartFigure) with its chartCaptions() entry under it (a null block shows only that entry, "<Chart
+// name> is not available today."); the FixSideStrip; gapFooter(). With metrics null, status "missing" or gapOk
+// false: the header, the headline when gapHeadlineLine() gives one, and EMPTY_LINES.gap_missing. Every
+// lib/page-text.ts output here is one counted string, marked once with data-words, exactly the Gap part of
+// scriptParts() (§4.12), so the page counts what the validator counts; the header and everything
+// components/charts/ draws are never marked. Owner: gap lane.
 import type { ReactNode } from "react";
 import { shortDate } from "@/lib/format";
-import { EMPTY_LINES, chartCaptions, gapFooter, gapNotices, gapSecondLine } from "@/lib/page-text";
+import { EMPTY_LINES, chartCaptions, gapFooter, gapHeadlineLine, gapNotices, gapSecondLine } from "@/lib/page-text";
 import type { GapRef } from "@/lib/schema/brief";
 import type { Annotation } from "@/lib/schema/config";
 import type { Metrics } from "@/lib/schema/metrics";
@@ -30,8 +32,8 @@ export interface GapPanelProps {
   editionDate: string;
 }
 
-/** The Gap's fixed section number (§7 "BriefView and section order": "§03" is always the Gap). */
-const GAP_SECTION = 3;
+/** The Gap's fixed section number (§7 "BriefView and section order": "§06" is always the Gap). */
+export const GAP_SECTION = 6;
 
 /** One counted line: an element whose text is exactly `text` (through PlainText), marked data-words. */
 function Line({ text, className, note = false }: { text: string; className?: string; note?: boolean }) {
@@ -60,9 +62,11 @@ function Header({ right }: { right: ReactNode }) {
 
 export function GapPanel({ gap, metrics, gapOk, annotations, editionDate }: GapPanelProps) {
   const shown = gapOk && metrics !== null && gap.status !== "missing";
+  const headline = gapHeadlineLine({ gap }, gapOk);
   return (
-    <section id="gap" className="night mt-9 -mx-4 px-4 pt-4 pb-6 sm:mx-0 sm:px-6">
+    <section id="gap" className="mt-9">
       <Header right={shown ? `DATA TO ${shortDate(metrics.data_cutoff_utc)} UTC` : null} />
+      {headline ? <Line text={headline} className="mb-3 max-w-[72ch] font-display text-[19px] leading-[1.4] text-fg [text-wrap:pretty]" /> : null}
       {shown
         ? <GapBody gap={gap} metrics={metrics} annotations={annotations} editionDate={editionDate} />
         : <Line text={EMPTY_LINES.gap_missing} className="text-[14px] text-soft" />}
