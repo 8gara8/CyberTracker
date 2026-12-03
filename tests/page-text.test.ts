@@ -499,13 +499,13 @@ describe("scriptParts and scriptText", () => {
     const b = brief();
     expect(scriptParts(b, m)).toEqual([
       "Published 05:12 Taipei · 5 min read · AI-linked: 2 of 6 items",
-      M.headline.text,
+      ...ITEM_PARTS,
       ...REGION_PARTS,
+      M.headline.text,
       M.headline.second_line,
       FLOOD_CAPTION, WINDOW_CAPTION, AI_KEY, AI_CREDIT_CAPTION, ...IN_KEV,
       ...fixSideLines(m.fix_side, D),
       ...FOOTER,
-      ...ITEM_PARTS,
       ...LENS_PARTS,
     ]);
     expect(fixSideLines(m.fix_side, D)).toHaveLength(3);
@@ -519,21 +519,21 @@ describe("scriptParts and scriptText", () => {
     expect(idx("LANDMARK · AI CAPABILITY · AI-FOUND · AI role claimed by SAMPLE Lab · GLOBAL")).toBeLessThan(idx("POLICY · EU"));
   });
 
-  it("a data-only edition: its notice, UNRATED kickers, no rows, and the data-only lines in §06 and the Lens", () => {
+  it("a data-only edition: its notice, UNRATED kickers, no rows, and the data-only lines in §04 and the Lens", () => {
     const b = dataOnlyBrief();
     expect(scriptParts(b, M)).toEqual([
       "Published 04:48 Taipei · 2 min read · AI roles unassessed",
-      M.headline.text,
       "Some feeds are stale: SAMPLE feed (since 7 Nov); their figures are shown with their own dates.",
-      ...REGION_PARTS,
-      M.headline.second_line,
-      FLOOD_CAPTION, WINDOW_CAPTION, AI_KEY, AI_CREDIT_CAPTION, ...IN_KEV,
-      FIX_SIDE_CAPTION,
-      ...FOOTER,
       "UNRATED · AI: unassessed · TW · SAMPLE Router Co (TW)", "CVE published 30 Oct → on CISA's list +7 days → US deadline 27 Nov · patch: none cited",
       "UNRATED · AI: unassessed · GLOBAL · SAMPLE Mail Co", "CVE published 30 Oct → on CISA's list +7 days → US deadline 27 Nov · patch: none cited",
       EMPTY_LINES.no_rows,
       EMPTY_LINES.not_data_only,
+      ...REGION_PARTS,
+      M.headline.text,
+      M.headline.second_line,
+      FLOOD_CAPTION, WINDOW_CAPTION, AI_KEY, AI_CREDIT_CAPTION, ...IN_KEV,
+      FIX_SIDE_CAPTION,
+      ...FOOTER,
       EMPTY_LINES.not_data_only,
       ...LENS_PARTS,
     ]);
@@ -543,12 +543,12 @@ describe("scriptParts and scriptText", () => {
     const b = brief({ items: [], actors_seen: [], computed: { ...brief().computed, item_count: 0, ai_linked: { linked: 0, total: 0 } } });
     expect(scriptParts(b, null)).toEqual([
       "Published 05:12 Taipei · 5 min read · AI-linked: 0 of 0 items",
-      M.headline.text,
-      ...REGION_PARTS,
-      EMPTY_LINES.gap_missing,
       EMPTY_LINES.no_items,
       EMPTY_LINES.no_rows,
       EMPTY_LINES.no_actors,
+      ...REGION_PARTS,
+      M.headline.text,
+      EMPTY_LINES.gap_missing,
       ...LENS_PARTS,
     ]);
   });
@@ -559,14 +559,16 @@ describe("scriptParts and scriptText", () => {
       expect(parts).not.toContain(M.headline.text);
       expect(parts).not.toContain(M.headline.second_line);
       expect(parts).not.toContain(FLOOD_CAPTION);
-      expect(parts.slice(1, 10)).toEqual([...REGION_PARTS, EMPTY_LINES.gap_missing]);
+      const at = parts.indexOf(REGION_PARTS[0]!);
+      expect(parts.slice(at, at + REGION_PARTS.length + 1)).toEqual([...REGION_PARTS, EMPTY_LINES.gap_missing]);
     }
   });
 
   it("a stale Gap adds its notices after the second line", () => {
     const stale = brief({ gap: { ...brief().gap, status: "stale", as_of: "2026-11-05", metrics_file: "metrics/2026-11-07.json" } });
     const parts = scriptParts(stale, M);
-    expect(parts.slice(10, 12)).toEqual([M.headline.second_line, "Gap figures are from 5 Nov; today's could not be computed."]);
+    const at = parts.indexOf(M.headline.text);
+    expect(parts.slice(at, at + 3)).toEqual([M.headline.text, M.headline.second_line, "Gap figures are from 5 Nov; today's could not be computed."]);
   });
 
   it("counts no model field and nothing after the Lens; scriptText joins the parts with newlines", () => {

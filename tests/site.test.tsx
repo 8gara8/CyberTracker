@@ -58,8 +58,8 @@ import { isWithheld } from "@/lib/items";
 import { section } from "@/lib/markdown";
 import { round4, wilson80 } from "@/lib/metrics/stats";
 import {
-  EMPTY_LINES, briefDescription, cardKicker, cardKickerParts, chartCaptions, chartName, fixSideLines, gapFooter, gapNotices, gapSecondLine,
-  regionSummary, scriptParts,
+  EMPTY_LINES, briefDescription, cardKicker, cardKickerParts, chartCaptions, chartName, fixSideLines, gapFooter, gapHeadlineLine, gapNotices,
+  gapSecondLine, regionSummary, scriptParts,
 } from "@/lib/page-text";
 import { Brief } from "@/lib/schema/brief";
 import type { Annotation } from "@/lib/schema/config";
@@ -137,11 +137,12 @@ function modelStrings(b: Brief): string[] {
   return out.filter((t): t is string => typeof t === "string" && t.length > 0);
 }
 
-/** The Gap panel's counted strings, as scriptParts() orders them (the gap lane marks these). */
+/** The Gap section's counted strings, as scriptParts() orders them (the gap lane marks these): the headline first (row 187). */
 function gapParts(b: Brief, metrics: Metrics | null, gapOk: boolean): string[] {
-  if (!gapOk || metrics === null || b.gap.status === "missing") return [EMPTY_LINES.gap_missing];
+  const headline = gapHeadlineLine(b, gapOk);
+  if (!gapOk || metrics === null || b.gap.status === "missing") return [headline, EMPTY_LINES.gap_missing].filter((p): p is string => p !== null);
   const c = chartCaptions(metrics);
-  return [gapSecondLine(b), ...gapNotices(b, metrics), c.flood, c.window, ...c.ai, ...(c.aiInKev ?? []),
+  return [headline, gapSecondLine(b), ...gapNotices(b, metrics), c.flood, c.window, ...c.ai, ...(c.aiInKev ?? []),
     ...fixSideLines(metrics.fix_side, b.date), ...gapFooter(metrics)].filter((p): p is string => typeof p === "string" && p.length > 0);
 }
 
@@ -298,10 +299,11 @@ describe("Sample", () => {
     });
 
     it("keeps the section order and ids, with the fixed §NN numbers and titles", () => {
-      const ORDER = ["top", "lead", "regions", "gap", "top-stories", "also-today", "actors", "taiwan", "scoreboard", "elsewhere", "corrections", "sources"];
-      const TITLES: [string, number, string][] = [["lead", 1, "The Lead"], ["regions", 2, "Regions"], ["top-stories", 4, "Top stories"],
-        ["also-today", 5, "Also today"], ["actors", 6, "Actors seen today"], ["taiwan", 7, "Taiwan Lens"], ["scoreboard", 8, "Thesis Scoreboard"],
-        ["elsewhere", 9, "Elsewhere"]];
+      // Today's news first, the slow-moving Gap after it (row 187).
+      const ORDER = ["top", "lead", "top-stories", "also-today", "actors", "regions", "gap", "taiwan", "scoreboard", "elsewhere", "corrections", "sources"];
+      const TITLES: [string, number, string][] = [["lead", 1, "The Lead"], ["top-stories", 2, "Top stories"], ["also-today", 3, "Also today"],
+        ["actors", 4, "Actors seen today"], ["regions", 5, "Regions"], ["gap", 6, "The Gap"], ["taiwan", 7, "Taiwan Lens"],
+        ["scoreboard", 8, "Thesis Scoreboard"], ["elsewhere", 9, "Elsewhere"]];
       for (const b of briefs) {
         const $ = page(propsFor(b.date));
         const ids = $("[id]").toArray().map((el) => $(el).attr("id")!).filter((id) => ORDER.includes(id));
@@ -1261,16 +1263,18 @@ describe("Charts", () => {
       for (const f of fs.readdirSync(dir)) expect(fs.readFileSync(path.join(dir, f), "utf8"), f).not.toMatch(/data-words|COUNTED|Counted/);
     });
 
-    it("axis text is 11 units mono muted; direct labels 12 units, 600, ink", () => {
+    it("axis text is 11 units mono muted; direct labels 12 units, 600, ink, and chart A's \"a year earlier\" muted at 400", () => {
       for (const h of Object.values(c)) {
         const sizes = [...h.matchAll(/<text [^>]*font-size="(\d+)"/g)].map((x) => Number(x[1]));
         expect(sizes.length).toBeGreaterThan(0);
         expect(Math.min(...sizes)).toBe(11);
-        for (const t of h.matchAll(/<text [^>]*>/g)) {
+        for (const t of h.matchAll(/<text [^>]*>(?:[^<]*)/g)) {
           if (t[0].includes('font-size="11"')) expect(t[0]).toMatch(/font-family="var\(--font-mono\)" fill="var\(--muted\)"/);
+          else if (t[0].endsWith(">a year earlier")) expect(t[0]).toMatch(/font-size="12" font-weight="400" font-family="var\(--font-mono\)" fill="var\(--muted\)"/);
           else expect(t[0]).toMatch(/font-size="12" font-weight="600" font-family="var\(--font-mono\)" fill="var\(--ink\)"/);
         }
       }
+      expect(c.flood).toMatch(/font-weight="400" font-family="var\(--font-mono\)" fill="var\(--muted\)"[^>]*>a year earlier<\/text>/);
       expect(c.flood).toContain(">50k</text>"); // niceMax(45,050) with counts over 999 as k
       expect(c.flood).toContain(">25k</text>");
       expect(c.flood).toContain(">2025</text>");
@@ -1489,23 +1493,31 @@ describe("Charts", () => {
   describe("GapPanel", () => {
     const brief = sampleBrief();
 
-    it("is the night scope: <section id=\"gap\" class=\"night ...\"> with §03 THE GAP and DATA TO <cutoff> UTC", () => {
+    it("is a paper section like the others (row 187): <section id=\"gap\" class=\"mt-9\"> with §06 THE GAP and DATA TO <cutoff> UTC, each chart a card", () => {
       const h = panel();
-      expect(h.startsWith('<section id="gap" class="night ')).toBe(true);
-      expect(h).toContain("-mx-4 px-4");
-      expect(h).toContain("sm:px-6");
-      expect(h).toContain(">§03</span>");
+      expect(h.startsWith('<section id="gap" class="mt-9">')).toBe(true);
+      expect(h).not.toContain("night");
+      expect(h).toContain(">§06</span>");
       expect(h).toContain(">The Gap</span>");
       expect(h).toContain(">DATA TO 12 Oct 2026 UTC</span>");
       expect(count(h, "<h2")).toBe(1);
-      expect(count(h, /class="night/g)).toBe(1);
+      // Each chart is a card: bg-panel with a border-line rule, edge to edge below 640px with the plot as wide as before.
+      for (const id of ["flood", "window", "ai"]) {
+        expect(h).toContain(`<figure id="chart-${id}" class="mt-6 -mx-4 border-y border-line bg-panel px-4 pt-3 pb-2 sm:mx-0 sm:max-w-[590px] sm:border-x sm:px-[14px]">`);
+      }
+      // The headline (moved from the masthead) opens the section, in Newsreader, before the second line.
+      const headline = gapHeadlineLine(brief)!;
+      expect(h).toContain('<p data-words="" class="mb-3 max-w-[72ch] font-display text-[19px] leading-[1.4] text-fg [text-wrap:pretty]">');
+      expect(countedMarkup(h).slice(0, 2)).toEqual([headline, gapSecondLine(brief)]);
     });
 
-    it("with metrics null, status missing or gapOk false: the header and \"The Gap is not available for this edition.\" only", () => {
+    it("with metrics null, status missing or gapOk false: the header, the headline when it stands, and \"The Gap is not available for this edition.\"", () => {
       for (const over of [{ metrics: null }, { gap: { ...brief.gap, status: "missing" as const } }, { gapOk: false }]) {
         const h = panel(over);
         expect(h).toContain(">The Gap</span>");
-        expect(countedMarkup(h)).toEqual([EMPTY_LINES.gap_missing]);
+        // The headline stands with metrics null (as it did in the masthead); a missing or failed Gap drops it.
+        const headline = "metrics" in over ? gapHeadlineLine(brief) : null;
+        expect(countedMarkup(h)).toEqual(headline ? [headline, EMPTY_LINES.gap_missing] : [EMPTY_LINES.gap_missing]);
         expect(h).not.toContain("<svg");
         expect(h).not.toContain("DATA TO");
         expect(h).not.toContain(brief.gap.second_line.slice(0, 20));
@@ -1519,7 +1531,7 @@ describe("Charts", () => {
       const h = panel();
       const c = chartCaptions(metrics);
       const expected = [
-        gapSecondLine(brief)!, ...gapNotices(brief, metrics), c.flood, c.window, ...c.ai, ...(c.aiInKev ?? []),
+        gapHeadlineLine(brief)!, gapSecondLine(brief)!, ...gapNotices(brief, metrics), c.flood, c.window, ...c.ai, ...(c.aiInKev ?? []),
         ...fixSideLines(metrics.fix_side, brief.date), ...gapFooter(metrics),
       ];
       expect(countedMarkup(h)).toEqual(expected);

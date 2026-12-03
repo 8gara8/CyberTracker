@@ -171,9 +171,10 @@ html.other .night { border: 1px solid #333; }
     expect(night.has("--x")).toBe(false); // a cycle is invalid
   });
 
-  it("the scopes: the paper page and the Gap panel inside it (JL's pick, A.6); another look would add two", () => {
-    expect(BLOCKS).toEqual([":root", PANEL]);
-    expect(scopesOf(BLOCKS).map((s) => [s.name, s.kind, s.chain])).toEqual([
+  it("the scopes: the paper page only (JL's pick, A.6; the Gap's dark panel went in row 187); a panel or another look would add more", () => {
+    expect(BLOCKS).toEqual([":root"]);
+    expect(scopesOf(BLOCKS).map((s) => [s.name, s.kind, s.chain])).toEqual([[":root", "page", [":root"]]]);
+    expect(scopesOf([":root", PANEL]).map((s) => [s.name, s.kind, s.chain])).toEqual([
       [":root", "page", [":root"]],
       [":root .night", "panel", [":root", ".night"]],
     ]);
@@ -207,33 +208,25 @@ describe("app/globals.css", () => {
     [":root", "--sample-fg", "--sample-bg", "5.63"], [":root", "--focus", "--bg-deep", "14.05"],
     [":root", "--sev-critical-fg", "--sev-critical-bg", "17.07"], [":root", "--sev-high-fg", "--sev-high-bg", "9.92"],
     [":root", "--sev-watch-fg", "--bg", "4.70"], [":root", "--border", "--card", "1.72"],
-    [":root .night", "--ink", "--bg", "16.27"], [":root .night", "--ink", "--card", "15.08"],
-    [":root .night", "--ink-soft", "--bg", "11.83"], [":root .night", "--ink-soft", "--card", "10.97"],
-    [":root .night", "--ink-mute", "--bg", "6.53"], [":root .night", "--ink-mute", "--card", "6.05"],
-    [":root .night", "--ai", "--bg", "7.06"], [":root .night", "--ai", "--card", "6.55"],
-    [":root .night", "--border", "--card", "1.73"], [":root .night", "--rule-soft", "--bg", "1.32"],
-    [":root .night", "--rule-soft", "--card", "1.23"], [":root .night", "--focus", "--card", "15.08"],
+    [":root", "--muted", "--card", "5.12"], [":root", "--rule-soft", "--card", "1.72"],
   ];
 
   it("reproduces every A.5 and A.3 ratio (to 2 decimals)", () => {
-    expect(scopes).toEqual(new Set([":root", ":root .night"]));
+    expect(scopes).toEqual(new Set([":root"]));
     for (const [scope, fg, bg, want] of FIGURES) expect(ratio(scope, fg, bg), `${scope} ${fg} on ${bg}`).toBe(want);
   });
 
-  it("the focus ring is at least 14.05 on any paper surface and 15.08 in the Gap panel (A.5)", () => {
+  it("the focus ring is at least 14.05 on any paper surface (A.5)", () => {
     const focus = result.lines.filter((l) => l.check === "contrast" && l.text.startsWith("--focus on "));
-    expect(focus.map((l) => l.scope)).toEqual([...Array(6).fill(":root"), ...Array(3).fill(":root .night")]);
-    for (const l of focus) {
-      const min = l.scope === ":root" ? 14.05 : 15.08;
-      expect(Number(l.value!.toFixed(2)), `${l.scope} ${l.text}`).toBeGreaterThanOrEqual(min);
-    }
+    expect(focus.map((l) => l.scope)).toEqual(Array(6).fill(":root"));
+    for (const l of focus) expect(Number(l.value!.toFixed(2)), `${l.scope} ${l.text}`).toBeGreaterThanOrEqual(14.05);
   });
 
-  it("the smallest colour-vision delta E is 12.5, night violet against muted, tritan (A.5)", () => {
+  it("the smallest colour-vision delta E is 17.3, violet against muted, tritan (A.5)", () => {
     const v = result.smallestVision!;
-    expect(v.de.toFixed(1)).toBe("12.5");
+    expect(v.de.toFixed(1)).toBe("17.3");
     expect([v.token, v.kind]).toEqual(["--muted", "tritanopia"]);
-    expect(v.scope).toContain(".night");
+    expect(v.scope).toBe(":root");
     const vision = result.lines.filter((l) => l.check === "vision");
     expect(vision).toHaveLength(scopes.size * 3 * 3);
     for (const l of vision) expect(l.value!).toBeGreaterThanOrEqual(VISION_MIN_DE);
@@ -241,7 +234,7 @@ describe("app/globals.css", () => {
 
   it("no --sev-* token is blue, and none is exempt", () => {
     const noBlue = result.lines.filter((l) => l.check === "no-blue");
-    expect(noBlue).toHaveLength(2 * 8); // 8 --sev-* tokens, in the page and in the panel
+    expect(noBlue).toHaveLength(8); // 8 --sev-* tokens, in the page
     for (const l of noBlue) expect(l.verdict, l.text).toBe("ok");
   });
 
@@ -257,15 +250,16 @@ describe("app/globals.css", () => {
   it("prints a line per pair and check, and the summary", () => {
     const { out } = runMain([]);
     expect(out.length).toBe(result.lines.length + 1);
-    expect(out.at(-1)).toMatch(/^color:check: \d+ lines, 0 failed, \d+ exempt; smallest colour-vision delta E 12\.5 /);
+    expect(out.at(-1)).toMatch(/^color:check: \d+ lines, 0 failed, \d+ exempt; smallest colour-vision delta E 17\.3 /);
     expect(out.some((l) => /^ok +contrast +:root +--ink on --bg \(#14161A on #F3EEE3\) 15\.65:1/.test(l))).toBe(true);
     expect(out.some((l) => /^exempt +contrast +:root +--border on --card .* 1\.72:1, exempt: /.test(l))).toBe(true);
     expect(out.every((l) => !l.includes(String.fromCharCode(0x2014)))).toBe(true);
   });
 
-  it("reads the paper page and the Gap panel only: no other look is left in the file (A.6)", () => {
-    expect(new Set(result.lines.map((l) => l.scope))).toEqual(new Set([":root", ":root .night", "all"]));
+  it("reads the paper page only: no other look and no dark panel is left in the file (A.6, row 187)", () => {
+    expect(new Set(result.lines.map((l) => l.scope))).toEqual(new Set([":root", "all"]));
     expect(CSS).not.toContain("data-look");
+    expect(CSS).not.toMatch(/\n\.night \{/);
   });
 });
 
@@ -294,15 +288,15 @@ describe("failing stylesheets", () => {
     expect(tag.value!).toBeLessThan(4.3);
   });
 
-  it("a non-text pair under 3:1 fails (the focus ring on the Gap panel's card)", () => {
-    const r = runColorCheck(withToken(CSS, ".night", "--focus", "#2a3546"));
-    expect(fails(r.lines).some((l) => l.scope === ":root .night" && l.text.startsWith("--focus on --card "))).toBe(true);
+  it("a non-text pair under 3:1 fails (a pale focus ring on a chart card)", () => {
+    const r = runColorCheck(withToken(CSS, ":root", "--focus", "#d8d0bd"));
+    expect(fails(r.lines).some((l) => l.scope === ":root" && l.text.startsWith("--focus on --card "))).toBe(true);
   });
 
   it("violet too close to muted for a tritanope fails the colour-vision check", () => {
-    const r = runColorCheck(withToken(CSS, ".night", "--ai", "#8f8fb8"));
+    const r = runColorCheck(withToken(CSS, ":root", "--ai", "#7a6f99"));
     const bad = fails(r.lines).filter((l) => l.check === "vision");
-    expect(bad.some((l) => l.scope === ":root .night" && l.text.includes("--muted") && l.text.includes("tritanopia"))).toBe(true);
+    expect(bad.some((l) => l.scope === ":root" && l.text.includes("--muted") && l.text.includes("tritanopia"))).toBe(true);
   });
 
   it("a blue severity token fails; a blue-hued near-neutral does too, with no exemption list", () => {
@@ -327,8 +321,8 @@ describe("failing stylesheets", () => {
   });
 
   it("a missing block or an undeclared token fails", () => {
-    const noNight = runColorCheck(CSS.replace("\n.night {", "\n.night-x {"));
-    expect(fails(noNight.lines).some((l) => l.check === "blocks" && l.scope === ".night")).toBe(true);
+    const noRoot = runColorCheck(CSS.replace("\n:root {", "\n:root-x {"));
+    expect(fails(noRoot.lines).some((l) => l.check === "blocks" && l.scope === ":root")).toBe(true);
     const r = runColorCheck(CSS, { pairs: [{ fg: "--nope", bg: "--bg", need: "text", use: "test" }] });
     expect(fails(r.lines).some((l) => l.text === "--nope on --bg: --nope is not declared in this scope")).toBe(true);
   });

@@ -1,4 +1,4 @@
-// SPEC §7 "Brief components", EpssMovers: data-only editions, §05. CVE, score, 7-day change and percentile,
+// SPEC §7 "Brief components", EpssMovers: data-only editions, §03. CVE, score, 7-day change and percentile,
 // in tabular figures. Labels and numbers only; not counted.
 import type { EpssMover } from "@/lib/schema/metrics";
 import { fmt2, fmtPct } from "@/lib/metrics/stats";

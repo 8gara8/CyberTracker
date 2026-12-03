@@ -1,8 +1,9 @@
 // SPEC §7 "GapPanel and charts", Chart conventions: the server SVG parts the three Gap charts share. No
 // library and no client JS: hover is a transparent <rect> per week with a <title>, and every chart has its
-// data in a <details> table. Gridlines var(--border) dashed 1 3; lines 1.5 with non-scaling strokes; axis text
-// 11 units mono muted; direct labels 12 units, 600, ink, with a dot (r 2.5); markers muted dashed 2 2 with a
-// letter key; hatching a 45° muted <pattern> whose id is prefixed with the chart id. No rx anywhere, and nothing
+// data in a <details> table. Each chart is a paper card (CARD, §0.4 row 187). Gridlines var(--border) dashed
+// 1 3; lines 1.5 with non-scaling strokes; axis text 11 units mono muted; direct labels 12 units, 600, ink, with
+// a dot (r 2.5), a secondary one muted; markers muted dashed 2 2 with a letter key; hatching a 45° muted
+// <pattern> whose id is prefixed with the chart id. No rx anywhere, and nothing
 // here is marked as counted (§7 "Script-written page text"). Owner: gap lane; only components/charts/ and the
 // gap lane's GapPanel use these, so their props are the gap lane's to change.
 import type { ReactNode } from "react";
@@ -14,12 +15,15 @@ import { M, PLOT_RIGHT, W, letter, r2, runs, type WeekScale } from "./scale";
 const AXIS_FONT = 11;
 const LABEL_FONT = 12;
 const MONO = "var(--font-mono)";
-/** A halo in the panel colour behind label text, so a label stays legible where it crosses a mark. */
-const HALO = { stroke: "var(--bg)", strokeWidth: 3, strokeLinejoin: "round" as const, paintOrder: "stroke" };
+/** A halo in the card colour behind label text, so a label stays legible where it crosses a mark. */
+const HALO = { stroke: "var(--panel)", strokeWidth: 3, strokeLinejoin: "round" as const, paintOrder: "stroke" };
 
 // ── Figure, svg and table ────────────────────────────────────────────────────────────────────────
 
 export type ChartId = keyof typeof CHART_LETTERS;
+
+/** The chart card's classes (§7 "GapPanel and charts"): inside width 343px at 375px, at most 560px from 640px. */
+export const CARD = "mt-6 -mx-4 border-y border-line bg-panel px-4 pt-3 pb-2 sm:mx-0 sm:max-w-[590px] sm:border-x sm:px-[14px]";
 
 export interface ChartFigureProps {
   /** The chart's id, a fixed string ("flood", "window", "ai"): the figure is `chart-<id>` and pattern ids are prefixed with it. */
@@ -32,10 +36,15 @@ export interface ChartFigureProps {
   children: ReactNode;
 }
 
-/** A chart: its figcaption ("A · The Flood", then the title), then its content, at most 560px wide. */
+/**
+ * A chart: a card like the siblings' chart figures (bg-panel, border-line, square corners), holding its
+ * figcaption ("A · The Flood", then the title) and its content. Below 640px the card runs edge to edge with
+ * rules above and below, so the plot keeps the width it had in the old dark panel (row 187) (axis text at least 9px at
+ * 375px); from 640px it is a bordered box whose inside is at most 560px wide.
+ */
 export function ChartFigure({ id, name, title, children }: ChartFigureProps) {
   return (
-    <figure id={`chart-${id}`} className="mt-7 max-w-[560px]">
+    <figure id={`chart-${id}`} className={CARD}>
       <figcaption className="mb-1 flex flex-wrap items-baseline gap-x-3">
         <span className="font-sans text-[14px] font-semibold text-fg">{CHART_LETTERS[id]} · {name}</span>
         <span className="kicker">{title}</span>
@@ -72,7 +81,7 @@ export interface DataTableProps {
 /** Cell styles set once on the table (descendant variants), so a 104-row table carries no per-cell classes. */
 const TABLE = "tabular w-full border-collapse text-[12px] text-soft [&_td]:py-0.5 [&_td]:pr-3 [&_td]:align-top [&_td]:whitespace-nowrap "
   + "[&_tbody_th]:py-0.5 [&_tbody_th]:pr-3 [&_tbody_th]:text-left [&_tbody_th]:align-top [&_tbody_th]:font-normal "
-  + "[&_thead_th]:sticky [&_thead_th]:top-0 [&_thead_th]:border-b [&_thead_th]:border-line [&_thead_th]:bg-bg [&_thead_th]:py-1 "
+  + "[&_thead_th]:sticky [&_thead_th]:top-0 [&_thead_th]:border-b [&_thead_th]:border-line [&_thead_th]:bg-panel [&_thead_th]:py-1 "
   + "[&_thead_th]:pr-3 [&_thead_th]:text-left [&_thead_th]:align-bottom [&_thead_th]:font-semibold [&_thead_th]:text-fg";
 
 /** A closed <details> with the chart's numbers as a table (§7): the first column is each row's header. */
@@ -323,20 +332,22 @@ export function HoverColumns({ titles, x, step, top, bottom }: { titles: readonl
 const CHAR_W = LABEL_FONT * 0.6;
 
 /**
- * A direct label (§7): 12 units, 600, ink, mono, with a dot (r 2.5) at the line's end. `anchor` "start" puts the
- * text in the right margin after the dot, started at min(dot + 6, 400 - 7.2 x characters) so a long figure at a
- * latest point late in the week still ends inside the viewBox; "end" puts it inside the plot, ending just left of
- * the dot, `dy` above or below it. Without `dot` the text alone (a null latest value's "n too small").
+ * A direct label (§7): 12 units, 600, ink, mono, with a dot (r 2.5) at the line's end; `muted` draws a
+ * secondary series' label and dot in its own muted colour at weight 400 (chart A's "a year earlier", §0.4
+ * row 187). `anchor` "start" puts the text in the right margin after the dot, started at min(dot + 6, 400 -
+ * 7.2 x characters) so a long figure at a latest point late in the week still ends inside the viewBox; "end" puts
+ * it inside the plot, ending just left of the dot, `dy` above or below it. Without `dot` the text alone (a null latest value's "n too small").
  */
-export function DirectLabel({ x, y, text, anchor = "start", dy = 0, dot = true }: {
-  x: number; y: number; text: string; anchor?: "start" | "end"; dy?: number; dot?: boolean;
+export function DirectLabel({ x, y, text, anchor = "start", dy = 0, dot = true, muted = false }: {
+  x: number; y: number; text: string; anchor?: "start" | "end"; dy?: number; dot?: boolean; muted?: boolean;
 }) {
   const tx = anchor === "start" ? Math.min(x + 6, W - text.length * CHAR_W) : x - 5;
+  const fill = muted ? "var(--muted)" : "var(--ink)";
   return (
     <g>
-      {dot ? <circle cx={r2(x)} cy={r2(y)} r={2.5} fill="var(--ink)" /> : null}
-      <text x={r2(tx)} y={r2(y + 4 + dy)} textAnchor={anchor} fontSize={LABEL_FONT} fontWeight={600} fontFamily={MONO}
-        fill="var(--ink)" {...HALO}>{text}</text>
+      {dot ? <circle cx={r2(x)} cy={r2(y)} r={2.5} fill={fill} /> : null}
+      <text x={r2(tx)} y={r2(y + 4 + dy)} textAnchor={anchor} fontSize={LABEL_FONT} fontWeight={muted ? 400 : 600} fontFamily={MONO}
+        fill={fill} {...HALO}>{text}</text>
     </g>
   );
 }

@@ -1,9 +1,10 @@
 @import "tailwindcss";
 
 /* The siblings' "paper" design (SPEC Appendix A): cream paper, ink rules, square corners, Newsreader for
-   display, IBM Plex Sans for text and IBM Plex Mono for labels and numbers. AI violet is the single accent
-   and the Gap is the one dark "night desk" panel. Fonts come from next/font in app/layout.tsx. The order of
-   this file is A.6's; scripts/color-check.ts parses the :root and .night blocks. JL picked paper in P4. */
+   display, IBM Plex Sans for text and IBM Plex Mono for labels and numbers. AI violet is the single accent.
+   The Gap's charts sit on paper cards like the siblings' (the dark "night desk" panel went, SPEC §0.4 row
+   187). Fonts come from next/font in app/layout.tsx. The order of this file is A.6's; scripts/color-check.ts
+   parses the :root block. JL picked paper in P4. */
 
 @theme {
   --font-display: var(--font-newsreader), "Source Serif Pro", Georgia, serif;
@@ -41,15 +42,6 @@
   --sev-elevated-border: #14161a; --sev-elevated-fg: #14161a; --sev-watch-fg: #6b6a62;
 }
 
-/* The night desk: the Gap panel, <section id="gap" class="night">, the one dark surface on a paper page.
-   Gridlines use #33424F (1.73:1 on #121821), not the design's border #1F2A37 (1.23:1). */
-.night {
-  color-scheme: dark; background: var(--bg); color: var(--ink);
-  --bg: #0B0F14; --bg-deep: #121821; --card: #121821; --ink: #E6EDF3; --ink-soft: #C3CCD6; --ink-mute: #8B98A5;
-  --rule: #E6EDF3; --rule-soft: #1F2A37; --border: #33424F; --muted: #8B98A5; --fg: #E6EDF3; --panel: #121821;
-  --ai: #A78BFA; --ai-on: #0B0F14; --focus: #E6EDF3;
-}
-
 /* Element defaults sit in the base layer and our classes in the components layer, so Tailwind's
    utilities (text-fg, no-underline, ...) can override them. */
 @layer base {
@@ -81,7 +73,7 @@
     color: inherit;
   }
 
-  /* Ink on paper and #E6EDF3 in the night scope, at least 3:1 everywhere (§7 Accessibility). */
+  /* Ink on paper, at least 3:1 on every surface (§7 Accessibility). */
   :focus-visible {
     outline: 2px solid var(--focus);
     outline-offset: 2px;

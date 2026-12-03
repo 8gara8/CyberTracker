@@ -67,7 +67,7 @@ export function FloodChart({ series, flood, markers, caption }: FloodChartProps)
         <LinePath values={total} x={x} y={y} stroke="var(--ink)" />
         <LiveTick liveFrom={series.live_from} scale={scale} bottom={bottom} />
         {lastAgo !== null
-          ? <DirectLabel x={x(last)} y={y(lastAgo)} text={YEAR_EARLIER} anchor="end"
+          ? <DirectLabel x={x(last)} y={y(lastAgo)} text={YEAR_EARLIER} anchor="end" muted
             dy={sideOf(y(lastAgo), lastTotal === null ? null : y(lastTotal), M.t, PLOT_H)} />
           : null}
         {lastTotal !== null ? <DirectLabel x={x(last)} y={y(lastTotal)} text={fmtInt(lastTotal)} /> : null}

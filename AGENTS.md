@@ -3,7 +3,7 @@
 > Internal AI working notes in a public repo: keep secrets, tokens, personal data and Kobol's security
 > details out. Never publish this file on the site.
 
-Last reviewed 2026-11-16 · Folder: /Users/kobol/Projects/CyberTracker (Kobol) · Repo 8gara8/CyberTracker ·
+Last reviewed 2026-12-03 · Folder: /Users/kobol/Projects/CyberTracker (Kobol) · Repo 8gara8/CyberTracker ·
 Claude project: Geo Tracker
 
 ## 1. Who and what
@@ -102,8 +102,8 @@ faster?
   26.2). JL picked the paper look on a decision card on 2026-11-12 at 08:39 Taipei (00:39 UTC), and a
   further commit deleted full dark (SPEC Appendix A.6, row 174): the `html[data-look="night"]` blocks,
   the `data-look` attribute, `CT_LOOK`, `siteLook()`, `themeColor()` (now the constant `THEME_COLOR`,
-  `#f3eee3`) and `NO_BLUE_NEUTRALS`; `color:check` reads `:root` and `.night` only (107 lines, 0 failed,
-  17 exempt), and `docs/screenshots/p4/night/` stays as the record of the comparison. B.9's `siblings.me`
+  `#f3eee3`) and `NO_BLUE_NEUTRALS`; `color:check` then read `:root` and `.night` only (107 lines, 0 failed,
+  17 exempt; the `.night` scope went on 2026-12-03, below), and `docs/screenshots/p4/night/` stays as the record of the comparison. B.9's `siblings.me`
   and the PR's Vercel preview are checked (SPEC §10 P4 item 4, row 175): every route 200 with the sample
   banner and the five headers; the Vercel Toolbar's script tripped the CSP in a browser, so the Toolbar is
   off for previews (`enablePreviewFeedback: false`, 2026-11-12 09:41 Taipei). That browser was the
@@ -156,14 +156,25 @@ faster?
   minutes) and it replied with the summary alone. Report and calibration notes (the agent's guessed
   `generated_at`, the CVE List timing, a weak `strongest_against`): `docs/reports/2026-11-16-p5-golive.md`,
   PR `p5-report`. Next: calibration at `review_due` (2026-12-11).
+- **Site layout, 2026-12-03, on `site-layout`, PR #10:** JL said the top of the page barely changes
+  from day to day while the major events sit far down, and that the Gap's charts did not match the
+  paper design of the ME and Europe trackers. News first: the order is now Lead, Top stories, Also
+  today, Actors, Regions, then the Gap (§06), Taiwan Lens, Scoreboard and Elsewhere, so the first story
+  starts at about 700 px on a desktop and 860 px on a phone (it was about four phone screens down). The
+  Gap headline moved from the masthead to the Gap's first line, the dark "night desk" panel and
+  `.night` are gone, and each chart is a paper card with a muted "a year earlier" label (SPEC §0.4 row
+  187, Appendix A.2). `scriptParts()` lists the same strings in the new order, so word counts and stored
+  editions are unchanged; `color:check` reads `:root` only (66 lines, 0 failed, 12 exempt). No run,
+  config or `content/` change. After JL merges: fast-forward the main checkout (rule 4).
 - **Decisions by JL (do not reopen):**
   - The name CyberTracker; one public repo for code and content (2026-11-08).
   - The morning run is a Claude desktop scheduled task on Kobol, "CyberTracker morning", at 04:30
     Taipei, finished before Europe's 05:30 task (2026-11-08).
   - No alerts of any kind. Morning only, everything ready before 08:00 Taipei. No day count.
   - No separate China region (actor nexus instead).
-  - The paper look, with AI violet as the single accent and the Gap as the one dark panel (JL's pick
-    in P4 from the side-by-side screenshots, 2026-11-12; full dark is deleted).
+  - The paper look, with AI violet as the single accent (JL's pick in P4 from the side-by-side
+    screenshots, 2026-11-12; full dark is deleted). The Gap was the one dark panel until JL asked, on
+    2026-12-03, for charts that match the siblings'; its charts are now paper cards.
   - One PR per phase, opened ready for review. Codex reviews, Claude fixes, JL merges. Claude never
     merges.
   - As few manual steps for JL as possible.
@@ -181,6 +192,7 @@ faster?
 | P3 Morning pipeline and dry runs on Kobol | `p3-pipeline` | #5 | Merged 2026-11-11, 23:48 Taipei (15:48 UTC) |
 | P4 Site | `p4-site` | #6 | Merged 2026-11-12, 10:13 Taipei (02:13 UTC) |
 | P5 Supervised go-live | `p5-golive`, then `p5-fix-<topic>` and `p5-report` | #7, #8, `p5-report` | `p5-golive` merged 2026-11-12, about 19:36 Taipei; first brief 2026-11-13; `p5-fix-early-run` (#8) merged 2026-11-14, 07:46 Taipei; three supervised mornings 2026-11-14 to 16; unattended from 2026-11-17; `p5-report` ready for review |
+| Site layout: news first, Gap charts on paper cards | `site-layout` | #10 | Opened 2026-12-03, ready for review |
 | Calibration, about four weeks after go-live | `calibration` | | Not started |
 
 - **Kobol workspace (2026-11-08):** repo cloned at `/Users/kobol/Projects/CyberTracker`; Claude Code CLI

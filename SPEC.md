@@ -375,6 +375,7 @@ rows are what review and building found.
 | 184 | P5 | App. B.3, App. B.10 (SB-07) | `config/source-tiers.json` version 3 (`updated` 2026-11-12) adds `verizon-dbir`, "Verizon Data Breach Investigations Report", tier 1 `research`, US, on the report's web page only: `verizon.com/business/resources/reports/dbir` and `verizon.com/business/resources/reports/dbir.html`. Codex round 2 narrowed it from the whole `reports` folder, which holds Verizon's other reports too. The yearly PDF sits under a folder whose name changes (2026: `resources/t85d/reports/`), so it stays tier 3 until a PR adds the 2028 PDF's path; the rest of verizon.com stays unlisted, tier 3. SB-07 is judged on that report, and SCOREBOARD_REF takes a quote only from a tier 1 or 2 source, so without it an entry could quote only press coverage, which words the 31% in different ways | Found by the review of row 182. `tests/config.test.ts` checks the publisher, the tier 1 counts and the version; a scratch run of `publisherFor()` gave tier 1 for both page paths and tier 3 for another report in the same folder, the 2026 PDF and verizon.com's news pages |
 | 185 | P5 | §8.2 (Clock rules, Preflight step 6, Stage notes, log lines, TIMEOUTS), §9.3 (Manual runs), `scripts/preflight.ts`, `scripts/daily.ts` | A non-dry run that starts more than 15 minutes before the news window ends (`at(D, pack.window_end)`, 04:30) is skipped at preflight step 6 with "Too early: the news window ends at 04:30; start the run then.", `--no-deadline` or not, `--force` or not, a data-only edition on GitHub included: one status commit, nothing published, exit 0. A start from 04:15 to 04:30 logs "Waiting until 04:30, when the news window ends." and waits for 04:30 before the network check and the git sync. A dry run never skips or waits. Before, a run started after midnight built the pack for the window ending at 04:30 and published the data-only edition, but no full edition could pass: DATE_MISMATCH wants `generated_at` between the window's end (04:30) and the run's deadline, and every time in the run came before 04:30, so the two repairs and the second attempt could not fix it and the run ended `published_data_only` with `E_VALIDATION`. A full edition at midnight would also have covered four and a half hours less of the day and stopped the 04:30 run as already published | Seen on Kobol: JL clicked Run now at 00:05 Taipei on 2026-11-14 to approve the task's command (§9.3 expected a skip after 11:00, but it was past midnight); run 20261114-000552 and its retry published the data-only edition only, `E_VALIDATION`, one error left, DATE_MISMATCH at `generated_at` with the window 04:30 to 00:37. The 04:30 run resumes such a data-only edition as before. `tests/preflight.test.ts` PF3 (the 04:15 boundary, `--no-deadline`, dry run) and PF7 (`skip_early` for every brief state, `--force` too), `tests/status.test.ts` ST3 and ST4 (the note is read back as the skip reason), `tests/daily.test.ts` D52 (00:05, with and without `--no-deadline`: one status commit, no agent, no brief) and D53 (04:20: one wait of about 10 minutes, then a full edition with `generated_at` after 04:30) |
 | 186 | P5 | §0.4 (the lessons from Europe) and §1 (the start delay), §4.11 (`run.json` `start`), §5.1 (the time base), §8.2 (Clock rules, A normal morning), §9.3 (Creating it, Timing, The long wait, the what-can-stop row), §10 P5 (item 2, status), Appendix C (Claude app and scheduled tasks), `docs/RUNBOOK.md`, `docs/reports/2026-11-16-p5-golive.md` | The spec now says what P5 found. The app starts the task within about a minute (`daily.ts` at 04:30:35, 04:30:41 and 04:31:19 on 14 to 16 November), not about 7 minutes late as Europe's, so the "about 04:37" mentions go and the stage times are marked as P3's estimates. Creating the task: the scheduled-tasks tool sets no folder and no permission mode, so the task took the creating session's folder; JL sets the folder and the permission mode (JL's choice) in its Edit form, and saving the form can move the time (it moved to 09:35), so the time is checked after every save. Run now is a real run between midnight and 11:00, so it is done after 11:00 (item 2 now says so). The long wait is verified: the app woke the task when `daily.sh` exited after 3 to 11 minutes, and each reply was the summary alone. Item 4's report is `docs/reports/2026-11-16-p5-golive.md` | P5 go-live. Before, §9.3 assumed a session in the CyberTracker folder could create the task in that folder and that Run now would skip; on Kobol the task got `/Users/kobol/Projects`, JL set it up in the Edit form on 2026-11-14 at 00:05, and Run now past midnight published the data-only edition for the 14th (row 185). The start times are from the run records, the task runs from the app's run list read on Kobol on 2026-11-16 |
+| 187 | Layout | §2 (Key features 1 and 2), §4.12 (the word table), §5.8, §7 (BriefView and section order, EditionMasthead, GapPanel and charts, Script-written page text, Accessibility), Appendix A (A.1, A.2, A.4, A.5, A.6), `lib/page-text.ts`, `components/brief/`, `components/charts/`, `scripts/color-check.ts`, `app/globals.css` | JL asked (2026-12-03) that the major developments sit near the top, since the top of the page barely changed from day to day, and that the Gap's charts match the paper design as the ME and Europe trackers' charts do. The order is now §01 Lead, §02 Top stories, §03 Also today, §04 Actors, §05 Regions, §06 The Gap, §07 Taiwan Lens, §08 Scoreboard, §09 Elsewhere; the Gap was §03, below the Regions and above the news, and its headline sat in the masthead. The headline moves to the Gap section's first line (`EditionMasthead` takes `{ brief }`, `GapPanel` prints `gapHeadlineLine()`, and with no metrics it shows the headline and the missing line). The dark "night desk" panel is gone: the Gap is a paper section and each chart a card (`CARD` in `components/charts/parts.tsx`, edge to edge under 640px so the plot keeps its 343px at 375px), the label halo is `var(--panel)`, and chart A's "a year earlier" label is muted at weight 400. `.night` and its pairs are deleted from `globals.css`; `color-check` reads `:root` only and prints 66 lines, 0 failed, 12 exempt, smallest vision delta E 17.3. `scriptParts()` lists the same strings in the new order (the Gap's stay before the Taiwan Lens), so every count and `computed.word_count` is unchanged and no stored edition needs rewriting. |
 
 **Lessons from ME Tracker and EuropeTracker that still shape the code**
 
@@ -433,14 +434,15 @@ edition is up by 08:00 (`config/run.json` `schedule`, §8.2).
 
 **Key features**
 
-1. **Daily brief:** a masthead with the Gap headline sentence and "AI-linked: x of y items"; the Lead
-   (at most 90 words) and one Angle line; region levels for the US, Europe, Taiwan and Japan from named
-   rules, plus a Global count; the Gap panel; three top stories; "Also today" rows under four fixed
-   heads; actors seen today; the Taiwan Lens with a Japan sub-block; the Thesis Scoreboard; Elsewhere;
-   and sources. Typically 5 to 8 items, at most 10, about 1,100 words and at most 1,300 (`config/run.json`
+1. **Daily brief:** a masthead with the date and "AI-linked: x of y items"; the Lead (at most 90
+   words) and one Angle line; three top stories; "Also today" rows under four fixed heads; actors seen
+   today; region levels for the US, Europe, Taiwan and Japan from named rules, plus a Global count; the
+   Gap, opening with its headline sentence; the Taiwan Lens with a Japan sub-block; the Thesis
+   Scoreboard; Elsewhere; and sources. Today's news comes first and the slow-moving Gap after it (row
+   187). Typically 5 to 8 items, at most 10, about 1,100 words and at most 1,300 (`config/run.json`
    budgets). Mondays add a Week in review.
-2. **The Gap:** the one dark panel. The Flood, the Window and AI-credited disclosures on a shared
-   two-year time axis, with a fix-side strip. Every value is computed by script from CISA's KEV catalog
+2. **The Gap:** the Flood, the Window and AI-credited disclosures on a shared two-year time axis, each
+   chart a paper card like the siblings' charts, with a fix-side strip. Every value is computed by script from CISA's KEV catalog
    and the CVE List, with no API keys.
 3. **An AI role on every item,** with a confidence set by who backs the claim; a severity for threat
    items; an actor nexus taken only from named attributions; a CVE block filled by script.
@@ -2326,7 +2328,7 @@ loses its minimum.
 | `incident.impact`; `exposure.text`; `region_raises[].reason` | at most 12; 20; 20 | yes |
 | `taiwan_lens.analysis` | 1 to 120 words (blank is TAIWAN_LENS_REQUIRED) | yes |
 | `taiwan_lens.rows[].text`; `taiwan_lens.japan.text` | at most 30 each, or null; at most 40, or null | yes |
-| Script-written text from the masthead to the end of the Taiwan Lens: masthead lines (including the Gap headline), the Gap panel's page-text strings (second line, notices, captions, fix-side lines, footer), region rows, card kickers, CVE timelines, the Lens KEV lines and fixed note | as rendered | yes |
+| Script-written text from the masthead to the end of the Taiwan Lens: masthead lines, the Gap section's page-text strings (the Gap headline, second line, notices, captions, fix-side lines, footer), region rows, card kickers, CVE timelines, the Lens KEV lines and fixed note | as rendered | yes |
 | Quoted fields | at most 25 (QUOTE_MAX_25) | no |
 | `week_in_review.text`; `strongest_against.text` | at most 150; at most 50 | no |
 | `scoreboard_entries[].summary`; `corrections[].reason` | at most 40 each | no |
@@ -3414,8 +3416,8 @@ Taiwanese vendors: not available today." (Japanese likewise), with both counts 0
 `lib/metrics/headline.ts` (`gapHeadline`, `secondLine`, `footerLine`, `kevLine`, `inKevLine`).
 `gapHeadline(metrics)` writes `headline.text`, `secondLine(metrics)` writes `headline.second_line`, and
 both record every number they print in `headline.quoted`; nothing else composes these sentences. The
-masthead and chat line 2 show `headline.text` verbatim (the Gap panel does not repeat it), the panel's
-opening line and chat line 3 `headline.second_line` (§7, §8.8).
+Gap section's opening line (moved from the masthead in row 187) and chat line 2 show `headline.text`
+verbatim, its next line and chat line 3 `headline.second_line` (§7, §8.8).
 
 **Headline**, up to three sentences from `window.w26` and the reference:
 
@@ -4269,18 +4271,21 @@ interface BriefViewProps {          // components/brief/BriefView.tsx; built by 
 }
 ```
 
-Inside `<article>`, in this order. Numbers are fixed ("§03" is always the Gap); an empty section shows its
-one-line text instead of disappearing. In a data-only edition §06 and §09 read "Not in a data-only edition."
+Inside `<article>`, in this order. Numbers are fixed ("§06" is always the Gap); an empty section shows its
+one-line text instead of disappearing. In a data-only edition §04 and §09 read "Not in a data-only edition."
+Today's news comes first: the Lead, the stories and the actors, then the slower sections, regions and the
+Gap (row 187; until then the regions and the Gap's charts came before the stories, so the first story
+started about four phone screens down).
 
 | § | `id` | Title | Component | Empty or data-only text |
 |---|---|---|---|---|
 | none | `top` | Masthead | `StaleBanner` (when `isLatest`), `EditionMasthead` | n/a |
 | 01 | `lead` | The Lead | `Lead`, then `AngleLine` | Data-only: `EDITION_INFO.data_only` |
-| 02 | `regions` | Regions | four `RegionRow`s, then Global | n/a |
-| 03 | `gap` | The Gap | `GapPanel` | "The Gap is not available for this edition." |
-| 04 | `top-stories` | Top stories | `ItemCard` × up to 3 | "No item cleared the bar today." |
-| 05 | `also-today` | Also today | `ItemRow`s under the four `HEADS`; data-only adds `EpssMovers` | "No other items today." |
-| 06 | `actors` | Actors seen today | `ActorChips` | "No named actors today." |
+| 02 | `top-stories` | Top stories | `ItemCard` × up to 3 | "No item cleared the bar today." |
+| 03 | `also-today` | Also today | `ItemRow`s under the four `HEADS`; data-only adds `EpssMovers` | "No other items today." |
+| 04 | `actors` | Actors seen today | `ActorChips` | "No named actors today." |
+| 05 | `regions` | Regions | four `RegionRow`s, then Global | n/a |
+| 06 | `gap` | The Gap | `GapPanel` | "The Gap is not available for this edition." |
 | 07 | `taiwan` | Taiwan Lens | `TaiwanLens` | n/a (always rendered) |
 | 08 | `scoreboard` | Thesis Scoreboard (Mondays + " · Week in review") | `ScoreboardSection` | `SCOREBOARD_NO_ENTRY`, or "No Scoreboard entries yet." |
 | 09 | `elsewhere` | Elsewhere | `Elsewhere` | "Nothing else today." |
@@ -4301,11 +4306,11 @@ Props are the obvious slices of `BriefViewProps` (`index` is Europe's `SourceInd
 `hasPage`). No `<header>` or `<footer>` element sits inside the brief (the page has one of each), and
 labels shown in capitals are written in sentence case under CSS `uppercase` ("Strongest evidence
 against", "Why it matters", "Angle").
-- **EditionMasthead** `{ brief; gapOk }`: dateline "MORNING BRIEF · TAIPEI" (+ " · DATA-ONLY EDITION" or
+- **EditionMasthead** `{ brief }`: dateline "MORNING BRIEF · TAIPEI" (+ " · DATA-ONLY EDITION" or
   " · PARTIAL EDITION"); `h1` `longDate(date)`; `mastheadLine()`: "Published 05:12 Taipei · 5 min read ·
   AI-linked: 4 of 7 items", data-only "Published 04:48 Taipei · 2 min read · AI roles unassessed", with
-  "(late)" after the time when `late`. Then `gap.headline` through `gapHeadlineLine()` (Newsreader 19px,
-  max 72ch) unless `gapOk` is false or status is `missing`; shown here only. Then `editionNotice()` (`role="note"`), partial: "Some
+  "(late)" after the time when `late`. The Gap headline is no longer here: it opens the Gap section
+  (row 187). Then `editionNotice()` (`role="note"`), partial: "Some
   feeds are stale: <name> (since <date>), …; their figures are shown with their own dates." A data-only
   edition shows the same sentence when feeds are stale, else nothing.
 - **Lead:** one paragraph, ink drop cap; each sentence a `<span>` plus a mono "↓" link to its first item
@@ -4409,9 +4414,14 @@ against", "Why it matters", "Angle").
 
 ### GapPanel and charts
 
-The Gap is the only dark surface on a paper page: GapPanel renders its own `<section id="gap"
-className="night mt-9 -mx-4 px-4 pt-4 pb-6 sm:mx-0 sm:px-6">`, which scopes the night tokens (Appendix
-A): edge to edge below 640px, inset with `px-6` from 640px. GapPanel and FixSideStrip are in
+The Gap is a paper section like the others: GapPanel renders its own `<section id="gap"
+className="mt-9">`, and each chart is a card in the siblings' style (row 187; until then the Gap was the
+one dark "night desk" panel, which JL found did not match the rest of the page or the siblings' charts).
+`ChartFigure` is `<figure id="chart-<id>">` with `CARD` (`components/charts/parts.tsx`): `mt-6 -mx-4
+border-y border-line bg-panel px-4 pt-3 pb-2 sm:mx-0 sm:max-w-[590px] sm:border-x sm:px-[14px]`, edge to
+edge with rules above and below under 640px, so the plot keeps the dark panel's width (343px at 375px,
+axis text 9.43px), and a bordered box from 640px whose inside is at most 560px, the old figure width.
+GapPanel and FixSideStrip are in
 `components/brief/`, the charts in `components/charts/`. Props: `GapPanel { gap; metrics; gapOk;
 annotations; editionDate }` (`gapNotices()` and `fixSideLines()` need the brief's date), `FloodChart {
 series; flood; markers; caption? }`, `WindowChart { series; window; markers; caption? }`,
@@ -4419,9 +4429,10 @@ series; flood; markers; caption? }`, `WindowChart { series; window; markers; cap
 builds and marks the counted caption lines and passes them in as `caption` (a `ReactNode` rendered inside
 the figure under its marker key), so no file in `components/charts/` marks anything.
 
-GapPanel, top to bottom: "§03 THE GAP" (the siblings' `Section` `h2` markup inside its own section),
-right "DATA TO <shortDate(data_cutoff_utc)> UTC" only when the Gap is shown;
-`gap.second_line`; `gapNotices()` (`role="note"`: "Gap figures are from <as_of>; today's could not be
+GapPanel, top to bottom: "§06 THE GAP" (the siblings' `Section` `h2` markup inside its own section),
+right "DATA TO <shortDate(data_cutoff_utc)> UTC" only when the Gap is shown; `gap.headline` through
+`gapHeadlineLine()` (Newsreader 19px, max 72ch; moved here from the masthead in row 187) unless `gapOk`
+is false or status is `missing`, shown whether or not the rest of the Gap is; `gap.second_line`; `gapNotices()` (`role="note"`: "Gap figures are from <as_of>; today's could not be
 computed." when stale; "<block> data from <as_of>: <note>" per stale block of the metrics shown,
 named Flood, Window, AI-credited and Fix-side); the three charts; the
 **FixSideStrip** (under an uncounted "Fix-side" kicker; text, each figure dated: the Anthropic dashboard
@@ -4429,8 +4440,9 @@ line as §5.6 renders it when `anthropic_cvd` is set, its text before the first 
 disclosure dashboard") being the `ExternalLink` to `source_url` inside the counted line, an unsafe URL as
 text; the GitHub line when `ghsa_unfixed` is set; `FIX_SIDE_CAPTION` always);
 `gapFooter()`: `footerLine()` (§5.8), then "Weeks before <shortDate(series.live_from)>: reconstructed
-from current records." when `series.live_from` is after the chart's first week. With `metrics` null, status `missing` or `gapOk` false: the header and "The Gap is not
-available for this edition." only. A null block: "<Chart name> is not available today." (its
+from current records." when `series.live_from` is after the chart's first week. With `metrics` null, status
+`missing` or `gapOk` false: the header, the headline when `gapHeadlineLine()` gives one (with `metrics` null
+only), and "The Gap is not available for this edition." A null block: "<Chart name> is not available today." (its
 `chartCaptions()` entry) in place of its figure. Captions: `flood` under chart A, `window` under chart B's
 row 3, `ai` (the key line in mono, then `AI_CREDIT_CAPTION`) and `aiInKev` (a head `<p>`, the entries as
 `<li>`) under chart C; each line one marked `<p>` or `<li>`, `PlainText` inside (the in-KEV `matched` text
@@ -4453,7 +4465,7 @@ as `chartLabel()`; none is counted, and none is in `lib/vocab.ts` or `lib/page-t
 `chartName()` gives "Data table: <chart name>" its name), `WindowPeriods.tsx`. Europe's `LineChart`,
 `MonthlyBars`, `HeatGrid` are not carried over.
 - Server SVG, no library, no client JS: `<svg viewBox="0 0 400 H" className="block w-full" role="img"
-  aria-label={chartLabel()}>`, figure `max-w-[560px]`. Margins `{ l: 40, r: 56, t: 8, b: 16 }`; plot 304
+  aria-label={chartLabel()}>`, inside a card at most 560px wide (`CARD`, row 187). Margins `{ l: 40, r: 56, t: 8, b: 16 }`; plot 304
   wide, 84 high (`H` 108, about 72px at 375px); the Window bar strip 36 high (`H` 60).
 - **One shared x-axis:** week `i` at `x = l + (i + 0.5) × 304 / weeks.length`; a date goes to its ISO week,
   `floor((dayIndex(date) − dayIndex(weeks[0])) / 7)`. Year labels only, at the week holding each 1 January,
@@ -4462,13 +4474,14 @@ as `chartLabel()`; none is counted, and none is in `lib/vocab.ts` or `lib/page-t
 - Axis text 11 units mono muted (verify in P4: at least 9px at 375px; **checked in the container
   (2026-11-12)** in Chrome at 375px: 9.43px in paper, the look that ships, and 9.38px in the full-dark
   look JL did not pick; the size follows from the viewBox's scale alone, so Kobol's Chrome draws the
-  same; it is the one exception to Accessibility's
+  same, and the chart cards (row 187) keep the plot's width at 375px; it is the one exception to Accessibility's
   10px floor); direct labels 12 units, 600, ink: the latest value in the right margin after a dot
   (`r = 2.5`), at the latest point when there is one (below), its text started at min(dot + 6, 400 −
   7.2 × characters) so a 7-character total late in the week still ends inside the viewBox (row 172),
   and chart A's second label ("a year
-  earlier") anchored at the end inside the plot on the side away from the main line, with a
-  `paint-order` halo in `var(--bg)`. Chart B row 3's and chart C's labels are too long for the 56-unit
+  earlier") anchored at the end inside the plot on the side away from the main line, in `var(--muted)` at weight
+  400 with its dot (the main line's label is ink at 600: the second figure reads as the reference, row 187),
+  with a `paint-order` halo in `var(--panel)` (the card's colour; every chart label's halo is the same). Chart B row 3's and chart C's labels are too long for the 56-unit
   margin, so they are HTML text (mono 12px 600 ink) on row 3's title line and above chart C's svg.
   Chart B's 2023–24 values are keys on rows 1's and 2's title lines, right-aligned like row 3's label:
   a 16px dashed rule (`aria-hidden`) then "2023–24 37%" or "2023–24 21 d", shown when the reference
@@ -4541,8 +4554,8 @@ brief failed GAP_MATCH) counts exactly the outputs of the exports below that
 the page shows in that range, joined in page order, so the validator counts what the page shows.
 Components render those outputs, never their own copies, and mark each with `data-words`, as they mark
 the counted model fields. Exports: `mastheadLine(brief)`, `gapHeadlineLine(brief, gapOk)` (`gap.headline`
-as stored; null when EditionMasthead hides it) and `editionNotice(brief)` (null for full, and for
-data-only with no stale feed; all three as EditionMasthead shows them); `briefDescription(brief, gapOk)`
+as stored; null when GapPanel hides it, §0.4 row 187) and `editionNotice(brief)` (null for full, and for
+data-only with no stale feed; the first and last as EditionMasthead shows them, the headline as GapPanel does); `briefDescription(brief, gapOk)`
 (page metadata and the feed only, so never in the count; §6); `regionSummary(row)` (`{ head, reason }`: "TW ●●○○ ELEVATED ↑", then the stored reason);
 `cardKicker(item)` ("●●●○ HIGH · AI-FOUND · US · TW · QNAP (TW)": the level, the role chip upper
 case, every region code, the vendor); `cveTimeline(cve, editionDate)` (below);
@@ -4557,7 +4570,7 @@ not counted).
 Not counted, and never marked `data-words` (§4.5): section titles, datelines, chips, and the labels and
 lines built outside this file (such as "ANGLE →", the Lens row labels, `NO_NEWS_ROW` and the watch-window
 lines), the
-GapPanel header ("§03 THE GAP", "DATA TO <date> UTC"), and everything `components/charts/` builds: chart
+GapPanel header ("§06 THE GAP", "DATA TO <date> UTC"), and everything `components/charts/` builds: chart
 titles, the `chartLabel()` aria-labels, direct labels ("17 d", "this week: <R> of <all>"), axis text,
 marker keys, hover titles and the data tables.
 
@@ -4590,7 +4603,7 @@ On top of the rules above ("Text first", `ExternalLink`, the banners' roles, cha
   aria-label="Other editions">`, `<footer>`; the skip link is the first focusable element. **Headings:**
   one `h1` (the edition date on a brief), sections `h2`, item headlines and Also-today heads `h3`, no gaps.
 - **Focus:** `:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px }`; `--focus` is ink
-  on paper and `#E6EDF3` in the night scope, at least 3:1 everywhere (Appendix A.5); never a bare
+  on paper, at least 3:1 on every surface (Appendix A.5); never a bare
   `outline: none`. The masthead tabs draw it inset (offset -4px), since their sideways-scrolling nav clips
   anything outside a tab, and the ink-filled active tab's ring is `var(--bg)` (Page frame, TabBar).
 - **Never colour alone:** claimed is an outline plus text; chart series differ by label, dash and hatch;
@@ -7223,16 +7236,18 @@ renders sections 6, 7, 8 and 14 by number (`STYLE_SECTIONS`, §6), and a test ch
 ## Appendix A. Design tokens
 
 `app/globals.css` holds every token. CyberTracker uses the siblings' "paper" family, AI violet as its
-single accent, and the Gap as the one dark "night desk" panel. P4 also built a full-dark variant (A.2)
-for a side-by-side pick on the dry-run editions; JL picked paper (2026-11-12), and that PR then removed
-full dark and `CT_LOOK` as A.6 sets out (§10 P4, row 174).
+single accent, on every section. The Gap was the one dark "night desk" panel until row 187 (2026-12-03),
+when JL asked for charts that match the siblings'; its charts now sit on paper cards (A.2). P4 also built a
+full-dark variant for a side-by-side pick on the dry-run editions; JL picked paper (2026-11-12), and that PR
+removed full dark and `CT_LOOK` as A.6 sets out (§10 P4, row 174).
 
 ### A.1 Tokens on paper
 
 Tokens are custom properties on `:root`; Tailwind 4 reads fonts from `@theme` and colours from
-`@theme inline` (`bg-panel` is `var(--card)`), so a scope that overrides tokens (`.night`) re-themes
-every utility and chart inside it. **Every scope redeclares the aliases** `--border`, `--muted`, `--fg` and
-`--panel` (a `var()` resolves where it is declared). Components use semantic utilities (`text-fg`,
+`@theme inline` (`bg-panel` is `var(--card)`), so a scope that overrides tokens would re-theme every
+utility and chart inside it; since row 187 `:root` is the only scope. (A scope that overrides tokens must
+redeclare the aliases `--border`, `--muted`, `--fg` and `--panel`, since a `var()` resolves where it is
+declared.) Components use semantic utilities (`text-fg`,
 `text-soft`, `text-muted`, `bg-panel`, `border-line`, `border-rule`), never a raw hex value.
 
 ```css
@@ -7258,28 +7273,23 @@ chrome is red (Dateline bar, drop cap, stamp, link hover, `[n]` refs), CyberTrac
 `a:hover { text-decoration-color: var(--ink); color: inherit; }`, `.dropcap::first-letter { color: var(--ink) }`.
 A test greps that no component uses `text-accent` or `border-accent`.
 
-### A.2 Night desk
+### A.2 Chart cards (was "Night desk", removed by row 187)
 
-The Gap panel is `<section id="gap" class="night">`. Gridlines use `#33424F` (1.73:1 on `#121821`), not
-the design's border `#1F2A37` (1.23:1), which would vanish.
+The Gap is `<section id="gap" class="mt-9">` on the page's paper like every other section. Until row 187
+(2026-12-03) it was `<section id="gap" class="night">`, the one dark panel (`.night`: `--bg` `#0B0F14`,
+`--card` `#121821`, `--ink` `#E6EDF3`, `--ai` `#A78BFA`, gridlines `#33424F`). JL found the dark panel, which
+also opened the page's top and sat over 2,000 px tall, did not match the page or the ME and Europe trackers'
+charts, which are paper cards. The `.night` block and the dark panel's token pairs are deleted; the tokens
+stay in git history (`app/globals.css` and this section at `1b429fe`).
 
-```css
-.night {
-  color-scheme: dark; background: var(--bg); color: var(--ink);
-  --bg: #0B0F14; --bg-deep: #121821; --card: #121821; --ink: #E6EDF3; --ink-soft: #C3CCD6; --ink-mute: #8B98A5;
-  --rule: #E6EDF3; --rule-soft: #1F2A37; --border: #33424F; --muted: #8B98A5; --fg: #E6EDF3; --panel: #121821;
-  --ai: #A78BFA; --ai-on: #0B0F14; --focus: #E6EDF3;
-}
-```
-
-The Gap panel is the only dark surface: the page is always paper. **Full dark was offered and not
-picked.** In P4 a build flag (`CT_LOOK=night`, §6) set `data-look="night"` on `<html>`, a
-`html[data-look="night"]` block re-themed the whole page one step lighter than the Gap (`--bg` `#121821`,
-`--card` `#1A2330`, an amber `#3A2E12` notice and banner surface, `themeColor` `#121821`) and a 1px
-`#33424F` border set the panel off from it. JL picked paper on 2026-11-12, and the blocks, the flag and
-the attribute are deleted (A.6, row 174). Full dark's tokens stay in git history (`app/globals.css` and
-this section at `e2621f8`) and its screenshots in `docs/screenshots/p4/night/`, the record of the
-comparison.
+Each chart is a card, as Europe's `Figure` is: `ChartFigure`'s `CARD` is `bg-panel` (the card colour
+`#fbf8f0`) with a `border-line` (`#c9bfa8`) border, `px-[14px] pt-3 pb-2` inside, `mt-6` above and
+`sm:max-w-[590px]` wide from 640px; under 640px it runs edge to edge (`-mx-4`, rules above and below only),
+so the plot keeps the width it had in the panel (343px at 375px) rather than losing 30px to padding. Inside
+it, gridlines are `--border` (`#c9bfa8`, decorative, 1.72:1 on the card), lines 1.5px, axis text `--muted`
+(5.12:1 on the card), series and direct labels as §7 sets them; every label's `paint-order` halo is
+`var(--panel)`, the card's colour. Chart A's "a year earlier" label is `--muted` at weight 400 so the
+reference reads as secondary to the ink label of the main line.
 
 ### A.3 Chips and glyphs
 
@@ -7316,7 +7326,7 @@ country as text, `QNAP (TW)`, never a flag (`cardKicker()`).
 ### A.4 Type
 
 - **Newsreader:** wordmark 600, first word italic, 23px (28px from `md`); edition date `h1` 600
-  (`.brief-h1`) `clamp(30px, 5.2vw, 48px)`; Gap headline (masthead) 400, 19px, line height 1.5, max 72ch;
+  (`.brief-h1`) `clamp(30px, 5.2vw, 48px)`; Gap headline (the first line of §06, row 187) 400, 19px, line height 1.4, max 72ch;
   Lead, summaries, why it matters and Taiwan Lens 400 (`.prose-serif`) 17 to 18px, line height 1.55, max
   72ch; item headline 600, 21px on cards (19px below `sm`).
 - **IBM Plex Sans:** section labels 600 uppercase 11px `tracking-[0.22em]` with `§NN` in mono 10px; row
@@ -7340,42 +7350,40 @@ WCAG 2 ratios, computed 2026-11-07. Text needs 4.5:1, non-text 3:1.
   on `--bg-deep` (tab hover only, where the text is ink); mute on `--badge-neutral` 4.37 (`Tag` only:
   11px uppercase mono with a border and colour square, allowed 4.3); violet 6.14 / 6.69; card on violet
   (filled chip) 6.69; sample text `#7a4f08` on `#f3e3c6` 5.63.
-- **The Gap panel (dark):** `#E6EDF3` 16.27 on `#0B0F14`, 15.08 on `#121821`; `#C3CCD6` 11.83 / 10.97;
-  `#8B98A5` 6.53 / 6.05; violet `#A78BFA` 7.06 / 6.55.
+- **The chart cards** (row 187) are paper: `--muted` 5.12 and `--ink` 17.07 on `--card`, the ratios above;
+  the dark panel's pairs (`#E6EDF3` 16.27 on `#0B0F14`, `#A78BFA` 7.06) are gone with it.
 - **Edition notice:** ink on `--badge-mix` 14.33 on paper.
-- **Focus:** ink on any paper surface at least 14.05 (on `--bg-deep`); `#E6EDF3` in the Gap panel at
-  least 15.08 (on its `--card` and `--bg-deep`, `#121821`).
-  **Decorative, exempt:** gridlines `#c9bfa8` on card 1.72 and `#33424F` on `#121821` 1.73; the panel
-  border `#1F2A37` on `#0B0F14` 1.32 (never a focus ring).
-- **Chart marks drawn by opacity** (chart C's Anthropic layer, `var(--ai)` at 0.4: 2.09 on the night
-  card and 3.13 against the solid violet below it; the 80% bands at 0.18; marker spans at 0.16) are not
+- **Focus:** ink on any paper surface at least 14.05 (on `--bg-deep`).
+  **Decorative, exempt:** gridlines `#c9bfa8` on card 1.72, and the chart cards' border (the same
+  colour; never a focus ring).
+- **Chart marks drawn by opacity** (chart C's Anthropic layer, `var(--ai)` at 0.4: 3.13 against the solid
+  violet below it; the 80% bands at 0.18; marker spans at 0.16) are not
   token pairs and not required for understanding in WCAG 1.4.11's sense: the direct labels, hover titles
   and data table give every value they show.
 
 `scripts/color-check.ts` (`npm run color:check`, in `npm run check` from P4; `--css FILE` reads another
-file) parses the blocks named on one line, `BLOCKS = [":root", ".night"]` (JL's pick of paper deleted
-full dark's middle entry, A.6). Its scopes derive from it: the paper page (`:root`) and the Gap panel
-(`.night` inside it), two scopes. It resolves `var()` per scope as the cascade does (fallbacks and cycles
+file) parses the blocks named on one line, `BLOCKS = [":root"]` (JL's pick of paper deleted full dark's
+middle entry, A.6; row 187 deleted `.night`). Its one scope is the paper page. It resolves `var()` per scope as the cascade does (fallbacks and cycles
 handled), prints one line per pair and check (`ok`, `FAIL`, `exempt`) and a summary, and exits 0 on a
-pass, 1 on any failure or an unreadable file, 2 on a usage error; on 2026-11-12, after the pick, it
-prints 107 lines, 0 failed and 17 exempt.
+pass, 1 on any failure or an unreadable file, 2 on a usage error; after row 187 it prints 66 lines,
+0 failed and 12 exempt (on 2026-11-12, after the pick, it printed 107, 0 and 17).
 (1) **Contrast:** every pair in `PAIRS`, each with the scopes it applies to: the above, every chip
 foreground on its background (A.3), and `--ink` on `--bg-deep` (the siblings' tab-hover surface, a
 token the site keeps for parity and does not draw), `--bg` on `--ink` (the active tab), `--fg` on
 `--panel`, `--ink` on `--badge-mix`, `--rule`, the chip borders and the Critical fill as non-text, and
 `--focus` on every surface. Every A.5 and A.3 ratio reproduces to 2 decimals
 (pinned in `tests/color-check.test.ts`). Pairs below their bar are listed in `EXEMPT` with ratio and
-reason: mute on `--bg-deep` 4.22, the gridlines, `--rule-soft` borders and link underlines, the panel
-border 1.32, the High chip's tint (its box is its 1px border) and the `Tag`'s 30% `color-mix` border
+reason: mute on `--bg-deep` 4.22, the gridlines, `--rule-soft` borders and link underlines, the chart
+cards' border, the High chip's tint (its box is its 1px border) and the `Tag`'s 30% `color-mix` border
 (composited in sRGB). So none slips through unlisted, every custom property of the read blocks must be
 a `#hex` colour named by a pair, an exemption or `UNPAIRED` (the five parity tokens, each with its
-reason), else it fails. (2) **Colour vision:** per scope, `--ai` against `--ink`, `--ink-soft` and
+reason), else it fails. (2) **Colour vision:** `--ai` against `--ink`, `--ink-soft` and
 `--muted`, simulated for protanopia, deuteranopia and tritanopia (Machado et al. 2009, severity 1.0,
 linear RGB, the simulated colour rounded to 8-bit sRGB before the comparison, as a simulator shows it),
-CIEDE2000 ΔE at least 10 (`VISION_MIN_DE`; smallest on 2026-11-07: 12.5, the Gap panel's violet against
-muted, tritan, which is 12.32 unrounded; paper's smallest 17.3, 17.22 unrounded). (3) **No blue:** no
-`--sev-*` token has an HSL hue of 190° to 250° with saturation above 25%, and none is exempt. `.night`
-sets no `--sev-*` token, so both scopes read paper's: `#14161a` (hsl(220°, 13%, 9%)) is under 25%, and
+CIEDE2000 ΔE at least 10 (`VISION_MIN_DE`; smallest 17.3, 17.22 unrounded, `--ai` against `--muted`,
+tritanopia; the dark panel's 12.5 went with it). (3) **No blue:** no
+`--sev-*` token has an HSL hue of 190° to 250° with saturation above 25%, and none is exempt. The
+`--sev-*` tokens are paper's: `#14161a` (hsl(220°, 13%, 9%)) is under 25%, and
 `#fbf8f0`, `#c9bfa8` and `#6b6a62` have warm hues. Any value in the range fails (`#9EC5F0`, `#E6EDF4` and the two former
 exemptions below do in the tests). Until the pick, full dark's near-neutrals `#E6EDF3` (hsl(208°, 35%, 93%))
 and `#0B0F14` (hsl(213°, 29%, 6%)), whose chroma is only about 5% and 4%, were exempt by value
@@ -7384,7 +7392,7 @@ and `#0B0F14` (hsl(213°, 29%, 6%)), whose chroma is only about 5% and 4%, were 
 ### A.6 `app/globals.css` order
 
 `@import "tailwindcss"`; `@theme` (A.4) and `@theme inline` (Europe's colour map, unchanged); `:root`;
-`.night`; `@layer base` (Europe's, with A.1's `a:hover` and §7's `:focus-visible`);
+`@layer base` (Europe's, with A.1's `a:hover` and §7's `:focus-visible`);
 `@layer components` (Europe's `.tabular`, `.kicker`, `.display`, `.brief-h1`, `.prose-serif`, `.dropcap`
 in ink; `.pips { letter-spacing: 0.02em; }`); `* { border-radius: 0 !important; }`;
 `:target, [id] { scroll-margin-top: 1.5rem; }`; Europe's hidden `<summary>` marker rules; `:lang()` (A.4).
@@ -7392,8 +7400,8 @@ in ink; `.pips { letter-spacing: 0.02em; }`); `* { border-radius: 0 !important; 
 **After JL's pick** (§10 P4 item 5). **Paper won:** JL picked it on a decision card on 2026-11-12
 (08:39 Taipei, 00:39 UTC; row 174). Either way the commit was to delete the `html[data-look="night"]` and
 `html[data-look="night"] .night` blocks, `CT_LOOK`, `siteLook()` (§6) and the `data-look` attribute on
-`<html>`, and keep the `.night` Gap scope (A.2); `color-check` then parses `:root` and `.night` only
-(`BLOCKS` loses its middle entry). The commit did that, and also replaced `themeColor()` with the
+`<html>`, and keep the `.night` Gap scope (A.2; row 187 then deleted that scope too); `color-check` then parsed
+`:root` and `.night` only (`BLOCKS` lost its middle entry). The commit did that, and also replaced `themeColor()` with the
 constant `THEME_COLOR` (§6) and deleted the no-blue exemption list `NO_BLUE_NEUTRALS` (A.5).
 - **Paper wins (taken):** `:root` stays as A.1; `themeColor` is `#f3eee3`.
 - **Full dark wins (not taken):** the `html[data-look="night"]` declarations (`color-scheme: dark`
