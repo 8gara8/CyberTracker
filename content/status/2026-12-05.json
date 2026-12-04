@@ -9,12 +9,12 @@
       "started_at": "2026-12-05T04:30:41+08:00",
       "finished_at": null,
       "outcome": null,
-      "edition": "data_only",
+      "edition": "partial",
       "error_code": null,
       "code_commit": "1e252faace903b493cca1bcb8ac9226522b96640",
       "data_cutoff_utc": "2026-12-03",
       "data_only_published_at": "2026-12-05T04:31:07+08:00",
-      "full_published_at": null,
+      "full_published_at": "2026-12-05T04:33:47+08:00",
       "late": false,
       "stages": [
         {
@@ -42,27 +42,27 @@
           "id": "data_only",
           "status": "ok",
           "started_at": "2026-12-05T04:31:06+08:00",
-          "ended_at": null,
+          "ended_at": "2026-12-05T04:31:12+08:00",
           "note": null
         },
         {
           "id": "draft",
-          "status": "skipped",
-          "started_at": null,
-          "ended_at": null,
+          "status": "ok",
+          "started_at": "2026-12-05T04:31:14+08:00",
+          "ended_at": "2026-12-05T04:33:16+08:00",
           "note": null
         },
         {
           "id": "validate",
-          "status": "skipped",
-          "started_at": null,
-          "ended_at": null,
+          "status": "ok",
+          "started_at": "2026-12-05T04:33:16+08:00",
+          "ended_at": "2026-12-05T04:33:46+08:00",
           "note": null
         },
         {
           "id": "publish",
-          "status": "skipped",
-          "started_at": null,
+          "status": "ok",
+          "started_at": "2026-12-05T04:33:46+08:00",
           "ended_at": null,
           "note": null
         },
@@ -75,9 +75,9 @@
         },
         {
           "id": "recheck",
-          "status": "skipped",
-          "started_at": null,
-          "ended_at": null,
+          "status": "ok",
+          "started_at": "2026-12-05T04:31:12+08:00",
+          "ended_at": "2026-12-05T04:31:14+08:00",
           "note": null
         },
         {
@@ -523,13 +523,16 @@
         }
       ],
       "budgets": {
-        "agent_seconds": 0,
-        "web_fetches": 0,
+        "agent_seconds": 150,
+        "web_fetches": 4,
         "web_searches": 0,
-        "repair_rounds": 0,
-        "tokens_in": null,
-        "tokens_out": null,
-        "usage": null,
+        "repair_rounds": 1,
+        "tokens_in": 1672331,
+        "tokens_out": 21203,
+        "usage": {
+          "window": "seven_day",
+          "utilization": 0.07
+        },
         "safety_stops": 0
       },
       "candidates": {
@@ -537,15 +540,71 @@
         "kept": 40,
         "deep_read": 15
       },
-      "validation": null,
-      "soft_gates": null,
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "codes": []
+      },
+      "soft_gates": {
+        "checked": 6,
+        "dropped": 0,
+        "by_code": {}
+      },
       "deploy": {
         "triggered": false,
         "ready_at": null,
         "shows_date": null,
         "shows_edition": null
       },
-      "recheck": null,
+      "recheck": {
+        "from": "2026-11-21",
+        "to": "2026-12-04",
+        "items_checked": 64,
+        "flagged": [
+          {
+            "item_id": "cve-2026-125615",
+            "edition_date": "2026-12-02",
+            "flag": "source_missing",
+            "detail": "s4 could not be reached on 2026-12-04.",
+            "correction_id": null
+          },
+          {
+            "item_id": "cve-2026-125615",
+            "edition_date": "2026-12-02",
+            "flag": "source_missing",
+            "detail": "s5 returned 404 on 2026-12-04.",
+            "correction_id": null
+          },
+          {
+            "item_id": "cve-2026-136716",
+            "edition_date": "2026-11-28",
+            "flag": "source_changed",
+            "detail": "s2 (tier 1) changed since it was cited.",
+            "correction_id": null
+          },
+          {
+            "item_id": "cve-2026-76466",
+            "edition_date": "2026-11-21",
+            "flag": "source_changed",
+            "detail": "s6 (tier 1) changed since it was cited.",
+            "correction_id": null
+          },
+          {
+            "item_id": "cve-2026-123890",
+            "edition_date": "2026-11-21",
+            "flag": "source_changed",
+            "detail": "s2 (tier 1) changed since it was cited.",
+            "correction_id": null
+          },
+          {
+            "item_id": "cve-2026-123890",
+            "edition_date": "2026-11-21",
+            "flag": "source_changed",
+            "detail": "s3 (tier 1) changed since it was cited.",
+            "correction_id": null
+          }
+        ]
+      },
       "links": null
     }
   ]

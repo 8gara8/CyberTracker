@@ -1,14 +1,47 @@
 {
   "schema_version": 1,
   "date": "2026-12-05",
-  "edition": "data_only",
-  "generated_at": "2026-12-05T04:30:49+08:00",
-  "published_at": "2026-12-05T04:31:07+08:00",
+  "edition": "partial",
+  "generated_at": "2026-12-05T04:40:00+08:00",
+  "published_at": "2026-12-05T04:33:47+08:00",
   "data_only_published_at": "2026-12-05T04:31:07+08:00",
   "late": false,
   "data_cutoff_utc": "2026-12-03",
-  "lead": [],
-  "angle": null,
+  "lead": [
+    {
+      "text": "Microsoft says an Azure API Management flaw is being exploited, CERT-FR reports.",
+      "item_ids": [
+        "cve-2026-139934"
+      ],
+      "gap": false
+    },
+    {
+      "text": "DoorDash says criminals used AI tools to steal customer contact details, The Record reports.",
+      "item_ids": [
+        "inc-delivery-us-2026-12"
+      ],
+      "gap": false
+    },
+    {
+      "text": "Apiiro describes a hacking group that targeted Taiwan's three main parties and a military supplier through GitHub.",
+      "item_ids": [
+        "camp-espionage-tw-2026-12"
+      ],
+      "gap": false
+    }
+  ],
+  "angle": {
+    "text": "In the 26 weeks to 3 Dec, CISA confirmed exploitation a median 14 days after disclosure for flaws not already exploited at disclosure.",
+    "source_id": null,
+    "metric_path": "window.w26.after_disclosure_median_days",
+    "as_of": "2026-12-03",
+    "counterpoint": "SecurityWeek reports a TeamCity flaw was exploited one day after disclosure, so CISA's lagging listing date can understate how fast attackers move.",
+    "counterpoint_source_ids": [
+      "s10"
+    ],
+    "claim_id": "SB-05",
+    "claim_text": "Exploitation speeds up: at the end of 2027 the whole 80% range of the 26-week median days from disclosure to CISA's exploited list is under 15 days (13 to 22 on 8 Nov 2026; 2023 to 2024: 15 to 36)."
+  },
   "regions": {
     "rows": [
       {
@@ -65,14 +98,25 @@
       },
       {
         "code": "TW",
-        "level": "baseline",
-        "computed_level": "baseline",
+        "level": "elevated",
+        "computed_level": "elevated",
         "previous_level": "baseline",
-        "change": "same",
-        "rule_id": null,
-        "reason": "No rule fired.",
-        "item_ids": [],
-        "fired": [],
+        "change": "up",
+        "rule_id": "campaign-target",
+        "reason": "Campaign naming the region: Apiiro: hacking group ran Taiwan espionage through public GitHub repositories",
+        "item_ids": [
+          "camp-espionage-tw-2026-12"
+        ],
+        "fired": [
+          {
+            "rule_id": "campaign-target",
+            "level": "elevated",
+            "item_ids": [
+              "camp-espionage-tw-2026-12"
+            ],
+            "signal_ids": []
+          }
+        ],
         "raised": null
       },
       {
@@ -110,7 +154,7 @@
       }
     ],
     "global": {
-      "item_count": 1
+      "item_count": 3
     },
     "signals": [
       {
@@ -149,19 +193,19 @@
   },
   "items": [
     {
-      "id": "cve-2026-87887",
+      "id": "cve-2026-139934",
       "kind": "exploited_flaw",
-      "headline": "CISA lists CVE-2026-87887 in Acronis Acronis Backup as exploited",
-      "summary": "CISA added CVE-2026-87887, a flaw in Acronis Acronis Backup, to its list of exploited flaws on 3 Dec 2026 (US date). The CVE record was published on 3 Dec 2026.",
-      "why_it_matters": null,
-      "severity": null,
+      "headline": "Microsoft says Azure API Management flaw is exploited, CERT-FR reports",
+      "summary": "CERT-FR's 4 December advisory says Microsoft reports CVE-2026-139934, a privilege-escalation flaw in Azure API Management, is actively exploited. Microsoft advises invalidating exposed credentials and no other customer action. Who was hit, and by whom, is not stated.",
+      "why_it_matters": "It is a cloud-side flaw, so customers cannot patch it; exposed credentials are the part they control.",
+      "severity": "high",
       "landmark": false,
-      "ai_role": "unassessed",
+      "ai_role": "none",
       "ai_role_secondary": null,
       "ai_confidence": null,
       "ai_claimant": null,
       "ai_evidence": [],
-      "claim_type": "government",
+      "claim_type": "independent",
       "regions": [
         "GLOBAL"
       ],
@@ -170,58 +214,62 @@
       "actor_nexus": null,
       "incident": null,
       "cve_ids": [
-        "CVE-2026-87887"
+        "CVE-2026-139934"
       ],
       "release_id": null,
-      "flaw_evidence": [],
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-139934",
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-12-04",
+          "source_id": "s1"
+        }
+      ],
       "exploit_reported_in_sources": null,
       "exposure": null,
       "standing_story": null,
       "source_ids": [
-        "s1"
+        "s1",
+        "s2"
       ],
-      "first_seen": "2026-12-04",
+      "first_seen": "2026-12-05",
       "vendor": {
-        "id": "acronis",
-        "name": "Acronis",
-        "country": "CH"
+        "id": "microsoft",
+        "name": "Microsoft",
+        "country": "US"
       },
       "cves": [
         {
-          "cve_id": "CVE-2026-87887",
+          "cve_id": "CVE-2026-139934",
           "date_published": "2026-12-03",
           "date_updated": "2026-12-04",
-          "assigner": "Acronis",
+          "assigner": "microsoft",
           "vendor": {
-            "id": "acronis",
-            "name": "Acronis",
-            "country": "CH"
+            "id": "microsoft",
+            "name": "Microsoft",
+            "country": "US"
           },
-          "product": "Acronis Backup",
-          "title": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+          "product": "Azure API Management (APIM)",
+          "title": "Azure API Management Elevation of Privilege Vulnerability",
           "cvss": {
-            "score": 7.5,
-            "version": "3.0",
-            "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+            "score": 9.8,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
             "scorer": "cna"
           },
           "epss": {
-            "score": 0.01841,
-            "percentile": 0.79733,
+            "score": 0.01499,
+            "percentile": 0.75151,
             "date": "2026-12-04"
           },
           "ssvc": {
-            "exploitation": "active",
+            "exploitation": "none",
             "automatable": "yes",
-            "technical_impact": "partial",
+            "technical_impact": "total",
             "date": "2026-12-03"
           },
-          "kev": {
-            "date_added": "2026-12-03",
-            "due_date": "2026-12-17",
-            "ransomware": "unknown",
-            "catalog_version": "2026.12.03"
-          },
+          "kev": null,
           "credits": [],
           "ai_credit": null,
           "discovery_credit": "unknown",
@@ -229,28 +277,578 @@
           "patch": null,
           "exploitation_evidence": [
             {
-              "date": "2026-12-03",
-              "basis": "kev_listed",
-              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-87887"
+              "date": "2026-12-04",
+              "basis": "cert_confirmed",
+              "source_url": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1674"
             }
           ],
           "exploit_reference": false,
           "vendor_confirmed": true,
           "vendor_confirmed_by": "vendor_cna",
           "ghsa_ids": [],
-          "captured_at": "2026-12-05T04:31:07+08:00"
+          "captured_at": "2026-12-05T04:33:47+08:00"
         }
       ],
       "release": null,
       "public_exploit": "no",
       "anthropic_disclosure": false,
       "withheld": null
+    },
+    {
+      "id": "cve-2026-13660",
+      "kind": "critical_flaw",
+      "headline": "Synology patches four critical-rated flaws in DSM Central Management System",
+      "summary": "Synology's advisory fixes four flaws in the DSM Central Management System package. Three are SQL injection bugs letting logged-in users read or write files. No exploitation is reported.",
+      "why_it_matters": "Synology is a Taiwanese vendor; the flaws need a login, which narrows exposure.",
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "TW",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-13660",
+        "CVE-2026-19214",
+        "CVE-2026-19215",
+        "CVE-2026-19216"
+      ],
+      "release_id": null,
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-13660",
+          "kind": "patched",
+          "basis": "vendor_advisory",
+          "date": "2026-12-03",
+          "source_id": "s3"
+        },
+        {
+          "cve_id": "CVE-2026-19214",
+          "kind": "patched",
+          "basis": "vendor_advisory",
+          "date": "2026-12-03",
+          "source_id": "s3"
+        },
+        {
+          "cve_id": "CVE-2026-19215",
+          "kind": "patched",
+          "basis": "vendor_advisory",
+          "date": "2026-12-03",
+          "source_id": "s3"
+        },
+        {
+          "cve_id": "CVE-2026-19216",
+          "kind": "patched",
+          "basis": "vendor_advisory",
+          "date": "2026-12-03",
+          "source_id": "s3"
+        }
+      ],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "first_seen": "2026-12-05",
+      "vendor": {
+        "id": "synology",
+        "name": "Synology",
+        "country": "TW"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-13660",
+          "date_published": "2026-12-03",
+          "date_updated": "2026-12-04",
+          "assigner": "synology",
+          "vendor": {
+            "id": "synology",
+            "name": "Synology",
+            "country": "TW"
+          },
+          "product": "Central Management System",
+          "title": "A missing authorization vulnerability in Central Management System package in DSM before 3.2.0-1257 allows remote authenticated users to write arbitrary files and conduct denial-of-service attacks in…",
+          "cvss": {
+            "score": 9.6,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.00647,
+            "percentile": 0.52414,
+            "date": "2026-12-04"
+          },
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "no",
+            "technical_impact": "partial",
+            "date": "2026-12-04"
+          },
+          "kev": null,
+          "credits": [
+            "N/A"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": "2026-12-03",
+          "patch": {
+            "date": "2026-12-03",
+            "basis": "vendor_advisory",
+            "source_url": "https://synology.com/en-global/security/advisory/Synology_SA_26_24"
+          },
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-05T04:33:47+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-19214",
+          "date_published": "2026-12-03",
+          "date_updated": "2026-12-04",
+          "assigner": "synology",
+          "vendor": {
+            "id": "synology",
+            "name": "Synology",
+            "country": "TW"
+          },
+          "product": "Central Management System",
+          "title": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticat…",
+          "cvss": {
+            "score": 9.9,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.00886,
+            "percentile": 0.60507,
+            "date": "2026-12-04"
+          },
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "no",
+            "technical_impact": "total",
+            "date": "2026-12-04"
+          },
+          "kev": null,
+          "credits": [
+            "N/A"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": "2026-12-03",
+          "patch": {
+            "date": "2026-12-03",
+            "basis": "vendor_advisory",
+            "source_url": "https://synology.com/en-global/security/advisory/Synology_SA_26_24"
+          },
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-05T04:33:47+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-19215",
+          "date_published": "2026-12-03",
+          "date_updated": "2026-12-04",
+          "assigner": "synology",
+          "vendor": {
+            "id": "synology",
+            "name": "Synology",
+            "country": "TW"
+          },
+          "product": "Central Management System",
+          "title": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticat…",
+          "cvss": {
+            "score": 9.9,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.00886,
+            "percentile": 0.60508,
+            "date": "2026-12-04"
+          },
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "no",
+            "technical_impact": "total",
+            "date": "2026-12-04"
+          },
+          "kev": null,
+          "credits": [
+            "N/A"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": "2026-12-03",
+          "patch": {
+            "date": "2026-12-03",
+            "basis": "vendor_advisory",
+            "source_url": "https://synology.com/en-global/security/advisory/Synology_SA_26_24"
+          },
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-05T04:33:47+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-19216",
+          "date_published": "2026-12-03",
+          "date_updated": "2026-12-04",
+          "assigner": "synology",
+          "vendor": {
+            "id": "synology",
+            "name": "Synology",
+            "country": "TW"
+          },
+          "product": "Central Management System",
+          "title": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticat…",
+          "cvss": {
+            "score": 9.9,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.00886,
+            "percentile": 0.60508,
+            "date": "2026-12-04"
+          },
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "no",
+            "technical_impact": "total",
+            "date": "2026-12-04"
+          },
+          "kev": null,
+          "credits": [
+            "N/A"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": "2026-12-03",
+          "patch": {
+            "date": "2026-12-03",
+            "basis": "vendor_advisory",
+            "source_url": "https://synology.com/en-global/security/advisory/Synology_SA_26_24"
+          },
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-05T04:33:47+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-delivery-us-2026-12",
+      "kind": "breach",
+      "headline": "DoorDash says attackers used AI tools to steal customer data",
+      "summary": "The Record reports DoorDash said criminals used AI tools to steal customer names, phone numbers and addresses. DoorDash says full bank details, card data and passwords were not accessed. It has not said which AI tools were used or who is behind the attack.",
+      "why_it_matters": "The AI role rests on the victim's account; no tool or technique has been described.",
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "ai_weapon",
+      "ai_role_secondary": null,
+      "ai_confidence": "reported",
+      "ai_claimant": null,
+      "ai_evidence": [
+        {
+          "source_id": "s6",
+          "quote": "threat actors used automated AI tools to breach the company's systems and steal customer information",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "independent",
+      "regions": [
+        "US"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "DoorDash",
+        "description": "a US food delivery company",
+        "sector": "other",
+        "country": "US",
+        "impact": "Customer names, phone numbers and addresses stolen",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s7",
+          "s6"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s7",
+        "s6"
+      ],
+      "first_seen": "2026-12-05",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-143935",
+      "kind": "critical_flaw",
+      "headline": "Edimax BR-6208AC router has two command-injection flaws with public exploits",
+      "summary": "Two command-injection flaws in Edimax's BR-6208AC router have public exploits. Edimax did not respond to the researcher, the CVE records say.",
+      "why_it_matters": null,
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "TW"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-143935",
+        "CVE-2026-143883"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": true,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s11",
+        "s12"
+      ],
+      "first_seen": "2026-12-05",
+      "vendor": {
+        "id": "edimax",
+        "name": "Edimax",
+        "country": "TW"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-143935",
+          "date_published": "2026-12-03",
+          "date_updated": "2026-12-03",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "edimax",
+            "name": "Edimax",
+            "country": "TW"
+          },
+          "product": "BR-6208AC",
+          "title": "Edimax BR-6208AC Web-based Configuration formWlbasic os command injection",
+          "cvss": {
+            "score": 9.4,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.0382,
+            "percentile": 0.90387,
+            "date": "2026-12-04"
+          },
+          "ssvc": {
+            "exploitation": "poc",
+            "automatable": "no",
+            "technical_impact": "total",
+            "date": "2026-12-03"
+          },
+          "kev": null,
+          "credits": [
+            "ha ha-yang (VulDB User)",
+            "VulDB CNA Team"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-05T04:33:47+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-143883",
+          "date_published": "2026-12-03",
+          "date_updated": "2026-12-03",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "edimax",
+            "name": "Edimax",
+            "country": "TW"
+          },
+          "product": "BR-6208AC",
+          "title": "Edimax BR-6208AC Web-based Configuration formAccept os command injection",
+          "cvss": {
+            "score": 9.4,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.03344,
+            "percentile": 0.89047,
+            "date": "2026-12-04"
+          },
+          "ssvc": null,
+          "kev": null,
+          "credits": [
+            "ha ha-yang (VulDB User)",
+            "VulDB CNA Team"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-05T04:33:47+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "yes",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "camp-espionage-tw-2026-12",
+      "kind": "campaign",
+      "headline": "Apiiro: hacking group ran Taiwan espionage through public GitHub repositories",
+      "summary": "Apiiro says a hacking group used public GitHub repositories to issue commands against Taiwan's three main parties, a military supplier and infrastructure firms.",
+      "why_it_matters": null,
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "TW",
+        "GLOBAL"
+      ],
+      "topics": [
+        "government",
+        "defence_industry"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s8",
+        "s9"
+      ],
+      "first_seen": "2026-12-05",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "pol-listed-firms-tw-2026-12",
+      "kind": "policy",
+      "headline": "Taiwan's exchanges add AI-agent controls to listed-company security guideline",
+      "summary": "The Taiwan Stock Exchange and Taipei Exchange revised their security guideline for listed firms, adding rules on AI agents' permissions and guardrails, iThome reports.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "TW"
+      ],
+      "topics": [
+        "market"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s13"
+      ],
+      "first_seen": "2026-12-05",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
     }
   ],
   "actors_seen": [],
   "taiwan_lens": {
-    "analysis": "",
-    "item_ids": [],
+    "analysis": "Apiiro's report says a hacking group targeted Taiwan's three main parties and a military drone supplier. Synology, a Taiwanese vendor, patched four critical-rated flaws, and two Edimax router bugs have public exploits with no vendor reply recorded. Taiwan's exchanges also added AI-agent controls for listed firms.",
+    "item_ids": [
+      "camp-espionage-tw-2026-12",
+      "cve-2026-13660",
+      "cve-2026-143935",
+      "pol-listed-firms-tw-2026-12"
+    ],
     "source_ids": [],
     "rows": [
       {
@@ -261,14 +859,19 @@
       },
       {
         "row": "home_vendors",
-        "text": null,
-        "item_ids": [],
+        "text": "Synology patched four critical-rated DSM flaws; two Edimax router flaws have public exploits. None is reported exploited.",
+        "item_ids": [
+          "cve-2026-13660",
+          "cve-2026-143935"
+        ],
         "source_ids": []
       },
       {
         "row": "chips_defence",
-        "text": null,
-        "item_ids": [],
+        "text": "Apiiro says a military drone supplier was among the targets of the GitHub-run campaign.",
+        "item_ids": [
+          "camp-espionage-tw-2026-12"
+        ],
         "source_ids": []
       },
       {
@@ -285,8 +888,10 @@
       },
       {
         "row": "china_axis",
-        "text": null,
-        "item_ids": [],
+        "text": "Apiiro, via iThome, describes a hacking group using public GitHub repositories to direct intrusions into Taiwanese targets.",
+        "item_ids": [
+          "camp-espionage-tw-2026-12"
+        ],
         "source_ids": []
       }
     ],
@@ -346,39 +951,21 @@
   },
   "week_in_review": null,
   "corrections": [],
-  "elsewhere": [],
-  "epss_movers": [
+  "elsewhere": [
     {
-      "cve_id": "CVE-2026-43284",
-      "score": 0.99224,
-      "delta_7d": 0.96754,
-      "percentile": 0.99936
+      "title": "Hackers now exploiting critical Veeam flaws patched in August, per Canadian Centre for Cyber Security",
+      "source_id": "s14"
     },
     {
-      "cve_id": "CVE-2025-49706",
-      "score": 0.99801,
-      "delta_7d": 0.96397,
-      "percentile": 0.99957
+      "title": "Alibaba Cloud says its command-line tool prompt-injected AI agents; it will stop",
+      "source_id": "s15"
     },
     {
-      "cve_id": "CVE-2025-6218",
-      "score": 0.98795,
-      "delta_7d": 0.96018,
-      "percentile": 0.99926
-    },
-    {
-      "cve_id": "CVE-2023-2442",
-      "score": 0.96058,
-      "delta_7d": 0.95139,
-      "percentile": 0.99873
-    },
-    {
-      "cve_id": "CVE-2022-2024",
-      "score": 0.97839,
-      "delta_7d": 0.93617,
-      "percentile": 0.99906
+      "title": "Google Chrome to block ECDSA P-256 CA certificates in March 2027",
+      "source_id": "s16"
     }
   ],
+  "epss_movers": [],
   "feeds_stale": [
     {
       "id": "cvelist",
@@ -391,11 +978,26 @@
   "sources": [
     {
       "id": "s1",
-      "title": "CVE-2026-87887",
+      "title": "Vulnérabilité dans Microsoft Azure (04 décembre 2026)",
+      "title_en": "Vulnerability in Microsoft Azure (4 December 2026)",
+      "language": "fr",
+      "outlet": "CERT-FR",
+      "url": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1674",
+      "source_type": "government",
+      "published_at": "2026-12-04T08:00:00+08:00",
+      "publisher": "anssi",
+      "publisher_name": "ANSSI and CERT-FR",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s2",
+      "title": "CVE-2026-139934",
       "title_en": null,
       "language": "en",
       "outlet": "CVE Program",
-      "url": "https://www.cve.org/CVERecord?id=CVE-2026-87887",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-139934",
       "source_type": "cve_record",
       "published_at": "2026-12-03",
       "publisher": "cve-org",
@@ -403,17 +1005,227 @@
       "tier": 1,
       "state_label": null,
       "seen_as": "pack"
+    },
+    {
+      "id": "s3",
+      "title": "Synology-SA-26:24",
+      "title_en": null,
+      "language": "en",
+      "outlet": "Synology",
+      "url": "https://synology.com/en-global/security/advisory/Synology_SA_26_24",
+      "source_type": "vendor_advisory",
+      "published_at": null,
+      "publisher": "vendor:synology",
+      "publisher_name": "Synology",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s4",
+      "title": "CVE-2026-13660",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-13660",
+      "source_type": "cve_record",
+      "published_at": "2026-12-03",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s5",
+      "title": "Multiples vulnérabilités dans Synology DSM (04 décembre 2026)",
+      "title_en": "Multiple vulnerabilities in Synology DSM (4 December 2026)",
+      "language": "fr",
+      "outlet": "CERT-FR",
+      "url": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1673",
+      "source_type": "government",
+      "published_at": "2026-12-04T08:00:00+08:00",
+      "publisher": "anssi",
+      "publisher_name": "ANSSI and CERT-FR",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s6",
+      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack",
+      "source_type": "press",
+      "published_at": "2026-12-04T09:08:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s7",
+      "title": "DoorDash says AI tools used to steal user data",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
+      "source_type": "press",
+      "published_at": "2026-12-05T00:47:00+08:00",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s8",
+      "title": "中國駭客發動大規模間諜行動,滲透臺灣三大政黨、軍事供應商及基礎設施",
+      "title_en": "Chinese hackers run large espionage operation, infiltrating Taiwan's three main parties, military suppliers and infrastructure",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181014",
+      "source_type": "press",
+      "published_at": "2026-12-04T11:32:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s9",
+      "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders",
+      "source_type": "press",
+      "published_at": "2026-12-04T00:04:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s10",
+      "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure",
+      "source_type": "press",
+      "published_at": "2026-12-04T18:51:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s11",
+      "title": "Edimax BR-6208AC Web-based Configuration formWlbasic os command injection",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-143935",
+      "source_type": "cve_record",
+      "published_at": "2026-12-03",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s12",
+      "title": "Edimax BR-6208AC Web-based Configuration formAccept os command injection",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-143883",
+      "source_type": "cve_record",
+      "published_at": "2026-12-03",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s13",
+      "title": "上市櫃公司資安管控指引大幅修訂,新增代理AI安全管控要求,微分段、零信任及EDR也納入",
+      "title_en": "Listed-company security guideline substantially revised, adding agentic-AI controls; microsegmentation, zero trust and EDR included",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181043",
+      "source_type": "press",
+      "published_at": "2026-12-04T18:45:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s14",
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august",
+      "source_type": "press",
+      "published_at": "2026-12-04T18:50:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s15",
+      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "source_type": "press",
+      "published_at": "2026-12-04T19:36:00+08:00",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s16",
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings",
+      "source_type": "press",
+      "published_at": "2026-12-05T02:09:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
     }
   ],
   "computed": {
-    "word_count": 538,
-    "reading_minutes": 3,
-    "item_count": 1,
+    "word_count": 1012,
+    "reading_minutes": 5,
+    "item_count": 6,
     "ai_linked": {
-      "linked": 0,
-      "total": 1
+      "linked": 1,
+      "total": 6
     },
-    "source_count": 1,
-    "publisher_count": 1
+    "source_count": 16,
+    "publisher_count": 8
   }
 }

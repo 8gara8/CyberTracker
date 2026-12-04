@@ -3,9 +3,9 @@
   "editions": [
     {
       "date": "2026-12-05",
-      "edition": "data_only",
-      "published_at": "2026-12-05T04:31:07+08:00",
-      "item_count": 1,
+      "edition": "partial",
+      "published_at": "2026-12-05T04:33:47+08:00",
+      "item_count": 6,
       "corrected": false
     },
     {
@@ -3526,11 +3526,138 @@
         "http": 200
       }
     },
-    "https://cve.org/CVERecord?id=CVE-2026-87887": {
+    "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1674": {
       "first_cited": "2026-12-05",
       "item_ids": [
-        "2026-12-05/cve-2026-87887"
+        "2026-12-05/cve-2026-139934"
       ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-139934": {
+      "first_cited": "2026-12-05",
+      "item_ids": [
+        "2026-12-05/cve-2026-139934"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://synology.com/en-global/security/advisory/Synology_SA_26_24": {
+      "first_cited": "2026-12-05",
+      "item_ids": [
+        "2026-12-05/cve-2026-13660"
+      ],
+      "sha256": "2b120ac438e905f27f8e329245791bfe69e15d5640610949c14fa5fe57d2b4dc",
+      "hashed_at": "2026-12-05T04:33:18+08:00",
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-13660": {
+      "first_cited": "2026-12-05",
+      "item_ids": [
+        "2026-12-05/cve-2026-13660"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1673": {
+      "first_cited": "2026-12-05",
+      "item_ids": [
+        "2026-12-05/cve-2026-13660"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack": {
+      "first_cited": "2026-12-05",
+      "item_ids": [
+        "2026-12-05/inc-delivery-us-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/doordash-data-breach-used-ai-tools": {
+      "first_cited": "2026-12-05",
+      "item_ids": [
+        "2026-12-05/inc-delivery-us-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181014": {
+      "first_cited": "2026-12-05",
+      "item_ids": [
+        "2026-12-05/camp-espionage-tw-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders": {
+      "first_cited": "2026-12-05",
+      "item_ids": [
+        "2026-12-05/camp-espionage-tw-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure": {
+      "first_cited": "2026-12-05",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-143935": {
+      "first_cited": "2026-12-05",
+      "item_ids": [
+        "2026-12-05/cve-2026-143935"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-143883": {
+      "first_cited": "2026-12-05",
+      "item_ids": [
+        "2026-12-05/cve-2026-143935"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181043": {
+      "first_cited": "2026-12-05",
+      "item_ids": [
+        "2026-12-05/pol-listed-firms-tw-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august": {
+      "first_cited": "2026-12-05",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html": {
+      "first_cited": "2026-12-05",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings": {
+      "first_cited": "2026-12-05",
+      "item_ids": [],
       "sha256": null,
       "hashed_at": null,
       "last_check": null
