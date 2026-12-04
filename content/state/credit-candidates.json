@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "prefilter_sha256": "4d13c88890d20a99cad542683a02c59381dab4e72378caa5b4f6d116983ee58b",
   "candidates": [
     [
@@ -7873,7 +7873,7 @@
       "CVE-2026-104357",
       "2026-11-19",
       "cna.credits",
-      "Red Hat would like to thank Aisle Research (Aisle Research) for reporting this issue."
+      "Red Hat would like to thank Aisle Research for reporting this issue."
     ],
     [
       "CVE-2026-104381",
@@ -8732,6 +8732,12 @@
       "2026-12-01",
       "cna.credits",
       "Red Hat would like to thank Dave Aitel (OpenAI) for reporting this issue."
+    ],
+    [
+      "CVE-2026-115490",
+      "2026-12-03",
+      "cna.credits",
+      "Claude (Anthropic) and Ada Logics"
     ],
     [
       "CVE-2026-115530",
@@ -11984,6 +11990,174 @@
       "2026-12-02",
       "cna.credits",
       "Bartłomiej Dmitruk (striga.ai)"
+    ],
+    [
+      "CVE-2026-143955",
+      "2026-12-03",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144440",
+      "2026-12-03",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144441",
+      "2026-12-03",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144454",
+      "2026-12-03",
+      "cna.credits",
+      "Stanislav Fort (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144455",
+      "2026-12-03",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research); Stanislav Fort (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144456",
+      "2026-12-03",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research); flex0geek"
+    ],
+    [
+      "CVE-2026-144457",
+      "2026-12-03",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144458",
+      "2026-12-03",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144459",
+      "2026-12-03",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144460",
+      "2026-12-03",
+      "cna.credits",
+      "Stanislav Fort (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144461",
+      "2026-12-03",
+      "cna.credits",
+      "Stanislav Fort (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144464",
+      "2026-12-03",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144468",
+      "2026-12-03",
+      "cna.credits",
+      "Stanislav Fort (AISLE Research); andypost"
+    ],
+    [
+      "CVE-2026-144472",
+      "2026-12-03",
+      "cna.credits",
+      "Khaled Suliman (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144473",
+      "2026-12-03",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144474",
+      "2026-12-03",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144475",
+      "2026-12-03",
+      "cna.credits",
+      "Stanislav Fort (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144476",
+      "2026-12-03",
+      "cna.credits",
+      "Stanislav Fort (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144477",
+      "2026-12-03",
+      "cna.credits",
+      "Stanislav Fort (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144478",
+      "2026-12-03",
+      "cna.credits",
+      "Stanislav Fort (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144479",
+      "2026-12-03",
+      "cna.credits",
+      "Stanislav Fort (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144479",
+      "2026-12-03",
+      "cna.credits",
+      "Stanislav Fort (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144480",
+      "2026-12-03",
+      "cna.credits",
+      "Stanislav Fort (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144480",
+      "2026-12-03",
+      "cna.credits",
+      "Stanislav Fort (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144481",
+      "2026-12-03",
+      "cna.credits",
+      "Stanislav Fort (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144481",
+      "2026-12-03",
+      "cna.credits",
+      "Stanislav Fort (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144499",
+      "2026-12-03",
+      "cna.credits",
+      "Stanislav Fort (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144500",
+      "2026-12-03",
+      "cna.credits",
+      "Stanislav Fort (AISLE Research)"
     ]
   ]
 }

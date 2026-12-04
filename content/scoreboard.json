@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "claims_version": 1,
   "claims": [
     {
@@ -28,20 +28,20 @@
       "text": "The flood of new flaws is lasting, not a passing wave: at the end of 2028 the 13-week count of new CVE records is still at least 300% above (4 times) its 2023 to 2024 average (+432.6% on 8 Nov 2026).",
       "status": "open",
       "zone": "support",
-      "reading": 481.7,
-      "reading_text": "+481.7%",
-      "reading_as_of": "2026-12-02",
+      "reading": 492.5,
+      "reading_text": "+492.5%",
+      "reading_as_of": "2026-12-03",
       "last_entry_id": "SE-0002"
     },
     {
       "id": "SB-04",
       "text": "AI flaw-finding keeps scaling beyond Anthropic: at the end of 2027 the 13-week count of AI-credited flaws excluding Anthropic is at least 450 (224 in the 13 weeks to 8 Nov 2026).",
       "status": "open",
-      "zone": "between",
-      "reading": 433,
-      "reading_text": "433",
-      "reading_as_of": "2026-12-02",
-      "last_entry_id": "SE-0003"
+      "zone": "support",
+      "reading": 458,
+      "reading_text": "458",
+      "reading_as_of": "2026-12-03",
+      "last_entry_id": "SE-0006"
     },
     {
       "id": "SB-05",
@@ -50,7 +50,7 @@
       "zone": "between",
       "reading": 14,
       "reading_text": "14 (80% range 10 to 19)",
-      "reading_as_of": "2026-12-02",
+      "reading_as_of": "2026-12-03",
       "last_entry_id": "SE-0004"
     },
     {
@@ -166,6 +166,23 @@
       "claim_type": "government",
       "source_url": "https://bleepingcomputer.com/news/security/california-sues-openai-over-ai-agents-escaping-sandboxes-hacking-firms",
       "metrics_ref": null
+    },
+    {
+      "id": "SE-0006",
+      "date": "2026-12-05",
+      "claim_id": "SB-04",
+      "origin": "metric",
+      "direction": "support",
+      "summary": "The 13-week count of AI-credited flaws excluding Anthropic moved from between the thresholds to the support zone: it is 458.",
+      "value": 458,
+      "reported_value": null,
+      "quote": null,
+      "claim_type": null,
+      "source_url": null,
+      "metrics_ref": {
+        "file": "metrics/2026-12-05.json",
+        "path": "ai_credited.w13.ex_anthropic"
+      }
     }
   ]
 }

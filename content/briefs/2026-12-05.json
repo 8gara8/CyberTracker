@@ -1,0 +1,419 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "edition": "data_only",
+  "generated_at": "2026-12-05T04:30:49+08:00",
+  "published_at": "2026-12-05T04:31:07+08:00",
+  "data_only_published_at": "2026-12-05T04:31:07+08:00",
+  "late": false,
+  "data_cutoff_utc": "2026-12-03",
+  "lead": [],
+  "angle": null,
+  "regions": {
+    "rows": [
+      {
+        "code": "US",
+        "level": "elevated",
+        "computed_level": "elevated",
+        "previous_level": "elevated",
+        "change": "same",
+        "rule_id": "campaign-target",
+        "reason": "Campaign naming the region: Perplexity says an autonomous AI agent tried to steal its cloud credentials",
+        "item_ids": [
+          "camp-ai-agent-us-2026-12"
+        ],
+        "fired": [
+          {
+            "rule_id": "campaign-target",
+            "level": "elevated",
+            "item_ids": [
+              "camp-ai-agent-us-2026-12"
+            ],
+            "signal_ids": []
+          }
+        ],
+        "raised": null
+      },
+      {
+        "code": "EU",
+        "level": "high",
+        "computed_level": "high",
+        "previous_level": "high",
+        "change": "same",
+        "rule_id": "agency-alert",
+        "reason": "ANSSI and CERT-FR emergency alert: Multiples vulnérabilités dans Mitel MiCollab (02 décembre 2026)",
+        "item_ids": [],
+        "fired": [
+          {
+            "rule_id": "agency-alert",
+            "level": "high",
+            "item_ids": [],
+            "signal_ids": [
+              "sig-20261203-1"
+            ]
+          },
+          {
+            "rule_id": "serious-victim",
+            "level": "elevated",
+            "item_ids": [
+              "inc-finance-fr-2026-12"
+            ],
+            "signal_ids": []
+          }
+        ],
+        "raised": null
+      },
+      {
+        "code": "TW",
+        "level": "baseline",
+        "computed_level": "baseline",
+        "previous_level": "baseline",
+        "change": "same",
+        "rule_id": null,
+        "reason": "No rule fired.",
+        "item_ids": [],
+        "fired": [],
+        "raised": null
+      },
+      {
+        "code": "JP",
+        "level": "high",
+        "computed_level": "high",
+        "previous_level": "high",
+        "change": "same",
+        "rule_id": "agency-alert",
+        "reason": "JPCERT/CC emergency alert: Alert: OS command injection vulnerability in Movable Type (CVE-2026-125615)",
+        "item_ids": [
+          "cve-2026-125615"
+        ],
+        "fired": [
+          {
+            "rule_id": "agency-alert",
+            "level": "high",
+            "item_ids": [
+              "cve-2026-125615"
+            ],
+            "signal_ids": [
+              "sig-20261202-1"
+            ]
+          },
+          {
+            "rule_id": "home-cert-exploitation",
+            "level": "elevated",
+            "item_ids": [
+              "cve-2026-125615"
+            ],
+            "signal_ids": []
+          }
+        ],
+        "raised": null
+      }
+    ],
+    "global": {
+      "item_count": 1
+    },
+    "signals": [
+      {
+        "id": "sig-20261202-1",
+        "type": "agency_alert",
+        "region": "JP",
+        "date": "2026-12-01",
+        "publisher": "jpcert",
+        "url": "https://jpcert.or.jp/at/2026/at260036.html",
+        "title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性(CVE-2026-125615)に関する注意喚起 (公開)",
+        "cve_ids": [
+          "CVE-2026-125615"
+        ]
+      },
+      {
+        "id": "sig-20261203-1",
+        "type": "agency_alert",
+        "region": "EU",
+        "date": "2026-12-02",
+        "publisher": "anssi",
+        "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018",
+        "title": "Multiples vulnérabilités dans Mitel MiCollab (02 décembre 2026)",
+        "cve_ids": [
+          "CVE-2026-133275"
+        ]
+      }
+    ]
+  },
+  "gap": {
+    "headline": "34% of recently disclosed flaws on CISA's exploited list were already being exploited when disclosed (2023–24: 37%, no clear change). For the rest, CISA confirmed exploitation after a median 14 days (2023–24: 21, faster). 180 such flaws were listed in 26 weeks, more than twice the 2023–24 pace (all CISA listings: 2.2 times).",
+    "second_line": "Flood: 50,724 new CVE records in 13 weeks, 5.9 times the 2023–24 pace (5.6 times excluding the Linux kernel). AI-credited: 890 in 13 weeks, 458 excluding Anthropic (a lower bound).",
+    "status": "ok",
+    "metrics_file": "metrics/2026-12-05.json",
+    "metrics_sha256": "73923a49b44e43dd6fcc3878df34f7dbac7cd2121b0f90d9db6462116d0f3f31",
+    "as_of": "2026-12-03"
+  },
+  "items": [
+    {
+      "id": "cve-2026-87887",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists CVE-2026-87887 in Acronis Acronis Backup as exploited",
+      "summary": "CISA added CVE-2026-87887, a flaw in Acronis Acronis Backup, to its list of exploited flaws on 3 Dec 2026 (US date). The CVE record was published on 3 Dec 2026.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "unassessed",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-87887"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s1"
+      ],
+      "first_seen": "2026-12-04",
+      "vendor": {
+        "id": "acronis",
+        "name": "Acronis",
+        "country": "CH"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-87887",
+          "date_published": "2026-12-03",
+          "date_updated": "2026-12-04",
+          "assigner": "Acronis",
+          "vendor": {
+            "id": "acronis",
+            "name": "Acronis",
+            "country": "CH"
+          },
+          "product": "Acronis Backup",
+          "title": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+          "cvss": {
+            "score": 7.5,
+            "version": "3.0",
+            "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.01841,
+            "percentile": 0.79733,
+            "date": "2026-12-04"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "partial",
+            "date": "2026-12-03"
+          },
+          "kev": {
+            "date_added": "2026-12-03",
+            "due_date": "2026-12-17",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.03"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-03",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-87887"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-05T04:31:07+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    }
+  ],
+  "actors_seen": [],
+  "taiwan_lens": {
+    "analysis": "",
+    "item_ids": [],
+    "source_ids": [],
+    "rows": [
+      {
+        "row": "gov_infra",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "home_vendors",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "chips_defence",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "cables_telecom",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "influence_ops",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "china_axis",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      }
+    ],
+    "japan": {
+      "text": null,
+      "item_ids": [],
+      "source_ids": []
+    },
+    "kev_lines": {
+      "tw": {
+        "d30_n": 1,
+        "d90_n": 2,
+        "text": "KEV additions for Taiwanese vendors: 1 in 30 days, 2 in 90, to 3 Dec (US date)."
+      },
+      "jp": {
+        "d30_n": 0,
+        "d90_n": 0,
+        "text": "KEV additions for Japanese vendors: 0 in 30 days, 0 in 90, to 3 Dec (US date)."
+      }
+    },
+    "kev_note": "Absence from CISA's list does not mean not exploited.",
+    "watch_windows": [
+      {
+        "id": "taiwan-local-elections-2026",
+        "title": "Taiwan local elections, 28 November 2026",
+        "start": "2026-11-08",
+        "end": "2026-12-05"
+      }
+    ]
+  },
+  "scoreboard": {
+    "entries": [
+      {
+        "id": "SE-0006",
+        "date": "2026-12-05",
+        "claim_id": "SB-04",
+        "origin": "metric",
+        "direction": "support",
+        "summary": "The 13-week count of AI-credited flaws excluding Anthropic moved from between the thresholds to the support zone: it is 458.",
+        "value": 458,
+        "reported_value": null,
+        "quote": null,
+        "claim_type": null,
+        "source_url": null,
+        "metrics_ref": {
+          "file": "metrics/2026-12-05.json",
+          "path": "ai_credited.w13.ex_anthropic"
+        }
+      }
+    ],
+    "last": {
+      "entry_id": "SE-0005",
+      "date": "2026-11-18",
+      "claim_id": "SB-06",
+      "claim_text": "AI agents prove hard to control: by the end of 2028 an authority in the US, UK, EU, Japan or Taiwan reports a new case of an AI agent causing a breach without its owner's consent."
+    }
+  },
+  "week_in_review": null,
+  "corrections": [],
+  "elsewhere": [],
+  "epss_movers": [
+    {
+      "cve_id": "CVE-2026-43284",
+      "score": 0.99224,
+      "delta_7d": 0.96754,
+      "percentile": 0.99936
+    },
+    {
+      "cve_id": "CVE-2025-49706",
+      "score": 0.99801,
+      "delta_7d": 0.96397,
+      "percentile": 0.99957
+    },
+    {
+      "cve_id": "CVE-2025-6218",
+      "score": 0.98795,
+      "delta_7d": 0.96018,
+      "percentile": 0.99926
+    },
+    {
+      "cve_id": "CVE-2023-2442",
+      "score": 0.96058,
+      "delta_7d": 0.95139,
+      "percentile": 0.99873
+    },
+    {
+      "cve_id": "CVE-2022-2024",
+      "score": 0.97839,
+      "delta_7d": 0.93617,
+      "percentile": 0.99906
+    }
+  ],
+  "feeds_stale": [
+    {
+      "id": "cvelist",
+      "name": "CVE List V5 (CVEProject/cvelistV5)",
+      "status": "stale",
+      "newest": "2026-12-04T20:22:03Z",
+      "stale_since": "2026-12-05"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "CVE-2026-87887",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-87887",
+      "source_type": "cve_record",
+      "published_at": "2026-12-03",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    }
+  ],
+  "computed": {
+    "word_count": 538,
+    "reading_minutes": 3,
+    "item_count": 1,
+    "ai_linked": {
+      "linked": 0,
+      "total": 1
+    },
+    "source_count": 1,
+    "publisher_count": 1
+  }
+}
