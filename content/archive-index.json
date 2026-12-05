@@ -3,9 +3,9 @@
   "editions": [
     {
       "date": "2026-12-06",
-      "edition": "data_only",
-      "published_at": "2026-12-06T04:31:11+08:00",
-      "item_count": 3,
+      "edition": "full",
+      "published_at": "2026-12-06T04:33:41+08:00",
+      "item_count": 5,
       "corrected": false
     },
     {
@@ -3549,8 +3549,7 @@
     "https://cve.org/CVERecord?id=CVE-2026-139934": {
       "first_cited": "2026-12-05",
       "item_ids": [
-        "2026-12-05/cve-2026-139934",
-        "2026-12-06/cve-2026-139934"
+        "2026-12-05/cve-2026-139934"
       ],
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-12-05T04:33:52+08:00",
@@ -3737,7 +3736,7 @@
     "https://cve.org/CVERecord?id=CVE-2026-80326": {
       "first_cited": "2026-12-06",
       "item_ids": [
-        "2026-12-06/cve-2026-80326"
+        "2026-12-06/cve-2026-80325"
       ],
       "sha256": null,
       "hashed_at": null,
@@ -3748,6 +3747,122 @@
       "item_ids": [
         "2026-12-06/cve-2026-80325"
       ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog": {
+      "first_cited": "2026-12-06",
+      "item_ids": [
+        "2026-12-06/cve-2026-80325"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://support.pingidentity.com/s/article/PingIDM-SECADV202607": {
+      "first_cited": "2026-12-06",
+      "item_ids": [
+        "2026-12-06/cve-2026-80325"
+      ],
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "hashed_at": "2026-12-06T04:33:41+08:00",
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html": {
+      "first_cited": "2026-12-06",
+      "item_ids": [
+        "2026-12-06/cve-2026-80325"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads": {
+      "first_cited": "2026-12-06",
+      "item_ids": [
+        "2026-12-06/sc-hardware-tw-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html": {
+      "first_cited": "2026-12-06",
+      "item_ids": [
+        "2026-12-06/camp-autonomous-ai-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html": {
+      "first_cited": "2026-12-06",
+      "item_ids": [
+        "2026-12-06/ai-pqc-cryptanalysis-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet": {
+      "first_cited": "2026-12-06",
+      "item_ids": [
+        "2026-12-06/ai-pqc-cryptanalysis-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat": {
+      "first_cited": "2026-12-06",
+      "item_ids": [
+        "2026-12-06/ai-pqc-cryptanalysis-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-144884": {
+      "first_cited": "2026-12-06",
+      "item_ids": [
+        "2026-12-06/cve-2026-144884"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft": {
+      "first_cited": "2026-12-06",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181026": {
+      "first_cited": "2026-12-06",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://security-next.com/193768": {
+      "first_cited": "2026-12-06",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://security-next.com/193707": {
+      "first_cited": "2026-12-06",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://security-next.com/193636": {
+      "first_cited": "2026-12-06",
+      "item_ids": [],
       "sha256": null,
       "hashed_at": null,
       "last_check": null

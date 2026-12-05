@@ -1,14 +1,47 @@
 {
   "schema_version": 1,
   "date": "2026-12-06",
-  "edition": "data_only",
-  "generated_at": "2026-12-06T04:30:53+08:00",
-  "published_at": "2026-12-06T04:31:11+08:00",
+  "edition": "full",
+  "generated_at": "2026-12-06T04:45:00+08:00",
+  "published_at": "2026-12-06T04:33:41+08:00",
   "data_only_published_at": "2026-12-06T04:31:11+08:00",
   "late": false,
   "data_cutoff_utc": "2026-12-04",
-  "lead": [],
-  "angle": null,
+  "lead": [
+    {
+      "text": "CISA added two Ping Identity PingIDM flaws to its exploited list on 4 Dec (US date).",
+      "item_ids": [
+        "cve-2026-80325"
+      ],
+      "gap": false
+    },
+    {
+      "text": "BleepingComputer reports that the official G.SKILL website was hacked to deliver a Windows backdoor in software downloads.",
+      "item_ids": [
+        "sc-hardware-tw-2026-12"
+      ],
+      "gap": false
+    },
+    {
+      "text": "The Hacker News reports the FBI warned that hackers are using autonomous AI frameworks against government and critical infrastructure.",
+      "item_ids": [
+        "camp-autonomous-ai-global-2026-12"
+      ],
+      "gap": false
+    }
+  ],
+  "angle": {
+    "text": "CISA listed flaws not exploited at disclosure after a median of 14 days in the 26 weeks to 4 Dec.",
+    "source_id": null,
+    "metric_path": "window.w26.after_disclosure_median_days",
+    "as_of": "2026-12-04",
+    "counterpoint": "CISA's listing date lags real first exploitation, so the median overstates how slowly attackers moved.",
+    "counterpoint_source_ids": [
+      "s1"
+    ],
+    "claim_id": "SB-05",
+    "claim_text": "Exploitation speeds up: at the end of 2027 the whole 80% range of the 26-week median days from disclosure to CISA's exploited list is under 15 days (13 to 22 on 8 Nov 2026; 2023 to 2024: 15 to 36)."
+  },
   "regions": {
     "rows": [
       {
@@ -18,8 +51,9 @@
         "previous_level": "elevated",
         "change": "same",
         "rule_id": "campaign-target",
-        "reason": "Campaign naming the region: Perplexity says an autonomous AI agent tried to steal its cloud credentials",
+        "reason": "Campaign naming the region: FBI warns hackers use autonomous AI frameworks against government targets,…",
         "item_ids": [
+          "camp-autonomous-ai-global-2026-12",
           "camp-ai-agent-us-2026-12"
         ],
         "fired": [
@@ -27,6 +61,7 @@
             "rule_id": "campaign-target",
             "level": "elevated",
             "item_ids": [
+              "camp-autonomous-ai-global-2026-12",
               "camp-ai-agent-us-2026-12"
             ],
             "signal_ids": []
@@ -121,7 +156,7 @@
       }
     ],
     "global": {
-      "item_count": 3
+      "item_count": 4
     },
     "signals": [
       {
@@ -160,14 +195,14 @@
   },
   "items": [
     {
-      "id": "cve-2026-139934",
+      "id": "cve-2026-80325",
       "kind": "exploited_flaw",
-      "headline": "CISA lists CVE-2026-139934 in Microsoft Azure API Management (APIM) as exploited",
-      "summary": "CISA added CVE-2026-139934, a flaw in Microsoft Azure API Management (APIM), to its list of exploited flaws on 4 Dec 2026 (US date). The CVE record was published on 3 Dec 2026.",
-      "why_it_matters": null,
-      "severity": null,
+      "headline": "CISA lists two Ping Identity PingIDM flaws as exploited",
+      "summary": "CISA added two PingIDM flaws to its exploited list on 4 Dec (US date). One lets an authenticated user run scripts on the identity server. The other lets a lower-privileged user bypass field-level access controls. It is not known who is exploiting them.",
+      "why_it_matters": "Identity management sits at the centre of access control, so exploitation there can hand an intruder wide reach.",
+      "severity": "high",
       "landmark": false,
-      "ai_role": "unassessed",
+      "ai_role": "none",
       "ai_role_secondary": null,
       "ai_confidence": null,
       "ai_claimant": null,
@@ -181,213 +216,35 @@
       "actor_nexus": null,
       "incident": null,
       "cve_ids": [
-        "CVE-2026-139934"
-      ],
-      "release_id": null,
-      "flaw_evidence": [],
-      "exploit_reported_in_sources": null,
-      "exposure": null,
-      "standing_story": null,
-      "source_ids": [
-        "s1"
-      ],
-      "first_seen": "2026-12-05",
-      "vendor": {
-        "id": "microsoft",
-        "name": "Microsoft",
-        "country": "US"
-      },
-      "cves": [
-        {
-          "cve_id": "CVE-2026-139934",
-          "date_published": "2026-12-03",
-          "date_updated": "2026-12-05",
-          "assigner": "microsoft",
-          "vendor": {
-            "id": "microsoft",
-            "name": "Microsoft",
-            "country": "US"
-          },
-          "product": "Azure API Management (APIM)",
-          "title": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
-          "cvss": {
-            "score": 9.8,
-            "version": "3.1",
-            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
-            "scorer": "cna"
-          },
-          "epss": {
-            "score": 0.02769,
-            "percentile": 0.86803,
-            "date": "2026-12-05"
-          },
-          "ssvc": {
-            "exploitation": "active",
-            "automatable": "yes",
-            "technical_impact": "total",
-            "date": "2026-12-03"
-          },
-          "kev": {
-            "date_added": "2026-12-04",
-            "due_date": "2026-12-07",
-            "ransomware": "unknown",
-            "catalog_version": "2026.12.04"
-          },
-          "credits": [],
-          "ai_credit": null,
-          "discovery_credit": "unknown",
-          "advisory_date": null,
-          "patch": null,
-          "exploitation_evidence": [
-            {
-              "date": "2026-12-04",
-              "basis": "kev_listed",
-              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139934"
-            }
-          ],
-          "exploit_reference": false,
-          "vendor_confirmed": true,
-          "vendor_confirmed_by": "vendor_cna",
-          "ghsa_ids": [],
-          "captured_at": "2026-12-06T04:31:11+08:00"
-        }
-      ],
-      "release": null,
-      "public_exploit": "no",
-      "anthropic_disclosure": false,
-      "withheld": null
-    },
-    {
-      "id": "cve-2026-80326",
-      "kind": "exploited_flaw",
-      "headline": "CISA lists CVE-2026-80326 in Ping Identity PingIDM as exploited",
-      "summary": "CISA added CVE-2026-80326, a flaw in Ping Identity PingIDM, to its list of exploited flaws on 4 Dec 2026 (US date). The CVE record was published on 2 Dec 2026.",
-      "why_it_matters": null,
-      "severity": null,
-      "landmark": false,
-      "ai_role": "unassessed",
-      "ai_role_secondary": null,
-      "ai_confidence": null,
-      "ai_claimant": null,
-      "ai_evidence": [],
-      "claim_type": "government",
-      "regions": [
-        "GLOBAL"
-      ],
-      "topics": [],
-      "attribution": [],
-      "actor_nexus": null,
-      "incident": null,
-      "cve_ids": [
+        "CVE-2026-80325",
         "CVE-2026-80326"
       ],
       "release_id": null,
-      "flaw_evidence": [],
-      "exploit_reported_in_sources": null,
-      "exposure": null,
-      "standing_story": null,
-      "source_ids": [
-        "s2"
-      ],
-      "first_seen": "2026-12-06",
-      "vendor": {
-        "id": null,
-        "name": "Ping Identity",
-        "country": null
-      },
-      "cves": [
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-80325",
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-12-04",
+          "source_id": "s1"
+        },
         {
           "cve_id": "CVE-2026-80326",
-          "date_published": "2026-12-02",
-          "date_updated": "2026-12-05",
-          "assigner": "Ping Identity",
-          "vendor": {
-            "id": null,
-            "name": "Ping Identity",
-            "country": null
-          },
-          "product": "PingIDM",
-          "title": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
-          "cvss": {
-            "score": 9.3,
-            "version": "4.0",
-            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N",
-            "scorer": "cna"
-          },
-          "epss": {
-            "score": 0.02359,
-            "percentile": 0.84331,
-            "date": "2026-12-05"
-          },
-          "ssvc": {
-            "exploitation": "active",
-            "automatable": "no",
-            "technical_impact": "total",
-            "date": "2026-12-04"
-          },
-          "kev": {
-            "date_added": "2026-12-04",
-            "due_date": "2026-12-07",
-            "ransomware": "unknown",
-            "catalog_version": "2026.12.04"
-          },
-          "credits": [
-            "Bruno Mendes (s3np41k1r1t0)"
-          ],
-          "ai_credit": null,
-          "discovery_credit": "human",
-          "advisory_date": null,
-          "patch": null,
-          "exploitation_evidence": [
-            {
-              "date": "2026-12-04",
-              "basis": "kev_listed",
-              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80326"
-            }
-          ],
-          "exploit_reference": false,
-          "vendor_confirmed": false,
-          "vendor_confirmed_by": null,
-          "ghsa_ids": [],
-          "captured_at": "2026-12-06T04:31:11+08:00"
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-12-04",
+          "source_id": "s1"
         }
       ],
-      "release": null,
-      "public_exploit": "no",
-      "anthropic_disclosure": false,
-      "withheld": null
-    },
-    {
-      "id": "cve-2026-80325",
-      "kind": "exploited_flaw",
-      "headline": "CISA lists CVE-2026-80325 in Ping Identity PingIDM as exploited",
-      "summary": "CISA added CVE-2026-80325, a flaw in Ping Identity PingIDM, to its list of exploited flaws on 4 Dec 2026 (US date). The CVE record was published on 2 Dec 2026.",
-      "why_it_matters": null,
-      "severity": null,
-      "landmark": false,
-      "ai_role": "unassessed",
-      "ai_role_secondary": null,
-      "ai_confidence": null,
-      "ai_claimant": null,
-      "ai_evidence": [],
-      "claim_type": "government",
-      "regions": [
-        "GLOBAL"
-      ],
-      "topics": [],
-      "attribution": [],
-      "actor_nexus": null,
-      "incident": null,
-      "cve_ids": [
-        "CVE-2026-80325"
-      ],
-      "release_id": null,
-      "flaw_evidence": [],
       "exploit_reported_in_sources": null,
       "exposure": null,
       "standing_story": null,
       "source_ids": [
-        "s3"
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
       ],
       "first_seen": "2026-12-06",
       "vendor": {
@@ -443,26 +300,330 @@
               "date": "2026-12-04",
               "basis": "kev_listed",
               "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80325"
+            },
+            {
+              "date": "2026-12-04",
+              "basis": "cert_confirmed",
+              "source_url": "https://cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
             }
           ],
           "exploit_reference": false,
           "vendor_confirmed": false,
           "vendor_confirmed_by": null,
           "ghsa_ids": [],
-          "captured_at": "2026-12-06T04:31:11+08:00"
+          "captured_at": "2026-12-06T04:33:41+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-80326",
+          "date_published": "2026-12-02",
+          "date_updated": "2026-12-05",
+          "assigner": "Ping Identity",
+          "vendor": {
+            "id": null,
+            "name": "Ping Identity",
+            "country": null
+          },
+          "product": "PingIDM",
+          "title": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+          "cvss": {
+            "score": 9.3,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.02359,
+            "percentile": 0.84331,
+            "date": "2026-12-05"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "no",
+            "technical_impact": "total",
+            "date": "2026-12-04"
+          },
+          "kev": {
+            "date_added": "2026-12-04",
+            "due_date": "2026-12-07",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.04"
+          },
+          "credits": [
+            "Bruno Mendes (s3np41k1r1t0)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-04",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80326"
+            },
+            {
+              "date": "2026-12-04",
+              "basis": "cert_confirmed",
+              "source_url": "https://cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-06T04:33:41+08:00"
         }
       ],
       "release": null,
       "public_exploit": "no",
       "anthropic_disclosure": false,
       "withheld": null
+    },
+    {
+      "id": "sc-hardware-tw-2026-12",
+      "kind": "supply_chain",
+      "headline": "BleepingComputer: G.SKILL website hacked to spread malware in downloads",
+      "summary": "BleepingComputer reports the official G.SKILL website was hacked and its software download links changed to deliver malware that acts as a backdoor on Windows devices. It is not yet known how many downloads were affected or who is responsible.",
+      "why_it_matters": "A vendor's own download page is a trusted channel, so users had little reason to doubt the files.",
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "TW",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "G.SKILL",
+        "description": "a Taiwanese computer-memory maker",
+        "sector": "technology",
+        "country": "TW",
+        "impact": "Site download links altered to deliver Windows backdoor malware",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s6"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s6"
+      ],
+      "first_seen": "2026-12-06",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "camp-autonomous-ai-global-2026-12",
+      "kind": "campaign",
+      "headline": "FBI warns hackers use autonomous AI frameworks against government targets, press reports",
+      "summary": "The Hacker News reports the FBI has warned that hackers are using autonomous AI frameworks against government, law enforcement and critical infrastructure organisations worldwide, in campaigns running since at least October. The FBI's own notice was not seen in this run.",
+      "why_it_matters": "It adds an FBI voice to earlier CISA warnings that agentic tools raise attacker speed and scale; no measurement yet.",
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "ai_weapon",
+      "ai_role_secondary": null,
+      "ai_confidence": "reported",
+      "ai_claimant": null,
+      "ai_evidence": [
+        {
+          "source_id": "s7",
+          "quote": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "government",
+      "regions": [
+        "US",
+        "GLOBAL"
+      ],
+      "topics": [
+        "government",
+        "ot_cni"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s7"
+      ],
+      "first_seen": "2026-12-06",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-144884",
+      "kind": "critical_flaw",
+      "headline": "D-Link DIR-505 router flaw has a public exploit; no vendor advisory seen",
+      "summary": "A CVE record describes a remote stack overflow in the D-Link DIR-505 web interface and says an exploit is public. No D-Link advisory seen.",
+      "why_it_matters": null,
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "TW"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-144884"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": true,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s11"
+      ],
+      "first_seen": "2026-12-06",
+      "vendor": {
+        "id": "d-link",
+        "name": "D-Link",
+        "country": "TW"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-144884",
+          "date_published": "2026-12-04",
+          "date_updated": "2026-12-04",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DIR-505",
+          "title": "D-Link DIR-505 Web UI webfile_cgi.cgi get_input_entries stack-based overflow",
+          "cvss": {
+            "score": 10,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.01297,
+            "percentile": 0.71429,
+            "date": "2026-12-05"
+          },
+          "ssvc": null,
+          "kev": null,
+          "credits": [
+            "Walnut1337 (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-06T04:33:41+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "yes",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "ai-pqc-cryptanalysis-global-2026-12",
+      "kind": "ai_capability",
+      "headline": "Anthropic and OpenAI say their researchers each found cryptography weaknesses",
+      "summary": "Both labs say they independently found weaknesses in internet cryptography during model testing and call them not an immediate threat, per press reports.",
+      "why_it_matters": "This is a self-reported lab finding; independent verification of the weaknesses is not yet public.",
+      "severity": null,
+      "landmark": true,
+      "ai_role": "ai_found",
+      "ai_role_secondary": null,
+      "ai_confidence": "claimed",
+      "ai_claimant": "Anthropic and OpenAI",
+      "ai_evidence": [
+        {
+          "source_id": "s9",
+          "quote": "researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet",
+          "from_claimant": false
+        },
+        {
+          "source_id": "s10",
+          "quote": "aren’t an immediate threat",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "self_reported",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s8",
+        "s9",
+        "s10"
+      ],
+      "first_seen": "2026-12-02",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": true,
+      "withheld": null
     }
   ],
   "actors_seen": [],
   "taiwan_lens": {
-    "analysis": "",
-    "item_ids": [],
-    "source_ids": [],
+    "analysis": "A Taiwanese memory maker's official download page was reported hacked to push a backdoor. D-Link, counted here as a Taiwanese vendor, has a router flaw with a public exploit. iThome's weekly roundup says Chunghwa Telecom confirmed it was attacked with AI.",
+    "item_ids": [
+      "sc-hardware-tw-2026-12",
+      "cve-2026-144884"
+    ],
+    "source_ids": [
+      "s16"
+    ],
     "rows": [
       {
         "row": "gov_infra",
@@ -472,8 +633,10 @@
       },
       {
         "row": "home_vendors",
-        "text": null,
-        "item_ids": [],
+        "text": "D-Link DIR-505: a CVE record cites a public exploit; no vendor advisory seen.",
+        "item_ids": [
+          "cve-2026-144884"
+        ],
         "source_ids": []
       },
       {
@@ -484,9 +647,11 @@
       },
       {
         "row": "cables_telecom",
-        "text": null,
+        "text": "iThome's weekly roundup says Chunghwa Telecom confirmed hackers used AI against it.",
         "item_ids": [],
-        "source_ids": []
+        "source_ids": [
+          "s16"
+        ]
       },
       {
         "row": "influence_ops",
@@ -502,9 +667,13 @@
       }
     ],
     "japan": {
-      "text": null,
+      "text": "Security NEXT reports leaks of personal information at Mizuno-run sports facilities and at JR East's View Card member site, and a possible leak at a Mitsubishi Motors factory-tour booking system.",
       "item_ids": [],
-      "source_ids": []
+      "source_ids": [
+        "s17",
+        "s18",
+        "s19"
+      ]
     },
     "kev_lines": {
       "tw": {
@@ -532,63 +701,49 @@
   },
   "week_in_review": null,
   "corrections": [],
-  "elsewhere": [],
-  "epss_movers": [
+  "elsewhere": [
     {
-      "cve_id": "CVE-2026-43284",
-      "score": 0.99265,
-      "delta_7d": 0.96795,
-      "percentile": 0.99937
+      "title": "JetBrains TeamCity flaw reported exploited one day after disclosure",
+      "source_id": "s12"
     },
     {
-      "cve_id": "CVE-2025-49706",
-      "score": 0.99801,
-      "delta_7d": 0.96397,
-      "percentile": 0.99957
+      "title": "Veeam flaws patched in August now exploited, per Canadian cyber centre",
+      "source_id": "s13"
     },
     {
-      "cve_id": "CVE-2025-6218",
-      "score": 0.98795,
-      "delta_7d": 0.96018,
-      "percentile": 0.99926
+      "title": "OpenEMR bugs exploited for credential theft within 24 hours of disclosure",
+      "source_id": "s14"
     },
     {
-      "cve_id": "CVE-2023-2442",
-      "score": 0.96058,
-      "delta_7d": 0.95139,
-      "percentile": 0.99873
-    },
-    {
-      "cve_id": "CVE-2022-2024",
-      "score": 0.97839,
-      "delta_7d": 0.93617,
-      "percentile": 0.99906
+      "title": "Chrome to distrust ECDSA P-256 CA keys from March 2027",
+      "source_id": "s15"
     }
   ],
+  "epss_movers": [],
   "feeds_stale": [],
   "sources": [
     {
       "id": "s1",
-      "title": "CVE-2026-139934",
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
       "title_en": null,
       "language": "en",
-      "outlet": "CVE Program",
-      "url": "https://www.cve.org/CVERecord?id=CVE-2026-139934",
-      "source_type": "cve_record",
-      "published_at": "2026-12-03",
-      "publisher": "cve-org",
-      "publisher_name": "CVE Program",
+      "outlet": "CISA",
+      "url": "https://cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "source_type": "government",
+      "published_at": "2026-12-04",
+      "publisher": "cisa",
+      "publisher_name": "CISA",
       "tier": 1,
       "state_label": null,
       "seen_as": "pack"
     },
     {
       "id": "s2",
-      "title": "CVE-2026-80326",
+      "title": "CVE-2026-80325 Ping Identity PingIDM",
       "title_en": null,
       "language": "en",
       "outlet": "CVE Program",
-      "url": "https://www.cve.org/CVERecord?id=CVE-2026-80326",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-80325",
       "source_type": "cve_record",
       "published_at": "2026-12-02",
       "publisher": "cve-org",
@@ -599,11 +754,11 @@
     },
     {
       "id": "s3",
-      "title": "CVE-2026-80325",
+      "title": "CVE-2026-80326 Ping Identity PingIDM",
       "title_en": null,
       "language": "en",
       "outlet": "CVE Program",
-      "url": "https://www.cve.org/CVERecord?id=CVE-2026-80325",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-80326",
       "source_type": "cve_record",
       "published_at": "2026-12-02",
       "publisher": "cve-org",
@@ -611,17 +766,257 @@
       "tier": 1,
       "state_label": null,
       "seen_as": "pack"
+    },
+    {
+      "id": "s4",
+      "title": "PingIDM security advisory SECADV202607",
+      "title_en": null,
+      "language": "en",
+      "outlet": "Ping Identity",
+      "url": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
+      "source_type": "other",
+      "published_at": null,
+      "publisher": "host:support.pingidentity.com",
+      "publisher_name": "support.pingidentity.com",
+      "tier": 3,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s5",
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "source_type": "press",
+      "published_at": "2026-12-05T13:51:00+08:00",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s6",
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads",
+      "source_type": "press",
+      "published_at": "2026-12-05T05:56:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s7",
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "source_type": "press",
+      "published_at": "2026-12-06T01:28:00+08:00",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s8",
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "source_type": "press",
+      "published_at": "2026-12-06T02:12:00+08:00",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s9",
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet",
+      "source_type": "press",
+      "published_at": "2026-12-06T03:29:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s10",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "title_en": null,
+      "language": "en",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+      "source_type": "press",
+      "published_at": "2026-12-06T04:22:00+08:00",
+      "publisher": "techcrunch",
+      "publisher_name": "TechCrunch",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s11",
+      "title": "CVE-2026-144884 D-Link DIR-505 Web UI webfile_cgi.cgi get_input_entries stack-based overflow",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-144884",
+      "source_type": "cve_record",
+      "published_at": "2026-12-04",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s12",
+      "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure",
+      "source_type": "press",
+      "published_at": "2026-12-04T18:51:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s13",
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august",
+      "source_type": "press",
+      "published_at": "2026-12-04T18:50:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s14",
+      "title": "OpenEMR healthcare software bugs exploited for credential theft",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft",
+      "source_type": "press",
+      "published_at": "2026-12-04T21:05:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s15",
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings",
+      "source_type": "press",
+      "published_at": "2026-12-05T02:09:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s16",
+      "title": "【資安週報】1130~1204,AI研究新進展引發密碼學安全疑慮,PQC轉型更顯迫切,多國政府近期也相繼揭露AI網攻事件",
+      "title_en": "Weekly security roundup, 30 Nov to 4 Dec: AI cryptography research raises concerns, governments disclose AI attacks",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181026",
+      "source_type": "press",
+      "published_at": "2026-12-04T16:30:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s17",
+      "title": "施設運営管理システムに不正アクセス、個人情報が流出 - ミズノ",
+      "title_en": "Unauthorized access to facility management system, personal data leaked: Mizuno",
+      "language": "ja",
+      "outlet": "Security NEXT",
+      "url": "https://security-next.com/193768",
+      "source_type": "press",
+      "published_at": "2026-12-04T20:36:00+08:00",
+      "publisher": "security-next",
+      "publisher_name": "Security NEXT",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s18",
+      "title": "JR東日本グループのビューカード会員サイトで個人情報流出",
+      "title_en": "Personal data leaked from JR East group View Card member site",
+      "language": "ja",
+      "outlet": "Security NEXT",
+      "url": "https://security-next.com/193707",
+      "source_type": "press",
+      "published_at": "2026-12-04T21:32:00+08:00",
+      "publisher": "security-next",
+      "publisher_name": "Security NEXT",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s19",
+      "title": "工場見学予約システムで予約者情報流出の可能性 - 三菱自動車",
+      "title_en": "Possible leak of factory-tour booking data: Mitsubishi Motors",
+      "language": "ja",
+      "outlet": "Security NEXT",
+      "url": "https://security-next.com/193636",
+      "source_type": "press",
+      "published_at": "2026-12-04T21:20:00+08:00",
+      "publisher": "security-next",
+      "publisher_name": "Security NEXT",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
     }
   ],
   "computed": {
-    "word_count": 656,
-    "reading_minutes": 3,
-    "item_count": 3,
+    "word_count": 1006,
+    "reading_minutes": 5,
+    "item_count": 5,
     "ai_linked": {
-      "linked": 0,
-      "total": 3
+      "linked": 2,
+      "total": 5
     },
-    "source_count": 3,
-    "publisher_count": 1
+    "source_count": 19,
+    "publisher_count": 9
   }
 }
