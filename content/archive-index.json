@@ -2,6 +2,13 @@
   "schema_version": 1,
   "editions": [
     {
+      "date": "2026-12-06",
+      "edition": "data_only",
+      "published_at": "2026-12-06T04:31:11+08:00",
+      "item_count": 3,
+      "corrected": false
+    },
+    {
       "date": "2026-12-05",
       "edition": "partial",
       "published_at": "2026-12-05T04:33:47+08:00",
@@ -3542,7 +3549,8 @@
     "https://cve.org/CVERecord?id=CVE-2026-139934": {
       "first_cited": "2026-12-05",
       "item_ids": [
-        "2026-12-05/cve-2026-139934"
+        "2026-12-05/cve-2026-139934",
+        "2026-12-06/cve-2026-139934"
       ],
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-12-05T04:33:52+08:00",
@@ -3725,6 +3733,24 @@
         "result": "ok",
         "http": 200
       }
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-80326": {
+      "first_cited": "2026-12-06",
+      "item_ids": [
+        "2026-12-06/cve-2026-80326"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-80325": {
+      "first_cited": "2026-12-06",
+      "item_ids": [
+        "2026-12-06/cve-2026-80325"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
     }
   }
 }

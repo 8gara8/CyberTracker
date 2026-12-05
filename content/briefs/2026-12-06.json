@@ -1,0 +1,627 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-06",
+  "edition": "data_only",
+  "generated_at": "2026-12-06T04:30:53+08:00",
+  "published_at": "2026-12-06T04:31:11+08:00",
+  "data_only_published_at": "2026-12-06T04:31:11+08:00",
+  "late": false,
+  "data_cutoff_utc": "2026-12-04",
+  "lead": [],
+  "angle": null,
+  "regions": {
+    "rows": [
+      {
+        "code": "US",
+        "level": "elevated",
+        "computed_level": "elevated",
+        "previous_level": "elevated",
+        "change": "same",
+        "rule_id": "campaign-target",
+        "reason": "Campaign naming the region: Perplexity says an autonomous AI agent tried to steal its cloud credentials",
+        "item_ids": [
+          "camp-ai-agent-us-2026-12"
+        ],
+        "fired": [
+          {
+            "rule_id": "campaign-target",
+            "level": "elevated",
+            "item_ids": [
+              "camp-ai-agent-us-2026-12"
+            ],
+            "signal_ids": []
+          }
+        ],
+        "raised": null
+      },
+      {
+        "code": "EU",
+        "level": "high",
+        "computed_level": "high",
+        "previous_level": "high",
+        "change": "same",
+        "rule_id": "agency-alert",
+        "reason": "ANSSI and CERT-FR emergency alert: Multiples vulnérabilités dans Mitel MiCollab (02 décembre 2026)",
+        "item_ids": [],
+        "fired": [
+          {
+            "rule_id": "agency-alert",
+            "level": "high",
+            "item_ids": [],
+            "signal_ids": [
+              "sig-20261203-1"
+            ]
+          },
+          {
+            "rule_id": "serious-victim",
+            "level": "elevated",
+            "item_ids": [
+              "inc-finance-fr-2026-12"
+            ],
+            "signal_ids": []
+          }
+        ],
+        "raised": null
+      },
+      {
+        "code": "TW",
+        "level": "elevated",
+        "computed_level": "elevated",
+        "previous_level": "elevated",
+        "change": "same",
+        "rule_id": "campaign-target",
+        "reason": "Campaign naming the region: Apiiro: hacking group ran Taiwan espionage through public GitHub repositories",
+        "item_ids": [
+          "camp-espionage-tw-2026-12"
+        ],
+        "fired": [
+          {
+            "rule_id": "campaign-target",
+            "level": "elevated",
+            "item_ids": [
+              "camp-espionage-tw-2026-12"
+            ],
+            "signal_ids": []
+          }
+        ],
+        "raised": null
+      },
+      {
+        "code": "JP",
+        "level": "high",
+        "computed_level": "high",
+        "previous_level": "high",
+        "change": "same",
+        "rule_id": "agency-alert",
+        "reason": "JPCERT/CC emergency alert: Alert: OS command injection vulnerability in Movable Type (CVE-2026-125615)",
+        "item_ids": [
+          "cve-2026-125615"
+        ],
+        "fired": [
+          {
+            "rule_id": "agency-alert",
+            "level": "high",
+            "item_ids": [
+              "cve-2026-125615"
+            ],
+            "signal_ids": [
+              "sig-20261202-1"
+            ]
+          },
+          {
+            "rule_id": "home-cert-exploitation",
+            "level": "elevated",
+            "item_ids": [
+              "cve-2026-125615"
+            ],
+            "signal_ids": []
+          }
+        ],
+        "raised": null
+      }
+    ],
+    "global": {
+      "item_count": 3
+    },
+    "signals": [
+      {
+        "id": "sig-20261202-1",
+        "type": "agency_alert",
+        "region": "JP",
+        "date": "2026-12-01",
+        "publisher": "jpcert",
+        "url": "https://jpcert.or.jp/at/2026/at260036.html",
+        "title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性(CVE-2026-125615)に関する注意喚起 (公開)",
+        "cve_ids": [
+          "CVE-2026-125615"
+        ]
+      },
+      {
+        "id": "sig-20261203-1",
+        "type": "agency_alert",
+        "region": "EU",
+        "date": "2026-12-02",
+        "publisher": "anssi",
+        "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018",
+        "title": "Multiples vulnérabilités dans Mitel MiCollab (02 décembre 2026)",
+        "cve_ids": [
+          "CVE-2026-133275"
+        ]
+      }
+    ]
+  },
+  "gap": {
+    "headline": "34% of recently disclosed flaws on CISA's exploited list were already being exploited when disclosed (2023–24: 37%, no clear change). For the rest, CISA confirmed exploitation after a median 14 days (2023–24: 21, faster). 182 such flaws were listed in 26 weeks, more than twice the 2023–24 pace (all CISA listings: 2.2 times).",
+    "second_line": "Flood: 50,800 new CVE records in 13 weeks, 5.9 times the 2023–24 pace (5.7 times excluding the Linux kernel). AI-credited: 902 in 13 weeks, 470 excluding Anthropic (a lower bound).",
+    "status": "ok",
+    "metrics_file": "metrics/2026-12-06.json",
+    "metrics_sha256": "2f4a877d2457a636af3a8fac5707991eef7255e8309fe57eb76dc6e8311ba554",
+    "as_of": "2026-12-04"
+  },
+  "items": [
+    {
+      "id": "cve-2026-139934",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists CVE-2026-139934 in Microsoft Azure API Management (APIM) as exploited",
+      "summary": "CISA added CVE-2026-139934, a flaw in Microsoft Azure API Management (APIM), to its list of exploited flaws on 4 Dec 2026 (US date). The CVE record was published on 3 Dec 2026.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "unassessed",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-139934"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s1"
+      ],
+      "first_seen": "2026-12-05",
+      "vendor": {
+        "id": "microsoft",
+        "name": "Microsoft",
+        "country": "US"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-139934",
+          "date_published": "2026-12-03",
+          "date_updated": "2026-12-05",
+          "assigner": "microsoft",
+          "vendor": {
+            "id": "microsoft",
+            "name": "Microsoft",
+            "country": "US"
+          },
+          "product": "Azure API Management (APIM)",
+          "title": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+          "cvss": {
+            "score": 9.8,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.02769,
+            "percentile": 0.86803,
+            "date": "2026-12-05"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-03"
+          },
+          "kev": {
+            "date_added": "2026-12-04",
+            "due_date": "2026-12-07",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.04"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-04",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139934"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-06T04:31:11+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-80326",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists CVE-2026-80326 in Ping Identity PingIDM as exploited",
+      "summary": "CISA added CVE-2026-80326, a flaw in Ping Identity PingIDM, to its list of exploited flaws on 4 Dec 2026 (US date). The CVE record was published on 2 Dec 2026.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "unassessed",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-80326"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s2"
+      ],
+      "first_seen": "2026-12-06",
+      "vendor": {
+        "id": null,
+        "name": "Ping Identity",
+        "country": null
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-80326",
+          "date_published": "2026-12-02",
+          "date_updated": "2026-12-05",
+          "assigner": "Ping Identity",
+          "vendor": {
+            "id": null,
+            "name": "Ping Identity",
+            "country": null
+          },
+          "product": "PingIDM",
+          "title": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+          "cvss": {
+            "score": 9.3,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.02359,
+            "percentile": 0.84331,
+            "date": "2026-12-05"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "no",
+            "technical_impact": "total",
+            "date": "2026-12-04"
+          },
+          "kev": {
+            "date_added": "2026-12-04",
+            "due_date": "2026-12-07",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.04"
+          },
+          "credits": [
+            "Bruno Mendes (s3np41k1r1t0)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-04",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80326"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-06T04:31:11+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-80325",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists CVE-2026-80325 in Ping Identity PingIDM as exploited",
+      "summary": "CISA added CVE-2026-80325, a flaw in Ping Identity PingIDM, to its list of exploited flaws on 4 Dec 2026 (US date). The CVE record was published on 2 Dec 2026.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "unassessed",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-80325"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s3"
+      ],
+      "first_seen": "2026-12-06",
+      "vendor": {
+        "id": null,
+        "name": "Ping Identity",
+        "country": null
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-80325",
+          "date_published": "2026-12-02",
+          "date_updated": "2026-12-05",
+          "assigner": "Ping Identity",
+          "vendor": {
+            "id": null,
+            "name": "Ping Identity",
+            "country": null
+          },
+          "product": "PingIDM",
+          "title": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+          "cvss": {
+            "score": 9.3,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.02859,
+            "percentile": 0.87223,
+            "date": "2026-12-05"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "no",
+            "technical_impact": "total",
+            "date": "2026-12-04"
+          },
+          "kev": {
+            "date_added": "2026-12-04",
+            "due_date": "2026-12-07",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.04"
+          },
+          "credits": [
+            "Bruno Mendes (s3np41k1r1t0)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-04",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80325"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-06T04:31:11+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    }
+  ],
+  "actors_seen": [],
+  "taiwan_lens": {
+    "analysis": "",
+    "item_ids": [],
+    "source_ids": [],
+    "rows": [
+      {
+        "row": "gov_infra",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "home_vendors",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "chips_defence",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "cables_telecom",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "influence_ops",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "china_axis",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      }
+    ],
+    "japan": {
+      "text": null,
+      "item_ids": [],
+      "source_ids": []
+    },
+    "kev_lines": {
+      "tw": {
+        "d30_n": 1,
+        "d90_n": 2,
+        "text": "KEV additions for Taiwanese vendors: 1 in 30 days, 2 in 90, to 4 Dec (US date)."
+      },
+      "jp": {
+        "d30_n": 0,
+        "d90_n": 0,
+        "text": "KEV additions for Japanese vendors: 0 in 30 days, 0 in 90, to 4 Dec (US date)."
+      }
+    },
+    "kev_note": "Absence from CISA's list does not mean not exploited.",
+    "watch_windows": []
+  },
+  "scoreboard": {
+    "entries": [],
+    "last": {
+      "entry_id": "SE-0006",
+      "date": "2026-12-05",
+      "claim_id": "SB-04",
+      "claim_text": "AI flaw-finding keeps scaling beyond Anthropic: at the end of 2027 the 13-week count of AI-credited flaws excluding Anthropic is at least 450 (224 in the 13 weeks to 8 Nov 2026)."
+    }
+  },
+  "week_in_review": null,
+  "corrections": [],
+  "elsewhere": [],
+  "epss_movers": [
+    {
+      "cve_id": "CVE-2026-43284",
+      "score": 0.99265,
+      "delta_7d": 0.96795,
+      "percentile": 0.99937
+    },
+    {
+      "cve_id": "CVE-2025-49706",
+      "score": 0.99801,
+      "delta_7d": 0.96397,
+      "percentile": 0.99957
+    },
+    {
+      "cve_id": "CVE-2025-6218",
+      "score": 0.98795,
+      "delta_7d": 0.96018,
+      "percentile": 0.99926
+    },
+    {
+      "cve_id": "CVE-2023-2442",
+      "score": 0.96058,
+      "delta_7d": 0.95139,
+      "percentile": 0.99873
+    },
+    {
+      "cve_id": "CVE-2022-2024",
+      "score": 0.97839,
+      "delta_7d": 0.93617,
+      "percentile": 0.99906
+    }
+  ],
+  "feeds_stale": [],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "CVE-2026-139934",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-139934",
+      "source_type": "cve_record",
+      "published_at": "2026-12-03",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s2",
+      "title": "CVE-2026-80326",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-80326",
+      "source_type": "cve_record",
+      "published_at": "2026-12-02",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s3",
+      "title": "CVE-2026-80325",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-80325",
+      "source_type": "cve_record",
+      "published_at": "2026-12-02",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    }
+  ],
+  "computed": {
+    "word_count": 656,
+    "reading_minutes": 3,
+    "item_count": 3,
+    "ai_linked": {
+      "linked": 0,
+      "total": 3
+    },
+    "source_count": 3,
+    "publisher_count": 1
+  }
+}

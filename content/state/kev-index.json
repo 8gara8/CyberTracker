@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03",
-  "catalog_version": "2026.12.03",
+  "updated_at": "2026-12-04",
+  "catalog_version": "2026.12.04",
   "entries": [
     [
       "CVE-2010-5326",
@@ -16300,6 +16300,33 @@
       "Acronis Backup",
       "2026-12-03",
       "Acronis",
+      "unknown"
+    ],
+    [
+      "CVE-2026-80325",
+      "2026-12-04",
+      "Ping Identity",
+      "PingIDM",
+      "2026-12-02",
+      "Ping Identity",
+      "unknown"
+    ],
+    [
+      "CVE-2026-80326",
+      "2026-12-04",
+      "Ping Identity",
+      "PingIDM",
+      "2026-12-02",
+      "Ping Identity",
+      "unknown"
+    ],
+    [
+      "CVE-2026-139934",
+      "2026-12-04",
+      "Microsoft",
+      "Azure API Management (APIM)",
+      "2026-12-03",
+      "microsoft",
       "unknown"
     ]
   ]

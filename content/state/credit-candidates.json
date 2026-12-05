@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "prefilter_sha256": "4d13c88890d20a99cad542683a02c59381dab4e72378caa5b4f6d116983ee58b",
   "candidates": [
     [
@@ -6700,6 +6700,12 @@
       "Khaled Suliman of AISLE Research"
     ],
     [
+      "CVE-2026-92728",
+      "2026-12-04",
+      "cna.credits",
+      "Red Hat would like to thank Aisle Research, Andrew Hamilton, Dickson Wu, Shubham Antil (Octane Security), Yasuaki Torimaru, and aniziki for reporting this issue."
+    ],
+    [
       "CVE-2026-92729",
       "2026-09-16",
       "cna.credits",
@@ -9320,6 +9326,12 @@
       "2026-11-09",
       "cna.credits",
       "MopMonk-AI"
+    ],
+    [
+      "CVE-2026-120376",
+      "2026-12-04",
+      "cna.credits",
+      "Red Hat would like to thank AISLE Research for reporting this issue."
     ],
     [
       "CVE-2026-120665",
@@ -12058,8 +12070,26 @@
       "Stanislav Fort (AISLE Research)"
     ],
     [
+      "CVE-2026-144463",
+      "2026-12-04",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research); bayramshirinov"
+    ],
+    [
       "CVE-2026-144464",
       "2026-12-03",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144466",
+      "2026-12-04",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144467",
+      "2026-12-04",
       "cna.credits",
       "Pavel Kohout (AISLE Research)"
     ],
@@ -12148,6 +12178,12 @@
       "Stanislav Fort (AISLE Research)"
     ],
     [
+      "CVE-2026-144498",
+      "2026-12-04",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
       "CVE-2026-144499",
       "2026-12-03",
       "cna.credits",
@@ -12158,6 +12194,54 @@
       "2026-12-03",
       "cna.credits",
       "Stanislav Fort (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144660",
+      "2026-12-04",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144661",
+      "2026-12-04",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144662",
+      "2026-12-04",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144663",
+      "2026-12-04",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144664",
+      "2026-12-04",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144665",
+      "2026-12-04",
+      "cna.credits",
+      "Stanislav Fort (AISLE Research); Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-145249",
+      "2026-12-04",
+      "cna.credits",
+      "Claude Fable 5.2"
+    ],
+    [
+      "CVE-2026-145314",
+      "2026-12-04",
+      "cna.credits",
+      "Claude (Anthropic)"
     ]
   ]
 }
