@@ -1,14 +1,47 @@
 {
   "schema_version": 1,
   "date": "2026-12-07",
-  "edition": "data_only",
-  "generated_at": "2026-12-07T04:30:58+08:00",
-  "published_at": "2026-12-07T04:31:14+08:00",
+  "edition": "full",
+  "generated_at": "2026-12-07T04:40:00+08:00",
+  "published_at": "2026-12-07T04:33:33+08:00",
   "data_only_published_at": "2026-12-07T04:31:14+08:00",
   "late": false,
   "data_cutoff_utc": "2026-12-05",
-  "lead": [],
-  "angle": null,
+  "lead": [
+    {
+      "text": "Australia's Monash IVF Group says an attacker copied health and treatment data on some patients.",
+      "item_ids": [
+        "inc-health-au-2026-12"
+      ],
+      "gap": false
+    },
+    {
+      "text": "Principal Financial Group took all its systems offline after finding suspicious activity on 2 December, it told BleepingComputer.",
+      "item_ids": [
+        "inc-finance-us-2026-12"
+      ],
+      "gap": false
+    },
+    {
+      "text": "IBM rates a remote code-execution flaw in AIX at CVSS 9.8 and has issued fixes, with no exploitation reported.",
+      "item_ids": [
+        "cve-2026-119106"
+      ],
+      "gap": false
+    }
+  ],
+  "angle": {
+    "text": "In the 26 weeks to 5 Dec, CISA's median wait from disclosure to listing a flaw as exploited was 14 days.",
+    "source_id": null,
+    "metric_path": "window.w26.after_disclosure_median_days",
+    "as_of": "2026-12-05",
+    "counterpoint": "CISA's listing date lags exploitation, and the Monash IVF breach reported today used a website flaw and social engineering, with no AI role reported.",
+    "counterpoint_source_ids": [
+      "s1"
+    ],
+    "claim_id": "SB-05",
+    "claim_text": "Exploitation speeds up: at the end of 2027 the whole 80% range of the 26-week median days from disclosure to CISA's exploited list is under 15 days (13 to 22 on 8 Nov 2026; 2023 to 2024: 15 to 36)."
+  },
   "regions": {
     "rows": [
       {
@@ -18,7 +51,7 @@
         "previous_level": "elevated",
         "change": "same",
         "rule_id": "campaign-target",
-        "reason": "Campaign naming the region: FBI warns hackers use autonomous AI frameworks against government targets,…",
+        "reason": "Campaign naming the region: FBI urges automated defences against AI-driven attack frameworks",
         "item_ids": [
           "camp-autonomous-ai-global-2026-12",
           "camp-ai-agent-us-2026-12"
@@ -123,7 +156,7 @@
       }
     ],
     "global": {
-      "item_count": 0
+      "item_count": 4
     },
     "signals": [
       {
@@ -160,10 +193,310 @@
     "metrics_sha256": "e277efb183477e37ff3d9a21f900cfcf0d4d4f7541ef4c593c555e3799bc2088",
     "as_of": "2026-12-05"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "inc-health-au-2026-12",
+      "kind": "breach",
+      "headline": "Monash IVF says hackers copied patient health and fertility treatment data",
+      "summary": "Monash IVF Group says an attacker used a website vulnerability and social engineering to copy health and treatment data on some patients. It found the incident on 1 and 2 December. How many people are affected is not yet known.",
+      "why_it_matters": "A conventional route with no reported AI role, which cuts against reading every breach as AI-driven.",
+      "severity": "high",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "Monash IVF Group",
+        "description": "an Australian fertility provider",
+        "sector": "health",
+        "country": "AU",
+        "impact": "Health and treatment data copied for some patients",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s1"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s1"
+      ],
+      "first_seen": "2026-12-07",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-119106",
+      "kind": "critical_flaw",
+      "headline": "IBM patches CVSS 9.8 heap overflow in AIX and PowerVM VIOS",
+      "summary": "IBM's bulletin rates a heap-based buffer overflow in AIX 7.2 and 7.3 and VIOS 4.1 at CVSS 9.8, IBM's own score. A remote attacker could run code. IBM lists interim fixes and no workaround. The bulletin does not say it is exploited.",
+      "why_it_matters": "A remote code-execution flaw with a fix available and no known exploitation; whether customers patch quickly is the open question.",
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "US",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-119106"
+      ],
+      "release_id": null,
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-119106",
+          "kind": "patched",
+          "basis": "vendor_advisory",
+          "date": "2026-11-30",
+          "source_id": "s2"
+        }
+      ],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "first_seen": "2026-12-07",
+      "vendor": {
+        "id": "ibm",
+        "name": "IBM",
+        "country": "US"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-119106",
+          "date_published": "2026-12-03",
+          "date_updated": "2026-12-06",
+          "assigner": "ibm",
+          "vendor": {
+            "id": "ibm",
+            "name": "IBM",
+            "country": "US"
+          },
+          "product": "AIX",
+          "title": "IBM AIX and PowerVM VIOS Buffer Overflow",
+          "cvss": {
+            "score": 9.8,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.01116,
+            "percentile": 0.67217,
+            "date": "2026-12-06"
+          },
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-04"
+          },
+          "kev": null,
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": "2026-11-30",
+          "patch": {
+            "date": "2026-11-30",
+            "basis": "vendor_advisory",
+            "source_url": "https://ibm.com/support/pages/node/7298611"
+          },
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-07T04:33:33+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-finance-us-2026-12",
+      "kind": "breach",
+      "headline": "Principal Financial Group takes systems offline after cyberattack",
+      "summary": "Principal Financial Group told BleepingComputer it found suspicious activity on 2 December and took all systems offline. Portals, the app and call centres were affected. It says its investigation has found no impact on customer data. The attack type and cause are not disclosed.",
+      "why_it_matters": "A multi-day outage at a large retirement and insurance provider; the cause and any data loss are still unknown.",
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "US"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "Principal Financial Group",
+        "description": "a US insurance and retirement services provider",
+        "sector": "finance",
+        "country": "US",
+        "impact": "Systems offline since 2 December; company reports no customer data impact",
+        "disruption": true,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s4"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s4"
+      ],
+      "first_seen": "2026-12-07",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-analytics-global-2026-12",
+      "kind": "breach",
+      "headline": "Mixpanel discloses new breach through third-party software flaw",
+      "summary": "Mixpanel says attackers exploited a flaw in third-party open-source software to reach its systems. It has not said how many customers or what data.",
+      "why_it_matters": "It follows a November 2025 incident; scope is unknown, so it stays at Watch.",
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "Mixpanel",
+        "description": "an analytics platform provider",
+        "sector": "technology",
+        "country": null,
+        "impact": "Unauthorised access via third-party software flaw; scope undisclosed",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s6"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s6"
+      ],
+      "first_seen": "2026-12-07",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "camp-autonomous-ai-global-2026-12",
+      "kind": "campaign",
+      "headline": "FBI urges automated defences against AI-driven attack frameworks",
+      "summary": "The FBI says AI-driven frameworks, including ARTEX, have been used against government targets since at least October, per BleepingComputer. It names no actors.",
+      "why_it_matters": "New is the FBI's advice to automate incident response, which treats attacker speed as the problem.",
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "ai_weapon",
+      "ai_role_secondary": null,
+      "ai_confidence": "reported",
+      "ai_claimant": null,
+      "ai_evidence": [
+        {
+          "source_id": "s5",
+          "quote": "hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "government",
+      "regions": [
+        "US",
+        "GLOBAL"
+      ],
+      "topics": [
+        "government",
+        "ot_cni"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s5"
+      ],
+      "first_seen": "2026-12-06",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    }
+  ],
   "actors_seen": [],
   "taiwan_lens": {
-    "analysis": "",
+    "analysis": "No fresh Taiwan-relevant development today; the rows below still apply.",
     "item_ids": [],
     "source_ids": [],
     "rows": [
@@ -233,52 +566,262 @@
       "claim_text": "AI flaw-finding keeps scaling beyond Anthropic: at the end of 2027 the 13-week count of AI-credited flaws excluding Anthropic is at least 450 (224 in the 13 weeks to 8 Nov 2026)."
     }
   },
-  "week_in_review": null,
+  "week_in_review": {
+    "text": "On the flood, the week held firm: new CVE records ran 6.0 times the 2023–24 pace over 13 weeks to 5 Dec. On exploitation the data were mixed. CISA's median wait from disclosure to listing was 14 days against 21 in 2023–24, but 34% of listed flaws were already exploited at disclosure against 37%, no clear change. Reports of attackers using AI kept arriving, including an FBI warning on autonomous frameworks, but most rest on statements by the victims or agencies involved, not independent measurement. Whether defenders patch faster is still not measurable from public data.",
+    "strongest_against": {
+      "text": "OpenAI and Anthropic say the cryptography weaknesses their AI testing found are not an immediate threat, per TechCrunch on 5 Dec, which tempers the week's alarm over AI-found flaws.",
+      "claim_id": null,
+      "source_ids": [
+        "s7"
+      ]
+    },
+    "from": "2026-11-30",
+    "to": "2026-12-06",
+    "table": [
+      {
+        "claim_id": "SB-01",
+        "text": "AI-credited flaws reach CISA's exploited list no more often than other flaws.",
+        "status": "open",
+        "zone": "no_reading",
+        "reading_text": null,
+        "reading_as_of": null
+      },
+      {
+        "claim_id": "SB-02",
+        "text": "By the end of 2028, AI-powered malware is used in a ransomware attack on UK critical national infrastructure, as the UK government or the NCSC publicly confirms.",
+        "status": "open",
+        "zone": "no_reading",
+        "reading_text": null,
+        "reading_as_of": null
+      },
+      {
+        "claim_id": "SB-03",
+        "text": "The flood of new flaws is lasting, not a passing wave: at the end of 2028 the 13-week count of new CVE records is still at least 300% above (4 times) its 2023 to 2024 average (+432.6% on 8 Nov 2026).",
+        "status": "open",
+        "zone": "support",
+        "reading_text": "+498.1%",
+        "reading_as_of": "2026-12-05"
+      },
+      {
+        "claim_id": "SB-04",
+        "text": "AI flaw-finding keeps scaling beyond Anthropic: at the end of 2027 the 13-week count of AI-credited flaws excluding Anthropic is at least 450 (224 in the 13 weeks to 8 Nov 2026).",
+        "status": "open",
+        "zone": "support",
+        "reading_text": "472",
+        "reading_as_of": "2026-12-05"
+      },
+      {
+        "claim_id": "SB-05",
+        "text": "Exploitation speeds up: at the end of 2027 the whole 80% range of the 26-week median days from disclosure to CISA's exploited list is under 15 days (13 to 22 on 8 Nov 2026; 2023 to 2024: 15 to 36).",
+        "status": "open",
+        "zone": "between",
+        "reading_text": "14 (80% range 10 to 19)",
+        "reading_as_of": "2026-12-05"
+      },
+      {
+        "claim_id": "SB-06",
+        "text": "AI agents prove hard to control: by the end of 2028 an authority in the US, UK, EU, Japan or Taiwan reports a new case of an AI agent causing a breach without its owner's consent.",
+        "status": "open",
+        "zone": "no_reading",
+        "reading_text": null,
+        "reading_as_of": null
+      },
+      {
+        "claim_id": "SB-07",
+        "text": "Unpatched holes get exploited more: Verizon's 2028 Data Breach Investigations Report puts exploited vulnerabilities above 31% of breaches with a known way in (2026 report: 31%).",
+        "status": "open",
+        "zone": "no_reading",
+        "reading_text": null,
+        "reading_as_of": null
+      },
+      {
+        "claim_id": "SB-08",
+        "text": "Geopolitics turns AI flaw-finding into a state weapon: by the end of 2028 the US, UK, Japan, Taiwan, the EU or an EU state blames a foreign state for a new intrusion using AI to find or exploit flaws.",
+        "status": "open",
+        "zone": "no_reading",
+        "reading_text": null,
+        "reading_as_of": null
+      }
+    ]
+  },
   "corrections": [],
-  "elsewhere": [],
-  "epss_movers": [
+  "elsewhere": [
     {
-      "cve_id": "CVE-2026-43284",
-      "score": 0.99265,
-      "delta_7d": 0.96795,
-      "percentile": 0.99937
+      "title": "Canadian cyber centre warns two Veeam console flaws are exploited, The Hacker News reports",
+      "source_id": "s8"
     },
     {
-      "cve_id": "CVE-2025-49706",
-      "score": 0.99801,
-      "delta_7d": 0.96397,
-      "percentile": 0.99957
+      "title": "Google Chrome to distrust P-256 CA keys from March 2027",
+      "source_id": "s9"
     },
     {
-      "cve_id": "CVE-2025-6218",
-      "score": 0.98795,
-      "delta_7d": 0.96018,
-      "percentile": 0.99926
-    },
-    {
-      "cve_id": "CVE-2023-2442",
-      "score": 0.96058,
-      "delta_7d": 0.95139,
-      "percentile": 0.99874
-    },
-    {
-      "cve_id": "CVE-2022-2024",
-      "score": 0.97839,
-      "delta_7d": 0.93617,
-      "percentile": 0.99906
+      "title": "GL.iNet admits using reverse shells on customer routers during breach response",
+      "source_id": "s10"
     }
   ],
+  "epss_movers": [],
   "feeds_stale": [],
-  "sources": [],
-  "computed": {
-    "word_count": 473,
-    "reading_minutes": 2,
-    "item_count": 0,
-    "ai_linked": {
-      "linked": 0,
-      "total": 0
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data",
+      "source_type": "press",
+      "published_at": "2026-12-06T23:13:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
     },
-    "source_count": 0,
-    "publisher_count": 0
+    {
+      "id": "s2",
+      "title": "IBM Security Bulletin: AIX and PowerVM VIOS buffer overflow (CVE-2026-119106)",
+      "title_en": null,
+      "language": "en",
+      "outlet": "IBM",
+      "url": "https://ibm.com/support/pages/node/7298611",
+      "source_type": "vendor_advisory",
+      "published_at": "2026-11-30",
+      "publisher": "vendor:ibm",
+      "publisher_name": "IBM",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s3",
+      "title": "CVE-2026-119106: IBM AIX and PowerVM VIOS Buffer Overflow",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-119106",
+      "source_type": "cve_record",
+      "published_at": "2026-12-03",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s4",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline",
+      "source_type": "press",
+      "published_at": "2026-12-07T02:36:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s5",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks",
+      "source_type": "press",
+      "published_at": "2026-12-07T01:23:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s6",
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers",
+      "source_type": "press",
+      "published_at": "2026-12-06T04:33:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s7",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'",
+      "title_en": null,
+      "language": "en",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+      "source_type": "press",
+      "published_at": "2026-12-06T04:22:00+08:00",
+      "publisher": "techcrunch",
+      "publisher_name": "TechCrunch",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s8",
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "source_type": "press",
+      "published_at": "2026-12-05T19:04:00+08:00",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s9",
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "source_type": "press",
+      "published_at": "2026-12-05T19:17:00+08:00",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s10",
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response",
+      "source_type": "press",
+      "published_at": "2026-12-05T23:05:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    }
+  ],
+  "computed": {
+    "word_count": 921,
+    "reading_minutes": 4,
+    "item_count": 5,
+    "ai_linked": {
+      "linked": 1,
+      "total": 5
+    },
+    "source_count": 10,
+    "publisher_count": 5
   }
 }
