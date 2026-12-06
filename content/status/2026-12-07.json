@@ -9,11 +9,11 @@
       "started_at": "2026-12-07T04:30:51+08:00",
       "finished_at": null,
       "outcome": null,
-      "edition": null,
+      "edition": "data_only",
       "error_code": null,
       "code_commit": "e04a7688a756832bf699afe2cb20702563720a54",
       "data_cutoff_utc": "2026-12-05",
-      "data_only_published_at": null,
+      "data_only_published_at": "2026-12-07T04:31:14+08:00",
       "full_published_at": null,
       "late": false,
       "stages": [
@@ -26,22 +26,22 @@
         },
         {
           "id": "collect",
-          "status": "skipped",
-          "started_at": null,
-          "ended_at": null,
+          "status": "ok",
+          "started_at": "2026-12-07T04:30:58+08:00",
+          "ended_at": "2026-12-07T04:31:12+08:00",
           "note": null
         },
         {
           "id": "metrics",
-          "status": "skipped",
-          "started_at": null,
-          "ended_at": null,
-          "note": null
+          "status": "degraded",
+          "started_at": "2026-12-07T04:31:12+08:00",
+          "ended_at": "2026-12-07T04:31:13+08:00",
+          "note": "Shown with older data: fix_side."
         },
         {
           "id": "data_only",
-          "status": "skipped",
-          "started_at": null,
+          "status": "ok",
+          "started_at": "2026-12-07T04:31:14+08:00",
           "ended_at": null,
           "note": null
         },
@@ -88,7 +88,440 @@
           "note": null
         }
       ],
-      "feeds": [],
+      "feeds": [
+        {
+          "id": "kev",
+          "status": "ok",
+          "newest": "2026-12-04T18:49:17Z",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "cvelist",
+          "status": "ok",
+          "newest": "2026-12-06T18:36:27Z",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 17,
+          "note": null
+        },
+        {
+          "id": "epss",
+          "status": "ok",
+          "newest": "2026-12-06T12:03:03Z",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 10,
+          "note": null
+        },
+        {
+          "id": "ghsa",
+          "status": "ok",
+          "newest": "2026-12-06",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "nvd",
+          "status": "ok",
+          "newest": null,
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "myjvn",
+          "status": "ok",
+          "newest": "2026-12-04T03:39:00Z",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "anthropic-cvd",
+          "status": "ok",
+          "newest": "2026-11-02",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "exchange-tw",
+          "status": "ok",
+          "newest": "2026-12-04T16:00:00Z",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "exchange-tpex",
+          "status": "ok",
+          "newest": "2026-12-04T16:00:00Z",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "therecord",
+          "status": "ok",
+          "newest": "2026-12-04T21:00:00Z",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "bleepingcomputer",
+          "status": "ok",
+          "newest": "2026-12-06T18:36:49Z",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "securityweek",
+          "status": "ok",
+          "newest": "2026-12-05T18:48:22Z",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "krebs",
+          "status": "ok",
+          "newest": "2026-12-02T15:17:48Z",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "thehackernews",
+          "status": "ok",
+          "newest": "2026-12-05T18:12:30Z",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "techcrunch-security",
+          "status": "ok",
+          "newest": "2026-12-05T20:22:40Z",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "cisa-advisories",
+          "status": "ok",
+          "newest": "2026-10-19T19:18:07Z",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "cisa-alerts",
+          "status": "ok",
+          "newest": "2026-12-04T12:00:00Z",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "gtig",
+          "status": "ok",
+          "newest": "2026-11-19T14:00:00Z",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "msft-security",
+          "status": "ok",
+          "newest": "2026-12-03T17:00:00Z",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "unit42",
+          "status": "ok",
+          "newest": "2026-12-03T23:00:13Z",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "volexity",
+          "status": "ok",
+          "newest": "2026-10-16T18:27:25Z",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "project-zero",
+          "status": "ok",
+          "newest": "2026-11-23T08:00:00Z",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "google-security",
+          "status": "ok",
+          "newest": "2026-12-03T22:26:00Z",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "openai-news",
+          "status": "ok",
+          "newest": "2026-12-05T09:00:00Z",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "ncsc-uk",
+          "status": "ok",
+          "newest": "2026-12-03T12:00:00Z",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "cert-eu",
+          "status": "ok",
+          "newest": "2026-11-18T17:30:42Z",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "bsi",
+          "status": "ok",
+          "newest": "2026-12-04T09:00:00Z",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "cert-fr",
+          "status": "ok",
+          "newest": "2026-12-04T00:00:00Z",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "twcert-tvn",
+          "status": "ok",
+          "newest": "2026-12-04T05:56:00Z",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "focustaiwan",
+          "status": "ok",
+          "newest": "2026-12-06T12:13:35Z",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "taipeitimes",
+          "status": "ok",
+          "newest": "2026-12-07T00:00:00Z",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "cna",
+          "status": "ok",
+          "newest": "2026-12-06T02:28:19Z",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "ithome-security",
+          "status": "stale",
+          "newest": "2026-12-04T10:45:00Z",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": "2026-12-07",
+          "records": 0,
+          "note": "Stale: newest entry 2026-12-04."
+        },
+        {
+          "id": "jpcert",
+          "status": "ok",
+          "newest": "2026-12-02T00:07:00Z",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "ipa",
+          "status": "ok",
+          "newest": "2026-11-30T15:00:00Z",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "security-next",
+          "status": "stale",
+          "newest": "2026-12-04T14:54:53Z",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": "2026-12-07",
+          "records": 0,
+          "note": "Stale: newest entry 2026-12-04."
+        },
+        {
+          "id": "nhk",
+          "status": "ok",
+          "newest": "2026-12-06T20:18:50Z",
+          "checked_at": "2026-12-07T04:30:58+08:00",
+          "stale_since": null,
+          "records": 0,
+          "note": null
+        },
+        {
+          "id": "q-reuters",
+          "status": "skipped",
+          "newest": null,
+          "checked_at": "2026-12-07T04:31:12+08:00",
+          "stale_since": null,
+          "records": null,
+          "note": null
+        },
+        {
+          "id": "q-ap",
+          "status": "skipped",
+          "newest": null,
+          "checked_at": "2026-12-07T04:31:12+08:00",
+          "stale_since": null,
+          "records": null,
+          "note": null
+        },
+        {
+          "id": "q-anthropic-red",
+          "status": "skipped",
+          "newest": null,
+          "checked_at": "2026-12-07T04:31:12+08:00",
+          "stale_since": null,
+          "records": null,
+          "note": null
+        },
+        {
+          "id": "q-enisa",
+          "status": "skipped",
+          "newest": null,
+          "checked_at": "2026-12-07T04:31:12+08:00",
+          "stale_since": null,
+          "records": null,
+          "note": null
+        },
+        {
+          "id": "q-acs-tw",
+          "status": "skipped",
+          "newest": null,
+          "checked_at": "2026-12-07T04:31:12+08:00",
+          "stale_since": null,
+          "records": null,
+          "note": null
+        },
+        {
+          "id": "q-mjib-tw",
+          "status": "skipped",
+          "newest": null,
+          "checked_at": "2026-12-07T04:31:12+08:00",
+          "stale_since": null,
+          "records": null,
+          "note": null
+        },
+        {
+          "id": "q-nsb-tw",
+          "status": "skipped",
+          "newest": null,
+          "checked_at": "2026-12-07T04:31:12+08:00",
+          "stale_since": null,
+          "records": null,
+          "note": null
+        },
+        {
+          "id": "q-nco-jp",
+          "status": "skipped",
+          "newest": null,
+          "checked_at": "2026-12-07T04:31:12+08:00",
+          "stale_since": null,
+          "records": null,
+          "note": null
+        },
+        {
+          "id": "q-npa-jp",
+          "status": "skipped",
+          "newest": null,
+          "checked_at": "2026-12-07T04:31:12+08:00",
+          "stale_since": null,
+          "records": null,
+          "note": null
+        },
+        {
+          "id": "q-nikkei",
+          "status": "skipped",
+          "newest": null,
+          "checked_at": "2026-12-07T04:31:12+08:00",
+          "stale_since": null,
+          "records": null,
+          "note": null
+        },
+        {
+          "id": "q-prc-state",
+          "status": "skipped",
+          "newest": null,
+          "checked_at": "2026-12-07T04:31:12+08:00",
+          "stale_since": null,
+          "records": null,
+          "note": null
+        }
+      ],
       "budgets": {
         "agent_seconds": 0,
         "web_fetches": 0,
@@ -99,7 +532,11 @@
         "usage": null,
         "safety_stops": 0
       },
-      "candidates": null,
+      "candidates": {
+        "ranked": 37,
+        "kept": 37,
+        "deep_read": 15
+      },
       "validation": null,
       "soft_gates": null,
       "deploy": {

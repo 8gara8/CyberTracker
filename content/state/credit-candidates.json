@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "prefilter_sha256": "4d13c88890d20a99cad542683a02c59381dab4e72378caa5b4f6d116983ee58b",
   "candidates": [
     [
@@ -3608,6 +3608,12 @@
       "2026-07-07",
       "cna.credits",
       "Pavel Kohout, Aisle Research"
+    ],
+    [
+      "CVE-2026-48963",
+      "2026-12-05",
+      "cna.credits",
+      "MopMonk-AI"
     ],
     [
       "CVE-2026-49419",
@@ -11578,6 +11584,12 @@
       "Joshua Rogers (AISLE Research)"
     ],
     [
+      "CVE-2026-135954",
+      "2026-12-05",
+      "cna.credits",
+      "Claude Martino | Patchstack Bug Bounty Program"
+    ],
+    [
       "CVE-2026-136227",
       "2026-11-24",
       "cna.credits",
@@ -12174,6 +12186,18 @@
     [
       "CVE-2026-144481",
       "2026-12-03",
+      "cna.credits",
+      "Stanislav Fort (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144488",
+      "2026-12-05",
+      "cna.credits",
+      "Stanislav Fort (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144489",
+      "2026-12-05",
       "cna.credits",
       "Stanislav Fort (AISLE Research)"
     ],
