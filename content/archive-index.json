@@ -3,9 +3,9 @@
   "editions": [
     {
       "date": "2026-12-08",
-      "edition": "data_only",
-      "published_at": "2026-12-08T04:31:16+08:00",
-      "item_count": 0,
+      "edition": "full",
+      "published_at": "2026-12-08T04:35:59+08:00",
+      "item_count": 8,
       "corrected": false
     },
     {
@@ -4055,6 +4055,200 @@
         "result": "ok",
         "http": 200
       }
+    },
+    "https://cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog": {
+      "first_cited": "2026-12-08",
+      "item_ids": [
+        "2026-12-08/cve-2026-145693"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cert.europa.eu/publications/security-advisories/2026-023": {
+      "first_cited": "2026-12-08",
+      "item_ids": [
+        "2026-12-08/cve-2026-145693"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks": {
+      "first_cited": "2026-12-08",
+      "item_ids": [
+        "2026-12-08/cve-2026-145693"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees": {
+      "first_cited": "2026-12-08",
+      "item_ids": [
+        "2026-12-08/inc-humanitarian-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017": {
+      "first_cited": "2026-12-08",
+      "item_ids": [
+        "2026-12-08/cve-2026-125690"
+      ],
+      "sha256": "bd8cdcc08e4dcfbfe0a082eafbedfb32dd743fb051eff537e8bf42041bcab3ea",
+      "hashed_at": "2026-12-08T04:35:05+08:00",
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain": {
+      "first_cited": "2026-12-08",
+      "item_ids": [
+        "2026-12-08/cve-2026-125690"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html": {
+      "first_cited": "2026-12-08",
+      "item_ids": [
+        "2026-12-08/cve-2026-125690"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software": {
+      "first_cited": "2026-12-08",
+      "item_ids": [
+        "2026-12-08/sc-software-us-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack": {
+      "first_cited": "2026-12-08",
+      "item_ids": [
+        "2026-12-08/inc-manufacturing-kr-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/lg-energy-cyberattack-factories": {
+      "first_cited": "2026-12-08",
+      "item_ids": [
+        "2026-12-08/inc-manufacturing-kr-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html": {
+      "first_cited": "2026-12-08",
+      "item_ids": [
+        "2026-12-08/camp-llm-intrusion-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181080": {
+      "first_cited": "2026-12-08",
+      "item_ids": [
+        "2026-12-08/inc-finance-tw-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cna.com.tw/news/ait/202612070012.aspx": {
+      "first_cited": "2026-12-08",
+      "item_ids": [
+        "2026-12-08/pol-nsa-ai-crypto-us-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181078": {
+      "first_cited": "2026-12-08",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181055": {
+      "first_cited": "2026-12-08",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-145894": {
+      "first_cited": "2026-12-08",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-145770": {
+      "first_cited": "2026-12-08",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://security-next.com/193816": {
+      "first_cited": "2026-12-08",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://security-next.com/193813": {
+      "first_cited": "2026-12-08",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses": {
+      "first_cited": "2026-12-08",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181081": {
+      "first_cited": "2026-12-08",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers": {
+      "first_cited": "2026-12-08",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/us-power-giant-nrg-reveals-customer-data-theft": {
+      "first_cited": "2026-12-08",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/greece-tax-portal-myaade-disruption": {
+      "first_cited": "2026-12-08",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
     }
   }
 }

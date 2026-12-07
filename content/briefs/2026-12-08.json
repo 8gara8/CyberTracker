@@ -1,14 +1,54 @@
 {
   "schema_version": 1,
   "date": "2026-12-08",
-  "edition": "data_only",
-  "generated_at": "2026-12-08T04:30:58+08:00",
-  "published_at": "2026-12-08T04:31:16+08:00",
+  "edition": "full",
+  "generated_at": "2026-12-08T04:45:00+08:00",
+  "published_at": "2026-12-08T04:35:59+08:00",
   "data_only_published_at": "2026-12-08T04:31:16+08:00",
   "late": false,
   "data_cutoff_utc": "2026-12-06",
-  "lead": [],
-  "angle": null,
+  "lead": [
+    {
+      "text": "Microsoft says attackers are exploiting an unpatched Exchange Server flaw, and CISA has listed it as exploited.",
+      "item_ids": [
+        "cve-2026-145693"
+      ],
+      "gap": false
+    },
+    {
+      "text": "The UN refugee agency says a breach exposed personal data on 660,000 people.",
+      "item_ids": [
+        "inc-humanitarian-global-2026-12"
+      ],
+      "gap": false
+    },
+    {
+      "text": "TeamViewer has patched a maximum-severity remote code execution chain and says it has no indication of exploitation.",
+      "item_ids": [
+        "cve-2026-125690"
+      ],
+      "gap": false
+    },
+    {
+      "text": "CrowdStrike reports an LLM-assisted intruder took about 9,000 MFA secrets.",
+      "item_ids": [
+        "camp-llm-intrusion-global-2026-12"
+      ],
+      "gap": false
+    }
+  ],
+  "angle": {
+    "text": "34% of recently disclosed flaws on CISA's list were already exploited at disclosure in the 26 weeks to 6 Dec.",
+    "source_id": null,
+    "metric_path": "window.w26.at_disclosure_share",
+    "as_of": "2026-12-06",
+    "counterpoint": "Severe flaws are not always exploited: TeamViewer says it has no indication its maximum-severity chain has been exploited.",
+    "counterpoint_source_ids": [
+      "s6"
+    ],
+    "claim_id": null,
+    "claim_text": null
+  },
   "regions": {
     "rows": [
       {
@@ -124,7 +164,7 @@
       }
     ],
     "global": {
-      "item_count": 0
+      "item_count": 7
     },
     "signals": [
       {
@@ -173,24 +213,502 @@
     "metrics_sha256": "a01dc5ea0c02e074686e760cdab14b76e5b1dac908675808c8ed6b41b8623a72",
     "as_of": "2026-12-06"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "cve-2026-145693",
+      "kind": "exploited_flaw",
+      "headline": "Microsoft says Exchange Server zero-day is exploited; no patch yet, CISA lists it",
+      "summary": "Microsoft says a cross-site scripting flaw in Outlook Web Access on Exchange Server is being exploited. A crafted email can run script in the reader's session. Only an emergency mitigation exists, and Exchange 2016 and 2019 get no fix. CISA lists it as exploited.",
+      "why_it_matters": "Defenders must rely on a mitigation, not a patch, while attackers already use the flaw.",
+      "severity": "high",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "US",
+        "EU",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-145693"
+      ],
+      "release_id": null,
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-145693",
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-12-07",
+          "source_id": "s1"
+        }
+      ],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "first_seen": "2026-12-08",
+      "vendor": {
+        "id": "microsoft",
+        "name": "Microsoft",
+        "country": "US"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-145693",
+          "date_published": "2026-12-07",
+          "date_updated": "2026-12-07",
+          "assigner": "microsoft",
+          "vendor": {
+            "id": "microsoft",
+            "name": "Microsoft",
+            "country": "US"
+          },
+          "product": "Microsoft Exchange Server Subscription Edition RTM",
+          "title": "Microsoft Exchange Server Spoofing Vulnerability",
+          "cvss": {
+            "score": 9.3,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N/E:F/RL:O/RC:C",
+            "scorer": "cna"
+          },
+          "epss": null,
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "no",
+            "technical_impact": "total",
+            "date": "2026-12-07"
+          },
+          "kev": null,
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-07",
+              "basis": "cert_confirmed",
+              "source_url": "https://cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-08T04:35:59+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-humanitarian-global-2026-12",
+      "kind": "breach",
+      "headline": "UN refugee agency says breach exposed data on 660,000 people",
+      "summary": "UNHCR says an attacker used a vulnerability to breach its refugee health information system, exposing personal data on 660,000 people in 11 countries. For some, sensitive health information was exposed. UNHCR does not know who did it, and no group has claimed it.",
+      "why_it_matters": "Exposed health records of displaced people can cause lasting harm, and the flaw used is not yet public.",
+      "severity": "high",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "UNHCR",
+        "description": "the UN refugee agency",
+        "sector": "other",
+        "country": null,
+        "impact": "Personal data of 660,000 people exposed, some with health data",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s4"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s4"
+      ],
+      "first_seen": "2026-12-08",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "sc-software-us-2026-12",
+      "kind": "supply_chain",
+      "headline": "HashiCorp GitHub bot accounts abused to steal CI secrets, Aikido says",
+      "summary": "Aikido says two HashiCorp bot accounts ran credential-stealing workflows in 12 repositories, reportedly taking signing keys. It found no malicious code shipped.",
+      "why_it_matters": "Stolen signing credentials mean later releases may not be trustworthy; HashiCorp had not commented.",
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "US",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s8"
+      ],
+      "first_seen": "2026-12-08",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-125690",
+      "kind": "critical_flaw",
+      "headline": "TeamViewer patches maximum-severity remote code execution chain; no exploitation seen",
+      "summary": "TeamViewer patched a flaw chain allowing unauthenticated remote code execution in Remote, Tensor and ONE. It says it has no indication of exploitation.",
+      "why_it_matters": null,
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-125690"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "first_seen": "2026-12-08",
+      "vendor": {
+        "id": null,
+        "name": "TeamViewer",
+        "country": null
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-125690",
+          "date_published": "2026-12-07",
+          "date_updated": "2026-12-07",
+          "assigner": "TV",
+          "vendor": {
+            "id": null,
+            "name": "TeamViewer",
+            "country": null
+          },
+          "product": "Full Client",
+          "title": "Critical RCE Vulnerability in Teamviewer Clients",
+          "cvss": {
+            "score": 10,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": null,
+          "ssvc": null,
+          "kev": null,
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-08T04:35:59+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-manufacturing-kr-2026-12",
+      "kind": "breach",
+      "headline": "LG Energy Solution restarts 7 of 15 plants after cyberattack halted production",
+      "summary": "A cyberattack on 6 Dec made LG Energy Solution shut its network and halt all 15 plants. TechCrunch reports 7 had restarted by Monday.",
+      "why_it_matters": null,
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "LG Energy Solution",
+        "description": "a South Korean battery maker",
+        "sector": "manufacturing",
+        "country": "KR",
+        "impact": "Worldwide production halted; 7 of 15 plants restarted",
+        "disruption": true,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s9"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s9",
+        "s10"
+      ],
+      "first_seen": "2026-12-08",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-finance-tw-2026-12",
+      "kind": "breach",
+      "headline": "Taiwan Life reports unauthorized queries on its mobile insurance system",
+      "summary": "Taiwan Life, a CTBC Financial Holding unit, reports unauthorized queries on its mobile insurance-proposal system on 4 Dec. It started forensics and notified regulators.",
+      "why_it_matters": null,
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "TW"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "Taiwan Life Insurance",
+        "description": "a Taiwanese life insurer",
+        "sector": "finance",
+        "country": "TW",
+        "impact": "Unauthorized queries; no major financial impact stated",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s12"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s12"
+      ],
+      "first_seen": "2026-12-08",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "camp-llm-intrusion-global-2026-12",
+      "kind": "campaign",
+      "headline": "CrowdStrike says LLM-assisted actor took about 9,000 MFA secrets from Apereo CAS",
+      "summary": "CrowdStrike says an unknown actor used an LLM-assisted workflow against three entities, and the attacks grew faster and more complex.",
+      "why_it_matters": null,
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "ai_weapon",
+      "ai_role_secondary": null,
+      "ai_confidence": "claimed",
+      "ai_claimant": "CrowdStrike",
+      "ai_evidence": [
+        {
+          "source_id": "s11",
+          "quote": "leveraging a large language model (LLM)-assisted workflow to target three different entities",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "self_reported",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": null,
+        "description": "three unnamed entities",
+        "sector": "other",
+        "country": null,
+        "impact": "About 9,000 MFA secrets stolen",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s11"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s11"
+      ],
+      "first_seen": "2026-12-08",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "pol-nsa-ai-crypto-us-2026-12",
+      "kind": "policy",
+      "headline": "NSA reportedly weighs curbs on AI firms' cryptography research, CNA relays Reuters",
+      "summary": "Citing unnamed sources, Reuters reports the NSA may require clearances and prior NSA review of major findings from AI-assisted code-breaking. No rule is confirmed.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "US",
+        "GLOBAL"
+      ],
+      "topics": [
+        "government"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s13"
+      ],
+      "first_seen": "2026-12-08",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    }
+  ],
   "actors_seen": [],
   "taiwan_lens": {
-    "analysis": "",
-    "item_ids": [],
-    "source_ids": [],
+    "analysis": "Taiwan Life's unauthorized-query incident is the day's local item, with limited impact stated so far. A PayNow e-invoice vendor breach also touched consumer data at a Taiwan-listed firm's subsidiary, according to iThome's report of its material-information filing.",
+    "item_ids": [
+      "inc-finance-tw-2026-12"
+    ],
+    "source_ids": [
+      "s14"
+    ],
     "rows": [
       {
         "row": "gov_infra",
-        "text": null,
+        "text": "Taiwan's cyber agency published four management points on 4 Dec for public digital signage, iThome reports, after display hacks abroad.",
         "item_ids": [],
-        "source_ids": []
+        "source_ids": [
+          "s15"
+        ]
       },
       {
         "row": "home_vendors",
-        "text": null,
+        "text": "CVE records for D-Link DCS-6501LH devices and Edimax BR-6288ACL routers list public exploits; no vendor advisory was seen.",
         "item_ids": [],
-        "source_ids": []
+        "source_ids": [
+          "s16",
+          "s17"
+        ]
       },
       {
         "row": "chips_defence",
@@ -218,9 +736,12 @@
       }
     ],
     "japan": {
-      "text": null,
+      "text": "Koka city in Shiga says ransomware disabled its voice broadcast system and outdoor loudspeakers; broadcasts resumed on a provisional fix. Security NEXT also reports possible customer data leaks at Autobacs Seven's online shop.",
       "item_ids": [],
-      "source_ids": []
+      "source_ids": [
+        "s18",
+        "s19"
+      ]
     },
     "kev_lines": {
       "tw": {
@@ -248,50 +769,401 @@
   },
   "week_in_review": null,
   "corrections": [],
-  "elsewhere": [],
-  "epss_movers": [
+  "elsewhere": [
     {
-      "cve_id": "CVE-2026-43284",
-      "score": 0.99265,
-      "delta_7d": 0.96795,
-      "percentile": 0.99937
+      "title": "DoorDash breach: 274 million email addresses reportedly passed to Have I Been Pwned",
+      "source_id": "s20"
     },
     {
-      "cve_id": "CVE-2025-49706",
-      "score": 0.99801,
-      "delta_7d": 0.96397,
-      "percentile": 0.99957
+      "title": "Triple Whale says attackers used the ARTEX AI attack framework (iThome)",
+      "source_id": "s21"
     },
     {
-      "cve_id": "CVE-2025-6218",
-      "score": 0.98795,
-      "delta_7d": 0.96018,
-      "percentile": 0.99926
+      "title": "ArtexPot honeypot exploits flaws in the ARTEX AI framework to hack back",
+      "source_id": "s22"
     },
     {
-      "cve_id": "CVE-2023-2442",
-      "score": 0.96058,
-      "delta_7d": 0.95139,
-      "percentile": 0.99874
+      "title": "NRG Energy discloses customer data theft; LockBit claimed a subsidiary",
+      "source_id": "s23"
     },
     {
-      "cve_id": "CVE-2022-3562",
-      "score": 0.94453,
-      "delta_7d": 0.93837,
-      "percentile": 0.99853
+      "title": "Greece's tax portal offline for nearly three hours amid cyberattack probe",
+      "source_id": "s24"
     }
   ],
+  "epss_movers": [],
   "feeds_stale": [],
-  "sources": [],
-  "computed": {
-    "word_count": 450,
-    "reading_minutes": 2,
-    "item_count": 0,
-    "ai_linked": {
-      "linked": 0,
-      "total": 0
+  "sources": [
+    {
+      "id": "s1",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CISA",
+      "url": "https://cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "source_type": "government",
+      "published_at": "2026-12-07T20:00:00+08:00",
+      "publisher": "cisa",
+      "publisher_name": "CISA",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
     },
-    "source_count": 0,
-    "publisher_count": 0
+    {
+      "id": "s2",
+      "title": "2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CERT-EU",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-023",
+      "source_type": "government",
+      "published_at": "2026-12-07T22:16:00+08:00",
+      "publisher": "cert-eu",
+      "publisher_name": "CERT-EU",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s3",
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks",
+      "source_type": "press",
+      "published_at": "2026-12-07T16:30:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s4",
+      "title": "UN Refugee Agency says 660,000 impacted by data breach",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
+      "source_type": "press",
+      "published_at": "2026-12-08T00:22:00+08:00",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s5",
+      "title": "TeamViewer security bulletin TV-2026-1017",
+      "title_en": null,
+      "language": "en",
+      "outlet": "TeamViewer",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "source_type": "other",
+      "published_at": null,
+      "publisher": "host:teamviewer.com",
+      "publisher_name": "teamviewer.com",
+      "tier": 3,
+      "state_label": null,
+      "seen_as": "search"
+    },
+    {
+      "id": "s6",
+      "title": "TeamViewer urges customers to patch max severity RCE chain",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain",
+      "source_type": "press",
+      "published_at": "2026-12-07T20:21:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s7",
+      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+      "source_type": "press",
+      "published_at": "2026-12-07T20:56:00+08:00",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s8",
+      "title": "HashiCorp GitHub breach exposes keys used to publish software",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software",
+      "source_type": "press",
+      "published_at": "2026-12-08T02:25:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s9",
+      "title": "LG's battery business resumes partial production after cyberattack",
+      "title_en": null,
+      "language": "en",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack",
+      "source_type": "press",
+      "published_at": "2026-12-07T22:18:00+08:00",
+      "publisher": "techcrunch",
+      "publisher_name": "TechCrunch",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s10",
+      "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/lg-energy-cyberattack-factories",
+      "source_type": "press",
+      "published_at": "2026-12-07T21:00:00+08:00",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s11",
+      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+      "source_type": "press",
+      "published_at": "2026-12-08T01:50:00+08:00",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s12",
+      "title": "台灣人壽行動投保系統遭未授權查詢,已啟動資安鑑識",
+      "title_en": "Taiwan Life mobile insurance system queried without authorization; forensics started",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome 資安",
+      "url": "https://ithome.com.tw/news/181080",
+      "source_type": "press",
+      "published_at": "2026-12-07T16:07:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s13",
+      "title": "防AI找出加密漏洞 傳美國安局擬限制AI業者密碼學研究",
+      "title_en": "To stop AI finding crypto flaws, NSA reportedly plans limits on AI firms' cryptography research",
+      "language": "zh-Hant-TW",
+      "outlet": "中央社",
+      "url": "https://cna.com.tw/news/ait/202612070012.aspx",
+      "source_type": "press",
+      "published_at": "2026-12-07T07:55:00+08:00",
+      "publisher": "cna",
+      "publisher_name": "中央社 Central News Agency and Focus Taiwan (CNA English)",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s14",
+      "title": "台灣永生委外電子發票廠商PayNow遭駭,涉及消費者資料",
+      "title_en": "Taiwan Eternal Life's outsourced e-invoice vendor PayNow hacked, consumer data involved",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome 資安",
+      "url": "https://ithome.com.tw/news/181078",
+      "source_type": "press",
+      "published_at": "2026-12-07T15:53:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s15",
+      "title": "強化公共場域電子看板資安,資安署公布四大管理重點,鼓勵民間業者採行",
+      "title_en": "Cyber agency publishes four management points for public digital signage",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome 資安",
+      "url": "https://ithome.com.tw/news/181055",
+      "source_type": "press",
+      "published_at": "2026-12-07T11:08:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s16",
+      "title": "CVE-2026-145894: D-Link DCS-6501LH mydlink StreamProxy aoni_ipc GetContentlen stack-based overflow",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-145894",
+      "source_type": "cve_record",
+      "published_at": "2026-12-07",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s17",
+      "title": "CVE-2026-145770: Edimax BR-6288ACL POST Request formWlbasic command injection",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-145770",
+      "source_type": "cve_record",
+      "published_at": "2026-12-07",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s18",
+      "title": "ランサム被害で音声放送システムが一時停止 - 甲賀市",
+      "title_en": "Ransomware briefly halts voice broadcast system in Koka city",
+      "language": "ja",
+      "outlet": "Security NEXT",
+      "url": "https://security-next.com/193816",
+      "source_type": "press",
+      "published_at": "2026-12-07T16:58:00+08:00",
+      "publisher": "security-next",
+      "publisher_name": "Security NEXT",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s19",
+      "title": "通販サイトで個人情報流出か、メールの不正配信も - オートバックス",
+      "title_en": "Possible personal data leak at online shop, unauthorized emails sent - Autobacs",
+      "language": "ja",
+      "outlet": "Security NEXT",
+      "url": "https://security-next.com/193813",
+      "source_type": "press",
+      "published_at": "2026-12-07T14:43:00+08:00",
+      "publisher": "security-next",
+      "publisher_name": "Security NEXT",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s20",
+      "title": "DoorDash hack allegedly exposed 274 million email addresses",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses",
+      "source_type": "press",
+      "published_at": "2026-12-07T22:51:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s21",
+      "title": "電商數據分析服務商Triple Whale遭駭,駭客利用AI攻擊框架ARTEX,約三分之一企業客戶受波及",
+      "title_en": "E-commerce analytics firm Triple Whale hacked using the ARTEX AI attack framework",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome 資安",
+      "url": "https://ithome.com.tw/news/181081",
+      "source_type": "press",
+      "published_at": "2026-12-07T20:56:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s22",
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers",
+      "source_type": "press",
+      "published_at": "2026-12-07T05:27:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s23",
+      "title": "US Power Giant NRG Reveals Customer Data Theft",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/us-power-giant-nrg-reveals-customer-data-theft",
+      "source_type": "press",
+      "published_at": "2026-12-07T20:49:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s24",
+      "title": "Greece takes tax portal offline amid investigation into cyberattack",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
+      "source_type": "press",
+      "published_at": "2026-12-07T22:32:00+08:00",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    }
+  ],
+  "computed": {
+    "word_count": 1089,
+    "reading_minutes": 5,
+    "item_count": 8,
+    "ai_linked": {
+      "linked": 1,
+      "total": 8
+    },
+    "source_count": 24,
+    "publisher_count": 12
   }
 }
