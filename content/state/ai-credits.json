@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "finders_version": 2,
   "finders_sha256": "11ec6fdba9ed5b9980d4ebcae3e08f6791f286a6843b980a3a2d0b94a29409bb",
   "matches": [
@@ -1028,6 +1028,17 @@
       "2026-11-08"
     ],
     [
+      "CVE-2026-32267",
+      "2026-03-16",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cvd_ledger",
+      "Anthropic disclosure ledger",
+      "cvd_ledger",
+      "2026-12-06"
+    ],
+    [
       "CVE-2026-4702",
       "2026-03-24",
       "anthropic-claude",
@@ -1895,6 +1906,17 @@
       "Anthropic disclosure ledger",
       "cvd_ledger",
       "2026-11-08"
+    ],
+    [
+      "CVE-2026-40034",
+      "2026-05-26",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cvd_ledger",
+      "Anthropic disclosure ledger",
+      "cvd_ledger",
+      "2026-12-06"
     ],
     [
       "CVE-2026-40383",
@@ -4711,6 +4733,17 @@
       "Claude",
       "pattern",
       "2026-11-08"
+    ],
+    [
+      "CVE-2026-19204",
+      "2026-09-07",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cvd_ledger",
+      "Anthropic disclosure ledger",
+      "cvd_ledger",
+      "2026-12-06"
     ],
     [
       "CVE-2026-86342",
@@ -9188,6 +9221,39 @@
       "AISLE",
       "pattern",
       "2026-11-10"
+    ],
+    [
+      "CVE-2026-59267",
+      "2026-11-04",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cvd_ledger",
+      "Anthropic disclosure ledger",
+      "cvd_ledger",
+      "2026-12-06"
+    ],
+    [
+      "CVE-2026-90626",
+      "2026-11-04",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cvd_ledger",
+      "Anthropic disclosure ledger",
+      "cvd_ledger",
+      "2026-12-06"
+    ],
+    [
+      "CVE-2026-90629",
+      "2026-11-04",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cvd_ledger",
+      "Anthropic disclosure ledger",
+      "cvd_ledger",
+      "2026-12-06"
     ],
     [
       "CVE-2026-102703",

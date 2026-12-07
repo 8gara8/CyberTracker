@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "edition": "data_only",
+  "generated_at": "2026-12-08T04:30:58+08:00",
+  "published_at": "2026-12-08T04:31:16+08:00",
+  "data_only_published_at": "2026-12-08T04:31:16+08:00",
+  "late": false,
+  "data_cutoff_utc": "2026-12-06",
+  "lead": [],
+  "angle": null,
+  "regions": {
+    "rows": [
+      {
+        "code": "US",
+        "level": "elevated",
+        "computed_level": "elevated",
+        "previous_level": "elevated",
+        "change": "same",
+        "rule_id": "campaign-target",
+        "reason": "Campaign naming the region: FBI urges automated defences against AI-driven attack frameworks",
+        "item_ids": [
+          "camp-autonomous-ai-global-2026-12",
+          "camp-ai-agent-us-2026-12"
+        ],
+        "fired": [
+          {
+            "rule_id": "campaign-target",
+            "level": "elevated",
+            "item_ids": [
+              "camp-autonomous-ai-global-2026-12",
+              "camp-ai-agent-us-2026-12"
+            ],
+            "signal_ids": []
+          }
+        ],
+        "raised": null
+      },
+      {
+        "code": "EU",
+        "level": "high",
+        "computed_level": "high",
+        "previous_level": "high",
+        "change": "same",
+        "rule_id": "agency-alert",
+        "reason": "ANSSI and CERT-FR emergency alert: Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07…",
+        "item_ids": [],
+        "fired": [
+          {
+            "rule_id": "agency-alert",
+            "level": "high",
+            "item_ids": [],
+            "signal_ids": [
+              "sig-20261208-1",
+              "sig-20261203-1"
+            ]
+          },
+          {
+            "rule_id": "serious-victim",
+            "level": "elevated",
+            "item_ids": [
+              "inc-finance-fr-2026-12"
+            ],
+            "signal_ids": []
+          }
+        ],
+        "raised": null
+      },
+      {
+        "code": "TW",
+        "level": "elevated",
+        "computed_level": "elevated",
+        "previous_level": "elevated",
+        "change": "same",
+        "rule_id": "campaign-target",
+        "reason": "Campaign naming the region: Apiiro: hacking group ran Taiwan espionage through public GitHub repositories",
+        "item_ids": [
+          "camp-espionage-tw-2026-12"
+        ],
+        "fired": [
+          {
+            "rule_id": "campaign-target",
+            "level": "elevated",
+            "item_ids": [
+              "camp-espionage-tw-2026-12"
+            ],
+            "signal_ids": []
+          }
+        ],
+        "raised": null
+      },
+      {
+        "code": "JP",
+        "level": "high",
+        "computed_level": "high",
+        "previous_level": "high",
+        "change": "same",
+        "rule_id": "agency-alert",
+        "reason": "JPCERT/CC emergency alert: Alert: OS command injection vulnerability in Movable Type (CVE-2026-125615)",
+        "item_ids": [
+          "cve-2026-125615"
+        ],
+        "fired": [
+          {
+            "rule_id": "agency-alert",
+            "level": "high",
+            "item_ids": [
+              "cve-2026-125615"
+            ],
+            "signal_ids": [
+              "sig-20261202-1"
+            ]
+          },
+          {
+            "rule_id": "home-cert-exploitation",
+            "level": "elevated",
+            "item_ids": [
+              "cve-2026-125615"
+            ],
+            "signal_ids": []
+          }
+        ],
+        "raised": null
+      }
+    ],
+    "global": {
+      "item_count": 0
+    },
+    "signals": [
+      {
+        "id": "sig-20261202-1",
+        "type": "agency_alert",
+        "region": "JP",
+        "date": "2026-12-01",
+        "publisher": "jpcert",
+        "url": "https://jpcert.or.jp/at/2026/at260036.html",
+        "title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性(CVE-2026-125615)に関する注意喚起 (公開)",
+        "cve_ids": [
+          "CVE-2026-125615"
+        ]
+      },
+      {
+        "id": "sig-20261203-1",
+        "type": "agency_alert",
+        "region": "EU",
+        "date": "2026-12-02",
+        "publisher": "anssi",
+        "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018",
+        "title": "Multiples vulnérabilités dans Mitel MiCollab (02 décembre 2026)",
+        "cve_ids": [
+          "CVE-2026-133275"
+        ]
+      },
+      {
+        "id": "sig-20261208-1",
+        "type": "agency_alert",
+        "region": "EU",
+        "date": "2026-12-07",
+        "publisher": "anssi",
+        "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019",
+        "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+        "cve_ids": [
+          "CVE-2026-145693"
+        ]
+      }
+    ]
+  },
+  "gap": {
+    "headline": "34% of recently disclosed flaws on CISA's exploited list were already being exploited when disclosed (2023–24: 37%, no clear change). For the rest, CISA confirmed exploitation after a median 14 days (2023–24: 21, faster). 182 such flaws were listed in 26 weeks, more than twice the 2023–24 pace (all CISA listings: 2.2 times).",
+    "second_line": "Flood: 51,284 new CVE records in 13 weeks, 6.0 times the 2023–24 pace (5.7 times excluding the Linux kernel). AI-credited: 897 in 13 weeks, 466 excluding Anthropic (a lower bound).",
+    "status": "ok",
+    "metrics_file": "metrics/2026-12-08.json",
+    "metrics_sha256": "a01dc5ea0c02e074686e760cdab14b76e5b1dac908675808c8ed6b41b8623a72",
+    "as_of": "2026-12-06"
+  },
+  "items": [],
+  "actors_seen": [],
+  "taiwan_lens": {
+    "analysis": "",
+    "item_ids": [],
+    "source_ids": [],
+    "rows": [
+      {
+        "row": "gov_infra",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "home_vendors",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "chips_defence",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "cables_telecom",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "influence_ops",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "china_axis",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      }
+    ],
+    "japan": {
+      "text": null,
+      "item_ids": [],
+      "source_ids": []
+    },
+    "kev_lines": {
+      "tw": {
+        "d30_n": 1,
+        "d90_n": 2,
+        "text": "KEV additions for Taiwanese vendors: 1 in 30 days, 2 in 90, to 6 Dec (US date)."
+      },
+      "jp": {
+        "d30_n": 0,
+        "d90_n": 0,
+        "text": "KEV additions for Japanese vendors: 0 in 30 days, 0 in 90, to 6 Dec (US date)."
+      }
+    },
+    "kev_note": "Absence from CISA's list does not mean not exploited.",
+    "watch_windows": []
+  },
+  "scoreboard": {
+    "entries": [],
+    "last": {
+      "entry_id": "SE-0006",
+      "date": "2026-12-05",
+      "claim_id": "SB-04",
+      "claim_text": "AI flaw-finding keeps scaling beyond Anthropic: at the end of 2027 the 13-week count of AI-credited flaws excluding Anthropic is at least 450 (224 in the 13 weeks to 8 Nov 2026)."
+    }
+  },
+  "week_in_review": null,
+  "corrections": [],
+  "elsewhere": [],
+  "epss_movers": [
+    {
+      "cve_id": "CVE-2026-43284",
+      "score": 0.99265,
+      "delta_7d": 0.96795,
+      "percentile": 0.99937
+    },
+    {
+      "cve_id": "CVE-2025-49706",
+      "score": 0.99801,
+      "delta_7d": 0.96397,
+      "percentile": 0.99957
+    },
+    {
+      "cve_id": "CVE-2025-6218",
+      "score": 0.98795,
+      "delta_7d": 0.96018,
+      "percentile": 0.99926
+    },
+    {
+      "cve_id": "CVE-2023-2442",
+      "score": 0.96058,
+      "delta_7d": 0.95139,
+      "percentile": 0.99874
+    },
+    {
+      "cve_id": "CVE-2022-3562",
+      "score": 0.94453,
+      "delta_7d": 0.93837,
+      "percentile": 0.99853
+    }
+  ],
+  "feeds_stale": [],
+  "sources": [],
+  "computed": {
+    "word_count": 450,
+    "reading_minutes": 2,
+    "item_count": 0,
+    "ai_linked": {
+      "linked": 0,
+      "total": 0
+    },
+    "source_count": 0,
+    "publisher_count": 0
+  }
+}
