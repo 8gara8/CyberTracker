@@ -1,14 +1,50 @@
 {
   "schema_version": 1,
   "date": "2026-12-09",
-  "edition": "data_only",
-  "generated_at": "2026-12-09T04:31:03+08:00",
-  "published_at": "2026-12-09T04:31:21+08:00",
+  "edition": "full",
+  "generated_at": "2026-12-09T04:45:00+08:00",
+  "published_at": "2026-12-09T04:34:59+08:00",
   "data_only_published_at": "2026-12-09T04:31:21+08:00",
   "late": false,
   "data_cutoff_utc": "2026-12-07",
-  "lead": [],
-  "angle": null,
+  "lead": [
+    {
+      "text": "CISA has listed a Microsoft Exchange Server flaw as exploited, and SecurityWeek says Microsoft's December patch day did not fix it.",
+      "item_ids": [
+        "cve-2026-145693"
+      ],
+      "gap": false
+    },
+    {
+      "text": "Australia Post has disclosed a breach affecting 5 million customers.",
+      "item_ids": [
+        "inc-postal-au-2026-12"
+      ],
+      "gap": false
+    },
+    {
+      "text": "Fortra says an AI-driven event led it to revoke all Cobalt Strike licence keys.",
+      "item_ids": [
+        "sc-security-us-2026-12"
+      ],
+      "gap": false
+    },
+    {
+      "text": "For flaws not already exploited at disclosure, CISA confirmed exploitation a median 13.5 days later in the 26 weeks to 7 Dec.",
+      "item_ids": [],
+      "gap": true
+    }
+  ],
+  "angle": {
+    "text": "CISA confirmed exploitation a median 13.5 days after disclosure for flaws not already exploited at disclosure, in the 26 weeks to 7 Dec.",
+    "source_id": null,
+    "metric_path": "window.w26.after_disclosure_median_days",
+    "as_of": "2026-12-07",
+    "counterpoint": "none found",
+    "counterpoint_source_ids": [],
+    "claim_id": "SB-05",
+    "claim_text": "Exploitation speeds up: at the end of 2027 the whole 80% range of the 26-week median days from disclosure to CISA's exploited list is under 15 days (13 to 22 on 8 Nov 2026; 2023 to 2024: 15 to 36)."
+  },
   "regions": {
     "rows": [
       {
@@ -103,7 +139,7 @@
       }
     ],
     "global": {
-      "item_count": 1
+      "item_count": 5
     },
     "signals": [
       {
@@ -144,18 +180,20 @@
     {
       "id": "cve-2026-145693",
       "kind": "exploited_flaw",
-      "headline": "CISA lists CVE-2026-145693 in Microsoft Exchange Server as exploited",
-      "summary": "CISA added CVE-2026-145693, a flaw in Microsoft Exchange Server, to its list of exploited flaws on 7 Dec 2026 (US date). The CVE record was published on 7 Dec 2026.",
-      "why_it_matters": null,
-      "severity": null,
+      "headline": "Exchange Server zero-day is exploited and still unpatched; CISA lists it",
+      "summary": "CISA added Microsoft Exchange Server flaw CVE-2026-145693 to its exploited list on 7 Dec (US date). Microsoft confirms exploitation and offers only mitigations. SecurityWeek says December's Patch Tuesday did not fix it. CISA's deadline for federal agencies is 10 Dec.",
+      "why_it_matters": "A flaw exploited before any patch existed is the case where defenders have no head start, whatever role AI played.",
+      "severity": "high",
       "landmark": false,
-      "ai_role": "unassessed",
+      "ai_role": "none",
       "ai_role_secondary": null,
       "ai_confidence": null,
       "ai_claimant": null,
       "ai_evidence": [],
-      "claim_type": "government",
+      "claim_type": "independent",
       "regions": [
+        "US",
+        "EU",
         "GLOBAL"
       ],
       "topics": [],
@@ -166,12 +204,31 @@
         "CVE-2026-145693"
       ],
       "release_id": null,
-      "flaw_evidence": [],
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-145693",
+          "kind": "exploited",
+          "basis": "vendor_confirmed",
+          "date": "2026-12-06",
+          "source_id": "s2"
+        },
+        {
+          "cve_id": "CVE-2026-145693",
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-12-07",
+          "source_id": "s1"
+        }
+      ],
       "exploit_reported_in_sources": null,
       "exposure": null,
       "standing_story": null,
       "source_ids": [
-        "s1"
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s20"
       ],
       "first_seen": "2026-12-08",
       "vendor": {
@@ -222,28 +279,1087 @@
           "patch": null,
           "exploitation_evidence": [
             {
+              "date": "2026-12-06",
+              "basis": "vendor_confirmed",
+              "source_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693"
+            },
+            {
               "date": "2026-12-07",
               "basis": "kev_listed",
               "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145693"
+            },
+            {
+              "date": "2026-12-07",
+              "basis": "cert_confirmed",
+              "source_url": "https://cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog"
             }
           ],
           "exploit_reference": false,
           "vendor_confirmed": true,
           "vendor_confirmed_by": "vendor_cna",
           "ghsa_ids": [],
-          "captured_at": "2026-12-09T04:31:21+08:00"
+          "captured_at": "2026-12-09T04:34:59+08:00"
         }
       ],
       "release": null,
       "public_exploit": "no",
       "anthropic_disclosure": false,
       "withheld": null
+    },
+    {
+      "id": "inc-postal-au-2026-12",
+      "kind": "breach",
+      "headline": "Australia Post discloses breach of 5 million customers' data",
+      "summary": "Australia Post has disclosed a breach in which attackers stole data on 5 million customers and 335,000 current and former employees. The Record says the employee data included salary information and retirement fund names.",
+      "why_it_matters": "A large breach with no reported AI role cuts against reading every incident through the AI lens.",
+      "severity": "high",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "Australia Post",
+        "description": "Australia's national postal service",
+        "sector": "other",
+        "country": "AU",
+        "impact": "5 million customers' and 335,000 employees' data stolen",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s5",
+          "s6"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "first_seen": "2026-12-09",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-129560",
+      "kind": "critical_flaw",
+      "headline": "Top-scored flaws listed in JP1/IT Desktop Management 2 Manager",
+      "summary": "The vendor's advisory covers a batch of flaws in JP1/IT Desktop Management 2 - Manager, rated up to 10.0 on the vendor's own CVSS scoring. No source reports exploitation.",
+      "why_it_matters": "A batch of top-scored flaws from one Japanese vendor shows the volume defenders face, though none is known to be exploited.",
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "JP"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-129560",
+        "CVE-2026-129561",
+        "CVE-2026-129562",
+        "CVE-2026-129566",
+        "CVE-2026-129567",
+        "CVE-2026-129568",
+        "CVE-2026-129569",
+        "CVE-2026-129570",
+        "CVE-2026-129571",
+        "CVE-2026-129573"
+      ],
+      "release_id": null,
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-129560",
+          "kind": "patched",
+          "basis": "vendor_advisory",
+          "date": "2026-12-08",
+          "source_id": "s7"
+        }
+      ],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s7",
+        "s8"
+      ],
+      "first_seen": "2026-12-09",
+      "vendor": {
+        "id": "hitachi",
+        "name": "Hitachi",
+        "country": "JP"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-129560",
+          "date_published": "2026-12-08",
+          "date_updated": "2026-12-08",
+          "assigner": "Hitachi",
+          "vendor": {
+            "id": "hitachi",
+            "name": "Hitachi",
+            "country": "JP"
+          },
+          "product": "JP1/IT Desktop Management 2 - Manager",
+          "title": "External Control of File Name or Path Vulnerability in JP1/IT Desktop Management 2",
+          "cvss": {
+            "score": 10,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.0051,
+            "percentile": 0.45117,
+            "date": "2026-12-08"
+          },
+          "ssvc": null,
+          "kev": null,
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": "2026-12-08",
+          "patch": {
+            "date": "2026-12-08",
+            "basis": "vendor_advisory",
+            "source_url": "https://hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-1138/index.html"
+          },
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-09T04:34:59+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-129561",
+          "date_published": "2026-12-08",
+          "date_updated": "2026-12-08",
+          "assigner": "Hitachi",
+          "vendor": {
+            "id": "hitachi",
+            "name": "Hitachi",
+            "country": "JP"
+          },
+          "product": "JP1/IT Desktop Management 2 - Manager",
+          "title": "SQL Injection Vulnerability in JP1/IT Desktop Management 2",
+          "cvss": {
+            "score": 10,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.00458,
+            "percentile": 0.41426,
+            "date": "2026-12-08"
+          },
+          "ssvc": null,
+          "kev": null,
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-09T04:34:59+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-129562",
+          "date_published": "2026-12-08",
+          "date_updated": "2026-12-08",
+          "assigner": "Hitachi",
+          "vendor": {
+            "id": "hitachi",
+            "name": "Hitachi",
+            "country": "JP"
+          },
+          "product": "JP1/IT Desktop Management 2 - Manager",
+          "title": "Stack-based Buffer Overflow Vulnerability in JP1/IT Desktop Management 2",
+          "cvss": {
+            "score": 9.8,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.00518,
+            "percentile": 0.45614,
+            "date": "2026-12-08"
+          },
+          "ssvc": null,
+          "kev": null,
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-09T04:34:59+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-129566",
+          "date_published": "2026-12-08",
+          "date_updated": "2026-12-08",
+          "assigner": "Hitachi",
+          "vendor": {
+            "id": "hitachi",
+            "name": "Hitachi",
+            "country": "JP"
+          },
+          "product": "JP1/IT Desktop Management 2 - Manager",
+          "title": "SQL Injection Vulnerability in JP1/IT Desktop Management 2",
+          "cvss": {
+            "score": 9.8,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.00458,
+            "percentile": 0.41426,
+            "date": "2026-12-08"
+          },
+          "ssvc": null,
+          "kev": null,
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-09T04:34:59+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-129567",
+          "date_published": "2026-12-08",
+          "date_updated": "2026-12-08",
+          "assigner": "Hitachi",
+          "vendor": {
+            "id": "hitachi",
+            "name": "Hitachi",
+            "country": "JP"
+          },
+          "product": "JP1/IT Desktop Management 2 - Manager",
+          "title": "SQL Injection Vulnerability in JP1/IT Desktop Management 2",
+          "cvss": {
+            "score": 9.6,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.00381,
+            "percentile": 0.3416,
+            "date": "2026-12-08"
+          },
+          "ssvc": null,
+          "kev": null,
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-09T04:34:59+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-129568",
+          "date_published": "2026-12-08",
+          "date_updated": "2026-12-08",
+          "assigner": "Hitachi",
+          "vendor": {
+            "id": "hitachi",
+            "name": "Hitachi",
+            "country": "JP"
+          },
+          "product": "JP1/IT Desktop Management 2 - Manager",
+          "title": "Stack-based Buffer Overflow Vulnerability in JP1/IT Desktop Management 2",
+          "cvss": {
+            "score": 9.4,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.00469,
+            "percentile": 0.42232,
+            "date": "2026-12-08"
+          },
+          "ssvc": null,
+          "kev": null,
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-09T04:34:59+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-129569",
+          "date_published": "2026-12-08",
+          "date_updated": "2026-12-08",
+          "assigner": "Hitachi",
+          "vendor": {
+            "id": "hitachi",
+            "name": "Hitachi",
+            "country": "JP"
+          },
+          "product": "JP1/IT Desktop Management 2 - Manager",
+          "title": "Out-of-bounds Write Vulnerability in JP1/IT Desktop Management 2",
+          "cvss": {
+            "score": 9.4,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.00461,
+            "percentile": 0.41693,
+            "date": "2026-12-08"
+          },
+          "ssvc": null,
+          "kev": null,
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-09T04:34:59+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-129570",
+          "date_published": "2026-12-08",
+          "date_updated": "2026-12-08",
+          "assigner": "Hitachi",
+          "vendor": {
+            "id": "hitachi",
+            "name": "Hitachi",
+            "country": "JP"
+          },
+          "product": "JP1/IT Desktop Management 2 - Manager",
+          "title": "Stack-based Buffer Overflow Vulnerability in JP1/IT Desktop Management 2",
+          "cvss": {
+            "score": 9.1,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.00518,
+            "percentile": 0.45615,
+            "date": "2026-12-08"
+          },
+          "ssvc": null,
+          "kev": null,
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-09T04:34:59+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-129571",
+          "date_published": "2026-12-08",
+          "date_updated": "2026-12-08",
+          "assigner": "Hitachi",
+          "vendor": {
+            "id": "hitachi",
+            "name": "Hitachi",
+            "country": "JP"
+          },
+          "product": "JP1/IT Desktop Management 2 - Manager",
+          "title": "Path Traversal Vulnerability in JP1/IT Desktop Management 2",
+          "cvss": {
+            "score": 9.1,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.00767,
+            "percentile": 0.57022,
+            "date": "2026-12-08"
+          },
+          "ssvc": null,
+          "kev": null,
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-09T04:34:59+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-129573",
+          "date_published": "2026-12-08",
+          "date_updated": "2026-12-08",
+          "assigner": "Hitachi",
+          "vendor": {
+            "id": "hitachi",
+            "name": "Hitachi",
+            "country": "JP"
+          },
+          "product": "JP1/IT Desktop Management 2 - Manager",
+          "title": "SQL Injection Vulnerability in JP1/IT Desktop Management 2",
+          "cvss": {
+            "score": 9.1,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.00649,
+            "percentile": 0.52616,
+            "date": "2026-12-08"
+          },
+          "ssvc": null,
+          "kev": null,
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-09T04:34:59+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-146731",
+      "kind": "critical_flaw",
+      "headline": "D-Link DCS-931L camera flaws scored up to 10.0, public exploits reported",
+      "summary": "D-Link DCS-931L camera flaws are scored up to 10.0 in CVE records, with public exploits reported. No D-Link advisory was seen.",
+      "why_it_matters": null,
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "TW"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-146731",
+        "CVE-2026-146733",
+        "CVE-2026-146732",
+        "CVE-2026-146730",
+        "CVE-2026-146729",
+        "CVE-2026-146728"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": true,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s13"
+      ],
+      "first_seen": "2026-12-09",
+      "vendor": {
+        "id": "d-link",
+        "name": "D-Link",
+        "country": "TW"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-146731",
+          "date_published": "2026-12-08",
+          "date_updated": "2026-12-08",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DCS-931L",
+          "title": "D-Link DCS-931L Web interface alphapd setSystemWizard os command injection",
+          "cvss": {
+            "score": 10,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.02466,
+            "percentile": 0.85072,
+            "date": "2026-12-08"
+          },
+          "ssvc": {
+            "exploitation": "poc",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-08"
+          },
+          "kev": null,
+          "credits": [
+            "pjqwudi (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-09T04:34:59+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-146733",
+          "date_published": "2026-12-08",
+          "date_updated": "2026-12-08",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DCS-931L",
+          "title": "D-Link DCS-931L alphapd setSystemUserModify os command injection",
+          "cvss": {
+            "score": 9.4,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.03018,
+            "percentile": 0.87918,
+            "date": "2026-12-08"
+          },
+          "ssvc": {
+            "exploitation": "poc",
+            "automatable": "no",
+            "technical_impact": "total",
+            "date": "2026-12-08"
+          },
+          "kev": null,
+          "credits": [
+            "pjqwudi (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-09T04:34:59+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-146732",
+          "date_published": "2026-12-08",
+          "date_updated": "2026-12-08",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DCS-931L",
+          "title": "D-Link DCS-931L CIFS alphapd setSystemCIFS command injection",
+          "cvss": {
+            "score": 9.4,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.01836,
+            "percentile": 0.79749,
+            "date": "2026-12-08"
+          },
+          "ssvc": {
+            "exploitation": "poc",
+            "automatable": "no",
+            "technical_impact": "total",
+            "date": "2026-12-08"
+          },
+          "kev": null,
+          "credits": [
+            "pjqwudi (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-09T04:34:59+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-146730",
+          "date_published": "2026-12-08",
+          "date_updated": "2026-12-08",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DCS-931L",
+          "title": "D-Link DCS-931L alphapd WEPKeyLen stack-based overflow",
+          "cvss": {
+            "score": 9.4,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.006,
+            "percentile": 0.50229,
+            "date": "2026-12-08"
+          },
+          "ssvc": null,
+          "kev": null,
+          "credits": [
+            "pjqwudi (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-09T04:34:59+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-146729",
+          "date_published": "2026-12-08",
+          "date_updated": "2026-12-08",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DCS931L",
+          "title": "D-Link DCS931L/DCS932L Wireless Configuration setSystemWireless os command injection",
+          "cvss": {
+            "score": 9.4,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.02381,
+            "percentile": 0.84508,
+            "date": "2026-12-08"
+          },
+          "ssvc": {
+            "exploitation": "poc",
+            "automatable": "no",
+            "technical_impact": "total",
+            "date": "2026-12-08"
+          },
+          "kev": null,
+          "credits": [
+            "pjqwudi (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-09T04:34:59+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-146728",
+          "date_published": "2026-12-08",
+          "date_updated": "2026-12-08",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DCS-931L",
+          "title": "D-Link DCS-931L alphapd setSystemNetwork os command injection",
+          "cvss": {
+            "score": 9.4,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.01801,
+            "percentile": 0.79336,
+            "date": "2026-12-08"
+          },
+          "ssvc": {
+            "exploitation": "poc",
+            "automatable": "no",
+            "technical_impact": "total",
+            "date": "2026-12-08"
+          },
+          "kev": null,
+          "credits": [
+            "pjqwudi (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-09T04:34:59+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "yes",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "sc-security-us-2026-12",
+      "kind": "supply_chain",
+      "headline": "Fortra revokes all Cobalt Strike keys after what it calls an AI-driven event",
+      "summary": "Fortra says an \"AI-driven cybersecurity event\" led it to revoke all Cobalt Strike licence keys. It reports no evidence customer information was compromised.",
+      "why_it_matters": null,
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "ai_weapon",
+      "ai_role_secondary": null,
+      "ai_confidence": "claimed",
+      "ai_claimant": "Fortra",
+      "ai_evidence": [
+        {
+          "source_id": "s9",
+          "quote": "AI-driven cybersecurity event",
+          "from_claimant": true
+        }
+      ],
+      "claim_type": "self_reported",
+      "regions": [
+        "US",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "Fortra",
+        "description": "a US security software vendor",
+        "sector": "technology",
+        "country": "US",
+        "impact": "Cobalt Strike keys revoked; no customer data compromise found",
+        "disruption": true,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s9"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s9"
+      ],
+      "first_seen": "2026-12-09",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-cloud-kr-2026-12",
+      "kind": "breach",
+      "headline": "NHN Cloud breached through NVIDIA GPU driver flaws",
+      "summary": "NHN Cloud says attackers exploited NVIDIA GPU driver flaws to breach its Gwangju region; the flaw used is unknown. iThome reports PAYCO member data leaked.",
+      "why_it_matters": null,
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "NHN Cloud",
+        "description": "a South Korean cloud provider",
+        "sector": "technology",
+        "country": "KR",
+        "impact": "GPU-driver flaws exploited; customer instances contacted external addresses",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s10",
+          "s11",
+          "s12"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s10",
+        "s11",
+        "s12"
+      ],
+      "first_seen": "2026-12-09",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-finance-jp-2026-12",
+      "kind": "breach",
+      "headline": "Japanese life insurer reports customer data leak from its customer site",
+      "summary": "富国生命保険 says customer personal data leaked from its My Page customer site after heavy access, Security NEXT reports.",
+      "why_it_matters": null,
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "JP"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "Fukoku Mutual Life",
+        "description": "a Japanese life insurer",
+        "sector": "finance",
+        "country": "JP",
+        "impact": "customer personal data leaked via customer portal",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s14"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s14"
+      ],
+      "first_seen": "2026-12-09",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "camp-clickfix-global-2026-12",
+      "kind": "campaign",
+      "headline": "Microsoft: ClickFix campaign abuses an AI coding agent against crypto users",
+      "summary": "Microsoft describes a ClickFix campaign against crypto users that abuses a legitimate AI coding agent and a malicious browser extension to steal data.",
+      "why_it_matters": null,
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "ai_weapon",
+      "ai_role_secondary": null,
+      "ai_confidence": "reported",
+      "ai_claimant": null,
+      "ai_evidence": [
+        {
+          "source_id": "s15",
+          "quote": "deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "independent",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [
+        "illicit_finance"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s15"
+      ],
+      "first_seen": "2026-12-09",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "pol-bank-security-tw-2026-12",
+      "kind": "policy",
+      "headline": "Taiwan's FSC sets timetable to retire SMS one-time passwords for some transfers",
+      "summary": "Taiwan's FSC will phase out SMS one-time passwords for non-designated bank transfers by next year's first quarter end, and is weighing AI-agent flaw testing.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "TW"
+      ],
+      "topics": [
+        "government",
+        "market"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s16"
+      ],
+      "first_seen": "2026-12-09",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
     }
   ],
   "actors_seen": [],
   "taiwan_lens": {
-    "analysis": "",
-    "item_ids": [],
+    "analysis": "Taiwan's financial regulator has set a timetable to retire SMS one-time passwords for non-designated bank transfers. D-Link camera flaws with public exploits stay on the home-vendor watch, with no vendor advisory seen.",
+    "item_ids": [
+      "pol-bank-security-tw-2026-12",
+      "cve-2026-146731"
+    ],
     "source_ids": [],
     "rows": [
       {
@@ -254,8 +1370,10 @@
       },
       {
         "row": "home_vendors",
-        "text": null,
-        "item_ids": [],
+        "text": "D-Link DCS-931L flaws are scored up to 10.0 in CVE records, with public exploits reported; no vendor advisory was seen.",
+        "item_ids": [
+          "cve-2026-146731"
+        ],
         "source_ids": []
       },
       {
@@ -284,8 +1402,11 @@
       }
     ],
     "japan": {
-      "text": null,
-      "item_ids": [],
+      "text": "Hitachi's JP1/IT Desktop Management 2 flaws are the main Japanese vendor item; Fukoku Mutual Life reports a customer-data leak.",
+      "item_ids": [
+        "cve-2026-129560",
+        "inc-finance-jp-2026-12"
+      ],
       "source_ids": []
     },
     "kev_lines": {
@@ -314,66 +1435,371 @@
   },
   "week_in_review": null,
   "corrections": [],
-  "elsewhere": [],
-  "epss_movers": [
+  "elsewhere": [
     {
-      "cve_id": "CVE-2026-61500",
-      "score": 0.5532,
-      "delta_7d": 0.49339,
-      "percentile": 0.99056
+      "title": "TeamCity critical flaw sees exploitation attempts a day after disclosure, iThome reports",
+      "source_id": "s17"
     },
     {
-      "cve_id": "CVE-2026-136716",
-      "score": 0.54725,
-      "delta_7d": 0.49166,
-      "percentile": 0.99045
+      "title": "South Africa's Transnet Port Terminals declares force majeure after cyberattack",
+      "source_id": "s19"
     },
     {
-      "cve_id": "CVE-2026-119977",
-      "score": 0.57072,
-      "delta_7d": 0.49018,
-      "percentile": 0.99092
+      "title": "Firefox sandbox escape CVE-2026-147065 credited to OpenAI Codex Security",
+      "source_id": "s18"
     },
     {
-      "cve_id": "CVE-2025-48927",
-      "score": 0.53363,
-      "delta_7d": 0.41211,
-      "percentile": 0.99013
+      "title": "Woolworths shuts down website and online shopping after new breach",
+      "source_id": "s21"
     },
     {
-      "cve_id": "CVE-2026-19490",
-      "score": 0.74238,
-      "delta_7d": 0.40976,
-      "percentile": 0.99496
+      "title": "Japan's health ministry says clinical research systems were breached",
+      "source_id": "s22"
     }
   ],
+  "epss_movers": [],
   "feeds_stale": [],
   "sources": [
     {
       "id": "s1",
-      "title": "CVE-2026-145693",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CISA",
+      "url": "https://cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "source_type": "government",
+      "published_at": "2026-12-07T20:00:00+08:00",
+      "publisher": "cisa",
+      "publisher_name": "CISA",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s2",
+      "title": "CVE-2026-145693 Microsoft Exchange Server Cross-site Scripting Vulnerability",
+      "title_en": null,
+      "language": "en",
+      "outlet": "Microsoft Security Response Center",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693",
+      "source_type": "vendor_advisory",
+      "published_at": null,
+      "publisher": "vendor:microsoft",
+      "publisher_name": "Microsoft",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s3",
+      "title": "Microsoft's December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day",
+      "source_type": "press",
+      "published_at": "2026-12-09T02:58:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s4",
+      "title": "2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CERT-EU",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-023",
+      "source_type": "government",
+      "published_at": "2026-12-07T22:16:00+08:00",
+      "publisher": "cert-eu",
+      "publisher_name": "CERT-EU",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s5",
+      "title": "Australia Post discloses data breach affecting 5 million customers",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers",
+      "source_type": "press",
+      "published_at": "2026-12-08T17:57:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s6",
+      "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
+      "source_type": "press",
+      "published_at": "2026-12-09T02:08:00+08:00",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s7",
+      "title": "Hitachi security information hitachi-sec-2026-1138",
+      "title_en": null,
+      "language": "en",
+      "outlet": "Hitachi",
+      "url": "https://hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-1138/index.html",
+      "source_type": "vendor_advisory",
+      "published_at": null,
+      "publisher": "vendor:hitachi",
+      "publisher_name": "Hitachi",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s8",
+      "title": "CVE-2026-129560 External Control of File Name or Path Vulnerability in JP1/IT Desktop Management 2",
       "title_en": null,
       "language": "en",
       "outlet": "CVE Program",
-      "url": "https://www.cve.org/CVERecord?id=CVE-2026-145693",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-129560",
       "source_type": "cve_record",
-      "published_at": "2026-12-07",
+      "published_at": "2026-12-08",
       "publisher": "cve-org",
       "publisher_name": "CVE Program",
       "tier": 1,
       "state_label": null,
       "seen_as": "pack"
+    },
+    {
+      "id": "s9",
+      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack",
+      "source_type": "press",
+      "published_at": "2026-12-08T15:36:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s10",
+      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach",
+      "source_type": "press",
+      "published_at": "2026-12-08T06:15:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s11",
+      "title": "韓國NHN Cloud遭駭波及同集團支付服務PAYCO,逾600萬會員資料外洩",
+      "title_en": "South Korea's NHN Cloud hack reaches group payment service PAYCO, member data leaked",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181119",
+      "source_type": "press",
+      "published_at": "2026-12-08T16:41:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s12",
+      "title": "韓國國家AI資料中心遭駭 輝達GPU驅動程式漏洞疑成破口",
+      "title_en": "South Korea's national AI data center hacked; Nvidia GPU driver flaw suspected",
+      "language": "zh-Hant-TW",
+      "outlet": "中央社",
+      "url": "https://cna.com.tw/news/ait/202612070242.aspx",
+      "source_type": "press",
+      "published_at": "2026-12-07T18:29:00+08:00",
+      "publisher": "cna",
+      "publisher_name": "中央社 Central News Agency and Focus Taiwan (CNA English)",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s13",
+      "title": "D-Link DCS-931L Web interface alphapd setSystemWizard os command injection",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-146731",
+      "source_type": "cve_record",
+      "published_at": null,
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s14",
+      "title": "顧客向けページに大量アクセス、個人情報が流出 - 富国生命",
+      "title_en": "Mass access to customer page; personal information leaked - Fukoku Mutual Life",
+      "language": "ja",
+      "outlet": "Security NEXT",
+      "url": "https://security-next.com/193892",
+      "source_type": "press",
+      "published_at": "2026-12-08T09:37:00+08:00",
+      "publisher": "security-next",
+      "publisher_name": "Security NEXT",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s15",
+      "title": "ClickFix campaign targets crypto users with AI coding agent",
+      "title_en": null,
+      "language": "en",
+      "outlet": "Microsoft Security blog",
+      "url": "https://microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent",
+      "source_type": "research",
+      "published_at": "2026-12-09T03:31:00+08:00",
+      "publisher": "microsoft-threat-intel",
+      "publisher_name": "Microsoft Threat Intelligence",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s16",
+      "title": "【資安日報】12月8日,金管會督促金融業加快資安防護及應變步調,明年第1季底逐步汰除網銀非約定轉帳簡訊OTP",
+      "title_en": "Daily security report, 8 Dec: FSC urges financial firms to speed up defences and retire SMS OTP for non-designated online transfers",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181115",
+      "source_type": "press",
+      "published_at": "2026-12-08T14:53:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s17",
+      "title": "TeamCity重大漏洞公開僅一天便出現攻擊活動,攻擊者可冒充建置代理程式",
+      "title_en": "Critical TeamCity flaw sees attack activity one day after disclosure",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181111",
+      "source_type": "press",
+      "published_at": "2026-12-08T14:24:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s18",
+      "title": "CVE-2026-147065 Sandbox escape due to use-after-free in the Places component",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-147065",
+      "source_type": "cve_record",
+      "published_at": "2026-12-08",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s19",
+      "title": "South Africa port operator declares Force Majeure after cyberattack",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
+      "source_type": "press",
+      "published_at": "2026-12-08T22:47:00+08:00",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s20",
+      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday",
+      "source_type": "press",
+      "published_at": "2026-12-08T19:35:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s21",
+      "title": "Woolworths shuts down website, online shopping after new breach",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach",
+      "source_type": "press",
+      "published_at": "2026-12-08T16:38:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s22",
+      "title": "複数の臨床研究関連システムで侵害、個人情報流出の可能性 - 厚労省",
+      "title_en": "Multiple clinical research systems breached, possible leak of personal data - health ministry",
+      "language": "ja",
+      "outlet": "Security NEXT",
+      "url": "https://security-next.com/193894",
+      "source_type": "press",
+      "published_at": "2026-12-08T21:27:00+08:00",
+      "publisher": "security-next",
+      "publisher_name": "Security NEXT",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
     }
   ],
   "computed": {
-    "word_count": 496,
-    "reading_minutes": 3,
-    "item_count": 1,
+    "word_count": 1090,
+    "reading_minutes": 5,
+    "item_count": 9,
     "ai_linked": {
-      "linked": 0,
-      "total": 1
+      "linked": 2,
+      "total": 9
     },
-    "source_count": 1,
-    "publisher_count": 1
+    "source_count": 22,
+    "publisher_count": 12
   }
 }
