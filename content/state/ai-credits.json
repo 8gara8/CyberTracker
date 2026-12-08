@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "finders_version": 2,
   "finders_sha256": "11ec6fdba9ed5b9980d4ebcae3e08f6791f286a6843b980a3a2d0b94a29409bb",
   "matches": [
@@ -14743,6 +14743,61 @@
       "AISLE",
       "pattern",
       "2026-12-05"
+    ],
+    [
+      "CVE-2026-43954",
+      "2026-12-07",
+      "aisle",
+      "other",
+      "ai_system",
+      "cna.credits",
+      "AISLE",
+      "pattern",
+      "2026-12-07"
+    ],
+    [
+      "CVE-2026-146630",
+      "2026-12-07",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cna.credits",
+      "Claude",
+      "pattern",
+      "2026-12-07"
+    ],
+    [
+      "CVE-2026-146813",
+      "2026-12-07",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cna.credits",
+      "Claude",
+      "pattern",
+      "2026-12-07"
+    ],
+    [
+      "CVE-2026-146815",
+      "2026-12-07",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cna.credits",
+      "Claude",
+      "pattern",
+      "2026-12-07"
+    ],
+    [
+      "CVE-2026-146818",
+      "2026-12-07",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cna.credits",
+      "Claude",
+      "pattern",
+      "2026-12-07"
     ]
   ]
 }

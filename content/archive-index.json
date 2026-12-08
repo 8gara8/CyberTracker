@@ -2,6 +2,13 @@
   "schema_version": 1,
   "editions": [
     {
+      "date": "2026-12-09",
+      "edition": "data_only",
+      "published_at": "2026-12-09T04:31:21+08:00",
+      "item_count": 1,
+      "corrected": false
+    },
+    {
       "date": "2026-12-08",
       "edition": "full",
       "published_at": "2026-12-08T04:35:59+08:00",
@@ -4345,6 +4352,15 @@
         "result": "ok",
         "http": 200
       }
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-145693": {
+      "first_cited": "2026-12-09",
+      "item_ids": [
+        "2026-12-09/cve-2026-145693"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
     }
   }
 }

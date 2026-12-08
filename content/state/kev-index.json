@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06",
-  "catalog_version": "2026.12.04",
+  "updated_at": "2026-12-07",
+  "catalog_version": "2026.12.07",
   "entries": [
     [
       "CVE-2010-5326",
@@ -16326,6 +16326,15 @@
       "Microsoft",
       "Azure API Management (APIM)",
       "2026-12-03",
+      "microsoft",
+      "unknown"
+    ],
+    [
+      "CVE-2026-145693",
+      "2026-12-07",
+      "Microsoft",
+      "Exchange Server",
+      "2026-12-07",
       "microsoft",
       "unknown"
     ]
