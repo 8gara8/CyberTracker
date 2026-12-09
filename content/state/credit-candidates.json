@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "prefilter_sha256": "4d13c88890d20a99cad542683a02c59381dab4e72378caa5b4f6d116983ee58b",
   "candidates": [
     [
@@ -7624,6 +7624,30 @@
       "WatchGuard AI Security Research"
     ],
     [
+      "CVE-2026-103595",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-103596",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-103597",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-103599",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
       "CVE-2026-103601",
       "2026-10-02",
       "cna.credits",
@@ -7646,6 +7670,18 @@
       "2026-10-02",
       "cna.credits",
       "Discovered by Claude, Anthropic's AI assistant, and triaged by the Anthropic security team in collaboration with Anthropic Research."
+    ],
+    [
+      "CVE-2026-103632",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-103633",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
     ],
     [
       "CVE-2026-103651",
@@ -9340,6 +9376,12 @@
       "Red Hat would like to thank AISLE Research for reporting this issue."
     ],
     [
+      "CVE-2026-120506",
+      "2026-12-08",
+      "cna.credits",
+      "Thank you to Alexis Challande of Trail of Bits [email] and OpenAI researchers for independently discovering and reporting these vulnerabilities through agentic research using AI"
+    ],
+    [
       "CVE-2026-120665",
       "2026-12-01",
       "cna.credits",
@@ -10516,6 +10558,48 @@
       "Stephan Lipp (Ada Logics / Anthropic)"
     ],
     [
+      "CVE-2026-129093",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-129106",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-129112",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-129183",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-129184",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-129189",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-129249",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
       "CVE-2026-129289",
       "2026-11-19",
       "cna.credits",
@@ -10690,6 +10774,12 @@
       "neo-ai-engineer"
     ],
     [
+      "CVE-2026-131692",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
       "CVE-2026-132069",
       "2026-11-18",
       "cna.credits",
@@ -10804,6 +10894,12 @@
       "Claude Opus 5.5"
     ],
     [
+      "CVE-2026-133164",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
       "CVE-2026-133165",
       "2026-11-19",
       "cna.credits",
@@ -10886,6 +10982,36 @@
       "2026-11-19",
       "cna.credits",
       "Red Hat would like to thank Bruno Oliveira - abstractj (in collaboration with OpenAI) for reporting this issue."
+    ],
+    [
+      "CVE-2026-133504",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-133507",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-133517",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-133523",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-133527",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
     ],
     [
       "CVE-2026-133611",
@@ -11275,55 +11401,55 @@
       "CVE-2026-135543",
       "2026-11-24",
       "cna.credits",
-      "OpenAI Security Research"
+      "OpenAI Codex Security (sy1vi3)"
     ],
     [
       "CVE-2026-135544",
       "2026-11-24",
       "cna.credits",
-      "OpenAI Security Research"
+      "OpenAI Codex Security (sy1vi3)"
     ],
     [
       "CVE-2026-135545",
       "2026-11-24",
       "cna.credits",
-      "OpenAI Security Research"
+      "OpenAI Codex Security (sy1vi3)"
     ],
     [
       "CVE-2026-135546",
       "2026-11-24",
       "cna.credits",
-      "OpenAI Security Research"
+      "OpenAI Codex Security (sy1vi3)"
     ],
     [
       "CVE-2026-135547",
       "2026-11-24",
       "cna.credits",
-      "OpenAI Security Research"
+      "OpenAI Codex Security (sy1vi3)"
     ],
     [
       "CVE-2026-135548",
       "2026-11-24",
       "cna.credits",
-      "OpenAI Security Research"
+      "OpenAI Codex Security (sy1vi3)"
     ],
     [
       "CVE-2026-135549",
       "2026-11-24",
       "cna.credits",
-      "OpenAI Security Research"
+      "OpenAI Codex Security (sy1vi3)"
     ],
     [
       "CVE-2026-135550",
       "2026-11-24",
       "cna.credits",
-      "OpenAI Security Research"
+      "OpenAI Codex Security (sy1vi3)"
     ],
     [
       "CVE-2026-135551",
       "2026-11-24",
       "cna.credits",
-      "OpenAI Security Research"
+      "OpenAI Codex Security (sy1vi3)"
     ],
     [
       "CVE-2026-135581",
@@ -11335,13 +11461,13 @@
       "CVE-2026-135608",
       "2026-11-24",
       "cna.credits",
-      "OpenAI Security Research"
+      "OpenAI Codex Security (sy1vi3)"
     ],
     [
       "CVE-2026-135609",
       "2026-11-24",
       "cna.credits",
-      "OpenAI Security Research"
+      "OpenAI Codex Security (sy1vi3)"
     ],
     [
       "CVE-2026-135703",
@@ -11956,10 +12082,70 @@
       "Pavel Kohout (AISLE Research)"
     ],
     [
+      "CVE-2026-142128",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
       "CVE-2026-142136",
       "2026-12-02",
       "cna.credits",
       "Red Hat would like to thank Bruno Oliveira - abstractj (in collaboration with OpenAI) for reporting this issue."
+    ],
+    [
+      "CVE-2026-142179",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-142377",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-142378",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-142380",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-142437",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-142458",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-142464",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-142465",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-142482",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
     ],
     [
       "CVE-2026-142493",
@@ -12034,6 +12220,84 @@
       "Bartłomiej Dmitruk (striga.ai)"
     ],
     [
+      "CVE-2026-142508",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-142510",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-142511",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-142577",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-142599",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-142602",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-142605",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-142606",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-142613",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-142615",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-142617",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-142619",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-142627",
+      "2026-12-08",
+      "cna.credits",
+      "WatchGuard AI Security Research"
+    ],
+    [
       "CVE-2026-143955",
       "2026-12-03",
       "cna.credits",
@@ -12100,6 +12364,12 @@
       "Stanislav Fort (AISLE Research)"
     ],
     [
+      "CVE-2026-144462",
+      "2026-12-08",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
       "CVE-2026-144463",
       "2026-12-04",
       "cna.credits",
@@ -12110,6 +12380,12 @@
       "2026-12-03",
       "cna.credits",
       "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144465",
+      "2026-12-08",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research); Zerotistic"
     ],
     [
       "CVE-2026-144466",
@@ -12128,6 +12404,18 @@
       "2026-12-03",
       "cna.credits",
       "Stanislav Fort (AISLE Research); andypost"
+    ],
+    [
+      "CVE-2026-144469",
+      "2026-12-08",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144470",
+      "2026-12-08",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
     ],
     [
       "CVE-2026-144472",
@@ -12206,6 +12494,36 @@
       "2026-12-03",
       "cna.credits",
       "Stanislav Fort (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144483",
+      "2026-12-08",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144484",
+      "2026-12-08",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144485",
+      "2026-12-08",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144486",
+      "2026-12-08",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-144487",
+      "2026-12-08",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
     ],
     [
       "CVE-2026-144488",
@@ -12306,6 +12624,534 @@
     [
       "CVE-2026-146818",
       "2026-12-07",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-146839",
+      "2026-12-08",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-146939",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-146996",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-146997",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-146997",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Daybreak"
+    ],
+    [
+      "CVE-2026-146998",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Daybreak"
+    ],
+    [
+      "CVE-2026-146998",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-146999",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Daybreak"
+    ],
+    [
+      "CVE-2026-146999",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147000",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147000",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Daybreak"
+    ],
+    [
+      "CVE-2026-147001",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147001",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Daybreak"
+    ],
+    [
+      "CVE-2026-147003",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147003",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Daybreak"
+    ],
+    [
+      "CVE-2026-147005",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147005",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Daybreak"
+    ],
+    [
+      "CVE-2026-147006",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147006",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Daybreak"
+    ],
+    [
+      "CVE-2026-147007",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Daybreak"
+    ],
+    [
+      "CVE-2026-147007",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147008",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Daybreak"
+    ],
+    [
+      "CVE-2026-147008",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147009",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147009",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Daybreak"
+    ],
+    [
+      "CVE-2026-147010",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147010",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Daybreak"
+    ],
+    [
+      "CVE-2026-147011",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147011",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Daybreak"
+    ],
+    [
+      "CVE-2026-147012",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Daybreak"
+    ],
+    [
+      "CVE-2026-147012",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147013",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147014",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147015",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147016",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147017",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147018",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147019",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147020",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147021",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147022",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147023",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147027",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Codex Security (kylebot)"
+    ],
+    [
+      "CVE-2026-147028",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Codex Security (kylebot)"
+    ],
+    [
+      "CVE-2026-147029",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Codex Security (kylebot)"
+    ],
+    [
+      "CVE-2026-147037",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Codex Security (sy1vi3)"
+    ],
+    [
+      "CVE-2026-147038",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Codex Security (sy1vi3)"
+    ],
+    [
+      "CVE-2026-147039",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Codex Security (sy1vi3)"
+    ],
+    [
+      "CVE-2026-147040",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Codex Security (sy1vi3)"
+    ],
+    [
+      "CVE-2026-147041",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Codex Security (sy1vi3)"
+    ],
+    [
+      "CVE-2026-147042",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Codex Security (sy1vi3)"
+    ],
+    [
+      "CVE-2026-147043",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Codex Security (sy1vi3)"
+    ],
+    [
+      "CVE-2026-147044",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Codex Security (sy1vi3)"
+    ],
+    [
+      "CVE-2026-147048",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Codex Security (sy1vi3)"
+    ],
+    [
+      "CVE-2026-147056",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Codex Security (sy1vi3)"
+    ],
+    [
+      "CVE-2026-147057",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Codex Security (sy1vi3)"
+    ],
+    [
+      "CVE-2026-147058",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Codex Security (sy1vi3)"
+    ],
+    [
+      "CVE-2026-147065",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Codex Security (kylebot)"
+    ],
+    [
+      "CVE-2026-147069",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Codex Security (sy1vi3)"
+    ],
+    [
+      "CVE-2026-147076",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Codex Security (sy1vi3)"
+    ],
+    [
+      "CVE-2026-147079",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Codex Security (sy1vi3)"
+    ],
+    [
+      "CVE-2026-147080",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Codex Security (sy1vi3)"
+    ],
+    [
+      "CVE-2026-147081",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Codex Security (sy1vi3)"
+    ],
+    [
+      "CVE-2026-147082",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Codex Security (sy1vi3)"
+    ],
+    [
+      "CVE-2026-147083",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Codex Security (sy1vi3)"
+    ],
+    [
+      "CVE-2026-147084",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Codex Security (sy1vi3)"
+    ],
+    [
+      "CVE-2026-147135",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Codex Security (sy1vi3)"
+    ],
+    [
+      "CVE-2026-147136",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Codex Security (sy1vi3)"
+    ],
+    [
+      "CVE-2026-147168",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147168",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Daybreak"
+    ],
+    [
+      "CVE-2026-147170",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147170",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Daybreak"
+    ],
+    [
+      "CVE-2026-147264",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Daybreak"
+    ],
+    [
+      "CVE-2026-147264",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147266",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147266",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Daybreak"
+    ],
+    [
+      "CVE-2026-147294",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147294",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Daybreak"
+    ],
+    [
+      "CVE-2026-147321",
+      "2026-12-08",
+      "cna.credits",
+      "Francois-Xavier Stellamans from the NATO Cyber Security Centre, with support from OpenAI Daybreak"
+    ],
+    [
+      "CVE-2026-147321",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147321",
+      "2026-12-08",
+      "cna.credits",
+      "OpenAI Daybreak"
+    ],
+    [
+      "CVE-2026-147322",
+      "2026-12-08",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-147323",
+      "2026-12-08",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-147324",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147343",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147344",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147345",
+      "2026-12-08",
+      "cna.credits",
+      "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147348",
+      "2026-12-08",
       "cna.credits",
       "Claude Opus 5.5"
     ]

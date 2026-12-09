@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07",
-  "catalog_version": "2026.12.07",
+  "updated_at": "2026-12-08",
+  "catalog_version": "2026.12.08",
   "entries": [
     [
       "CVE-2010-5326",
@@ -14986,7 +14986,7 @@
       "Metabase",
       "2026-08-10",
       "cisa-cg",
-      "unknown"
+      "known"
     ],
     [
       "CVE-2025-62593",

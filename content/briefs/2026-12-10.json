@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "edition": "data_only",
+  "generated_at": "2026-12-10T04:31:07+08:00",
+  "published_at": "2026-12-10T04:31:39+08:00",
+  "data_only_published_at": "2026-12-10T04:31:39+08:00",
+  "late": false,
+  "data_cutoff_utc": "2026-12-08",
+  "lead": [],
+  "angle": null,
+  "regions": {
+    "rows": [
+      {
+        "code": "US",
+        "level": "elevated",
+        "computed_level": "elevated",
+        "previous_level": "elevated",
+        "change": "same",
+        "rule_id": "campaign-target",
+        "reason": "Campaign naming the region: FBI urges automated defences against AI-driven attack frameworks",
+        "item_ids": [
+          "camp-autonomous-ai-global-2026-12",
+          "camp-ai-agent-us-2026-12"
+        ],
+        "fired": [
+          {
+            "rule_id": "campaign-target",
+            "level": "elevated",
+            "item_ids": [
+              "camp-autonomous-ai-global-2026-12",
+              "camp-ai-agent-us-2026-12"
+            ],
+            "signal_ids": []
+          }
+        ],
+        "raised": null
+      },
+      {
+        "code": "EU",
+        "level": "high",
+        "computed_level": "high",
+        "previous_level": "high",
+        "change": "same",
+        "rule_id": "agency-alert",
+        "reason": "ANSSI and CERT-FR emergency alert: Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
+        "item_ids": [],
+        "fired": [
+          {
+            "rule_id": "agency-alert",
+            "level": "high",
+            "item_ids": [],
+            "signal_ids": [
+              "sig-20261210-1",
+              "sig-20261208-1"
+            ]
+          },
+          {
+            "rule_id": "serious-victim",
+            "level": "elevated",
+            "item_ids": [
+              "inc-finance-fr-2026-12"
+            ],
+            "signal_ids": []
+          }
+        ],
+        "raised": null
+      },
+      {
+        "code": "TW",
+        "level": "elevated",
+        "computed_level": "elevated",
+        "previous_level": "elevated",
+        "change": "same",
+        "rule_id": "campaign-target",
+        "reason": "Campaign naming the region: Apiiro: hacking group ran Taiwan espionage through public GitHub repositories",
+        "item_ids": [
+          "camp-espionage-tw-2026-12"
+        ],
+        "fired": [
+          {
+            "rule_id": "campaign-target",
+            "level": "elevated",
+            "item_ids": [
+              "camp-espionage-tw-2026-12"
+            ],
+            "signal_ids": []
+          }
+        ],
+        "raised": null
+      },
+      {
+        "code": "JP",
+        "level": "high",
+        "computed_level": "high",
+        "previous_level": "baseline",
+        "change": "up",
+        "rule_id": "agency-alert",
+        "reason": "JPCERT/CC emergency alert: 注意喚起: 2026年12月マイクロソフトセキュリティ更新プログラムに関する注意喚起 (公開)",
+        "item_ids": [],
+        "fired": [
+          {
+            "rule_id": "agency-alert",
+            "level": "high",
+            "item_ids": [],
+            "signal_ids": [
+              "sig-20261210-2",
+              "sig-20261210-3"
+            ]
+          }
+        ],
+        "raised": null
+      }
+    ],
+    "global": {
+      "item_count": 0
+    },
+    "signals": [
+      {
+        "id": "sig-20261208-1",
+        "type": "agency_alert",
+        "region": "EU",
+        "date": "2026-12-07",
+        "publisher": "anssi",
+        "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019",
+        "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+        "cve_ids": [
+          "CVE-2026-145693"
+        ]
+      },
+      {
+        "id": "sig-20261210-1",
+        "type": "agency_alert",
+        "region": "EU",
+        "date": "2026-12-09",
+        "publisher": "anssi",
+        "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020",
+        "title": "Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
+        "cve_ids": [
+          "CVE-2026-142748"
+        ]
+      },
+      {
+        "id": "sig-20261210-2",
+        "type": "agency_alert",
+        "region": "JP",
+        "date": "2026-12-09",
+        "publisher": "jpcert",
+        "url": "https://jpcert.or.jp/at/2026/at260037.html",
+        "title": "注意喚起: 2026年12月マイクロソフトセキュリティ更新プログラムに関する注意喚起 (公開)",
+        "cve_ids": []
+      },
+      {
+        "id": "sig-20261210-3",
+        "type": "agency_alert",
+        "region": "JP",
+        "date": "2026-12-09",
+        "publisher": "jpcert",
+        "url": "https://jpcert.or.jp/at/2026/at260038.html",
+        "title": "注意喚起: Adobe AcrobatおよびReaderの脆弱性(APSB26-204)に関する注意喚起 (公開)",
+        "cve_ids": []
+      }
+    ]
+  },
+  "gap": {
+    "headline": "34% of recently disclosed flaws on CISA's exploited list were already being exploited when disclosed (2023–24: 37%, no clear change). For the rest, CISA confirmed exploitation after a median 14 days (2023–24: 21, faster). 178 such flaws were listed in 26 weeks, more than twice the 2023–24 pace (all CISA listings: 2.1 times).",
+    "second_line": "Flood: 53,047 new CVE records in 13 weeks, 6.2 times the 2023–24 pace (5.9 times excluding the Linux kernel). AI-credited: 978 in 13 weeks, 516 excluding Anthropic (a lower bound).",
+    "status": "ok",
+    "metrics_file": "metrics/2026-12-10.json",
+    "metrics_sha256": "3f4a93787d15800f6b4653dd37942ea4ffa5e4063ff957dfc0f953c8fb0feab1",
+    "as_of": "2026-12-08"
+  },
+  "items": [],
+  "actors_seen": [],
+  "taiwan_lens": {
+    "analysis": "",
+    "item_ids": [],
+    "source_ids": [],
+    "rows": [
+      {
+        "row": "gov_infra",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "home_vendors",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "chips_defence",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "cables_telecom",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "influence_ops",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "china_axis",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      }
+    ],
+    "japan": {
+      "text": null,
+      "item_ids": [],
+      "source_ids": []
+    },
+    "kev_lines": {
+      "tw": {
+        "d30_n": 1,
+        "d90_n": 2,
+        "text": "KEV additions for Taiwanese vendors: 1 in 30 days, 2 in 90, to 8 Dec (US date)."
+      },
+      "jp": {
+        "d30_n": 0,
+        "d90_n": 0,
+        "text": "KEV additions for Japanese vendors: 0 in 30 days, 0 in 90, to 8 Dec (US date)."
+      }
+    },
+    "kev_note": "Absence from CISA's list does not mean not exploited.",
+    "watch_windows": []
+  },
+  "scoreboard": {
+    "entries": [],
+    "last": {
+      "entry_id": "SE-0006",
+      "date": "2026-12-05",
+      "claim_id": "SB-04",
+      "claim_text": "AI flaw-finding keeps scaling beyond Anthropic: at the end of 2027 the 13-week count of AI-credited flaws excluding Anthropic is at least 450 (224 in the 13 weeks to 8 Nov 2026)."
+    }
+  },
+  "week_in_review": null,
+  "corrections": [],
+  "elsewhere": [],
+  "epss_movers": [
+    {
+      "cve_id": "CVE-2026-136716",
+      "score": 0.55343,
+      "delta_7d": 0.49784,
+      "percentile": 0.99063
+    },
+    {
+      "cve_id": "CVE-2026-61500",
+      "score": 0.5532,
+      "delta_7d": 0.48868,
+      "percentile": 0.99062
+    },
+    {
+      "cve_id": "CVE-2026-125812",
+      "score": 0.50443,
+      "delta_7d": 0.4312,
+      "percentile": 0.98951
+    },
+    {
+      "cve_id": "CVE-2025-48927",
+      "score": 0.53363,
+      "delta_7d": 0.41211,
+      "percentile": 0.9902
+    },
+    {
+      "cve_id": "CVE-2025-25181",
+      "score": 0.93667,
+      "delta_7d": 0.38831,
+      "percentile": 0.99843
+    }
+  ],
+  "feeds_stale": [],
+  "sources": [],
+  "computed": {
+    "word_count": 442,
+    "reading_minutes": 2,
+    "item_count": 0,
+    "ai_linked": {
+      "linked": 0,
+      "total": 0
+    },
+    "source_count": 0,
+    "publisher_count": 0
+  }
+}
