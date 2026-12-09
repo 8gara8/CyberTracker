@@ -1,14 +1,45 @@
 {
   "schema_version": 1,
   "date": "2026-12-10",
-  "edition": "data_only",
-  "generated_at": "2026-12-10T04:31:07+08:00",
-  "published_at": "2026-12-10T04:31:39+08:00",
+  "edition": "full",
+  "generated_at": "2026-12-10T04:50:00+08:00",
+  "published_at": "2026-12-10T04:34:33+08:00",
   "data_only_published_at": "2026-12-10T04:31:39+08:00",
   "late": false,
   "data_cutoff_utc": "2026-12-08",
-  "lead": [],
-  "angle": null,
+  "lead": [
+    {
+      "text": "The UK's NCSC says Microsoft's critical ASP.NET flaw, CVE-2026-142748, is under active exploitation.",
+      "item_ids": [
+        "cve-2026-142748"
+      ],
+      "gap": false
+    },
+    {
+      "text": "The UK AI Security Institute says a Chinese open-weight model matched Anthropic's Mythos 5 on its hacking ranges.",
+      "item_ids": [
+        "ai-open-weight-cyber-gb-2026-12"
+      ],
+      "gap": false
+    },
+    {
+      "text": "For flaws not already exploited at disclosure, CISA confirmed exploitation a median 14 days later in the 26 weeks to 8 Dec.",
+      "item_ids": [],
+      "gap": true
+    }
+  ],
+  "angle": {
+    "text": "CISA confirmed exploitation a median 14 days after disclosure for flaws not already exploited, in the 26 weeks to 8 Dec.",
+    "source_id": null,
+    "metric_path": "window.w26.after_disclosure_median_days",
+    "as_of": "2026-12-08",
+    "counterpoint": "NCSC reported active exploitation of the .NET flaw the day after Microsoft's fix, so CISA's lagging listing date may overstate the delay.",
+    "counterpoint_source_ids": [
+      "s1"
+    ],
+    "claim_id": "SB-05",
+    "claim_text": "Exploitation speeds up: at the end of 2027 the whole 80% range of the 26-week median days from disclosure to CISA's exploited list is under 15 days (13 to 22 on 8 Nov 2026; 2023 to 2024: 15 to 36)."
+  },
   "regions": {
     "rows": [
       {
@@ -113,7 +144,7 @@
       }
     ],
     "global": {
-      "item_count": 0
+      "item_count": 4
     },
     "signals": [
       {
@@ -170,10 +201,332 @@
     "metrics_sha256": "3f4a93787d15800f6b4653dd37942ea4ffa5e4063ff957dfc0f953c8fb0feab1",
     "as_of": "2026-12-08"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "cve-2026-142748",
+      "kind": "exploited_flaw",
+      "headline": "NCSC: Microsoft ASP.NET flaw NemesIIS is under active exploitation",
+      "summary": "NCSC says it is aware of active exploitation of CVE-2026-142748, a code-injection flaw in ASP.NET on Microsoft .NET Framework that may let an unauthenticated attacker run code remotely. Microsoft fixed it on 8 December. CERT-EU cites a report of a public proof of concept.",
+      "why_it_matters": "It tests the patch window directly: exploitation was reported the day after the fix, on web servers that host corporate applications.",
+      "severity": "critical",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "US",
+        "EU",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-142748"
+      ],
+      "release_id": null,
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-142748",
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-12-09",
+          "source_id": "s1"
+        }
+      ],
+      "exploit_reported_in_sources": true,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "first_seen": "2026-12-10",
+      "vendor": {
+        "id": "microsoft",
+        "name": "Microsoft",
+        "country": "US"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-142748",
+          "date_published": "2026-12-08",
+          "date_updated": "2026-12-09",
+          "assigner": "microsoft",
+          "vendor": {
+            "id": "microsoft",
+            "name": "Microsoft",
+            "country": "US"
+          },
+          "product": "Microsoft .NET Framework 3.5",
+          "title": ".NET Framework Remote Code Execution Vulnerability",
+          "cvss": {
+            "score": 9.8,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.09176,
+            "percentile": 0.95507,
+            "date": "2026-12-09"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-09"
+          },
+          "kev": null,
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-09",
+              "basis": "cert_confirmed",
+              "source_url": "https://ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-10T04:34:33+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "yes",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "ai-open-weight-cyber-gb-2026-12",
+      "kind": "ai_capability",
+      "headline": "UK AISI says a Chinese open-weight model matched Mythos 5 on its hacking tests",
+      "summary": "The UK AI Security Institute says Moonshot AI's open-weight Kimi K3.1 Pro performed comparably to Anthropic's Claude Mythos 5 on three simulated-network ranges. Kimi refused no tasks. The ranges had no active defenders, and 10–12 attempts per range limit the comparison.",
+      "why_it_matters": "AISI puts the open-weight lag behind closed models at 4–7 months, so frontier hacking skill is spreading beyond controlled labs.",
+      "severity": null,
+      "landmark": true,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s4",
+        "s5"
+      ],
+      "first_seen": "2026-12-10",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": true,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-126124",
+      "kind": "critical_flaw",
+      "headline": "Ivanti patches CVSS 10 ITSM flaw; exploit attempt seen, target unclear",
+      "summary": "Ivanti patched a maximum-severity ITSM remote code execution flaw. SecurityWeek says a honeypot saw an exploit attempt, but the targeted bug is unclear.",
+      "why_it_matters": "A maximum-severity flaw in IT management software, with an exploit attempt seen within a day, shows how short the patch window can be.",
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-126124"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s6",
+        "s7"
+      ],
+      "first_seen": "2026-12-10",
+      "vendor": {
+        "id": "ivanti",
+        "name": "Ivanti",
+        "country": "US"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-126124",
+          "date_published": "2026-12-08",
+          "date_updated": "2026-12-09",
+          "assigner": "ivanti",
+          "vendor": {
+            "id": "ivanti",
+            "name": "Ivanti",
+            "country": "US"
+          },
+          "product": "IT Service Management",
+          "title": "Deserialization of untrusted data in Ivanti IT Service Management before version 2026.3.1.3, and Ivanti IT Service Management (On-Prem) before version 2025.3 Nov 2026 Security Patch, 2025.4 Nov 2026…",
+          "cvss": {
+            "score": 10,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.02989,
+            "percentile": 0.87877,
+            "date": "2026-12-09"
+          },
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-09"
+          },
+          "kev": null,
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-10T04:34:33+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "sc-wordpress-global-2026-12",
+      "kind": "supply_chain",
+      "headline": "ExtendThemes plugin notification feeds poisoned to create rogue WordPress admins",
+      "summary": "Attackers poisoned the notification feeds of eight ExtendThemes WordPress plugins to run malicious JavaScript and create rogue administrator accounts, BleepingComputer and The Hacker News report.",
+      "why_it_matters": null,
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s8",
+        "s9"
+      ],
+      "first_seen": "2026-12-10",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-political-jp-2026-12",
+      "kind": "breach",
+      "headline": "Japan's DPP says hackers stole data of nearly 900 members and supporters",
+      "summary": "The party says attackers used a flaw in a registration form of its new membership system. The data included names, addresses and phone numbers.",
+      "why_it_matters": null,
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "JP"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "Democratic Party for the People",
+        "description": "a Japanese opposition party",
+        "sector": "government",
+        "country": "JP",
+        "impact": "Personal data of nearly 900 members and supporters stolen",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s10"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s10"
+      ],
+      "first_seen": "2026-12-10",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    }
+  ],
   "actors_seen": [],
   "taiwan_lens": {
-    "analysis": "",
+    "analysis": "No fresh Taiwan-relevant development today; the rows below still apply.",
     "item_ids": [],
     "source_ids": [],
     "rows": [
@@ -185,9 +538,11 @@
       },
       {
         "row": "home_vendors",
-        "text": null,
+        "text": "A CVE record describes unauthenticated remote code execution in D-Link DSL-224 routers; no exploitation is reported in the sources seen.",
         "item_ids": [],
-        "source_ids": []
+        "source_ids": [
+          "s11"
+        ]
       },
       {
         "row": "chips_defence",
@@ -209,14 +564,18 @@
       },
       {
         "row": "china_axis",
-        "text": null,
-        "item_ids": [],
+        "text": "UK AISI tested Moonshot AI's open-weight Kimi model, which matched Anthropic's Mythos 5 on its ranges; AISI notes no active defenders.",
+        "item_ids": [
+          "ai-open-weight-cyber-gb-2026-12"
+        ],
         "source_ids": []
       }
     ],
     "japan": {
-      "text": null,
-      "item_ids": [],
+      "text": "Japan's Democratic Party for the People disclosed a membership-system breach affecting nearly 900 people; see the item.",
+      "item_ids": [
+        "inc-political-jp-2026-12"
+      ],
       "source_ids": []
     },
     "kev_lines": {
@@ -245,50 +604,262 @@
   },
   "week_in_review": null,
   "corrections": [],
-  "elsewhere": [],
-  "epss_movers": [
+  "elsewhere": [
     {
-      "cve_id": "CVE-2026-136716",
-      "score": 0.55343,
-      "delta_7d": 0.49784,
-      "percentile": 0.99063
+      "title": "Microsoft patches a record 1,329 flaws in its December Patch Tuesday",
+      "source_id": "s12"
     },
     {
-      "cve_id": "CVE-2026-61500",
-      "score": 0.5532,
-      "delta_7d": 0.48868,
-      "percentile": 0.99062
+      "title": "Check Point tracks Russia-linked Caspian Raven espionage in Central Asia and the Caucasus",
+      "source_id": "s13"
     },
     {
-      "cve_id": "CVE-2026-125812",
-      "score": 0.50443,
-      "delta_7d": 0.4312,
-      "percentile": 0.98951
+      "title": "ENISA becomes the third top-level root of the CVE Program",
+      "source_id": "s14"
     },
     {
-      "cve_id": "CVE-2025-48927",
-      "score": 0.53363,
-      "delta_7d": 0.41211,
-      "percentile": 0.9902
-    },
-    {
-      "cve_id": "CVE-2025-25181",
-      "score": 0.93667,
-      "delta_7d": 0.38831,
-      "percentile": 0.99843
+      "title": "UK launches its long-delayed National Cyber Action Plan",
+      "source_id": "s15"
     }
   ],
+  "epss_movers": [],
   "feeds_stale": [],
-  "sources": [],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+      "title_en": null,
+      "language": "en",
+      "outlet": "NCSC UK",
+      "url": "https://ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+      "source_type": "government",
+      "published_at": "2026-12-09T20:00:00+08:00",
+      "publisher": "ncsc-uk",
+      "publisher_name": "NCSC (UK)",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s2",
+      "title": "2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CERT-EU",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-024",
+      "source_type": "government",
+      "published_at": "2026-12-09T17:16:00+08:00",
+      "publisher": "cert-eu",
+      "publisher_name": "CERT-EU",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s3",
+      "title": "Microsoft 'NemesIIS' Vulnerability Exploited Within Hours of Disclosure",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure",
+      "source_type": "press",
+      "published_at": "2026-12-09T19:41:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s4",
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "title_en": null,
+      "language": "en",
+      "outlet": "UK AI Security Institute",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "source_type": "government",
+      "published_at": "2026-12-08",
+      "publisher": "uk-gov",
+      "publisher_name": "UK government",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "fetched"
+    },
+    {
+      "id": "s5",
+      "title": "Chinese open-weight AI model matches Anthropic's Mythos at hacking, UK tests find",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/china-anthropic-mythos-kimi",
+      "source_type": "press",
+      "published_at": "2026-12-09T21:00:00+08:00",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s6",
+      "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw",
+      "source_type": "press",
+      "published_at": "2026-12-09T18:50:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s7",
+      "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light",
+      "source_type": "press",
+      "published_at": "2026-12-09T22:23:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s8",
+      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins",
+      "source_type": "press",
+      "published_at": "2026-12-09T04:55:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s9",
+      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+      "source_type": "press",
+      "published_at": "2026-12-09T19:07:00+08:00",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s10",
+      "title": "Japanese opposition party discloses data breach affecting hundreds of members",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/japan-cyberattack-political-party",
+      "source_type": "press",
+      "published_at": "2026-12-09T21:45:00+08:00",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s11",
+      "title": "D-Link DSL-224 2.5.0 through 3.0.10 Stack Buffer Overflow via TR-069 Digest Authorization",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-149030",
+      "source_type": "cve_record",
+      "published_at": "2026-12-09",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s12",
+      "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+      "source_type": "press",
+      "published_at": "2026-12-09T14:22:00+08:00",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s13",
+      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+      "source_type": "press",
+      "published_at": "2026-12-10T01:28:00+08:00",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s14",
+      "title": "歐盟網路安全局ENISA成為CVE計畫第三個頂層根機構,與美國CISA、MITRE並列",
+      "title_en": "EU agency ENISA becomes the third top-level root of the CVE Program, alongside CISA and MITRE",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome 資安",
+      "url": "https://ithome.com.tw/news/181132",
+      "source_type": "press",
+      "published_at": "2026-12-09T10:14:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s15",
+      "title": "UK launches long-delayed National Cyber Action Plan",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/uk-national-cyber-action-plan",
+      "source_type": "press",
+      "published_at": "2026-12-09T08:00:00+08:00",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    }
+  ],
   "computed": {
-    "word_count": 442,
-    "reading_minutes": 2,
-    "item_count": 0,
+    "word_count": 926,
+    "reading_minutes": 4,
+    "item_count": 5,
     "ai_linked": {
       "linked": 0,
-      "total": 0
+      "total": 5
     },
-    "source_count": 0,
-    "publisher_count": 0
+    "source_count": 15,
+    "publisher_count": 9
   }
 }

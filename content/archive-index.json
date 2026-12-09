@@ -3,9 +3,9 @@
   "editions": [
     {
       "date": "2026-12-10",
-      "edition": "data_only",
-      "published_at": "2026-12-10T04:31:39+08:00",
-      "item_count": 0,
+      "edition": "full",
+      "published_at": "2026-12-10T04:34:33+08:00",
+      "item_count": 5,
       "corrected": false
     },
     {
@@ -4611,6 +4611,131 @@
         "result": "unknown",
         "http": null
       }
+    },
+    "https://ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet": {
+      "first_cited": "2026-12-10",
+      "item_ids": [
+        "2026-12-10/cve-2026-142748"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cert.europa.eu/publications/security-advisories/2026-024": {
+      "first_cited": "2026-12-10",
+      "item_ids": [
+        "2026-12-10/cve-2026-142748"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure": {
+      "first_cited": "2026-12-10",
+      "item_ids": [
+        "2026-12-10/cve-2026-142748"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges": {
+      "first_cited": "2026-12-10",
+      "item_ids": [
+        "2026-12-10/ai-open-weight-cyber-gb-2026-12"
+      ],
+      "sha256": "5a3107daf2f0bc61ea03530f67ddb6defef480c5ac1279edf12c50f86e7bcbe4",
+      "hashed_at": "2026-12-10T04:34:24+08:00",
+      "last_check": null
+    },
+    "https://therecord.media/china-anthropic-mythos-kimi": {
+      "first_cited": "2026-12-10",
+      "item_ids": [
+        "2026-12-10/ai-open-weight-cyber-gb-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw": {
+      "first_cited": "2026-12-10",
+      "item_ids": [
+        "2026-12-10/cve-2026-126124"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light": {
+      "first_cited": "2026-12-10",
+      "item_ids": [
+        "2026-12-10/cve-2026-126124"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins": {
+      "first_cited": "2026-12-10",
+      "item_ids": [
+        "2026-12-10/sc-wordpress-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html": {
+      "first_cited": "2026-12-10",
+      "item_ids": [
+        "2026-12-10/sc-wordpress-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/japan-cyberattack-political-party": {
+      "first_cited": "2026-12-10",
+      "item_ids": [
+        "2026-12-10/inc-political-jp-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-149030": {
+      "first_cited": "2026-12-10",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html": {
+      "first_cited": "2026-12-10",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html": {
+      "first_cited": "2026-12-10",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181132": {
+      "first_cited": "2026-12-10",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/uk-national-cyber-action-plan": {
+      "first_cited": "2026-12-10",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
     }
   }
 }
