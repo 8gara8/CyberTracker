@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "prefilter_sha256": "4d13c88890d20a99cad542683a02c59381dab4e72378caa5b4f6d116983ee58b",
   "candidates": [
     [
@@ -1190,6 +1190,12 @@
       "2026-11-11",
       "cna.credits",
       "OpenAI"
+    ],
+    [
+      "CVE-2026-0342",
+      "2026-12-09",
+      "cna.credits",
+      "Rotem Bar (internal reporter), Hadrian and OpenAI"
     ],
     [
       "CVE-2026-0396",
@@ -9562,6 +9568,12 @@
       "Claude Security"
     ],
     [
+      "CVE-2026-124275",
+      "2026-12-09",
+      "cna.credits",
+      "OpenAI"
+    ],
+    [
       "CVE-2026-124858",
       "2026-11-10",
       "cna.credits",
@@ -10510,6 +10522,12 @@
       "Claude Opus 5 (1M context)"
     ],
     [
+      "CVE-2026-126533",
+      "2026-12-09",
+      "cna.credits",
+      "OpenAI"
+    ],
+    [
       "CVE-2026-126536",
       "2026-11-25",
       "cna.credits",
@@ -10556,6 +10574,24 @@
       "2026-11-19",
       "cna.credits",
       "Stephan Lipp (Ada Logics / Anthropic)"
+    ],
+    [
+      "CVE-2026-128875",
+      "2026-12-09",
+      "cna.credits",
+      "Khaled Suliman / Aisle"
+    ],
+    [
+      "CVE-2026-128875",
+      "2026-12-09",
+      "cna.credits",
+      "Khaled Suliman / Aisle"
+    ],
+    [
+      "CVE-2026-128875",
+      "2026-12-09",
+      "cna.credits",
+      "Khaled Suliman / Aisle"
     ],
     [
       "CVE-2026-129093",
@@ -11012,6 +11048,24 @@
       "2026-12-08",
       "cna.credits",
       "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-133557",
+      "2026-12-09",
+      "cna.credits",
+      "Ben Morris (Anthropic)"
+    ],
+    [
+      "CVE-2026-133557",
+      "2026-12-09",
+      "cna.credits",
+      "OpenAI Security Research"
+    ],
+    [
+      "CVE-2026-133569",
+      "2026-12-09",
+      "cna.credits",
+      "OpenAI Security Research"
     ],
     [
       "CVE-2026-133611",
@@ -12304,6 +12358,12 @@
       "Pavel Kohout (AISLE Research)"
     ],
     [
+      "CVE-2026-144283",
+      "2026-12-09",
+      "cna.credits",
+      "Chris Rohlf in collaboration with Claude and Anthropic Research"
+    ],
+    [
       "CVE-2026-144440",
       "2026-12-03",
       "cna.credits",
@@ -13154,6 +13214,48 @@
       "2026-12-08",
       "cna.credits",
       "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147791",
+      "2026-12-09",
+      "cna.credits",
+      "CodeAnt AI Security Research Team"
+    ],
+    [
+      "CVE-2026-147792",
+      "2026-12-09",
+      "cna.credits",
+      "CodeAnt AI Security Research Team"
+    ],
+    [
+      "CVE-2026-148137",
+      "2026-12-09",
+      "cna.credits",
+      "Petr Šimeček (AISLE Research); Pavel Kohout (AISLE Research); Stanislav Fort (AISLE Research)"
+    ],
+    [
+      "CVE-2026-148924",
+      "2026-12-09",
+      "cna.credits",
+      "CodeAnt AI Security Research Team"
+    ],
+    [
+      "CVE-2026-148931",
+      "2026-12-09",
+      "cna.credits",
+      "CodeAnt AI Security Research Team"
+    ],
+    [
+      "CVE-2026-149027",
+      "2026-12-09",
+      "cna.credits",
+      "Rony Utevsky (Adversa AI)"
+    ],
+    [
+      "CVE-2026-149028",
+      "2026-12-09",
+      "cna.credits",
+      "Rony Utevsky (Adversa AI)"
     ]
   ]
 }

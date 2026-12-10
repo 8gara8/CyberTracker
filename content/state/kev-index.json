@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08",
-  "catalog_version": "2026.12.08",
+  "updated_at": "2026-12-09",
+  "catalog_version": "2026.12.09",
   "entries": [
     [
       "CVE-2010-5326",
@@ -16336,6 +16336,60 @@
       "Exchange Server",
       "2026-12-07",
       "microsoft",
+      "unknown"
+    ],
+    [
+      "CVE-2026-23871",
+      "2026-12-09",
+      "Meta Platforms",
+      "WhatsApp",
+      "2026-11-20",
+      "Meta",
+      "unknown"
+    ],
+    [
+      "CVE-2026-52910",
+      "2026-12-09",
+      "Linux",
+      "Kernel",
+      "2026-06-19",
+      "Linux",
+      "unknown"
+    ],
+    [
+      "CVE-2026-131530",
+      "2026-12-09",
+      "Cisco",
+      "Secure Email Gateway",
+      "2026-12-09",
+      "cisco",
+      "unknown"
+    ],
+    [
+      "CVE-2026-142748",
+      "2026-12-09",
+      "Microsoft",
+      ".NET Framework",
+      "2026-12-08",
+      "microsoft",
+      "unknown"
+    ],
+    [
+      "CVE-2026-144435",
+      "2026-12-09",
+      "F5",
+      "AI Guardrails and Red Team",
+      "2026-12-09",
+      "f5",
+      "unknown"
+    ],
+    [
+      "CVE-2026-145717",
+      "2026-12-09",
+      "F5",
+      "BIG-IP APM",
+      "2026-12-09",
+      "f5",
       "unknown"
     ]
   ]

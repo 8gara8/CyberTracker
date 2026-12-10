@@ -1,0 +1,1004 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "edition": "data_only",
+  "generated_at": "2026-12-11T04:31:08+08:00",
+  "published_at": "2026-12-11T04:31:32+08:00",
+  "data_only_published_at": "2026-12-11T04:31:32+08:00",
+  "late": false,
+  "data_cutoff_utc": "2026-12-09",
+  "lead": [],
+  "angle": null,
+  "regions": {
+    "rows": [
+      {
+        "code": "US",
+        "level": "elevated",
+        "computed_level": "elevated",
+        "previous_level": "elevated",
+        "change": "same",
+        "rule_id": "campaign-target",
+        "reason": "Campaign naming the region: FBI urges automated defences against AI-driven attack frameworks",
+        "item_ids": [
+          "camp-autonomous-ai-global-2026-12"
+        ],
+        "fired": [
+          {
+            "rule_id": "campaign-target",
+            "level": "elevated",
+            "item_ids": [
+              "camp-autonomous-ai-global-2026-12"
+            ],
+            "signal_ids": []
+          }
+        ],
+        "raised": null
+      },
+      {
+        "code": "EU",
+        "level": "high",
+        "computed_level": "high",
+        "previous_level": "high",
+        "change": "same",
+        "rule_id": "agency-alert",
+        "reason": "ANSSI and CERT-FR emergency alert: Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
+        "item_ids": [],
+        "fired": [
+          {
+            "rule_id": "agency-alert",
+            "level": "high",
+            "item_ids": [],
+            "signal_ids": [
+              "sig-20261211-1",
+              "sig-20261210-1",
+              "sig-20261208-1"
+            ]
+          }
+        ],
+        "raised": null
+      },
+      {
+        "code": "TW",
+        "level": "elevated",
+        "computed_level": "elevated",
+        "previous_level": "elevated",
+        "change": "same",
+        "rule_id": "campaign-target",
+        "reason": "Campaign naming the region: Apiiro: hacking group ran Taiwan espionage through public GitHub repositories",
+        "item_ids": [
+          "camp-espionage-tw-2026-12"
+        ],
+        "fired": [
+          {
+            "rule_id": "campaign-target",
+            "level": "elevated",
+            "item_ids": [
+              "camp-espionage-tw-2026-12"
+            ],
+            "signal_ids": []
+          }
+        ],
+        "raised": null
+      },
+      {
+        "code": "JP",
+        "level": "high",
+        "computed_level": "high",
+        "previous_level": "high",
+        "change": "same",
+        "rule_id": "agency-alert",
+        "reason": "JPCERT/CC emergency alert: 注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性(CVE-2026-142748)に関する注意喚起 (公開)",
+        "item_ids": [],
+        "fired": [
+          {
+            "rule_id": "agency-alert",
+            "level": "high",
+            "item_ids": [],
+            "signal_ids": [
+              "sig-20261211-3",
+              "sig-20261210-2",
+              "sig-20261210-3"
+            ]
+          }
+        ],
+        "raised": null
+      }
+    ],
+    "global": {
+      "item_count": 6
+    },
+    "signals": [
+      {
+        "id": "sig-20261208-1",
+        "type": "agency_alert",
+        "region": "EU",
+        "date": "2026-12-07",
+        "publisher": "anssi",
+        "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019",
+        "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+        "cve_ids": [
+          "CVE-2026-145693"
+        ]
+      },
+      {
+        "id": "sig-20261210-1",
+        "type": "agency_alert",
+        "region": "EU",
+        "date": "2026-12-09",
+        "publisher": "anssi",
+        "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020",
+        "title": "Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
+        "cve_ids": [
+          "CVE-2026-142748"
+        ]
+      },
+      {
+        "id": "sig-20261210-2",
+        "type": "agency_alert",
+        "region": "JP",
+        "date": "2026-12-09",
+        "publisher": "jpcert",
+        "url": "https://jpcert.or.jp/at/2026/at260037.html",
+        "title": "注意喚起: 2026年12月マイクロソフトセキュリティ更新プログラムに関する注意喚起 (公開)",
+        "cve_ids": []
+      },
+      {
+        "id": "sig-20261210-3",
+        "type": "agency_alert",
+        "region": "JP",
+        "date": "2026-12-09",
+        "publisher": "jpcert",
+        "url": "https://jpcert.or.jp/at/2026/at260038.html",
+        "title": "注意喚起: Adobe AcrobatおよびReaderの脆弱性(APSB26-204)に関する注意喚起 (公開)",
+        "cve_ids": []
+      },
+      {
+        "id": "sig-20261211-1",
+        "type": "agency_alert",
+        "region": "EU",
+        "date": "2026-12-10",
+        "publisher": "anssi",
+        "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022",
+        "title": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
+        "cve_ids": [
+          "CVE-2026-131530"
+        ]
+      },
+      {
+        "id": "sig-20261211-3",
+        "type": "agency_alert",
+        "region": "JP",
+        "date": "2026-12-10",
+        "publisher": "jpcert",
+        "url": "https://jpcert.or.jp/at/2026/at260039.html",
+        "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性(CVE-2026-142748)に関する注意喚起 (公開)",
+        "cve_ids": [
+          "CVE-2026-142748"
+        ]
+      }
+    ]
+  },
+  "gap": {
+    "headline": "35% of recently disclosed flaws on CISA's exploited list were already being exploited when disclosed (2023–24: 37%, no clear change). For the rest, CISA confirmed exploitation after a median 14.5 days (2023–24: 21, faster). 184 such flaws were listed in 26 weeks, more than twice the 2023–24 pace (all CISA listings: 2.2 times).",
+    "second_line": "Flood: 53,474 new CVE records in 13 weeks, 6.2 times the 2023–24 pace (5.9 times excluding the Linux kernel). AI-credited: 980 in 13 weeks, 517 excluding Anthropic (a lower bound).",
+    "status": "ok",
+    "metrics_file": "metrics/2026-12-11.json",
+    "metrics_sha256": "96fe8ebb3aa23a10e3d4cfa43c663db4c06f4426db9190545bacf49a6ea5dbb9",
+    "as_of": "2026-12-09"
+  },
+  "items": [
+    {
+      "id": "cve-2026-145717",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists CVE-2026-145717 in F5 BIG-IP APM as exploited",
+      "summary": "CISA added CVE-2026-145717, a flaw in F5 BIG-IP APM, to its list of exploited flaws on 9 Dec 2026 (US date). The CVE record was published on 9 Dec 2026.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "unassessed",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-145717"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s1"
+      ],
+      "first_seen": "2026-12-11",
+      "vendor": {
+        "id": "f5",
+        "name": "F5",
+        "country": "US"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-145717",
+          "date_published": "2026-12-09",
+          "date_updated": "2026-12-10",
+          "assigner": "f5",
+          "vendor": {
+            "id": "f5",
+            "name": "F5",
+            "country": "US"
+          },
+          "product": "BIG-IP APM",
+          "title": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+          "cvss": {
+            "score": 9.3,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.04357,
+            "percentile": 0.91608,
+            "date": "2026-12-10"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-09"
+          },
+          "kev": {
+            "date_added": "2026-12-09",
+            "due_date": "2026-12-12",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.09"
+          },
+          "credits": [
+            "F5 acknowledges Magnus Stubman of Mandiant for bringing this issue to our attention and following the highest standards of coordinated disclosure."
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-09",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145717"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-11T04:31:32+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-144435",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists CVE-2026-144435 in F5 AI Guardrails and Red Team as exploited",
+      "summary": "CISA added CVE-2026-144435, a flaw in F5 AI Guardrails and Red Team, to its list of exploited flaws on 9 Dec 2026 (US date). The CVE record was published on 9 Dec 2026.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "unassessed",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-144435"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s2"
+      ],
+      "first_seen": "2026-12-11",
+      "vendor": {
+        "id": "f5",
+        "name": "F5",
+        "country": "US"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-144435",
+          "date_published": "2026-12-09",
+          "date_updated": "2026-12-10",
+          "assigner": "f5",
+          "vendor": {
+            "id": "f5",
+            "name": "F5",
+            "country": "US"
+          },
+          "product": "AI Guardrails and Red Team",
+          "title": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+          "cvss": {
+            "score": 8.5,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.0249,
+            "percentile": 0.85346,
+            "date": "2026-12-10"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "no",
+            "technical_impact": "total",
+            "date": "2026-12-09"
+          },
+          "kev": {
+            "date_added": "2026-12-09",
+            "due_date": "2026-12-23",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.09"
+          },
+          "credits": [
+            "F5"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-09",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-144435"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-11T04:31:32+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-142748",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists CVE-2026-142748 in Microsoft .NET Framework as exploited",
+      "summary": "CISA added CVE-2026-142748, a flaw in Microsoft .NET Framework, to its list of exploited flaws on 9 Dec 2026 (US date). The CVE record was published on 8 Dec 2026.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "unassessed",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-142748"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s3"
+      ],
+      "first_seen": "2026-12-10",
+      "vendor": {
+        "id": "microsoft",
+        "name": "Microsoft",
+        "country": "US"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-142748",
+          "date_published": "2026-12-08",
+          "date_updated": "2026-12-10",
+          "assigner": "microsoft",
+          "vendor": {
+            "id": "microsoft",
+            "name": "Microsoft",
+            "country": "US"
+          },
+          "product": ".NET Framework",
+          "title": "Microsoft .NET Framework Code Injection Vulnerability",
+          "cvss": {
+            "score": 9.8,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.99064,
+            "percentile": 0.99933,
+            "date": "2026-12-10"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-07"
+          },
+          "kev": {
+            "date_added": "2026-12-09",
+            "due_date": "2026-12-12",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.09"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-09",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142748"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-11T04:31:32+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-131530",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists CVE-2026-131530 in Cisco Secure Email Gateway as exploited",
+      "summary": "CISA added CVE-2026-131530, a flaw in Cisco Secure Email Gateway, to its list of exploited flaws on 9 Dec 2026 (US date). The CVE record was published on 9 Dec 2026.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "unassessed",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-131530"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s4"
+      ],
+      "first_seen": "2026-12-11",
+      "vendor": {
+        "id": "cisco",
+        "name": "Cisco",
+        "country": "US"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-131530",
+          "date_published": "2026-12-09",
+          "date_updated": "2026-12-10",
+          "assigner": "cisco",
+          "vendor": {
+            "id": "cisco",
+            "name": "Cisco",
+            "country": "US"
+          },
+          "product": "Secure Email Gateway",
+          "title": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+          "cvss": {
+            "score": 6.5,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.02379,
+            "percentile": 0.84616,
+            "date": "2026-12-10"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-09"
+          },
+          "kev": {
+            "date_added": "2026-12-09",
+            "due_date": "2026-12-12",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.09"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-09",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-131530"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-11T04:31:32+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-52910",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists CVE-2026-52910 in Linux Kernel as exploited",
+      "summary": "CISA added CVE-2026-52910, a flaw in Linux Kernel, to its list of exploited flaws on 9 Dec 2026 (US date). The CVE record was published on 19 Jun 2026.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "unassessed",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-52910"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s5"
+      ],
+      "first_seen": "2026-12-11",
+      "vendor": {
+        "id": "linux",
+        "name": "Linux kernel",
+        "country": null
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-52910",
+          "date_published": "2026-06-19",
+          "date_updated": "2026-12-10",
+          "assigner": "Linux",
+          "vendor": {
+            "id": "linux",
+            "name": "Linux kernel",
+            "country": null
+          },
+          "product": "Kernel",
+          "title": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+          "cvss": {
+            "score": 7.8,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.00407,
+            "percentile": 0.37046,
+            "date": "2026-12-10"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "no",
+            "technical_impact": "total",
+            "date": "2026-12-08"
+          },
+          "kev": {
+            "date_added": "2026-12-09",
+            "due_date": "2026-12-12",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.09"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-09",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-52910"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-11T04:31:32+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-23871",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists CVE-2026-23871 in Meta Platforms WhatsApp as exploited",
+      "summary": "CISA added CVE-2026-23871, a flaw in Meta Platforms WhatsApp, to its list of exploited flaws on 9 Dec 2026 (US date). The CVE record was published on 20 Nov 2026.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "unassessed",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-23871"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s6"
+      ],
+      "first_seen": "2026-12-11",
+      "vendor": {
+        "id": "meta",
+        "name": "Meta",
+        "country": "US"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-23871",
+          "date_published": "2026-11-20",
+          "date_updated": "2026-12-10",
+          "assigner": "Meta",
+          "vendor": {
+            "id": "meta",
+            "name": "Meta",
+            "country": "US"
+          },
+          "product": "WhatsApp",
+          "title": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+          "cvss": {
+            "score": 3.5,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:L/I:N/A:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.01474,
+            "percentile": 0.74997,
+            "date": "2026-12-10"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "no",
+            "technical_impact": "partial",
+            "date": "2026-12-08"
+          },
+          "kev": {
+            "date_added": "2026-12-09",
+            "due_date": "2026-12-23",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.09"
+          },
+          "credits": [
+            "Acknowledgements: Internal Researchers on the WhatsApp Security Team"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-09",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-23871"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-11T04:31:32+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    }
+  ],
+  "actors_seen": [],
+  "taiwan_lens": {
+    "analysis": "",
+    "item_ids": [],
+    "source_ids": [],
+    "rows": [
+      {
+        "row": "gov_infra",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "home_vendors",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "chips_defence",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "cables_telecom",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "influence_ops",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "china_axis",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      }
+    ],
+    "japan": {
+      "text": null,
+      "item_ids": [],
+      "source_ids": []
+    },
+    "kev_lines": {
+      "tw": {
+        "d30_n": 1,
+        "d90_n": 2,
+        "text": "KEV additions for Taiwanese vendors: 1 in 30 days, 2 in 90, to 9 Dec (US date)."
+      },
+      "jp": {
+        "d30_n": 0,
+        "d90_n": 0,
+        "text": "KEV additions for Japanese vendors: 0 in 30 days, 0 in 90, to 9 Dec (US date)."
+      }
+    },
+    "kev_note": "Absence from CISA's list does not mean not exploited.",
+    "watch_windows": []
+  },
+  "scoreboard": {
+    "entries": [],
+    "last": {
+      "entry_id": "SE-0006",
+      "date": "2026-12-05",
+      "claim_id": "SB-04",
+      "claim_text": "AI flaw-finding keeps scaling beyond Anthropic: at the end of 2027 the 13-week count of AI-credited flaws excluding Anthropic is at least 450 (224 in the 13 weeks to 8 Nov 2026)."
+    }
+  },
+  "week_in_review": null,
+  "corrections": [],
+  "elsewhere": [],
+  "epss_movers": [
+    {
+      "cve_id": "CVE-2026-136716",
+      "score": 0.55343,
+      "delta_7d": 0.49784,
+      "percentile": 0.99065
+    },
+    {
+      "cve_id": "CVE-2026-125812",
+      "score": 0.47223,
+      "delta_7d": 0.399,
+      "percentile": 0.98881
+    },
+    {
+      "cve_id": "CVE-2026-80325",
+      "score": 0.32436,
+      "delta_7d": 0.31739,
+      "percentile": 0.98394
+    },
+    {
+      "cve_id": "CVE-2023-25915",
+      "score": 0.28316,
+      "delta_7d": 0.25376,
+      "percentile": 0.98187
+    },
+    {
+      "cve_id": "CVE-2026-72530",
+      "score": 0.27466,
+      "delta_7d": 0.25273,
+      "percentile": 0.98138
+    }
+  ],
+  "feeds_stale": [
+    {
+      "id": "cvelist",
+      "name": "CVE List V5 (CVEProject/cvelistV5)",
+      "status": "stale",
+      "newest": "2026-12-10T20:27:20Z",
+      "stale_since": "2026-12-11"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "CVE-2026-145717",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-145717",
+      "source_type": "cve_record",
+      "published_at": "2026-12-09",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s2",
+      "title": "CVE-2026-144435",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-144435",
+      "source_type": "cve_record",
+      "published_at": "2026-12-09",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s3",
+      "title": "CVE-2026-142748",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-142748",
+      "source_type": "cve_record",
+      "published_at": "2026-12-08",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s4",
+      "title": "CVE-2026-131530",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-131530",
+      "source_type": "cve_record",
+      "published_at": "2026-12-09",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s5",
+      "title": "CVE-2026-52910",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-52910",
+      "source_type": "cve_record",
+      "published_at": "2026-06-19",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s6",
+      "title": "CVE-2026-23871",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-23871",
+      "source_type": "cve_record",
+      "published_at": "2026-11-20",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    }
+  ],
+  "computed": {
+    "word_count": 826,
+    "reading_minutes": 4,
+    "item_count": 6,
+    "ai_linked": {
+      "linked": 0,
+      "total": 6
+    },
+    "source_count": 6,
+    "publisher_count": 1
+  }
+}
