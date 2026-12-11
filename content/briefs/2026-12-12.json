@@ -1,0 +1,763 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-12",
+  "edition": "data_only",
+  "generated_at": "2026-12-12T04:31:12+08:00",
+  "published_at": "2026-12-12T04:31:33+08:00",
+  "data_only_published_at": "2026-12-12T04:31:33+08:00",
+  "late": false,
+  "data_cutoff_utc": "2026-12-10",
+  "lead": [],
+  "angle": null,
+  "regions": {
+    "rows": [
+      {
+        "code": "US",
+        "level": "elevated",
+        "computed_level": "elevated",
+        "previous_level": "elevated",
+        "change": "same",
+        "rule_id": "campaign-target",
+        "reason": "Campaign naming the region: FBI urges automated defences against AI-driven attack frameworks",
+        "item_ids": [
+          "camp-autonomous-ai-global-2026-12"
+        ],
+        "fired": [
+          {
+            "rule_id": "campaign-target",
+            "level": "elevated",
+            "item_ids": [
+              "camp-autonomous-ai-global-2026-12"
+            ],
+            "signal_ids": []
+          }
+        ],
+        "raised": null
+      },
+      {
+        "code": "EU",
+        "level": "high",
+        "computed_level": "high",
+        "previous_level": "high",
+        "change": "same",
+        "rule_id": "agency-alert",
+        "reason": "ANSSI and CERT-FR emergency alert: Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
+        "item_ids": [],
+        "fired": [
+          {
+            "rule_id": "agency-alert",
+            "level": "high",
+            "item_ids": [],
+            "signal_ids": [
+              "sig-20261211-1",
+              "sig-20261210-1",
+              "sig-20261208-1"
+            ]
+          }
+        ],
+        "raised": null
+      },
+      {
+        "code": "TW",
+        "level": "baseline",
+        "computed_level": "baseline",
+        "previous_level": "elevated",
+        "change": "down",
+        "rule_id": null,
+        "reason": "No rule fired.",
+        "item_ids": [],
+        "fired": [],
+        "raised": null
+      },
+      {
+        "code": "JP",
+        "level": "high",
+        "computed_level": "high",
+        "previous_level": "high",
+        "change": "same",
+        "rule_id": "agency-alert",
+        "reason": "JPCERT/CC emergency alert: 注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性(CVE-2026-142748)に関する注意喚起 (公開)",
+        "item_ids": [],
+        "fired": [
+          {
+            "rule_id": "agency-alert",
+            "level": "high",
+            "item_ids": [],
+            "signal_ids": [
+              "sig-20261211-3",
+              "sig-20261210-2",
+              "sig-20261210-3"
+            ]
+          }
+        ],
+        "raised": null
+      }
+    ],
+    "global": {
+      "item_count": 4
+    },
+    "signals": [
+      {
+        "id": "sig-20261208-1",
+        "type": "agency_alert",
+        "region": "EU",
+        "date": "2026-12-07",
+        "publisher": "anssi",
+        "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019",
+        "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+        "cve_ids": [
+          "CVE-2026-145693"
+        ]
+      },
+      {
+        "id": "sig-20261210-1",
+        "type": "agency_alert",
+        "region": "EU",
+        "date": "2026-12-09",
+        "publisher": "anssi",
+        "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020",
+        "title": "Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
+        "cve_ids": [
+          "CVE-2026-142748"
+        ]
+      },
+      {
+        "id": "sig-20261210-2",
+        "type": "agency_alert",
+        "region": "JP",
+        "date": "2026-12-09",
+        "publisher": "jpcert",
+        "url": "https://jpcert.or.jp/at/2026/at260037.html",
+        "title": "注意喚起: 2026年12月マイクロソフトセキュリティ更新プログラムに関する注意喚起 (公開)",
+        "cve_ids": []
+      },
+      {
+        "id": "sig-20261210-3",
+        "type": "agency_alert",
+        "region": "JP",
+        "date": "2026-12-09",
+        "publisher": "jpcert",
+        "url": "https://jpcert.or.jp/at/2026/at260038.html",
+        "title": "注意喚起: Adobe AcrobatおよびReaderの脆弱性(APSB26-204)に関する注意喚起 (公開)",
+        "cve_ids": []
+      },
+      {
+        "id": "sig-20261211-1",
+        "type": "agency_alert",
+        "region": "EU",
+        "date": "2026-12-10",
+        "publisher": "anssi",
+        "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022",
+        "title": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
+        "cve_ids": [
+          "CVE-2026-131530"
+        ]
+      },
+      {
+        "id": "sig-20261211-3",
+        "type": "agency_alert",
+        "region": "JP",
+        "date": "2026-12-10",
+        "publisher": "jpcert",
+        "url": "https://jpcert.or.jp/at/2026/at260039.html",
+        "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性(CVE-2026-142748)に関する注意喚起 (公開)",
+        "cve_ids": [
+          "CVE-2026-142748"
+        ]
+      }
+    ]
+  },
+  "gap": {
+    "headline": "36% of recently disclosed flaws on CISA's exploited list were already being exploited when disclosed (2023–24: 37%, no clear change). For the rest, CISA confirmed exploitation after a median 14.5 days (2023–24: 21, faster). 187 such flaws were listed in 26 weeks, more than twice the 2023–24 pace (all CISA listings: 2.2 times).",
+    "second_line": "Flood: 53,954 new CVE records in 13 weeks, 6.3 times the 2023–24 pace (6.0 times excluding the Linux kernel). AI-credited: 991 in 13 weeks, 524 excluding Anthropic (a lower bound).",
+    "status": "ok",
+    "metrics_file": "metrics/2026-12-12.json",
+    "metrics_sha256": "a054bab4e2d30ae01f957d29c4e7a64d279ce81bb59b764f8cb919806d0b6151",
+    "as_of": "2026-12-10"
+  },
+  "items": [
+    {
+      "id": "cve-2026-147577",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists CVE-2026-147577 in Fortinet FortiAnalyzer and FortiManager as exploited",
+      "summary": "CISA added CVE-2026-147577, a flaw in Fortinet FortiAnalyzer and FortiManager, to its list of exploited flaws on 10 Dec 2026 (US date). The CVE record was published on 9 Dec 2026.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "unassessed",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-147577"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s1"
+      ],
+      "first_seen": "2026-12-12",
+      "vendor": {
+        "id": "fortinet",
+        "name": "Fortinet",
+        "country": "US"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-147577",
+          "date_published": "2026-12-09",
+          "date_updated": "2026-12-11",
+          "assigner": "fortinet",
+          "vendor": {
+            "id": "fortinet",
+            "name": "Fortinet",
+            "country": "US"
+          },
+          "product": "FortiAnalyzer and FortiManager",
+          "title": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+          "cvss": {
+            "score": 9.6,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.04002,
+            "percentile": 0.91046,
+            "date": "2026-12-11"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-08"
+          },
+          "kev": {
+            "date_added": "2026-12-10",
+            "due_date": "2026-12-13",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.10"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-10",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-147577"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-12T04:31:33+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-136858",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists CVE-2026-136858 in JetBrains TeamCity as exploited",
+      "summary": "CISA added CVE-2026-136858, a flaw in JetBrains TeamCity, to its list of exploited flaws on 10 Dec 2026 (US date). The CVE record was published on 2 Dec 2026.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "unassessed",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-136858"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s2"
+      ],
+      "first_seen": "2026-12-12",
+      "vendor": {
+        "id": "jetbrains",
+        "name": "JetBrains",
+        "country": "CZ"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-136858",
+          "date_published": "2026-12-02",
+          "date_updated": "2026-12-11",
+          "assigner": "JetBrains",
+          "vendor": {
+            "id": "jetbrains",
+            "name": "JetBrains",
+            "country": "CZ"
+          },
+          "product": "TeamCity",
+          "title": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+          "cvss": {
+            "score": 9.1,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.10789,
+            "percentile": 0.96078,
+            "date": "2026-12-11"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-02"
+          },
+          "kev": {
+            "date_added": "2026-12-10",
+            "due_date": "2026-12-13",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.10"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-10",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-136858"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-12T04:31:33+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-105519",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists CVE-2026-105519 in Microsoft Windows as exploited",
+      "summary": "CISA added CVE-2026-105519, a flaw in Microsoft Windows, to its list of exploited flaws on 10 Dec 2026 (US date). The CVE record was published on 10 Dec 2026.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "unassessed",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-105519"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s3"
+      ],
+      "first_seen": "2026-12-12",
+      "vendor": {
+        "id": "microsoft",
+        "name": "Microsoft",
+        "country": "US"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-105519",
+          "date_published": "2026-12-10",
+          "date_updated": "2026-12-11",
+          "assigner": "microsoft",
+          "vendor": {
+            "id": "microsoft",
+            "name": "Microsoft",
+            "country": "US"
+          },
+          "product": "Windows",
+          "title": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+          "cvss": {
+            "score": 8.1,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.09476,
+            "percentile": 0.95683,
+            "date": "2026-12-11"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "no",
+            "technical_impact": "total",
+            "date": "2026-12-10"
+          },
+          "kev": {
+            "date_added": "2026-12-10",
+            "due_date": "2026-12-13",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.10"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-10",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-105519"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-12T04:31:33+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-0342",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists CVE-2026-0342 in Palo Alto Networks PAN-OS as exploited",
+      "summary": "CISA added CVE-2026-0342, a flaw in Palo Alto Networks PAN-OS, to its list of exploited flaws on 10 Dec 2026 (US date). The CVE record was published on 9 Dec 2026.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "unassessed",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-0342"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s4"
+      ],
+      "first_seen": "2026-12-12",
+      "vendor": {
+        "id": "palo-alto-networks",
+        "name": "Palo Alto Networks",
+        "country": "US"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-0342",
+          "date_published": "2026-12-09",
+          "date_updated": "2026-12-11",
+          "assigner": "palo_alto",
+          "vendor": {
+            "id": "palo-alto-networks",
+            "name": "Palo Alto Networks",
+            "country": "US"
+          },
+          "product": "PAN-OS",
+          "title": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+          "cvss": {
+            "score": 8.3,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:H/SC:N/SI:N/SA:N/E:A/AU:N/R:U/V:D/RE:M/U:Red",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.01611,
+            "percentile": 0.77164,
+            "date": "2026-12-11"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "no",
+            "technical_impact": "partial",
+            "date": "2026-12-10"
+          },
+          "kev": {
+            "date_added": "2026-12-10",
+            "due_date": "2026-12-24",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.10"
+          },
+          "credits": [
+            "Rotem Bar (internal reporter), Hadrian and OpenAI"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-10",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-0342"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-12T04:31:33+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    }
+  ],
+  "actors_seen": [],
+  "taiwan_lens": {
+    "analysis": "",
+    "item_ids": [],
+    "source_ids": [],
+    "rows": [
+      {
+        "row": "gov_infra",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "home_vendors",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "chips_defence",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "cables_telecom",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "influence_ops",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "china_axis",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      }
+    ],
+    "japan": {
+      "text": null,
+      "item_ids": [],
+      "source_ids": []
+    },
+    "kev_lines": {
+      "tw": {
+        "d30_n": 1,
+        "d90_n": 2,
+        "text": "KEV additions for Taiwanese vendors: 1 in 30 days, 2 in 90, to 10 Dec (US date)."
+      },
+      "jp": {
+        "d30_n": 0,
+        "d90_n": 0,
+        "text": "KEV additions for Japanese vendors: 0 in 30 days, 0 in 90, to 10 Dec (US date)."
+      }
+    },
+    "kev_note": "Absence from CISA's list does not mean not exploited.",
+    "watch_windows": []
+  },
+  "scoreboard": {
+    "entries": [],
+    "last": {
+      "entry_id": "SE-0006",
+      "date": "2026-12-05",
+      "claim_id": "SB-04",
+      "claim_text": "AI flaw-finding keeps scaling beyond Anthropic: at the end of 2027 the 13-week count of AI-credited flaws excluding Anthropic is at least 450 (224 in the 13 weeks to 8 Nov 2026)."
+    }
+  },
+  "week_in_review": null,
+  "corrections": [],
+  "elsewhere": [],
+  "epss_movers": [
+    {
+      "cve_id": "CVE-2026-136716",
+      "score": 0.55343,
+      "delta_7d": 0.49784,
+      "percentile": 0.99097
+    },
+    {
+      "cve_id": "CVE-2026-125812",
+      "score": 0.47223,
+      "delta_7d": 0.399,
+      "percentile": 0.98918
+    },
+    {
+      "cve_id": "CVE-2015-2294",
+      "score": 0.61808,
+      "delta_7d": 0.37799,
+      "percentile": 0.9923
+    },
+    {
+      "cve_id": "CVE-2019-9848",
+      "score": 0.65998,
+      "delta_7d": 0.37128,
+      "percentile": 0.99322
+    },
+    {
+      "cve_id": "CVE-2019-1936",
+      "score": 0.75513,
+      "delta_7d": 0.36038,
+      "percentile": 0.99546
+    }
+  ],
+  "feeds_stale": [
+    {
+      "id": "cvelist",
+      "name": "CVE List V5 (CVEProject/cvelistV5)",
+      "status": "stale",
+      "newest": "2026-12-11T20:25:21Z",
+      "stale_since": "2026-12-11"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "CVE-2026-147577",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-147577",
+      "source_type": "cve_record",
+      "published_at": "2026-12-09",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s2",
+      "title": "CVE-2026-136858",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-136858",
+      "source_type": "cve_record",
+      "published_at": "2026-12-02",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s3",
+      "title": "CVE-2026-105519",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-105519",
+      "source_type": "cve_record",
+      "published_at": "2026-12-10",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s4",
+      "title": "CVE-2026-0342",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-0342",
+      "source_type": "cve_record",
+      "published_at": "2026-12-09",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    }
+  ],
+  "computed": {
+    "word_count": 689,
+    "reading_minutes": 3,
+    "item_count": 4,
+    "ai_linked": {
+      "linked": 0,
+      "total": 4
+    },
+    "source_count": 4,
+    "publisher_count": 1
+  }
+}

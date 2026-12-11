@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "prefilter_sha256": "4d13c88890d20a99cad542683a02c59381dab4e72378caa5b4f6d116983ee58b",
   "candidates": [
     [
@@ -2228,6 +2228,12 @@
       "2026-08-03",
       "cna.credits",
       "Alex Gaynor in collaboration with Claude and Anthropic Research"
+    ],
+    [
+      "CVE-2026-13017",
+      "2026-12-10",
+      "cna.credits",
+      "Red Hat would like to thank AISLE Research, Andrew Hamilton, Jeremy Erazo (trexnegr0), Omar Nazeer, Ozgun Kultekin (Wakefield), and aniziki for reporting this issue."
     ],
     [
       "CVE-2026-13229",
@@ -7270,6 +7276,18 @@
       "Red Hat would like to thank AISLE for reporting this issue."
     ],
     [
+      "CVE-2026-97048",
+      "2026-12-10",
+      "cna.credits",
+      "Anthropic and Ada Logics"
+    ],
+    [
+      "CVE-2026-97050",
+      "2026-12-10",
+      "cna.credits",
+      "Anthropic and Ada Logics"
+    ],
+    [
       "CVE-2026-97177",
       "2026-09-24",
       "cna.credits",
@@ -7430,6 +7448,12 @@
       "2026-09-30",
       "cna.credits",
       "Anthropic"
+    ],
+    [
+      "CVE-2026-101291",
+      "2026-12-10",
+      "cna.credits",
+      "Red Hat would like to thank Aisle Research for reporting this issue."
     ],
     [
       "CVE-2026-101303",
@@ -8068,6 +8092,12 @@
       "Bartlomiej Dmitruk at striga.ai"
     ],
     [
+      "CVE-2026-106165",
+      "2026-12-10",
+      "cna.credits",
+      "Bartlomiej Dmitruk at striga.ai"
+    ],
+    [
       "CVE-2026-106512",
       "2026-10-06",
       "cna.credits",
@@ -8390,6 +8420,24 @@
       "2026-10-27",
       "cna.credits",
       "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-111182",
+      "2026-12-10",
+      "cna.credits",
+      "OpenAI [email]"
+    ],
+    [
+      "CVE-2026-111186",
+      "2026-12-10",
+      "cna.credits",
+      "OpenAI [email]"
+    ],
+    [
+      "CVE-2026-111189",
+      "2026-12-10",
+      "cna.credits",
+      "OpenAI [email]"
     ],
     [
       "CVE-2026-111210",
@@ -8728,6 +8776,12 @@
       "Claude Security Scans"
     ],
     [
+      "CVE-2026-113747",
+      "2026-12-10",
+      "cna.credits",
+      "Red Hat would like to thank AISLE Research, Dickson Wu, and Ozgun Kultekin (Wakefield) for reporting this issue."
+    ],
+    [
       "CVE-2026-113881",
       "2026-10-27",
       "cna.credits",
@@ -9008,6 +9062,12 @@
       "2026-10-26",
       "cna.credits",
       "Claude Opus 5.5 (1M context)"
+    ],
+    [
+      "CVE-2026-116611",
+      "2026-12-10",
+      "cna.credits",
+      "Upstream acknowledges Ada Logics (Ada Logics) and Claude (Anthropic) as the original reporters."
     ],
     [
       "CVE-2026-116645",
@@ -9362,6 +9422,12 @@
       "2026-11-01",
       "cna.credits",
       "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-120352",
+      "2026-12-10",
+      "cna.credits",
+      "Claude Security Scans"
     ],
     [
       "CVE-2026-120353",
@@ -10594,6 +10660,24 @@
       "Khaled Suliman / Aisle"
     ],
     [
+      "CVE-2026-128885",
+      "2026-11-13",
+      "cna.credits",
+      "This issue was discovered by Found by AISLE in partnership with Red Hat."
+    ],
+    [
+      "CVE-2026-128886",
+      "2026-11-13",
+      "cna.credits",
+      "This issue was discovered by Found by AISLE in partnership with Red Hat."
+    ],
+    [
+      "CVE-2026-128987",
+      "2026-11-13",
+      "cna.credits",
+      "This issue was discovered by Found by AISLE in partnership with Red Hat."
+    ],
+    [
       "CVE-2026-129093",
       "2026-12-08",
       "cna.credits",
@@ -10736,6 +10820,12 @@
       "2026-11-23",
       "cna.credits",
       "Aisle Research"
+    ],
+    [
+      "CVE-2026-130025",
+      "2026-12-01",
+      "cna.credits",
+      "AI-Risk-Management"
     ],
     [
       "CVE-2026-130441",
@@ -11806,6 +11896,18 @@
       "Red Hat would like to thank Bruno Oliveira - abstractj (in collaboration with OpenAI) for reporting this issue."
     ],
     [
+      "CVE-2026-137113",
+      "2026-12-10",
+      "cna.credits",
+      "Fluid Attacks' AI SAST Scanner"
+    ],
+    [
+      "CVE-2026-137352",
+      "2026-12-10",
+      "cna.credits",
+      "Fluid Attacks' AI SAST Scanner"
+    ],
+    [
       "CVE-2026-137530",
       "2026-11-26",
       "cna.credits",
@@ -11816,6 +11918,18 @@
       "2026-11-26",
       "cna.credits",
       "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-137676",
+      "2026-12-10",
+      "cna.credits",
+      "Fluid Attacks' AI SAST Scanner"
+    ],
+    [
+      "CVE-2026-137827",
+      "2026-12-10",
+      "cna.credits",
+      "Bartlomiej Dmitruk at striga.ai"
     ],
     [
       "CVE-2026-137905",
@@ -11956,6 +12070,24 @@
       "This issue was discovered by Found by AISLE in partnership with Red Hat."
     ],
     [
+      "CVE-2026-140180",
+      "2026-12-10",
+      "cna.credits",
+      "Found by Anthropic using Claude to study the security of open-source software, and validated by Ada Logics."
+    ],
+    [
+      "CVE-2026-140264",
+      "2026-12-10",
+      "cna.credits",
+      "Found by Anthropic using Claude to study the security of open-source software, and validated by Ada Logics."
+    ],
+    [
+      "CVE-2026-141125",
+      "2026-12-10",
+      "cna.credits",
+      "Claude Security Scans"
+    ],
+    [
       "CVE-2026-141281",
       "2026-12-01",
       "cna.credits",
@@ -11996,6 +12128,12 @@
       "2026-12-01",
       "cna.credits",
       "Anthropic, PBC"
+    ],
+    [
+      "CVE-2026-141357",
+      "2026-12-10",
+      "cna.credits",
+      "Claude Security Scans"
     ],
     [
       "CVE-2026-142057",
@@ -13096,6 +13234,12 @@
       "OpenAI Codex Security (sy1vi3)"
     ],
     [
+      "CVE-2026-147155",
+      "2026-12-10",
+      "cna.credits",
+      "Red Hat would like to thank Bruno Oliveira - abstractj (in collaboration with OpenAI) for reporting this issue."
+    ],
+    [
       "CVE-2026-147168",
       "2026-12-08",
       "cna.credits",
@@ -13214,6 +13358,12 @@
       "2026-12-08",
       "cna.credits",
       "Claude Opus 5.5"
+    ],
+    [
+      "CVE-2026-147725",
+      "2026-12-10",
+      "cna.credits",
+      "This issue was discovered by Found by AISLE in partnership with Red Hat."
     ],
     [
       "CVE-2026-147791",

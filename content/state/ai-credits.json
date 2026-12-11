@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "finders_version": 2,
   "finders_sha256": "11ec6fdba9ed5b9980d4ebcae3e08f6791f286a6843b980a3a2d0b94a29409bb",
   "matches": [
@@ -12039,6 +12039,39 @@
       "2026-11-13"
     ],
     [
+      "CVE-2026-128885",
+      "2026-11-13",
+      "aisle",
+      "other",
+      "ai_system",
+      "cna.credits",
+      "AISLE",
+      "pattern",
+      "2026-12-10"
+    ],
+    [
+      "CVE-2026-128886",
+      "2026-11-13",
+      "aisle",
+      "other",
+      "ai_system",
+      "cna.credits",
+      "AISLE",
+      "pattern",
+      "2026-12-10"
+    ],
+    [
+      "CVE-2026-128987",
+      "2026-11-13",
+      "aisle",
+      "other",
+      "ai_system",
+      "cna.credits",
+      "AISLE",
+      "pattern",
+      "2026-12-10"
+    ],
+    [
       "CVE-2026-84443",
       "2026-11-16",
       "anthropic-claude",
@@ -15788,6 +15821,116 @@
       "AISLE",
       "pattern",
       "2026-12-09"
+    ],
+    [
+      "CVE-2026-13017",
+      "2026-12-10",
+      "aisle",
+      "other",
+      "ai_system",
+      "cna.credits",
+      "AISLE",
+      "pattern",
+      "2026-12-10"
+    ],
+    [
+      "CVE-2026-101291",
+      "2026-12-10",
+      "aisle",
+      "other",
+      "ai_system",
+      "cna.credits",
+      "Aisle Research",
+      "pattern",
+      "2026-12-10"
+    ],
+    [
+      "CVE-2026-113747",
+      "2026-12-10",
+      "aisle",
+      "other",
+      "ai_system",
+      "cna.credits",
+      "AISLE",
+      "pattern",
+      "2026-12-10"
+    ],
+    [
+      "CVE-2026-116611",
+      "2026-12-10",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cna.credits",
+      "Claude",
+      "pattern",
+      "2026-12-10"
+    ],
+    [
+      "CVE-2026-120352",
+      "2026-12-10",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cna.credits",
+      "Claude",
+      "pattern",
+      "2026-12-10"
+    ],
+    [
+      "CVE-2026-140180",
+      "2026-12-10",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cna.credits",
+      "Claude",
+      "pattern",
+      "2026-12-10"
+    ],
+    [
+      "CVE-2026-140264",
+      "2026-12-10",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cna.credits",
+      "Claude",
+      "pattern",
+      "2026-12-10"
+    ],
+    [
+      "CVE-2026-141125",
+      "2026-12-10",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cna.credits",
+      "Claude",
+      "pattern",
+      "2026-12-10"
+    ],
+    [
+      "CVE-2026-141357",
+      "2026-12-10",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cna.credits",
+      "Claude",
+      "pattern",
+      "2026-12-10"
+    ],
+    [
+      "CVE-2026-147725",
+      "2026-12-10",
+      "aisle",
+      "other",
+      "ai_system",
+      "cna.credits",
+      "AISLE",
+      "pattern",
+      "2026-12-10"
     ]
   ]
 }

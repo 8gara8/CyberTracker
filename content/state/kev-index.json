@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09",
-  "catalog_version": "2026.12.09",
+  "updated_at": "2026-12-10",
+  "catalog_version": "2026.12.10",
   "entries": [
     [
       "CVE-2010-5326",
@@ -16372,7 +16372,7 @@
       ".NET Framework",
       "2026-12-08",
       "microsoft",
-      "unknown"
+      "known"
     ],
     [
       "CVE-2026-144435",
@@ -16390,6 +16390,42 @@
       "BIG-IP APM",
       "2026-12-09",
       "f5",
+      "unknown"
+    ],
+    [
+      "CVE-2026-0342",
+      "2026-12-10",
+      "Palo Alto Networks",
+      "PAN-OS",
+      "2026-12-09",
+      "palo_alto",
+      "unknown"
+    ],
+    [
+      "CVE-2026-105519",
+      "2026-12-10",
+      "Microsoft",
+      "Windows",
+      "2026-12-10",
+      "microsoft",
+      "unknown"
+    ],
+    [
+      "CVE-2026-136858",
+      "2026-12-10",
+      "JetBrains",
+      "TeamCity",
+      "2026-12-02",
+      "JetBrains",
+      "unknown"
+    ],
+    [
+      "CVE-2026-147577",
+      "2026-12-10",
+      "Fortinet",
+      "FortiAnalyzer and FortiManager",
+      "2026-12-09",
+      "fortinet",
       "unknown"
     ]
   ]
