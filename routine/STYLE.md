@@ -354,8 +354,10 @@ Mondays only, and every Monday: a review of the seven editions dated Monday to S
 - At most 150 words on what the week showed about the two questions, not a list of its items.
 - The status table of every claim is filled by script.
 - **Strongest evidence against:** at most 50 words, with at least one tier 1 or 2 source, on the best
-  evidence of the week against the thesis or the brief's own calls. When there truly was none, write
-  exactly "none found". Look hard before writing that.
+  evidence of the week against the thesis or the brief's own calls. It must bear on one of the two
+  questions (flaws found faster than they are fixed, flaws exploited faster) or on a call the brief made.
+  An event that merely turned out not to involve AI is not evidence against the thesis. When there truly
+  was none, write exactly "none found". Look hard before writing that.
 
 ## 14. Corrections
 
