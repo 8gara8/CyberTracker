@@ -5,8 +5,8 @@ Calibration follows SPEC §10 ("Calibration follow-up"), at `review_due` (2026-1
 ## What the four weeks showed
 
 - **Reliability.** 28 editions on 29 days: 21 full, 2 partial and 5 data-only. The one missing day is 2026-11-17, when the Claude app on Kobol was signed out and the task never started (RUNBOOK now says how to spot that). Every scheduled run started within about 1.3 minutes of 04:30.
-- **Margin.** The full edition was always out by 04:39, so at least 50 minutes before the 05:30 stop. The median run is 4 minutes, the longest 7. The agent used at most 5 minutes of its 30 and 12 of its 40 fetches, and never more than the 2 repair rounds. **No change to `config/run.json`:** the budgets are caps, not targets, and the margin is not thin.
-- **The five data-only mornings.** Four were `E_LIMIT` (24 to 27 Nov), when the account's weekly usage read 100%: other work on the same account used the week up, not the morning, which costs about 1.3 million tokens (median) and 2.6 million at most. The fifth was `E_PUBLISH` on 11 Dec, below.
+- **Margin.** The full edition was always out by 04:39, so at least 50 minutes before the 05:30 stop. The median morning takes 4 minutes of run time. The three mornings with a retry (21, 28 and 29 Nov) took 7 to 9 minutes across both attempts, and 14 Nov, with four runs (two just after midnight), 19. Counting every attempt, the agent used at most 17 minutes of its 30 (14 Nov; 8 on any other morning) and 31 of its 40 fetches (14 Nov; 13 otherwise), with one or two repair rounds in each attempt. **No change to `config/run.json`:** the budgets are caps, not targets, and the margin is not thin.
+- **The five data-only mornings.** Four were `E_LIMIT` (24 to 27 Nov), when the account's weekly usage read 100%: other work on the same account used the week up, not the morning, which costs about 1.3 million tokens (median), 4.0 million on the worst retry morning and 8.9 million on 14 Nov's four runs. The fifth was `E_PUBLISH` on 11 Dec, below.
 - **11 Dec.** The draft passed with one repair, then publish refused it: the Fortinet FortiManager item had only a news report as exploitation evidence, and its CVE was on KEV by the draft's test (the CVE record carries CISA's ADP KEV marker) but not by publish's (the catalog snapshot of 9 Dec did not list it, so the CVE block's `kev` was null). It was past 11:00 before anyone could publish by hand. **Fixed in this PR** (SPEC §0.4 row 189): draft mode now reads KEV from the catalog alone, as publish does, and its error says so when the record is marked and the catalog is not.
 - **First-try failures** that a retry then fixed: 14 Nov (twice, the midnight run was fixed by PR #8), 21 Nov (`SEVERITY_KIND`), 28 Nov (`VENDOR_CONFIRMED`) and 29 Nov (`SOURCE_TIER`, `VENDOR_CONFIRMED`). None repeated and none looks like a rule that is too strict or a prompt that is wrong; no change.
 - **Partial editions.** 16 Nov and 5 Dec, both because the CVE List's newest hourly zip had not been published when the run read it. Two in 28 is a small cost and the edition says plainly that it is partial, so I have not changed the collector. The earlier report's idea (list the release tags again before drafting) is the fix if it recurs; it needs a timed test on Kobol.
@@ -21,7 +21,7 @@ No region is held at one level on more than 80% of days (highest: EU and JP at "
 
 ## Ranking against the items (§5.12)
 
-The 21 full editions carry 123 items, a median of 6 a day against the typical 5 to 8 (4 days below, 2 above). Breaches are 32% of items, critical flaws 19% and exploited flaws 16%; 78% have no AI role, 15% are an AI weapon and 5% AI-found. The ranker keeps 40 of about 300 candidates and the agent deep-reads 15, so the weights are not what limits the items. Nothing here argues for a weight change: the mix follows what the feeds carry. The one thing worth watching is severity: only 1 item in 123 is "critical", which fits a scale kept for confirmed, widely exploited events.
+The 23 full and partial editions carry 132 items, a median of 6 a day against the typical 5 to 8 (5 days below, 2 above). Breaches are 31% of items, critical flaws 20% and exploited flaws 16%; 79% have no AI role, 14% are an AI weapon and 5% AI-found. The ranker keeps 40 of about 300 candidates and the agent deep-reads 15, so the weights are not what limits the items. Nothing here argues for a weight change: the mix follows what the feeds carry. The one thing worth watching is severity: only 1 item in 132 is "critical", which fits a scale kept for confirmed, widely exploited events.
 
 ## AI-finder list
 
@@ -66,11 +66,11 @@ Error codes: E_LIMIT 4, E_PUBLISH 1.
 | Measure | Median | Max | Min | Budget or limit |
 |---|---|---|---|---|
 | Start delay after 04:30 (min) | 0.7 | 1.3 | 0.5 | - |
-| Run time (min) | 4.1 | 6.8 | 2.8 | - |
-| Agent time (min) | 2.7 | 5.0 | 1.5 | 30 |
-| Web fetches | 6 | 12 | 3 | 40 |
-| Repair rounds | 1 | 2 | 0 | 2 |
-| Tokens in plus out (thousands) | 1280 | 2639 | 627 | - |
+| Run time (min, all attempts) | 4.2 | 19.3 | 2.8 | - |
+| Agent time (min, all attempts) | 2.8 | 17.1 | 1.5 | 30 |
+| Web fetches (all attempts) | 6 | 31 | 3 | 40 |
+| Repair rounds (all attempts) | 1 | 8 | 0 | 2 |
+| Tokens in plus out (thousands, all attempts) | 1280 | 8923 | 627 | - |
 | Minutes from the full edition to 05:30 | 56.0 | 57.0 | 50.8 | thin under 30 |
 
 - Left out of the start delay and 05:30 margin: 2026-11-13 (a manual run).
@@ -78,28 +78,28 @@ Error codes: E_LIMIT 4, E_PUBLISH 1.
 - Mornings over 80% of the agent-time or fetch budget: none.
 - Highest weekly-usage readings at the run: 2026-11-24 100%, 2026-11-25 100%, 2026-11-26 100%, 2026-11-27 100%, 2026-12-11 87%.
 - E_LIMIT: 2026-11-24 (usage 100%), 2026-11-25 (usage 100%), 2026-11-26 (usage 100%), 2026-11-27 (usage 100%).
-- Validation codes seen across runs: SOURCE_ORPHAN 6, SOURCE_TIER 4, CVE_IN_SOURCE 1.
+- Validation codes seen across runs: SOURCE_ORPHAN 8, SOURCE_TIER 5, DATE_MISMATCH 2, VENDOR_CONFIRMED 2, ATTRIBUTION_NAMED 1, EXPLOITED_BASIS 1, TAIWAN_LENS_REQUIRED 1, TOP3_WHY 1.
 
 <details><summary>Every morning</summary>
 
 | Date | Runs | Outcome | Error | Delay | Data-only | Full | Run min | Agent s | Fetches | Repairs | Tokens k | Usage |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-11-13 | 1 | published_full | - | - | 09:51 | 09:56 | 6.8 | 302 | 11 | 1 | 1412 | 46% |
-| 2026-11-14 | 4 | published_full | - | 0.6 | - | 04:38 | 5.2 | 260 | 9 | 2 | 1758 | 1% |
+| 2026-11-14 | 4 | published_full | - | 0.6 | 00:06 | 04:38 | 19.3 | 1023 | 31 | 8 | 8923 | 1% |
 | 2026-11-15 | 1 | published_full | - | 0.7 | 04:31 | 04:33 | 2.8 | 91 | 3 | 1 | 699 | 8% |
 | 2026-11-16 | 1 | published_partial | - | 1.3 | 04:31 | 04:33 | 3.2 | 112 | 3 | 1 | 627 | 12% |
 | 2026-11-18 | 1 | published_full | - | 0.5 | 04:30 | 04:34 | 4.4 | 182 | 8 | 1 | 1326 | 19% |
 | 2026-11-19 | 1 | published_full | - | 0.5 | 04:30 | 04:34 | 4.5 | 188 | 6 | 2 | 1389 | 38% |
 | 2026-11-20 | 1 | published_full | - | 0.5 | 04:30 | 04:34 | 4.4 | 180 | 6 | 1 | 1231 | 55% |
-| 2026-11-21 | 2 | published_full | - | 0.8 | - | 04:37 | 3.6 | 159 | 7 | 2 | 1526 | 0% |
+| 2026-11-21 | 2 | published_full | - | 0.8 | - | 04:37 | 7.4 | 357 | 13 | 4 | 3588 | 0% |
 | 2026-11-22 | 1 | published_full | - | 0.6 | 04:31 | 04:33 | 3.9 | 136 | 9 | 1 | 1116 | 1% |
 | 2026-11-23 | 1 | published_full | - | 0.5 | 04:30 | 04:33 | 4.1 | 167 | 6 | 1 | 867 | 36% |
 | 2026-11-24 | 1 | published_data_only | E_LIMIT | 0.6 | 04:31 | - | 3.0 | 132 | 4 | 0 | 685 | 100% |
 | 2026-11-25 | 1 | published_data_only | E_LIMIT | 0.6 | 04:31 | - | 3.4 | 152 | 3 | 0 | 808 | 100% |
 | 2026-11-26 | 1 | published_data_only | E_LIMIT | 0.7 | 04:31 | - | 4.1 | 193 | 8 | 0 | 1234 | 100% |
 | 2026-11-27 | 1 | published_data_only | E_LIMIT | 0.6 | 04:32 | - | 4.9 | 159 | 8 | 0 | 669 | 100% |
-| 2026-11-28 | 2 | published_full | - | 0.7 | - | 04:39 | 5.8 | 297 | 9 | 2 | 2165 | 17% |
-| 2026-11-29 | 2 | published_full | - | 0.7 | - | 04:38 | 4.1 | 195 | 4 | 2 | 1610 | 58% |
+| 2026-11-28 | 2 | published_full | - | 0.7 | 04:31 | 04:39 | 9.3 | 472 | 13 | 4 | 4036 | 17% |
+| 2026-11-29 | 2 | published_full | - | 0.7 | 04:31 | 04:38 | 8.3 | 410 | 11 | 4 | 3105 | 58% |
 | 2026-11-30 | 1 | published_full | - | 0.8 | 04:31 | 04:33 | 3.0 | 102 | 3 | 1 | 661 | 59% |
 | 2026-12-01 | 1 | published_full | - | 0.8 | 04:31 | 04:33 | 3.8 | 146 | 3 | 2 | 1899 | 62% |
 | 2026-12-02 | 1 | published_full | - | 0.9 | 04:31 | 04:35 | 5.3 | 224 | 7 | 2 | 1985 | 63% |
@@ -141,11 +141,11 @@ Error codes: E_LIMIT 4, E_PUBLISH 1.
 
 ## 3. Items against ranking
 
-21 full editions, 123 items; items per day median 6.0 (typical 5 to 8), 4 days below 5, 2 above 8.
+23 full and partial editions, 132 items; items per day median 6.0 (typical 5 to 8), 5 days below 5, 2 above 8.
 
-- By kind: breach 39 (32%), critical_flaw 23 (19%), exploited_flaw 20 (16%), supply_chain 11 (9%), campaign 11 (9%), ai_capability 10 (8%), policy 8 (7%), ecosystem 1 (1%).
-- By severity: elevated 46 (37%), high 29 (24%), watch 28 (23%), null 19 (15%), critical 1 (1%).
-- By AI role: none 96 (78%), ai_weapon 18 (15%), ai_found 6 (5%), ai_target 2 (2%), ai_actor 1 (1%).
+- By kind: breach 41 (31%), critical_flaw 27 (20%), exploited_flaw 21 (16%), campaign 12 (9%), supply_chain 11 (8%), ai_capability 10 (8%), policy 9 (7%), ecosystem 1 (1%).
+- By severity: elevated 50 (38%), watch 31 (23%), high 30 (23%), null 20 (15%), critical 1 (1%).
+- By AI role: none 104 (79%), ai_weapon 19 (14%), ai_found 6 (5%), ai_target 2 (2%), ai_actor 1 (1%).
 
 - Candidates per run (median): ranked 296, kept 40, deep-read 15. Kept is capped at 40 and deep-read at 15, so items come from 15 deep reads on a typical morning.
 - Mornings that published data-only: 5; they carry no items and are left out of the item counts.

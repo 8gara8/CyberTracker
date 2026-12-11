@@ -39,6 +39,17 @@ describe("calibrate", () => {
     expect(m!.startDelayMin).toBeCloseTo(40 / 60, 5);
   });
 
+  it("totals a retry morning's runtime and resources but keeps the last run's outcome", () => {
+    const b = (n: number) => ({ agent_seconds: 100 * n, web_fetches: 5 * n, repair_rounds: n, tokens_in: 1000 * n, tokens_out: 10 * n, usage: { window: "seven_day", utilization: 0.1 * n } });
+    const [m] = mornings([status("2026-12-01", [
+      r({ outcome: "failed", error_code: "E_VALIDATION", started_at: "2026-12-01T04:30:40+08:00", finished_at: "2026-12-01T04:34:40+08:00", budgets: b(1), validation: { codes: ["SOURCE_TIER"] } }),
+      r({ trigger: "retry", started_at: "2026-12-01T04:34:50+08:00", finished_at: "2026-12-01T04:38:50+08:00", budgets: b(2), validation: { codes: ["SOURCE_ORPHAN"] } }),
+    ])], run);
+    expect(m).toMatchObject({ outcome: "published_full", errorCode: null, runMin: 8, agentSeconds: 300, fetches: 15, repairs: 3, tokensIn: 3000, tokensOut: 30 });
+    expect(m!.usage).toBeCloseTo(0.2, 5);
+    expect(m!.codes).toEqual(["SOURCE_TIER", "SOURCE_ORPHAN"]);
+  });
+
   it("finds the level a region is held at most often", () => {
     const row = (level: string) => ({ regions: { rows: [{ code: "US", level, rule_id: null, fired: [] }] } }) as never;
     const [s] = regionStats([row("elevated"), row("elevated"), row("elevated"), row("elevated"), row("baseline")]);

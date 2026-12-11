@@ -68,7 +68,7 @@ showing this edition". This is expected in P3 and is not a fault. Dry runs skip 
 - **Weekly usage (`E_LIMIT`).** The Claude account's weekly limit is shared with every other use of
   the account, so heavy daytime work can leave the 04:30 run with nothing: on 2026-11-24 to 27 the reading
   was 100% and four mornings published data-only. A morning itself costs about 1.3 million tokens (median)
-  and ends below 2.7 million. `npm run calibrate` lists the usage reading of each morning; keep the week's
+  and 4.0 million on the worst retry morning (every attempt counted). `npm run calibrate` lists the usage reading of each morning; keep the week's
   reading under about 85% on the evening before a run you care about, and expect the limit to come back
   at the weekly reset (the Claude app shows when).
 

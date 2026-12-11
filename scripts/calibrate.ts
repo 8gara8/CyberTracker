@@ -113,7 +113,17 @@ export interface Morning {
   codes: string[];
 }
 
-/** One row per status date, from the date's last run (the one that decided the edition). */
+/** The sum of the numbers a morning's runs recorded; null when none recorded one. */
+const sum = (xs: (number | null | undefined)[]): number | null => {
+  const got = xs.filter((x): x is number => typeof x === "number");
+  return got.length ? got.reduce((a, b) => a + b, 0) : null;
+};
+
+/**
+ * One row per status date. The outcome, error code and publish times come from the date's last run (the one
+ * that decided the edition); run minutes, agent seconds, fetches, repairs, tokens and validation codes are
+ * totals over every run that morning, since a retry spends them too. Usage is the last run's reading.
+ */
 export function mornings(statuses: StatusJson[], run: RunConfig): Morning[] {
   const [h, m] = run.schedule.hard_stop.split(":").map(Number) as [number, number];
   const [sh, sm] = run.schedule.start.split(":").map(Number) as [number, number];
@@ -131,16 +141,16 @@ export function mornings(statuses: StatusJson[], run: RunConfig): Morning[] {
       startDelayMin: scheduled ? startMin(scheduled.started_at) : null,
       manual,
       fullAt: r.full_published_at,
-      dataOnlyAt: r.data_only_published_at,
-      runMin: r.finished_at ? minutesBetween(r.started_at, r.finished_at) : null,
+      dataOnlyAt: s.runs.find((x) => x.data_only_published_at)?.data_only_published_at ?? null,
+      runMin: sum(s.runs.map((x) => (x.finished_at ? minutesBetween(x.started_at, x.finished_at) : null))),
       marginMin: r.full_published_at && !manual ? minutesBetween(r.full_published_at, stop) : null,
-      agentSeconds: r.budgets?.agent_seconds ?? null,
-      fetches: r.budgets?.web_fetches ?? null,
-      repairs: r.budgets?.repair_rounds ?? null,
-      tokensIn: r.budgets?.tokens_in ?? null,
-      tokensOut: r.budgets?.tokens_out ?? null,
+      agentSeconds: sum(s.runs.map((x) => x.budgets?.agent_seconds)),
+      fetches: sum(s.runs.map((x) => x.budgets?.web_fetches)),
+      repairs: sum(s.runs.map((x) => x.budgets?.repair_rounds)),
+      tokensIn: sum(s.runs.map((x) => x.budgets?.tokens_in)),
+      tokensOut: sum(s.runs.map((x) => x.budgets?.tokens_out)),
       usage: r.budgets?.usage?.utilization ?? null,
-      codes: r.validation?.codes ?? [],
+      codes: s.runs.flatMap((x) => x.validation?.codes ?? []),
     };
   });
 }
@@ -163,11 +173,11 @@ function morningsSection(rows: Morning[], run: RunConfig, from: string, to: stri
   const tokens = nums((r) => (r.tokensIn === null ? null : r.tokensIn + (r.tokensOut ?? 0)));
   out.push(table(["Measure", "Median", "Max", "Min", "Budget or limit"], [
     ["Start delay after 04:30 (min)", num(median(delays), 1), num(Math.max(...delays), 1), num(Math.min(...delays), 1), "-"],
-    ["Run time (min)", num(median(runMins), 1), num(Math.max(...runMins), 1), num(Math.min(...runMins), 1), "-"],
-    ["Agent time (min)", num(median(agentMin), 1), num(Math.max(...agentMin), 1), num(Math.min(...agentMin), 1), `${run.budgets.agent_minutes}`],
-    ["Web fetches", num(median(nums((r) => r.fetches))), num(Math.max(...nums((r) => r.fetches))), num(Math.min(...nums((r) => r.fetches))), `${run.budgets.web_fetches}`],
-    ["Repair rounds", num(median(nums((r) => r.repairs))), num(Math.max(...nums((r) => r.repairs))), num(Math.min(...nums((r) => r.repairs))), `${run.budgets.repair_rounds}`],
-    ["Tokens in plus out (thousands)", num((median(tokens) ?? 0) / 1000), num(Math.max(...tokens) / 1000), num(Math.min(...tokens) / 1000), "-"],
+    ["Run time (min, all attempts)", num(median(runMins), 1), num(Math.max(...runMins), 1), num(Math.min(...runMins), 1), "-"],
+    ["Agent time (min, all attempts)", num(median(agentMin), 1), num(Math.max(...agentMin), 1), num(Math.min(...agentMin), 1), `${run.budgets.agent_minutes}`],
+    ["Web fetches (all attempts)", num(median(nums((r) => r.fetches))), num(Math.max(...nums((r) => r.fetches))), num(Math.min(...nums((r) => r.fetches))), `${run.budgets.web_fetches}`],
+    ["Repair rounds (all attempts)", num(median(nums((r) => r.repairs))), num(Math.max(...nums((r) => r.repairs))), num(Math.min(...nums((r) => r.repairs))), `${run.budgets.repair_rounds}`],
+    ["Tokens in plus out (thousands, all attempts)", num((median(tokens) ?? 0) / 1000), num(Math.max(...tokens) / 1000), num(Math.min(...tokens) / 1000), "-"],
     ["Minutes from the full edition to 05:30", num(median(fullMargins), 1), num(Math.max(...fullMargins), 1), num(Math.min(...fullMargins), 1), "thin under 30"],
   ]));
   out.push("");
@@ -244,11 +254,11 @@ function regionsSection(briefs: BriefJson[], cfg: RegionsConfig): string {
 
 function itemsSection(briefs: BriefJson[], rows: Morning[], statuses: StatusJson[], run: RunConfig): string {
   const out: string[] = ["## 3. Items against ranking", ""];
-  const full = briefs.filter((b) => b.edition === "full");
+  const full = briefs.filter((b) => b.edition === "full" || b.edition === "partial"); // a partial edition is an editorial one with stale feeds
   const items = full.flatMap((b) => b.items);
   const perDay = full.map((b) => b.items.length);
   const [lo, hi] = run.budgets.typical_items;
-  out.push(`${full.length} full editions, ${items.length} items; items per day median ${num(median(perDay), 1)} (typical ${lo} to ${hi}), ` +
+  out.push(`${full.length} full and partial editions, ${items.length} items; items per day median ${num(median(perDay), 1)} (typical ${lo} to ${hi}), ` +
     `${perDay.filter((n) => n < lo).length} days below ${lo}, ${perDay.filter((n) => n > hi).length} above ${hi}.`, "");
   const dist = (label: string, key: (i: BriefJson["items"][number]) => string) =>
     `- By ${label}: ${[...count(items, key)].sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k} ${v} (${pct(v, items.length)})`).join(", ")}.`;
