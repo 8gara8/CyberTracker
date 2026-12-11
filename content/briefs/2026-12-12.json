@@ -1,14 +1,50 @@
 {
   "schema_version": 1,
   "date": "2026-12-12",
-  "edition": "data_only",
-  "generated_at": "2026-12-12T04:31:12+08:00",
-  "published_at": "2026-12-12T04:31:33+08:00",
+  "edition": "partial",
+  "generated_at": "2026-12-12T04:45:00+08:00",
+  "published_at": "2026-12-12T04:35:14+08:00",
   "data_only_published_at": "2026-12-12T04:31:33+08:00",
   "late": false,
   "data_cutoff_utc": "2026-12-10",
-  "lead": [],
-  "angle": null,
+  "lead": [
+    {
+      "text": "Microsoft says a new IIS flaw is under active attack, and CISA listed it on 10 Dec alongside Fortinet, JetBrains and Palo Alto Networks bugs.",
+      "item_ids": [
+        "cve-2026-105519",
+        "cve-2026-147577",
+        "cve-2026-136858",
+        "cve-2026-0342"
+      ],
+      "gap": false
+    },
+    {
+      "text": "CrowdStrike says an AI-driven espionage campaign has reached Taiwanese chip and shipping firms, iThome reports.",
+      "item_ids": [
+        "camp-artex-global-2026-12"
+      ],
+      "gap": false
+    },
+    {
+      "text": "Czechia's Interior Ministry took its IT systems offline after a cyberattack.",
+      "item_ids": [
+        "inc-government-cz-2026-12"
+      ],
+      "gap": false
+    }
+  ],
+  "angle": {
+    "text": "CISA confirmed exploitation after a median 14.5 days for flaws not already exploited at disclosure, in the 26 weeks to 10 Dec.",
+    "source_id": null,
+    "metric_path": "window.w26.after_disclosure_median_days",
+    "as_of": "2026-12-10",
+    "counterpoint": "Two Taiwanese security firms told iThome they saw dozens of organisations attacked within a day of NemesIIS activity starting, so a median can hide much faster exploitation.",
+    "counterpoint_source_ids": [
+      "s19"
+    ],
+    "claim_id": "SB-05",
+    "claim_text": "Exploitation speeds up: at the end of 2027 the whole 80% range of the 26-week median days from disclosure to CISA's exploited list is under 15 days (13 to 22 on 8 Nov 2026; 2023 to 2024: 15 to 36)."
+  },
   "regions": {
     "rows": [
       {
@@ -59,15 +95,34 @@
       },
       {
         "code": "TW",
-        "level": "baseline",
-        "computed_level": "baseline",
+        "level": "high",
+        "computed_level": "elevated",
         "previous_level": "elevated",
-        "change": "down",
-        "rule_id": null,
-        "reason": "No rule fired.",
-        "item_ids": [],
-        "fired": [],
-        "raised": null
+        "change": "up",
+        "rule_id": "campaign-target",
+        "reason": "Campaign naming the region: CrowdStrike says Vapor Panda's ARTEX AI campaign widened, with Taiwan among…",
+        "item_ids": [
+          "camp-artex-global-2026-12"
+        ],
+        "fired": [
+          {
+            "rule_id": "campaign-target",
+            "level": "elevated",
+            "item_ids": [
+              "camp-artex-global-2026-12"
+            ],
+            "signal_ids": []
+          }
+        ],
+        "raised": {
+          "from": "elevated",
+          "to": "high",
+          "reason": "iThome reports CrowdStrike counts Taiwanese semiconductor and shipping firms among victims of the ARTEX campaign.",
+          "trigger_class": "campaign_target",
+          "item_ids": [
+            "camp-artex-global-2026-12"
+          ]
+        }
       },
       {
         "code": "JP",
@@ -94,7 +149,7 @@
       }
     ],
     "global": {
-      "item_count": 4
+      "item_count": 5
     },
     "signals": [
       {
@@ -177,216 +232,22 @@
   },
   "items": [
     {
-      "id": "cve-2026-147577",
-      "kind": "exploited_flaw",
-      "headline": "CISA lists CVE-2026-147577 in Fortinet FortiAnalyzer and FortiManager as exploited",
-      "summary": "CISA added CVE-2026-147577, a flaw in Fortinet FortiAnalyzer and FortiManager, to its list of exploited flaws on 10 Dec 2026 (US date). The CVE record was published on 9 Dec 2026.",
-      "why_it_matters": null,
-      "severity": null,
-      "landmark": false,
-      "ai_role": "unassessed",
-      "ai_role_secondary": null,
-      "ai_confidence": null,
-      "ai_claimant": null,
-      "ai_evidence": [],
-      "claim_type": "government",
-      "regions": [
-        "GLOBAL"
-      ],
-      "topics": [],
-      "attribution": [],
-      "actor_nexus": null,
-      "incident": null,
-      "cve_ids": [
-        "CVE-2026-147577"
-      ],
-      "release_id": null,
-      "flaw_evidence": [],
-      "exploit_reported_in_sources": null,
-      "exposure": null,
-      "standing_story": null,
-      "source_ids": [
-        "s1"
-      ],
-      "first_seen": "2026-12-12",
-      "vendor": {
-        "id": "fortinet",
-        "name": "Fortinet",
-        "country": "US"
-      },
-      "cves": [
-        {
-          "cve_id": "CVE-2026-147577",
-          "date_published": "2026-12-09",
-          "date_updated": "2026-12-11",
-          "assigner": "fortinet",
-          "vendor": {
-            "id": "fortinet",
-            "name": "Fortinet",
-            "country": "US"
-          },
-          "product": "FortiAnalyzer and FortiManager",
-          "title": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-          "cvss": {
-            "score": 9.6,
-            "version": "3.1",
-            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
-            "scorer": "cna"
-          },
-          "epss": {
-            "score": 0.04002,
-            "percentile": 0.91046,
-            "date": "2026-12-11"
-          },
-          "ssvc": {
-            "exploitation": "active",
-            "automatable": "yes",
-            "technical_impact": "total",
-            "date": "2026-12-08"
-          },
-          "kev": {
-            "date_added": "2026-12-10",
-            "due_date": "2026-12-13",
-            "ransomware": "unknown",
-            "catalog_version": "2026.12.10"
-          },
-          "credits": [],
-          "ai_credit": null,
-          "discovery_credit": "unknown",
-          "advisory_date": null,
-          "patch": null,
-          "exploitation_evidence": [
-            {
-              "date": "2026-12-10",
-              "basis": "kev_listed",
-              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-147577"
-            }
-          ],
-          "exploit_reference": false,
-          "vendor_confirmed": true,
-          "vendor_confirmed_by": "vendor_cna",
-          "ghsa_ids": [],
-          "captured_at": "2026-12-12T04:31:33+08:00"
-        }
-      ],
-      "release": null,
-      "public_exploit": "no",
-      "anthropic_disclosure": false,
-      "withheld": null
-    },
-    {
-      "id": "cve-2026-136858",
-      "kind": "exploited_flaw",
-      "headline": "CISA lists CVE-2026-136858 in JetBrains TeamCity as exploited",
-      "summary": "CISA added CVE-2026-136858, a flaw in JetBrains TeamCity, to its list of exploited flaws on 10 Dec 2026 (US date). The CVE record was published on 2 Dec 2026.",
-      "why_it_matters": null,
-      "severity": null,
-      "landmark": false,
-      "ai_role": "unassessed",
-      "ai_role_secondary": null,
-      "ai_confidence": null,
-      "ai_claimant": null,
-      "ai_evidence": [],
-      "claim_type": "government",
-      "regions": [
-        "GLOBAL"
-      ],
-      "topics": [],
-      "attribution": [],
-      "actor_nexus": null,
-      "incident": null,
-      "cve_ids": [
-        "CVE-2026-136858"
-      ],
-      "release_id": null,
-      "flaw_evidence": [],
-      "exploit_reported_in_sources": null,
-      "exposure": null,
-      "standing_story": null,
-      "source_ids": [
-        "s2"
-      ],
-      "first_seen": "2026-12-12",
-      "vendor": {
-        "id": "jetbrains",
-        "name": "JetBrains",
-        "country": "CZ"
-      },
-      "cves": [
-        {
-          "cve_id": "CVE-2026-136858",
-          "date_published": "2026-12-02",
-          "date_updated": "2026-12-11",
-          "assigner": "JetBrains",
-          "vendor": {
-            "id": "jetbrains",
-            "name": "JetBrains",
-            "country": "CZ"
-          },
-          "product": "TeamCity",
-          "title": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
-          "cvss": {
-            "score": 9.1,
-            "version": "3.1",
-            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-            "scorer": "cna"
-          },
-          "epss": {
-            "score": 0.10789,
-            "percentile": 0.96078,
-            "date": "2026-12-11"
-          },
-          "ssvc": {
-            "exploitation": "active",
-            "automatable": "yes",
-            "technical_impact": "total",
-            "date": "2026-12-02"
-          },
-          "kev": {
-            "date_added": "2026-12-10",
-            "due_date": "2026-12-13",
-            "ransomware": "unknown",
-            "catalog_version": "2026.12.10"
-          },
-          "credits": [],
-          "ai_credit": null,
-          "discovery_credit": "unknown",
-          "advisory_date": null,
-          "patch": null,
-          "exploitation_evidence": [
-            {
-              "date": "2026-12-10",
-              "basis": "kev_listed",
-              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-136858"
-            }
-          ],
-          "exploit_reference": false,
-          "vendor_confirmed": true,
-          "vendor_confirmed_by": "vendor_cna",
-          "ghsa_ids": [],
-          "captured_at": "2026-12-12T04:31:33+08:00"
-        }
-      ],
-      "release": null,
-      "public_exploit": "no",
-      "anthropic_disclosure": false,
-      "withheld": null
-    },
-    {
       "id": "cve-2026-105519",
       "kind": "exploited_flaw",
-      "headline": "CISA lists CVE-2026-105519 in Microsoft Windows as exploited",
-      "summary": "CISA added CVE-2026-105519, a flaw in Microsoft Windows, to its list of exploited flaws on 10 Dec 2026 (US date). The CVE record was published on 10 Dec 2026.",
-      "why_it_matters": null,
-      "severity": null,
+      "headline": "Microsoft ships emergency IIS fix for flaw it says is under active exploitation",
+      "summary": "Microsoft released an out-of-band update for CVE-2026-105519, an IIS flaw it rates Critical and says is under active exploitation. CISA listed it on 10 Dec (US date). CVSS is 8.1.",
+      "why_it_matters": "Exposure is wide: SecurityWeek counts more than 2 million internet-accessible IIS servers, and the fix arrived outside Microsoft's normal monthly cycle.",
+      "severity": "critical",
       "landmark": false,
-      "ai_role": "unassessed",
+      "ai_role": "none",
       "ai_role_secondary": null,
       "ai_confidence": null,
       "ai_claimant": null,
       "ai_evidence": [],
-      "claim_type": "government",
+      "claim_type": "independent",
       "regions": [
+        "US",
+        "EU",
         "GLOBAL"
       ],
       "topics": [],
@@ -397,12 +258,34 @@
         "CVE-2026-105519"
       ],
       "release_id": null,
-      "flaw_evidence": [],
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-105519",
+          "kind": "exploited",
+          "basis": "vendor_confirmed",
+          "date": "2026-12-10",
+          "source_id": "s3"
+        },
+        {
+          "cve_id": "CVE-2026-105519",
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-12-10",
+          "source_id": "s2"
+        }
+      ],
       "exploit_reported_in_sources": null,
-      "exposure": null,
+      "exposure": {
+        "text": "More than 2 million internet-accessible IIS servers, as reported by SecurityWeek.",
+        "source_id": "s5"
+      },
       "standing_story": null,
       "source_ids": [
-        "s3"
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
       ],
       "first_seen": "2026-12-12",
       "vendor": {
@@ -456,13 +339,263 @@
               "date": "2026-12-10",
               "basis": "kev_listed",
               "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-105519"
+            },
+            {
+              "date": "2026-12-10",
+              "basis": "vendor_confirmed",
+              "source_url": "https://microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519"
+            },
+            {
+              "date": "2026-12-10",
+              "basis": "cert_confirmed",
+              "source_url": "https://cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching"
             }
           ],
           "exploit_reference": false,
           "vendor_confirmed": true,
           "vendor_confirmed_by": "vendor_cna",
           "ghsa_ids": [],
-          "captured_at": "2026-12-12T04:31:33+08:00"
+          "captured_at": "2026-12-12T04:35:14+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-147577",
+      "kind": "exploited_flaw",
+      "headline": "Fortinet says FortiManager and FortiAnalyzer auth bypass is exploited in the wild",
+      "summary": "Fortinet says it has seen CVE-2026-147577 exploited in the wild on FortiManager. The authentication bypass, scored 9.6, affects FortiManager and FortiAnalyzer 8.0.1 to 8.0.2 and 7.6.8. CISA listed it on 10 Dec (US date). Fixes are 8.0.3 and 7.6.9.",
+      "why_it_matters": "Management consoles sit at the centre of a network, so one bypass here can expose every device they control.",
+      "severity": "high",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "US",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-147577"
+      ],
+      "release_id": null,
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-147577",
+          "kind": "exploited",
+          "basis": "vendor_confirmed",
+          "date": "2026-12-09",
+          "source_id": "s6"
+        },
+        {
+          "cve_id": "CVE-2026-147577",
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-12-10",
+          "source_id": "s1"
+        }
+      ],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s6",
+        "s1",
+        "s7",
+        "s8"
+      ],
+      "first_seen": "2026-12-12",
+      "vendor": {
+        "id": "fortinet",
+        "name": "Fortinet",
+        "country": "US"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-147577",
+          "date_published": "2026-12-09",
+          "date_updated": "2026-12-11",
+          "assigner": "fortinet",
+          "vendor": {
+            "id": "fortinet",
+            "name": "Fortinet",
+            "country": "US"
+          },
+          "product": "FortiAnalyzer and FortiManager",
+          "title": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+          "cvss": {
+            "score": 9.6,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.04002,
+            "percentile": 0.91046,
+            "date": "2026-12-11"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-08"
+          },
+          "kev": {
+            "date_added": "2026-12-10",
+            "due_date": "2026-12-13",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.10"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-09",
+              "basis": "vendor_confirmed",
+              "source_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-290"
+            },
+            {
+              "date": "2026-12-10",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-147577"
+            },
+            {
+              "date": "2026-12-10",
+              "basis": "cert_confirmed",
+              "source_url": "https://cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-12T04:35:14+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-136858",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists JetBrains TeamCity authorization bypass as exploited",
+      "summary": "CISA added a JetBrains TeamCity flaw to its exploited list on 10 Dec (US date). The CVE record describes an authentication bypass in agent registration that allows takeover of authorized build agents. CVSS is 9.1. Fixed in 2026.3 and two older branches. The exploiter is not named.",
+      "why_it_matters": "Build servers often hold signing keys and secrets, so a takeover can become a supply-chain problem; whether that has happened is not known.",
+      "severity": "high",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "EU",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-136858"
+      ],
+      "release_id": null,
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-136858",
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-12-10",
+          "source_id": "s1"
+        }
+      ],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s1",
+        "s11"
+      ],
+      "first_seen": "2026-12-12",
+      "vendor": {
+        "id": "jetbrains",
+        "name": "JetBrains",
+        "country": "CZ"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-136858",
+          "date_published": "2026-12-02",
+          "date_updated": "2026-12-11",
+          "assigner": "JetBrains",
+          "vendor": {
+            "id": "jetbrains",
+            "name": "JetBrains",
+            "country": "CZ"
+          },
+          "product": "TeamCity",
+          "title": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+          "cvss": {
+            "score": 9.1,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.10789,
+            "percentile": 0.96078,
+            "date": "2026-12-11"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-02"
+          },
+          "kev": {
+            "date_added": "2026-12-10",
+            "due_date": "2026-12-13",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.10"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-10",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-136858"
+            },
+            {
+              "date": "2026-12-10",
+              "basis": "cert_confirmed",
+              "source_url": "https://cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-12T04:35:14+08:00"
         }
       ],
       "release": null,
@@ -473,18 +606,19 @@
     {
       "id": "cve-2026-0342",
       "kind": "exploited_flaw",
-      "headline": "CISA lists CVE-2026-0342 in Palo Alto Networks PAN-OS as exploited",
-      "summary": "CISA added CVE-2026-0342, a flaw in Palo Alto Networks PAN-OS, to its list of exploited flaws on 10 Dec 2026 (US date). The CVE record was published on 9 Dec 2026.",
+      "headline": "Palo Alto says PAN-OS SAML flaw is under exploit attempts; CISA lists it",
+      "summary": "Palo Alto Networks says unpatched PAN-OS firewalls using SAML face exploit attempts; the flaw can cause denial of service. CISA listed it on 10 Dec.",
       "why_it_matters": null,
-      "severity": null,
+      "severity": "high",
       "landmark": false,
-      "ai_role": "unassessed",
+      "ai_role": "none",
       "ai_role_secondary": null,
       "ai_confidence": null,
       "ai_claimant": null,
       "ai_evidence": [],
-      "claim_type": "government",
+      "claim_type": "independent",
       "regions": [
+        "US",
         "GLOBAL"
       ],
       "topics": [],
@@ -495,12 +629,29 @@
         "CVE-2026-0342"
       ],
       "release_id": null,
-      "flaw_evidence": [],
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-0342",
+          "kind": "exploited",
+          "basis": "vendor_confirmed",
+          "date": "2026-12-11",
+          "source_id": "s9"
+        },
+        {
+          "cve_id": "CVE-2026-0342",
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-12-10",
+          "source_id": "s1"
+        }
+      ],
       "exploit_reported_in_sources": null,
       "exposure": null,
       "standing_story": null,
       "source_ids": [
-        "s4"
+        "s9",
+        "s1",
+        "s10"
       ],
       "first_seen": "2026-12-12",
       "vendor": {
@@ -556,43 +707,276 @@
               "date": "2026-12-10",
               "basis": "kev_listed",
               "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-0342"
+            },
+            {
+              "date": "2026-12-10",
+              "basis": "cert_confirmed",
+              "source_url": "https://cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+            },
+            {
+              "date": "2026-12-11",
+              "basis": "vendor_confirmed",
+              "source_url": "https://security.paloaltonetworks.com/CVE-2026-0342"
             }
           ],
           "exploit_reference": false,
           "vendor_confirmed": true,
           "vendor_confirmed_by": "vendor_cna",
           "ghsa_ids": [],
-          "captured_at": "2026-12-12T04:31:33+08:00"
+          "captured_at": "2026-12-12T04:35:14+08:00"
         }
       ],
       "release": null,
       "public_exploit": "no",
       "anthropic_disclosure": false,
       "withheld": null
+    },
+    {
+      "id": "cve-2026-149308",
+      "kind": "critical_flaw",
+      "headline": "D-Link DIR-868L command-injection flaw rated 10.0, public exploit reported",
+      "summary": "A CVE record rates a D-Link DIR-868L command-injection flaw 10.0 and notes a public exploit. No vendor advisory seen; no exploitation reported.",
+      "why_it_matters": null,
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "TW"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-149308"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": true,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s12"
+      ],
+      "first_seen": "2026-12-12",
+      "vendor": {
+        "id": "d-link",
+        "name": "D-Link",
+        "country": "TW"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-149308",
+          "date_published": "2026-12-10",
+          "date_updated": "2026-12-11",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DIR-868L",
+          "title": "D-Link DIR-868L ssdpcgi cgibin os command injection",
+          "cvss": {
+            "score": 10,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.02466,
+            "percentile": 0.85276,
+            "date": "2026-12-11"
+          },
+          "ssvc": {
+            "exploitation": "poc",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-11"
+          },
+          "kev": null,
+          "credits": [
+            "Walnut1337 (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-12T04:35:14+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "yes",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-government-cz-2026-12",
+      "kind": "breach",
+      "headline": "Czech Interior Ministry takes IT systems offline after cyberattack",
+      "summary": "Czechia's Interior Ministry took its IT systems offline as a precaution after a cyberattack, BleepingComputer reports. Attacker and impact are not yet known.",
+      "why_it_matters": null,
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "EU"
+      ],
+      "topics": [
+        "government"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "Czech Ministry of the Interior",
+        "description": "a Czech government ministry",
+        "sector": "government",
+        "country": "CZ",
+        "impact": "IT systems taken offline as a precaution",
+        "disruption": true,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s15"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s15"
+      ],
+      "first_seen": "2026-12-12",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "camp-artex-global-2026-12",
+      "kind": "campaign",
+      "headline": "CrowdStrike says Vapor Panda's ARTEX AI campaign widened, with Taiwan among targets",
+      "summary": "iThome reports CrowdStrike now counts far more victims, across dozens of countries, from Vapor Panda's AI-run ARTEX campaign, including Taiwanese chip and shipping firms.",
+      "why_it_matters": null,
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "ai_weapon",
+      "ai_role_secondary": null,
+      "ai_confidence": "claimed",
+      "ai_claimant": "CrowdStrike",
+      "ai_evidence": [
+        {
+          "source_id": "s14",
+          "quote": "from single intrusions to multiple simultaneous engagements directed by a human operator.",
+          "from_claimant": true
+        }
+      ],
+      "claim_type": "self_reported",
+      "regions": [
+        "TW",
+        "GLOBAL"
+      ],
+      "topics": [
+        "semiconductor",
+        "government"
+      ],
+      "attribution": [
+        {
+          "attributed_by": "CrowdStrike",
+          "basis": "vendor",
+          "actor_name_as_used": "VAPOR PANDA",
+          "sponsor_claimed": null,
+          "nexus": "unknown",
+          "confidence_text": null,
+          "confidence_level": "unstated",
+          "date": "2026-10-29",
+          "source_id": "s14"
+        }
+      ],
+      "actor_nexus": "unknown",
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s13",
+        "s14"
+      ],
+      "first_seen": "2026-12-12",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
     }
   ],
-  "actors_seen": [],
+  "actors_seen": [
+    {
+      "name": "VAPOR PANDA",
+      "actor_id": null,
+      "nexus": "unknown",
+      "item_ids": [
+        "camp-artex-global-2026-12"
+      ],
+      "cross_link": null
+    }
+  ],
   "taiwan_lens": {
-    "analysis": "",
-    "item_ids": [],
-    "source_ids": [],
+    "analysis": "CrowdStrike's ARTEX campaign, as iThome reports it, reaches Taiwanese semiconductor and shipping firms. Taiwan's science council says no data was stolen in its 28 Nov hack. A D-Link DIR-868L flaw with a reported public exploit is the day's Taiwan-vendor item.",
+    "item_ids": [
+      "camp-artex-global-2026-12",
+      "cve-2026-149308"
+    ],
+    "source_ids": [
+      "s16"
+    ],
     "rows": [
       {
         "row": "gov_infra",
-        "text": null,
+        "text": "The National Science and Technology Council is rebuilding its systems after a 28 Nov attack and says data was not stolen or lost, per iThome.",
         "item_ids": [],
-        "source_ids": []
+        "source_ids": [
+          "s16"
+        ]
       },
       {
         "row": "home_vendors",
-        "text": null,
-        "item_ids": [],
+        "text": "D-Link DIR-868L flaw carries a reported public exploit; no vendor advisory seen.",
+        "item_ids": [
+          "cve-2026-149308"
+        ],
         "source_ids": []
       },
       {
         "row": "chips_defence",
-        "text": null,
-        "item_ids": [],
+        "text": "iThome reports Taiwanese semiconductor and shipping firms among ARTEX campaign victims.",
+        "item_ids": [
+          "camp-artex-global-2026-12"
+        ],
         "source_ids": []
       },
       {
@@ -609,15 +993,20 @@
       },
       {
         "row": "china_axis",
-        "text": null,
-        "item_ids": [],
+        "text": "CrowdStrike's Vapor Panda report, relayed by iThome, covers Taiwan; CrowdStrike states no confidence level on state attribution, so no state is named here.",
+        "item_ids": [
+          "camp-artex-global-2026-12"
+        ],
         "source_ids": []
       }
     ],
     "japan": {
-      "text": null,
+      "text": "Security NEXT reports the Japanese Bankers Association says a personal credit information centre system was attacked and data may have leaked; TV Asahi says a business system was breached, with broadcasts unaffected.",
       "item_ids": [],
-      "source_ids": []
+      "source_ids": [
+        "s17",
+        "s18"
+      ]
     },
     "kev_lines": {
       "tw": {
@@ -645,39 +1034,21 @@
   },
   "week_in_review": null,
   "corrections": [],
-  "elsewhere": [],
-  "epss_movers": [
+  "elsewhere": [
     {
-      "cve_id": "CVE-2026-136716",
-      "score": 0.55343,
-      "delta_7d": 0.49784,
-      "percentile": 0.99097
+      "title": "GitHub confirms customer data was in about 4,300 internal repositories copied in May",
+      "source_id": "s20"
     },
     {
-      "cve_id": "CVE-2026-125812",
-      "score": 0.47223,
-      "delta_7d": 0.399,
-      "percentile": 0.98918
+      "title": "Ryanair says payment provider breach exposed data on about 500,000 passengers",
+      "source_id": "s21"
     },
     {
-      "cve_id": "CVE-2015-2294",
-      "score": 0.61808,
-      "delta_7d": 0.37799,
-      "percentile": 0.9923
-    },
-    {
-      "cve_id": "CVE-2019-9848",
-      "score": 0.65998,
-      "delta_7d": 0.37128,
-      "percentile": 0.99322
-    },
-    {
-      "cve_id": "CVE-2019-1936",
-      "score": 0.75513,
-      "delta_7d": 0.36038,
-      "percentile": 0.99546
+      "title": "Authorities dismantle Chaos ransomware infrastructure; four suspects arrested in Ukraine",
+      "source_id": "s22"
     }
   ],
+  "epss_movers": [],
   "feeds_stale": [
     {
       "id": "cvelist",
@@ -690,26 +1061,161 @@
   "sources": [
     {
       "id": "s1",
-      "title": "CVE-2026-147577",
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
       "title_en": null,
       "language": "en",
-      "outlet": "CVE Program",
-      "url": "https://www.cve.org/CVERecord?id=CVE-2026-147577",
-      "source_type": "cve_record",
-      "published_at": "2026-12-09",
-      "publisher": "cve-org",
-      "publisher_name": "CVE Program",
+      "outlet": "CISA",
+      "url": "https://cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "source_type": "government",
+      "published_at": "2026-12-10",
+      "publisher": "cisa",
+      "publisher_name": "CISA",
       "tier": 1,
       "state_label": null,
       "seen_as": "pack"
     },
     {
       "id": "s2",
-      "title": "CVE-2026-136858",
+      "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CISA",
+      "url": "https://cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+      "source_type": "government",
+      "published_at": "2026-12-11",
+      "publisher": "cisa",
+      "publisher_name": "CISA",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s3",
+      "title": "Customer guidance for the out-of-band IIS security update (CVE-2026-105519)",
+      "title_en": null,
+      "language": "en",
+      "outlet": "Microsoft Security Response Center",
+      "url": "https://microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519",
+      "source_type": "vendor_advisory",
+      "published_at": "2026-12-10",
+      "publisher": "vendor:microsoft",
+      "publisher_name": "Microsoft",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s4",
+      "title": "Vulnérabilité dans Microsoft Windows (11 décembre 2026)",
+      "title_en": "Vulnerability in Microsoft Windows (11 December 2026)",
+      "language": "fr",
+      "outlet": "CERT-FR",
+      "url": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722",
+      "source_type": "government",
+      "published_at": "2026-12-11",
+      "publisher": "anssi",
+      "publisher_name": "ANSSI and CERT-FR",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s5",
+      "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw",
+      "source_type": "press",
+      "published_at": "2026-12-11",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s6",
+      "title": "Authentication bypass in administrative interface (FG-IR-26-290)",
+      "title_en": null,
+      "language": "en",
+      "outlet": "Fortinet PSIRT",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-290",
+      "source_type": "vendor_advisory",
+      "published_at": "2026-12-09",
+      "publisher": "vendor:fortinet",
+      "publisher_name": "Fortinet",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s7",
+      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+      "source_type": "press",
+      "published_at": "2026-12-11",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s8",
+      "title": "Fortinet網路管理平臺重大漏洞被用於實際攻擊",
+      "title_en": "Critical flaw in Fortinet network management platform used in real attacks",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome 資安",
+      "url": "https://ithome.com.tw/news/181225",
+      "source_type": "press",
+      "published_at": "2026-12-11",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s9",
+      "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation",
+      "title_en": null,
+      "language": "en",
+      "outlet": "Palo Alto Networks Security Advisories",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+      "source_type": "vendor_advisory",
+      "published_at": "2026-12-09",
+      "publisher": "vendor:palo-alto-networks",
+      "publisher_name": "Palo Alto Networks",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s10",
+      "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability",
+      "source_type": "press",
+      "published_at": "2026-12-11",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s11",
+      "title": "CVE-2026-136858 JetBrains TeamCity",
       "title_en": null,
       "language": "en",
       "outlet": "CVE Program",
-      "url": "https://www.cve.org/CVERecord?id=CVE-2026-136858",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-136858",
       "source_type": "cve_record",
       "published_at": "2026-12-02",
       "publisher": "cve-org",
@@ -719,12 +1225,12 @@
       "seen_as": "pack"
     },
     {
-      "id": "s3",
-      "title": "CVE-2026-105519",
+      "id": "s12",
+      "title": "CVE-2026-149308 D-Link DIR-868L ssdpcgi cgibin os command injection",
       "title_en": null,
       "language": "en",
       "outlet": "CVE Program",
-      "url": "https://www.cve.org/CVERecord?id=CVE-2026-105519",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-149308",
       "source_type": "cve_record",
       "published_at": "2026-12-10",
       "publisher": "cve-org",
@@ -734,30 +1240,165 @@
       "seen_as": "pack"
     },
     {
-      "id": "s4",
-      "title": "CVE-2026-0342",
+      "id": "s13",
+      "title": "中國駭客濫用AI滲透測試框架ARTEX的攻擊規模擴大,近300個組織受害,其中包括臺灣半導體與航運公司",
+      "title_en": "Chinese hackers' abuse of AI pentest framework ARTEX grows, nearly 300 organisations hit, including Taiwanese semiconductor and shipping firms",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome 資安",
+      "url": "https://ithome.com.tw/news/181231",
+      "source_type": "press",
+      "published_at": "2026-12-11",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s14",
+      "title": "VAPOR PANDA Uses AI-Driven ARTEX to Scale a Global Espionage Campaign",
       "title_en": null,
       "language": "en",
-      "outlet": "CVE Program",
-      "url": "https://www.cve.org/CVERecord?id=CVE-2026-0342",
-      "source_type": "cve_record",
-      "published_at": "2026-12-09",
-      "publisher": "cve-org",
-      "publisher_name": "CVE Program",
+      "outlet": "CrowdStrike",
+      "url": "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/",
+      "source_type": "research",
+      "published_at": "2026-10-29",
+      "publisher": "vendor:crowdstrike",
+      "publisher_name": "CrowdStrike",
       "tier": 1,
+      "state_label": null,
+      "seen_as": "fetched"
+    },
+    {
+      "id": "s15",
+      "title": "Czech government shuts down IT systems to contain cyberattack",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack",
+      "source_type": "press",
+      "published_at": "2026-12-12",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s16",
+      "title": "國科會遭駭後正重建資訊系統,吳誠文:資料未遭竊或遺失",
+      "title_en": "NSTC rebuilding systems after hack; Wu Cheng-wen: data not stolen or lost",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome 資安",
+      "url": "https://ithome.com.tw/news/181236",
+      "source_type": "press",
+      "published_at": "2026-12-11",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s17",
+      "title": "信用情報センターで個人情報流出の可能性 - 全銀協",
+      "title_en": "Possible personal data leak at credit information centre, Japanese Bankers Association",
+      "language": "ja",
+      "outlet": "Security NEXT",
+      "url": "https://security-next.com/194095",
+      "source_type": "press",
+      "published_at": "2026-12-11",
+      "publisher": "security-next",
+      "publisher_name": "Security NEXT",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s18",
+      "title": "業務システムで情報流出か、放送への影響は確認されず - テレ朝",
+      "title_en": "Possible information leak from business system, no broadcast impact confirmed, TV Asahi",
+      "language": "ja",
+      "outlet": "Security NEXT",
+      "url": "https://security-next.com/194064",
+      "source_type": "press",
+      "published_at": "2026-12-11",
+      "publisher": "security-next",
+      "publisher_name": "Security NEXT",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s19",
+      "title": "展現臺灣資安廠商的威脅偵測與應變能力,中芯數據與奧義賽博迅速揭露NemesIIS漏洞攻擊現況",
+      "title_en": "Taiwanese security firms quickly disclose state of NemesIIS exploitation",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome 資安",
+      "url": "https://ithome.com.tw/news/181214",
+      "source_type": "press",
+      "published_at": "2026-12-10",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s20",
+      "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack",
+      "source_type": "press",
+      "published_at": "2026-12-11",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s21",
+      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers",
+      "source_type": "press",
+      "published_at": "2026-12-12",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s22",
+      "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure",
+      "source_type": "press",
+      "published_at": "2026-12-11",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
       "state_label": null,
       "seen_as": "pack"
     }
   ],
   "computed": {
-    "word_count": 689,
-    "reading_minutes": 3,
-    "item_count": 4,
+    "word_count": 1215,
+    "reading_minutes": 6,
+    "item_count": 7,
     "ai_linked": {
-      "linked": 0,
-      "total": 4
+      "linked": 1,
+      "total": 7
     },
-    "source_count": 4,
-    "publisher_count": 1
+    "source_count": 22,
+    "publisher_count": 12
   }
 }

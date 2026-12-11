@@ -3,9 +3,9 @@
   "editions": [
     {
       "date": "2026-12-12",
-      "edition": "data_only",
-      "published_at": "2026-12-12T04:31:33+08:00",
-      "item_count": 4,
+      "edition": "partial",
+      "published_at": "2026-12-12T04:35:14+08:00",
+      "item_count": 7,
       "corrected": false
     },
     {
@@ -4889,15 +4889,6 @@
         "http": 200
       }
     },
-    "https://cve.org/CVERecord?id=CVE-2026-147577": {
-      "first_cited": "2026-12-12",
-      "item_ids": [
-        "2026-12-12/cve-2026-147577"
-      ],
-      "sha256": null,
-      "hashed_at": null,
-      "last_check": null
-    },
     "https://cve.org/CVERecord?id=CVE-2026-136858": {
       "first_cited": "2026-12-12",
       "item_ids": [
@@ -4907,7 +4898,19 @@
       "hashed_at": null,
       "last_check": null
     },
-    "https://cve.org/CVERecord?id=CVE-2026-105519": {
+    "https://cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog": {
+      "first_cited": "2026-12-12",
+      "item_ids": [
+        "2026-12-12/cve-2026-105519",
+        "2026-12-12/cve-2026-147577",
+        "2026-12-12/cve-2026-136858",
+        "2026-12-12/cve-2026-0342"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching": {
       "first_cited": "2026-12-12",
       "item_ids": [
         "2026-12-12/cve-2026-105519"
@@ -4916,11 +4919,159 @@
       "hashed_at": null,
       "last_check": null
     },
-    "https://cve.org/CVERecord?id=CVE-2026-0342": {
+    "https://microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519": {
+      "first_cited": "2026-12-12",
+      "item_ids": [
+        "2026-12-12/cve-2026-105519"
+      ],
+      "sha256": "a17ec8a5b9cdb8158d6980b8f9253548f2207729888474ce305f59d662cab7e5",
+      "hashed_at": "2026-12-12T04:34:51+08:00",
+      "last_check": null
+    },
+    "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722": {
+      "first_cited": "2026-12-12",
+      "item_ids": [
+        "2026-12-12/cve-2026-105519"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw": {
+      "first_cited": "2026-12-12",
+      "item_ids": [
+        "2026-12-12/cve-2026-105519"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://fortiguard.fortinet.com/psirt/FG-IR-26-290": {
+      "first_cited": "2026-12-12",
+      "item_ids": [
+        "2026-12-12/cve-2026-147577"
+      ],
+      "sha256": "3ebeda6870c710dcbf209236b6344f7089a9c60616ad44d8e90d2b2e08cd9d4d",
+      "hashed_at": "2026-12-12T04:34:51+08:00",
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html": {
+      "first_cited": "2026-12-12",
+      "item_ids": [
+        "2026-12-12/cve-2026-147577"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181225": {
+      "first_cited": "2026-12-12",
+      "item_ids": [
+        "2026-12-12/cve-2026-147577"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://security.paloaltonetworks.com/CVE-2026-0342": {
       "first_cited": "2026-12-12",
       "item_ids": [
         "2026-12-12/cve-2026-0342"
       ],
+      "sha256": "4fd061c837e36be11f20df6ce1c62cee1c10b568210536578bb4b78be89d3ef8",
+      "hashed_at": "2026-12-12T04:34:52+08:00",
+      "last_check": null
+    },
+    "https://securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability": {
+      "first_cited": "2026-12-12",
+      "item_ids": [
+        "2026-12-12/cve-2026-0342"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-149308": {
+      "first_cited": "2026-12-12",
+      "item_ids": [
+        "2026-12-12/cve-2026-149308"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181231": {
+      "first_cited": "2026-12-12",
+      "item_ids": [
+        "2026-12-12/camp-artex-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign": {
+      "first_cited": "2026-12-12",
+      "item_ids": [
+        "2026-12-12/camp-artex-global-2026-12"
+      ],
+      "sha256": "57f000fa61118d78604e8c037e02e812ff48aae8231223358a8438fb51d4f75c",
+      "hashed_at": "2026-12-12T04:34:51+08:00",
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack": {
+      "first_cited": "2026-12-12",
+      "item_ids": [
+        "2026-12-12/inc-government-cz-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181236": {
+      "first_cited": "2026-12-12",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://security-next.com/194095": {
+      "first_cited": "2026-12-12",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://security-next.com/194064": {
+      "first_cited": "2026-12-12",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181214": {
+      "first_cited": "2026-12-12",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack": {
+      "first_cited": "2026-12-12",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers": {
+      "first_cited": "2026-12-12",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure": {
+      "first_cited": "2026-12-12",
+      "item_ids": [],
       "sha256": null,
       "hashed_at": null,
       "last_check": null
