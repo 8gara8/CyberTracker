@@ -91,11 +91,18 @@ function candidateFor(input: Pick<RuleInput, "context">, cve: string) {
 }
 
 /**
- * True when the morning's KEV knew the CVE (draft mode): a KEV index row in `regionsBase`, the CVE List
- * record's CISA ADP KEV marker, or a context candidate's `kev`.
+ * True when the morning's KEV catalog knew the CVE (draft mode): a KEV index row in `regionsBase` or a
+ * context candidate's `kev`. The CVE List record's CISA ADP KEV marker does not count: publish builds a
+ * CVE block's `kev` from the catalog alone, so a CVE the record marks but the catalog snapshot does not
+ * list yet would pass the draft and fail EXPLOITED_BASIS at publish (11 Dec 2026, §0.4 row 189).
  */
-export function onKevDraft(input: Pick<RuleInput, "cveList" | "regionsBase" | "context">, cve: string): boolean {
-  return kevRow(input, cve) !== undefined || Boolean(input.cveList?.get(cve)?.kev_date_added) || Boolean(candidateFor(input, cve)?.kev);
+export function onKevDraft(input: Pick<RuleInput, "regionsBase" | "context">, cve: string): boolean {
+  return kevRow(input, cve) !== undefined || Boolean(candidateFor(input, cve)?.kev);
+}
+
+/** True when the CVE List record carries CISA's ADP KEV marker but the catalog does not list the CVE (draft mode). */
+function recordMarkedOnly(input: Pick<RuleInput, "cveList" | "regionsBase" | "context">, cve: string): boolean {
+  return !onKevDraft(input, cve) && Boolean(input.cveList?.get(cve)?.kev_date_added);
 }
 
 /**
@@ -378,8 +385,9 @@ const exploitedBasis = defineRule({
       if (onKev) return;
       if ((it.flaw_evidence ?? []).some((f) => f.kind === "exploited" && EXPLOITED_BASES.includes(f.basis))) return;
       const news = (it.flaw_evidence ?? []).some((f) => f.kind === "exploited" && f.basis === "news_reported");
+      const marked = input.mode !== "published" && cves.some((c) => recordMarkedOnly(input, c));
       out.push(error("EXPLOITED_BASIS", `items[${i}].flaw_evidence`,
-        `items[${i}] (${it.id}) is an exploited_flaw, but ${cves.length ? `${list(cves)} ${cves.length === 1 ? "is" : "are"} not on CISA's KEV list` : "it has no CVE id on CISA's KEV list"} and no flaw_evidence entry of kind "exploited" has basis "vendor_confirmed" or "cert_confirmed"${news ? " (news_reported is not enough)" : ""}.`,
+        `items[${i}] (${it.id}) is an exploited_flaw, but ${cves.length ? `${list(cves)} ${cves.length === 1 ? "is" : "are"} not on CISA's KEV list` : "it has no CVE id on CISA's KEV list"} and no flaw_evidence entry of kind "exploited" has basis "vendor_confirmed" or "cert_confirmed"${news ? " (news_reported is not enough)" : ""}${marked ? ". The CVE record carries CISA's KEV marker, but today's KEV catalog snapshot does not list it yet, so the published brief cannot show it as listed" : ""}.`,
         `Add a flaw_evidence entry citing the vendor's or a national CERT's statement that it is exploited, or make the item a critical_flaw (at most "elevated").`));
     });
     return out;

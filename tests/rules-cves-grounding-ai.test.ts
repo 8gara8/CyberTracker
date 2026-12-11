@@ -359,12 +359,14 @@ describe("EXPLOITED_BASIS", () => {
     expect(only(check(d), "EXPLOITED_BASIS")).toEqual([]);
   });
 
-  it("reads KEV from the index rows, the record's KEV marker or the candidate", () => {
+  it("reads KEV from the index rows or the candidate, not from the record's ADP marker", () => {
     const inputs = draftInputs("weekday");
     const input = { ...inputs, derived: derive(weekdayDraft(), "draft", inputs.config) } as unknown as RuleInput;
     expect(onKevDraft(input, "CVE-2026-96951")).toBe(true);
     expect(onKevDraft({ ...input, regionsBase: null }, "CVE-2026-96951")).toBe(true); // the candidate's kev
-    expect(onKevDraft({ ...input, regionsBase: null, context: null }, "CVE-2026-104935")).toBe(true); // the record's ADP marker
+    // The record's ADP marker is not KEV for the draft: publish builds the block's kev from the catalog alone.
+    expect(input.cveList?.get("CVE-2026-104935")?.kev_date_added).toBeTruthy();
+    expect(onKevDraft({ ...input, regionsBase: null, context: null }, "CVE-2026-104935")).toBe(false);
     expect(onKevDraft({ ...input, regionsBase: null, context: null }, "CVE-2026-96951")).toBe(false);
     expect(onKevDraft(input, "CVE-2026-108917")).toBe(false);
   });
@@ -382,6 +384,16 @@ describe("EXPLOITED_BASIS", () => {
     expect(news[0]!.message).toContain("news_reported is not enough");
     const cert = exploited([{ cve_id: "CVE-2026-108917", kind: "exploited", basis: "cert_confirmed", date: "2026-10-13", source_id: "s10" }]);
     expect(only(check(cert), "EXPLOITED_BASIS")).toEqual([]);
+  });
+
+  it("does not accept the record's ADP KEV marker alone, so draft and publish agree", () => {
+    const d = weekdayDraft();
+    const it0 = item(d, I.criticalExploited);
+    it0.cve_ids = ["CVE-2026-104935"]; // marked by CISA's ADP in its record, absent from the catalog snapshot
+    it0.flaw_evidence = [];
+    const errs = only(check(d, "weekday", (i) => { i.regionsBase = null; for (const c of i.context.candidates) c.kev = null; }), "EXPLOITED_BASIS");
+    expect(errs).toHaveLength(1);
+    expect(errs[0]!.message).toContain("carries CISA's KEV marker, but today's KEV catalog snapshot does not list it yet");
   });
 
   it("in published mode reads the CVE blocks' kev", () => {
