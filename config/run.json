@@ -11,7 +11,8 @@
   },
   "siblings": {
     "europe": "https://europetracker.vercel.app",
-    "me": "https://metracker.vercel.app"
+    "me": "https://metracker.vercel.app",
+    "unveiling": "https://unveilingtracker.vercel.app"
   },
   "schedule": {
     "timezone": "Asia/Taipei",

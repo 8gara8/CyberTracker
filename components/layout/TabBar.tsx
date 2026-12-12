@@ -1,6 +1,7 @@
 "use client";
 // SPEC §7 "Page frame", TabBar: the two tab rows of the masthead. Family: <nav aria-label="Trackers">, ME
-// and Europe as plain <a> to run.json siblings, then Cyber (`/`, aria-current="true", ink fill). Main:
+// and Europe as plain <a> to run.json siblings, then Cyber (`/`, aria-current="true", ink fill), then
+// Unveiling (a plain <a>; the order ME, Europe, Cyber, Unveiling is the same on all four sites). Main:
 // <nav aria-label="Main">, the siblings' MastheadNav: Today (active on / and /brief/*), Archive, Method,
 // About; item pages mark none; the active tab is ink filled with aria-current="page". Mono 11px uppercase,
 // 40px tall, scrolling sideways with a hidden scrollbar. Owner: pages lane. One of the two client
@@ -11,7 +12,7 @@ import { usePathname } from "next/navigation";
 export interface TabBarProps {
   variant: "family" | "main";
   /** run.json siblings; the family bar needs them. */
-  siblings?: { me: string; europe: string };
+  siblings?: { me: string; europe: string; unveiling: string };
   /**
    * The path to mark active, for tests. Default: usePathname() (the page's own path at build time and in
    * the browser).
@@ -58,6 +59,7 @@ export function TabBar({ variant, siblings, pathname }: TabBarProps) {
           </>
         ) : null}
         <Link href="/" aria-current="true" className={`${TAB} ${ACTIVE}`}>Cyber</Link>
+        {siblings ? <a href={siblings.unveiling} className={`${TAB} ${IDLE}`}>Unveiling</a> : null}
       </nav>
     );
   }

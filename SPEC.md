@@ -380,6 +380,7 @@ rows are what review and building found.
 | 189 | Calibration | §4.12 (EXPLOITED_BASIS), `lib/rules/cves.ts`, `tests/rules-cves-grounding-ai.test.ts` | On 2026-12-11 the draft passed and publish refused with EXPLOITED_BASIS (`E_PUBLISH`, a data-only edition): the Fortinet item's CVE was marked by CISA's ADP in its CVE List record, which draft mode counted as KEV, but the KEV catalog snapshot (2026-12-09) did not list it, so the published block had `kev` null. Draft mode now reads KEV from the catalog alone (an index row or the candidate's `kev`), the same test publish applies, and its error says when the record carries the marker but the catalog does not yet. The item then needs vendor or CERT confirmation or another kind, and it can be exploited with a `kev` block from the next morning. |
 | 190 | Calibration | App. B.4 (`config/regions.json`), §4.12 (STYLE.md §13), `routine/STYLE.md`, `docs/RUNBOOK.md` | `config/regions.json` version 4, `updated` 2026-12-11: `review_due` 2027-01-08, four weeks after the calibration, with no rule changed (EU and JP are "high" on 57% of days through `agency-alert`'s 168-hour lookback, justified in `docs/reports/2026-12-11-calibration.md`; `cni-disruption`, `high-breach` and `home-vendor-kev` never fired and stay). Metrics files record `config_versions.regions` 4 from the next run; `fixtures:gen` rewrote the fixtures that record it. `routine/STYLE.md` §13's "strongest evidence against" adds that it must bear on one of the two questions or a call the brief made, and that an event that merely turned out not to involve AI is not evidence against the thesis (the 16 Nov week named a non-AI FAA outage); the drafting rule is otherwise unchanged, so a canary rerun is optional. `docs/RUNBOOK.md` gains two notes: a morning with no status file (the Claude app signed out, 17 Nov) and weekly usage (`E_LIMIT`, 24 to 27 Nov) | The report's replay of the 168-hour lookback from the signal ids in the briefs (a 72-hour lookback gives EU 12 days and JP 10 against 16 each). Tests: `tests/config.test.ts` (regions version 4 and `review_due`) |
 | 191 | Calibration | §10 (Calibration follow-up item 2), §8 (npm scripts), `scripts/calibrate.ts`, `package.json` | `npm run calibrate -- --from D --to D [--out FILE]` is the read-only report: per morning the start delay (the first scheduled run from 04:15), then run minutes, agent seconds, fetches, repair rounds and tokens totalled over every attempt that morning (the outcome and publish times come from the last), the weekly-usage reading of the last attempt, and the minutes from the full edition to the 05:30 stop (a manual run is left out of the delay and margin); the days each region spent at each level, regions held at one level on more than 80% of days and rules that never fired; and the items of full and partial editions by kind, severity and AI role against the typical 5 to 8 a day. It reads `content/` (or `CT_CONTENT_DIR`) and `config/` and writes only the file `--out` names. Exit 0, or 2 on a usage error. The report's ranking section uses counts from `content/` only; replaying the ranker over a day's pack needs `cache/` on Kobol and is not part of it | `tests/calibrate.test.ts` (median, start delay and margin, a manual morning, a retry day, the region share, the three sections on the sample, exit 2) |
+| 192 | Trackers bar | §4.11 (`run.json` `siblings`), §6 (`/about`), §7 (Page frame, `TabBar`), App. B.9, `config/run.json`, `lib/schema/config.ts`, `lib/site.ts`, `components/layout/TabBar.tsx`, `app/about/page.tsx` | JL asked (2026-12-12) that all four trackers link to each other from the top of the page, as the Unveiling Tracker's masthead does. `run.json` `siblings` gains `unveiling` (`https://unveilingtracker.vercel.app`; the schema is strict, so the key is required), `SIBLINGS` carries it, and the family row now reads ME, Europe, Cyber (current, filled, `aria-current="true"`), Unveiling, the order the other three sites use. Unveiling is a tab and an About link only: `actors.json` `related_tracker` and `ActorChips`' cross-links stay ME and Europe (an actor has no Unveiling counterpart). /about's Siblings paragraph names three | The Unveiling site, which already links ME, Europe and Cyber (checked live 2026-12-12), and the same row going into the ME and Europe sites in their own PRs. Tests: the TabBar family test now expects four links in that order; /about expects the third sibling's link |
 
 **Lessons from ME Tracker and EuropeTracker that still shape the code**
 
@@ -2042,8 +2043,9 @@ interface RunFile {
   site: { name: string; tagline: string; url: string }; // "CyberTracker", "The AI-era exploit and breach brief",
                                   // "https://cybertracker-alpha.vercel.app"
   repos: { repo: string; branch: "main" }; // { "repo": "8gara8/CyberTracker", "branch": "main" }; publish pushes via origin (§8.7)
-  siblings: { europe: string; me: string }; // site roots for the tab bar and actor cross-links:
-                                  // "https://europetracker.vercel.app", "https://metracker.vercel.app"
+  siblings: { europe: string; me: string; unveiling: string }; // site roots for the tab bar and actor cross-links:
+                                  // "https://europetracker.vercel.app", "https://metracker.vercel.app",
+                                  // "https://unveilingtracker.vercel.app" (the tab bar only; row 192)
   schedule: {
     timezone: "Asia/Taipei";
     start: string;                // "04:30" (20:30 UTC the day before): the desktop task's time (§9.3)
@@ -3919,7 +3921,7 @@ secret; it never fetches content from a URL or an API and never writes to the fo
 ### Content loading
 
 ```ts
-// lib/site.ts (Europe's, adapted). SITE_NAME, SITE_TAGLINE, SITE_REPO, SIBLINGS { me, europe }, STALE_AFTER:
+// lib/site.ts (Europe's, adapted). SITE_NAME, SITE_TAGLINE, SITE_REPO, SIBLINGS { me, europe, unveiling }, STALE_AFTER:
 // run.json site.name, site.tagline, repos.repo, siblings, schedule.stale_after
 export function siteUrl(): string;             // run.json site.url, trailing slashes removed; no env override
 export function contentDir(): string;          // CT_CONTENT_DIR || run.json paths.content_dir ("content")
@@ -4114,8 +4116,8 @@ counts from `run.json` (validate: "a failing draft gets at most 2 repair rounds,
 Claude writes one fresh draft with its own 2 rounds when there is time before 05:00 Taipei; if no draft
 passes, the data-only edition stands.", from `repair_rounds`, `attempts_max` and `retry_cutoff`, §8.2);
 credits "CISA Known Exploited Vulnerabilities catalog · CVE List (CVE.org) · FIRST EPSS · GitHub Advisory
-Database" linking `docs/SOURCES.md`; the repo, with `content/` as "the audit trail"; the two siblings,
-"ME Tracker" and "the Europe tracker" (plain links to `SIBLINGS`; `tests/no-europe-strings.test.ts` keeps
+Database" linking `docs/SOURCES.md`; the repo, with `content/` as "the audit trail"; the three siblings,
+"ME Tracker", "the Europe tracker" and "the Unveiling Tracker" (plain links to `SIBLINGS`; `tests/no-europe-strings.test.ts` keeps
 the sibling's one-word name out of `app/`); "Reporting an error": the form reads the item id, the edition
 date, what is wrong and one evidence link, nothing else; the run never reads free text (§4.10); a victim
 or attribution report withholds the item at once while it is reviewed; the item id is at the foot of each
@@ -4229,10 +4231,11 @@ column with `Masthead`, `<main id="main">`, `Footer`.
   `components/pages/site-text.ts`; both hidden below `md`), `<Stamp text="AI-written ·
   open sources" />`, Europe's 3px double rule; row 3 `TabBar variant="main"`. No day count and no brief
   number anywhere.
-- **TabBar** `{ variant: "family" | "main"; siblings?: { me; europe }; pathname?: string }` ("use
+- **TabBar** `{ variant: "family" | "main"; siblings?: { me; europe; unveiling }; pathname?: string }` ("use
   client"; `pathname` is for tests, default `usePathname()`, then "/"). Family, `<nav
   aria-label="Trackers">`: ME and Europe as plain `<a>` to `run.json` `siblings`, then Cyber (`/`,
-  `aria-current="true"`, ink fill). Main, `<nav aria-label="Main">` (Europe's MastheadNav): Today (active
+  `aria-current="true"`, ink fill), then Unveiling (a plain `<a>`; row 192: the order ME, Europe, Cyber,
+  Unveiling is the same on all four trackers). Main, `<nav aria-label="Main">` (Europe's MastheadNav): Today (active
   on `/` and `/brief/*`), Archive, Method, About; item pages and the 404 mark none; a trailing slash is
   ignored; active `bg-fg text-bg`, `aria-current="page"`; hover is an ink underline (never Europe's
   `hover:bg-deep` fill). Mono 11px uppercase, scrolls sideways with a hidden scrollbar, tabs 40px tall.
@@ -7443,7 +7446,7 @@ were.
 | B.6 | `actors.json` | Canonical actor names, aliases each citing a MITRE ATT&CK group page, `related_tracker`; never a nexus | 25 actors. Entries without a `mitre_id` have no aliases. The seed's `europe` were apt28, apt29, sandworm, turla and noname057-16, its `me` apt35, muddywater and cyberav3ngers. Verify in P5: each alias on its MITRE page (drop any that is not); `related_tracker` kept only where the sibling's site covers the actor (Claude reads the sites). **Checked 2026-11-12** (version 2, row 179): "Circuit Panda" and "0ktapus" dropped, Salt Typhoon G1045 and CyberAv3ngers G1027 with no alias; `europe` on apt28, sandworm and noname057-16, no `me` (the ME site has no cyber beat) |
 | B.7 | `watch-windows.json` | Dated event windows: extra search terms and a Taiwan Lens row | Empty `windows` until P5, which adds `taiwan-local-elections-2026` (2026-11-08 to 2026-12-05, TW, `influence_ops`, 8 search terms in English, Chinese and Japanese) if go-live is before the vote. Verify then: polling day 2026-11-28 with the Central Election Commission (**checked 2026-11-12**: its notice of 2026-08-20 sets voting on Saturday 28 November; added, row 178) |
 | B.8 | `standing-stories.json` | Long-running stories the agent may assume | `salt-typhoon`, `volt-typhoon`, `dprk-it-workers`, `taiwan-undersea-cables`; seed dates `null` (the first tagged item sets the last development; P5 fills older dates from a cited source where needed) |
-| B.9 | `run.json` | Site, repo, siblings, schedule, budgets, pack window, release bundling, paths, user agent, task name | Committed in Foundation: the live file, not a seed; values in §4.11. Verify in P4: `siblings.me` (**checked 2026-11-12**: `https://metracker.vercel.app` serves the ME War Intel Brief, row 175), and `site.url` on the first production deploy (**checked 2026-11-12**: `https://cybertracker-alpha.vercel.app`, the project's domain, row 176) |
+| B.9 | `run.json` | Site, repo, siblings, schedule, budgets, pack window, release bundling, paths, user agent, task name | Committed in Foundation: the live file, not a seed; values in §4.11. Verify in P4: `siblings.unveiling` (**checked 2026-12-12**: `https://unveilingtracker.vercel.app` answers 200 and links back to the other three, row 192) and `siblings.me` (**checked 2026-11-12**: `https://metracker.vercel.app` serves the ME War Intel Brief, row 175), and `site.url` on the first production deploy (**checked 2026-11-12**: `https://cybertracker-alpha.vercel.app`, the project's domain, row 176) |
 | B.10 | `claims.json` | Scoreboard claims, thresholds fixed in advance | `{"schema_version":1,"version":0,"claims":[]}` from P1. Version 1 comes in the `p5-golive` PR (JL approves it by merging): 4 to 6 JL claims (`origin: "jl"`, from JL's predictions; `restates` a verbatim quote of at most 25 words with title, URL and date where one is published; none drafted before P5) and the two rival defaults below. P5: the two rival claims (row 180) and JL's six, `SB-03` to `SB-08`, from the theses JL stated in chat on 2026-11-12, so their `restates` is null (row 182) |
 | | `sources.yaml` | The source registry (§4.13) | Drafted in Foundation, finalised in P2 with `npm run sources:check`; every key explicit (`fallback_url: null`, `must_match: false` where unused), as P1's schema enforces. After Kobol's read on 2026-11-09: still 47 entries (`exchange-tpex` added, `msrc` dropped; `myjvn`, `anthropic-cvd`, `focustaiwan`, `ithome-security` and `nhk` on new URLs, §0.4 row 39). After P2 session 1: 48 entries, 37 fetched (`cisa-alerts` added; `gtig`, `google-security`, `bsi` and `cisa-advisories` on new URLs; `cert-eu` `fresh_days` 30; every fetched entry writes `date_zone`, §0.4 rows 44 and 50); the header says it was finalised on Kobol's reads of 2026-11-09 |
 
