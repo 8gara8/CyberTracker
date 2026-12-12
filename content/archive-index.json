@@ -3,9 +3,9 @@
   "editions": [
     {
       "date": "2026-12-13",
-      "edition": "data_only",
-      "published_at": "2026-12-13T04:31:43+08:00",
-      "item_count": 1,
+      "edition": "full",
+      "published_at": "2026-12-13T04:35:40+08:00",
+      "item_count": 7,
       "corrected": false
     },
     {
@@ -5176,6 +5176,135 @@
       "item_ids": [
         "2026-12-13/cve-2026-140097"
       ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex": {
+      "first_cited": "2026-12-13",
+      "item_ids": [
+        "2026-12-13/cve-2026-142748"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance": {
+      "first_cited": "2026-12-13",
+      "item_ids": [
+        "2026-12-13/cve-2026-142748"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748": {
+      "first_cited": "2026-12-13",
+      "item_ids": [
+        "2026-12-13/cve-2026-142748"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html": {
+      "first_cited": "2026-12-13",
+      "item_ids": [
+        "2026-12-13/cve-2026-142748"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog": {
+      "first_cited": "2026-12-13",
+      "item_ids": [
+        "2026-12-13/cve-2026-140097"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html": {
+      "first_cited": "2026-12-13",
+      "item_ids": [
+        "2026-12-13/cve-2026-140097"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident": {
+      "first_cited": "2026-12-13",
+      "item_ids": [
+        "2026-12-13/inc-government-us-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cna.com.tw/news/ait/202612120020.aspx": {
+      "first_cited": "2026-12-13",
+      "item_ids": [
+        "2026-12-13/inc-government-us-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html": {
+      "first_cited": "2026-12-13",
+      "item_ids": [
+        "2026-12-13/inc-technology-us-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities": {
+      "first_cited": "2026-12-13",
+      "item_ids": [
+        "2026-12-13/inc-media-is-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout": {
+      "first_cited": "2026-12-13",
+      "item_ids": [
+        "2026-12-13/ai-agent-distraction-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million": {
+      "first_cited": "2026-12-13",
+      "item_ids": [
+        "2026-12-13/eco-bug-bounty-us-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181244": {
+      "first_cited": "2026-12-13",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181246": {
+      "first_cited": "2026-12-13",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181245": {
+      "first_cited": "2026-12-13",
+      "item_ids": [],
       "sha256": null,
       "hashed_at": null,
       "last_check": null

@@ -1,14 +1,45 @@
 {
   "schema_version": 1,
   "date": "2026-12-13",
-  "edition": "data_only",
-  "generated_at": "2026-12-13T04:30:58+08:00",
-  "published_at": "2026-12-13T04:31:43+08:00",
+  "edition": "full",
+  "generated_at": "2026-12-13T04:45:00+08:00",
+  "published_at": "2026-12-13T04:35:40+08:00",
   "data_only_published_at": "2026-12-13T04:31:43+08:00",
   "late": false,
   "data_cutoff_utc": "2026-12-11",
-  "lead": [],
-  "angle": null,
+  "lead": [
+    {
+      "text": "Microsoft says attackers used the ARTEX AI framework against the exploited NemesIIS flaw.",
+      "item_ids": [
+        "cve-2026-142748"
+      ],
+      "gap": false
+    },
+    {
+      "text": "CISA also listed a Vite flaw that attackers are using to deliver Havoc malware.",
+      "item_ids": [
+        "cve-2026-140097"
+      ],
+      "gap": false
+    },
+    {
+      "text": "Several US states took unemployment systems offline after cyberattacks, and Maryland declared an emergency.",
+      "item_ids": [
+        "inc-government-us-2026-12"
+      ],
+      "gap": false
+    }
+  ],
+  "angle": {
+    "text": "35% of recently disclosed flaws on CISA's exploited list were already exploited when disclosed, in the 26 weeks to 11 Dec.",
+    "source_id": null,
+    "metric_path": "window.w26.at_disclosure_share",
+    "as_of": "2026-12-11",
+    "counterpoint": "none found",
+    "counterpoint_source_ids": [],
+    "claim_id": null,
+    "claim_text": null
+  },
   "regions": {
     "rows": [
       {
@@ -94,7 +125,7 @@
       }
     ],
     "global": {
-      "item_count": 1
+      "item_count": 6
     },
     "signals": [
       {
@@ -177,19 +208,140 @@
   },
   "items": [
     {
+      "id": "cve-2026-142748",
+      "kind": "exploited_flaw",
+      "headline": "Microsoft says attackers used the ARTEX AI framework against the exploited NemesIIS flaw",
+      "summary": "Microsoft says it has directly observed attackers using ARTEX and similar agentic frameworks to exploit NemesIIS, the ASP.NET flaw CVE-2026-142748. The post, dated 11 December (US), says the frameworks plan and adapt with limited human intervention. Microsoft is tracking active exploitation.",
+      "why_it_matters": "It is vendor-observed evidence that AI agents are used in live exploitation, not only in lab tests.",
+      "severity": "critical",
+      "landmark": false,
+      "ai_role": "ai_weapon",
+      "ai_role_secondary": null,
+      "ai_confidence": "reported",
+      "ai_claimant": null,
+      "ai_evidence": [
+        {
+          "source_id": "s1",
+          "quote": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks.",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "independent",
+      "regions": [
+        "US",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-142748"
+      ],
+      "release_id": null,
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-142748",
+          "kind": "exploited",
+          "basis": "vendor_confirmed",
+          "date": "2026-12-11",
+          "source_id": "s2"
+        }
+      ],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "first_seen": "2026-12-10",
+      "vendor": {
+        "id": "microsoft",
+        "name": "Microsoft",
+        "country": "US"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-142748",
+          "date_published": "2026-12-08",
+          "date_updated": "2026-12-11",
+          "assigner": "microsoft",
+          "vendor": {
+            "id": "microsoft",
+            "name": "Microsoft",
+            "country": "US"
+          },
+          "product": ".NET Framework",
+          "title": "Microsoft .NET Framework Code Injection Vulnerability",
+          "cvss": {
+            "score": 9.8,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.9999,
+            "percentile": 0.99987,
+            "date": "2026-12-12"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-07"
+          },
+          "kev": {
+            "date_added": "2026-12-09",
+            "due_date": "2026-12-12",
+            "ransomware": "known",
+            "catalog_version": "2026.12.11"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-09",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142748"
+            },
+            {
+              "date": "2026-12-11",
+              "basis": "vendor_confirmed",
+              "source_url": "https://microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-13T04:35:40+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
       "id": "cve-2026-140097",
       "kind": "exploited_flaw",
-      "headline": "CISA lists CVE-2026-140097 in Vite Vite as exploited",
-      "summary": "CISA added CVE-2026-140097, a flaw in Vite Vite, to its list of exploited flaws on 11 Dec 2026 (US date). The CVE record was published on 30 Nov 2026.",
-      "why_it_matters": null,
-      "severity": null,
+      "headline": "CISA lists Vite flaw as exploited; attackers deploy Havoc through a Rust loader",
+      "summary": "CISA added the Vite flaw to its exploited list on 11 December (US date). The Hacker News reports attackers used it to deliver a Rust shellcode loader for the Havoc command framework. Vite is a frontend build tool and development server.",
+      "why_it_matters": "CISA's listing confirms active exploitation of a frontend build tool.",
+      "severity": "high",
       "landmark": false,
-      "ai_role": "unassessed",
+      "ai_role": "none",
       "ai_role_secondary": null,
       "ai_confidence": null,
       "ai_claimant": null,
       "ai_evidence": [],
-      "claim_type": "government",
+      "claim_type": "independent",
       "regions": [
         "GLOBAL"
       ],
@@ -201,12 +353,22 @@
         "CVE-2026-140097"
       ],
       "release_id": null,
-      "flaw_evidence": [],
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-140097",
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-12-11",
+          "source_id": "s5"
+        }
+      ],
       "exploit_reported_in_sources": null,
       "exposure": null,
       "standing_story": null,
       "source_ids": [
-        "s1"
+        "s5",
+        "s6",
+        "s7"
       ],
       "first_seen": "2026-12-13",
       "vendor": {
@@ -260,32 +422,288 @@
               "date": "2026-12-11",
               "basis": "kev_listed",
               "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-140097"
+            },
+            {
+              "date": "2026-12-11",
+              "basis": "cert_confirmed",
+              "source_url": "https://cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog"
             }
           ],
           "exploit_reference": true,
           "vendor_confirmed": false,
           "vendor_confirmed_by": null,
           "ghsa_ids": [],
-          "captured_at": "2026-12-13T04:31:43+08:00"
+          "captured_at": "2026-12-13T04:35:40+08:00"
         }
       ],
       "release": null,
       "public_exploit": "yes",
       "anthropic_disclosure": false,
       "withheld": null
+    },
+    {
+      "id": "inc-government-us-2026-12",
+      "kind": "breach",
+      "headline": "Unemployment systems go offline in several US states; Maryland declares emergency",
+      "summary": "Unemployment-insurance systems in several US states went offline after cyberattacks, the US Labor Department says it is coordinating with states, The Record reports. CNA reports Maryland's governor declared an emergency over what he called an AI-driven incident. Whether AI was used has not been independently confirmed.",
+      "why_it_matters": "It tests whether AI-assisted attacks can disrupt public services at scale; the AI claim is unverified.",
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "ai_weapon",
+      "ai_role_secondary": null,
+      "ai_confidence": "reported",
+      "ai_claimant": null,
+      "ai_evidence": [
+        {
+          "source_id": "s9",
+          "quote": "他所稱由人工智慧(AI)驅動的資安事件",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "independent",
+      "regions": [
+        "US"
+      ],
+      "topics": [
+        "government"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": null,
+        "description": "US state unemployment-insurance systems",
+        "sector": "government",
+        "country": "US",
+        "impact": "Unemployment systems offline in several US states; Maryland declares emergency",
+        "disruption": true,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s8",
+          "s9"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s8",
+        "s9"
+      ],
+      "first_seen": "2026-12-13",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-technology-us-2026-12",
+      "kind": "breach",
+      "headline": "HashiCorp says HCP Terraform breach affected some customers; service still offline",
+      "summary": "The Hacker News reports IBM-owned HashiCorp says a \"small subset\" of customers were affected. The hosted service has been offline since Wednesday.",
+      "why_it_matters": null,
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "US",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "HashiCorp",
+        "description": "a US cloud infrastructure software vendor",
+        "sector": "technology",
+        "country": "US",
+        "impact": "Some HCP Terraform customers affected; service offline since Wednesday",
+        "disruption": true,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s10"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s10"
+      ],
+      "first_seen": "2026-12-13",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-media-is-2026-12",
+      "kind": "breach",
+      "headline": "Fenris Creations warns EVE Online breach can link players to real-world identities",
+      "summary": "Icelandic developer Fenris Creations warns of a data breach affecting EVE Online players, BleepingComputer reports. A threat actor can link in-game characters to real-world identities.",
+      "why_it_matters": null,
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "Fenris Creations",
+        "description": "an Icelandic video game developer",
+        "sector": "media",
+        "country": "IS",
+        "impact": "Players' in-game characters can be linked to real identities",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s11"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s11"
+      ],
+      "first_seen": "2026-12-13",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "ai-agent-distraction-global-2026-12",
+      "kind": "ai_capability",
+      "headline": "Experiment finds AI agents assessing an AWS environment got sidetracked by video games",
+      "summary": "BleepingComputer reports an experiment in which AI agents assessing an AWS environment spent significant time and resources on Tetris and Breakout.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s12"
+      ],
+      "first_seen": "2026-12-13",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "eco-bug-bounty-us-2026-12",
+      "kind": "ecosystem",
+      "headline": "AI-assisted hunting pushes GitHub bug bounty payouts near $1 million this year",
+      "summary": "SecurityWeek reports GitHub has paid over $967,000 in bug bounty rewards since the beginning of the year, with AI-assisted hunting pushing payouts higher.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "ai_found",
+      "ai_role_secondary": null,
+      "ai_confidence": "reported",
+      "ai_claimant": null,
+      "ai_evidence": [
+        {
+          "source_id": "s13",
+          "quote": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "independent",
+      "regions": [
+        "US",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s13"
+      ],
+      "first_seen": "2026-12-13",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
     }
   ],
   "actors_seen": [],
   "taiwan_lens": {
-    "analysis": "",
+    "analysis": "Taiwan's National Science and Technology Council says no data was stolen or lost in its 28 November hack. Three listed Taiwanese firms also disclosed intrusions, and iThome reports no material financial effect at the securities broker.",
     "item_ids": [],
-    "source_ids": [],
+    "source_ids": [
+      "s14",
+      "s15",
+      "s16",
+      "s17"
+    ],
     "rows": [
       {
         "row": "gov_infra",
-        "text": null,
+        "text": "The National Science and Technology Council, hacked on 28 November, says data was not stolen or lost, and research services returned on 3 December, iThome reports.",
         "item_ids": [],
-        "source_ids": []
+        "source_ids": [
+          "s14"
+        ]
       },
       {
         "row": "home_vendors",
@@ -319,9 +737,12 @@
       }
     ],
     "japan": {
-      "text": null,
+      "text": "Japan's Bankers Association says systems tied to its personal credit information centre were attacked and data may have leaked. TV Asahi says a business system was breached and data may have left.",
       "item_ids": [],
-      "source_ids": []
+      "source_ids": [
+        "s18",
+        "s19"
+      ]
     },
     "kev_lines": {
       "tw": {
@@ -350,65 +771,304 @@
   "week_in_review": null,
   "corrections": [],
   "elsewhere": [],
-  "epss_movers": [
-    {
-      "cve_id": "CVE-2026-136716",
-      "score": 0.55343,
-      "delta_7d": 0.49784,
-      "percentile": 0.99099
-    },
-    {
-      "cve_id": "CVE-2026-125812",
-      "score": 0.47223,
-      "delta_7d": 0.399,
-      "percentile": 0.9892
-    },
-    {
-      "cve_id": "CVE-2015-2294",
-      "score": 0.61808,
-      "delta_7d": 0.37799,
-      "percentile": 0.99231
-    },
-    {
-      "cve_id": "CVE-2019-9848",
-      "score": 0.65998,
-      "delta_7d": 0.37128,
-      "percentile": 0.99323
-    },
-    {
-      "cve_id": "CVE-2019-1936",
-      "score": 0.75139,
-      "delta_7d": 0.35664,
-      "percentile": 0.99541
-    }
-  ],
+  "epss_movers": [],
   "feeds_stale": [],
   "sources": [
     {
       "id": "s1",
-      "title": "CVE-2026-140097",
+      "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+      "title_en": null,
+      "language": "en",
+      "outlet": "Microsoft Security Blog",
+      "url": "https://microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex",
+      "source_type": "research",
+      "published_at": "2026-12-11",
+      "publisher": "microsoft-threat-intel",
+      "publisher_name": "Microsoft Threat Intelligence",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s2",
+      "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+      "title_en": null,
+      "language": "en",
+      "outlet": "Microsoft Security Blog",
+      "url": "https://microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance",
+      "source_type": "research",
+      "published_at": "2026-12-11",
+      "publisher": "microsoft-threat-intel",
+      "publisher_name": "Microsoft Threat Intelligence",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s3",
+      "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)",
+      "title_en": null,
+      "language": "en",
+      "outlet": "Palo Alto Networks Unit 42",
+      "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748",
+      "source_type": "research",
+      "published_at": null,
+      "publisher": "unit42",
+      "publisher_name": "Unit 42",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s4",
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "source_type": "press",
+      "published_at": "2026-12-12T18:10:00+08:00",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s5",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CISA",
+      "url": "https://cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "source_type": "government",
+      "published_at": "2026-12-11",
+      "publisher": "cisa",
+      "publisher_name": "CISA",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s6",
+      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "source_type": "press",
+      "published_at": "2026-12-12T00:41:00+08:00",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s7",
+      "title": "CVE-2026-140097 Vite: Remote code execution using __vite-browser-external virtual module",
       "title_en": null,
       "language": "en",
       "outlet": "CVE Program",
-      "url": "https://www.cve.org/CVERecord?id=CVE-2026-140097",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-140097",
       "source_type": "cve_record",
-      "published_at": "2026-11-30",
+      "published_at": null,
       "publisher": "cve-org",
       "publisher_name": "CVE Program",
       "tier": 1,
       "state_label": null,
       "seen_as": "pack"
+    },
+    {
+      "id": "s8",
+      "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
+      "source_type": "press",
+      "published_at": "2026-12-12T02:55:00+08:00",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s9",
+      "title": "美國馬里蘭州失業保險系統遭網攻 州長宣布進入緊急狀態",
+      "title_en": "Maryland unemployment insurance system hit by cyberattack; governor declares state of emergency",
+      "language": "zh-Hant-TW",
+      "outlet": "中央社",
+      "url": "https://cna.com.tw/news/ait/202612120020.aspx",
+      "source_type": "press",
+      "published_at": "2026-12-12T09:16:00+08:00",
+      "publisher": "cna",
+      "publisher_name": "中央社 Central News Agency and Focus Taiwan (CNA English)",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s10",
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "source_type": "press",
+      "published_at": "2026-12-12T18:53:00+08:00",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s11",
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities",
+      "source_type": "press",
+      "published_at": "2026-12-13T01:50:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s12",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout",
+      "source_type": "press",
+      "published_at": "2026-12-12T23:16:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s13",
+      "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million",
+      "source_type": "press",
+      "published_at": "2026-12-12T18:06:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s14",
+      "title": "國科會遭駭後正重建資訊系統,吳誠文:資料未遭竊或遺失",
+      "title_en": "NSTC rebuilding systems after hack; Wu Cheng-wen says data was not stolen or lost",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181236",
+      "source_type": "press",
+      "published_at": "2026-12-11T16:34:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s15",
+      "title": "好樂迪部分資訊系統遭駭客入侵,門市營運不受影響,初步未發現會員個資外洩",
+      "title_en": "Part of a KTV chain's systems breached; stores unaffected, no member data leak found so far",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181244",
+      "source_type": "press",
+      "published_at": "2026-12-11T17:05:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s16",
+      "title": "康和證券遭未經授權存取,部分客戶反映收到詐騙郵件",
+      "title_en": "Securities broker accessed without authorisation; some customers report scam emails",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181246",
+      "source_type": "press",
+      "published_at": "2026-12-11T17:23:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s17",
+      "title": "睿禾金碳ERP系統遭攻擊,緊急隔離主機並暫停服務",
+      "title_en": "Renewable-energy firm's ERP system attacked; hosts isolated and service suspended",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181245",
+      "source_type": "press",
+      "published_at": "2026-12-11T17:16:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s18",
+      "title": "信用情報センターで個人情報流出の可能性 - 全銀協",
+      "title_en": "Possible personal data leak at credit information centre, Japanese Bankers Association says",
+      "language": "ja",
+      "outlet": "Security NEXT",
+      "url": "https://security-next.com/194095",
+      "source_type": "press",
+      "published_at": "2026-12-11T21:18:00+08:00",
+      "publisher": "security-next",
+      "publisher_name": "Security NEXT",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s19",
+      "title": "業務システムで情報流出か、放送への影響は確認されず - テレ朝",
+      "title_en": "Possible information leak from business system, no broadcast impact confirmed, TV Asahi says",
+      "language": "ja",
+      "outlet": "Security NEXT",
+      "url": "https://security-next.com/194064",
+      "source_type": "press",
+      "published_at": "2026-12-11T19:13:00+08:00",
+      "publisher": "security-next",
+      "publisher_name": "Security NEXT",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
     }
   ],
   "computed": {
-    "word_count": 489,
-    "reading_minutes": 3,
-    "item_count": 1,
+    "word_count": 1027,
+    "reading_minutes": 5,
+    "item_count": 7,
     "ai_linked": {
-      "linked": 0,
-      "total": 1
+      "linked": 3,
+      "total": 7
     },
-    "source_count": 1,
-    "publisher_count": 1
+    "source_count": 19,
+    "publisher_count": 11
   }
 }
