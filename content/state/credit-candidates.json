@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "prefilter_sha256": "4d13c88890d20a99cad542683a02c59381dab4e72378caa5b4f6d116983ee58b",
   "candidates": [
     [
@@ -7252,6 +7252,12 @@
       "Red Hat would like to thank Paul Bottinelli (Trail of Bits in collaboration with OpenAI) for reporting this issue."
     ],
     [
+      "CVE-2026-96517",
+      "2026-12-11",
+      "cna.credits",
+      "This issue was discovered by Claude Code and RHEL Security Compliance Team (Red Hat)."
+    ],
+    [
       "CVE-2026-96673",
       "2026-09-23",
       "cna.credits",
@@ -9472,6 +9478,12 @@
       "Khaled Suliman (Aisle Research)"
     ],
     [
+      "CVE-2026-120972",
+      "2026-12-11",
+      "cna.credits",
+      "Red Hat would like to thank James Burton, Moritz Theile, OpenAI Security Research, and Ozgun Kultekin (Wakefield) for reporting this issue."
+    ],
+    [
       "CVE-2026-121482",
       "2026-11-18",
       "cna.credits",
@@ -10598,6 +10610,12 @@
       "2026-11-25",
       "cna.credits",
       "Fluid Attacks' AI SAST Scanner"
+    ],
+    [
+      "CVE-2026-126983",
+      "2026-12-11",
+      "cna.credits",
+      "Red Hat would like to thank Ian Bridges, James Burton, and OpenAI Security Research for reporting this issue."
     ],
     [
       "CVE-2026-127039",
@@ -12832,6 +12850,12 @@
       "Joshua Rogers (AISLE Research)"
     ],
     [
+      "CVE-2026-146866",
+      "2026-12-11",
+      "cna.credits",
+      "Claude Security Scans"
+    ],
+    [
       "CVE-2026-146939",
       "2026-12-08",
       "cna.credits",
@@ -13406,6 +13430,42 @@
       "2026-12-09",
       "cna.credits",
       "Rony Utevsky (Adversa AI)"
+    ],
+    [
+      "CVE-2026-149051",
+      "2026-12-11",
+      "cna.credits",
+      "Claude Security Scans"
+    ],
+    [
+      "CVE-2026-149052",
+      "2026-12-11",
+      "cna.credits",
+      "Claude Security Scans"
+    ],
+    [
+      "CVE-2026-150024",
+      "2026-12-11",
+      "cna.credits",
+      "Stanislav Fort (AISLE Research)"
+    ],
+    [
+      "CVE-2026-150025",
+      "2026-12-11",
+      "cna.credits",
+      "Stanislav Fort (AISLE Research)"
+    ],
+    [
+      "CVE-2026-150026",
+      "2026-12-11",
+      "cna.credits",
+      "Stanislav Fort (AISLE Research)"
+    ],
+    [
+      "CVE-2026-150488",
+      "2026-12-11",
+      "cna.credits",
+      "Ugur Ozer, Aeon AI Risk Management"
     ]
   ]
 }
