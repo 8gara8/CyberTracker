@@ -70,7 +70,7 @@
     "second_line": "Flood: 44,944 new CVE records in 13 weeks, 5.2 times the 2023–24 pace (5.0 times excluding the Linux kernel). AI-credited: 502 in 13 weeks, 224 excluding Anthropic (a lower bound).",
     "status": "ok",
     "metrics_file": "metrics/2026-10-08.json",
-    "metrics_sha256": "4e77c668118409904f2e2414800aaad8978f6b953ba3c7a1c884c9abdbb02aaa",
+    "metrics_sha256": "a3c959bae9bcd4a6fc4108f9d86e8a244ce5cdb8f4f4b4dfc64ac2fa8756072b",
     "as_of": "2026-10-06"
   },
   "items": [],

@@ -32,7 +32,8 @@
     "recheck": "tsx scripts/recheck.ts",
     "links": "tsx scripts/recheck.ts --links",
     "chat": "tsx scripts/chat.ts",
-    "agent:check": "tsx scripts/agent-check.ts"
+    "agent:check": "tsx scripts/agent-check.ts",
+    "calibrate": "tsx scripts/calibrate.ts"
   },
   "dependencies": {
     "next": "16.4.6",

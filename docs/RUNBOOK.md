@@ -57,6 +57,20 @@ showing this edition". This is expected in P3 and is not a fault. Dry runs skip 
   midnight the date is already the new day's, so Run now then is never a harmless test (SPEC §0.4 row 185).
 - **Needs** the Claude app open and Kobol awake, logged in and plugged in. If Kobol slept through 04:30,
   the app starts one catch-up run when it wakes.
+- **The Claude app signed out (no status file for the morning).** On 2026-11-17 no run started at all:
+  the app on Kobol had been signed out, so the 04:30 task never fired, and `content/status/` has no file
+  for that date (nothing in `logs/` either). Every other failure leaves a status file, so a missing one
+  means the task never started. Check, in this order: the app is open and signed in (the account's name
+  shows in the app; sign in again if not), Kobol was awake, and the task is still enabled under
+  **Scheduled**. Then, before 10:00, `<rerun>` for the date, written in full in any chat edition as
+  `zsh /Users/kobol/Projects/CyberTracker/scripts/daily.sh --no-deadline` (from 04:15; the task's agent
+  token in the keychain is a separate sign-in and is not affected, `E_AUTH` covers it).
+- **Weekly usage (`E_LIMIT`).** The Claude account's weekly limit is shared with every other use of
+  the account, so heavy daytime work can leave the 04:30 run with nothing: on 2026-11-24 to 27 the reading
+  was 100% and four mornings published data-only. A morning itself costs about 1.3 million tokens (median)
+  and 4.0 million on the worst retry morning (every attempt counted). `npm run calibrate` lists the usage reading of each morning; keep the week's
+  reading under about 85% on the evening before a run you care about, and expect the limit to come back
+  at the weekly reset (the Claude app shows when).
 
 ## Where to look, and how to read it
 

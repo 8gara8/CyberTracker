@@ -3,7 +3,7 @@
 > Internal AI working notes in a public repo: keep secrets, tokens, personal data and Kobol's security
 > details out. Never publish this file on the site.
 
-Last reviewed 2026-12-03 · Folder: /Users/kobol/Projects/CyberTracker (Kobol) · Repo 8gara8/CyberTracker ·
+Last reviewed 2026-12-11 · Folder: /Users/kobol/Projects/CyberTracker (Kobol) · Repo 8gara8/CyberTracker ·
 Claude project: Geo Tracker
 
 ## 1. Who and what
@@ -165,7 +165,18 @@ faster?
   `.night` are gone, and each chart is a paper card with a muted "a year earlier" label (SPEC §0.4 row
   187, Appendix A.2). `scriptParts()` lists the same strings in the new order, so word counts and stored
   editions are unchanged; `color:check` reads `:root` only (66 lines, 0 failed, 12 exempt). No run,
-  config or `content/` change. After JL merges: fast-forward the main checkout (rule 4).
+  config or `content/` change. JL merged it (PR #10, 2026-12-03, 21:21 Taipei) and Kobol's main checkout was fast-forwarded the same evening. PR #11 (the Next.js 16.4.6 security bump) is merged too.
+- **Calibration, 2026-12-11, on `calibration`:** the four weeks 2026-11-13 to 2026-12-11 gave 28 editions
+  (21 full, 2 partial, 5 data-only; 17 Nov missing because the Claude app on Kobol was signed out), every
+  scheduled run starting by 04:32 and every full edition out by 04:39, so no `run.json` budget changed.
+  Four data-only mornings (24 to 27 Nov) were `E_LIMIT`: the account's weekly usage read 100%, shared with
+  other work. 11 Dec was data-only through `E_PUBLISH`: the draft counted the CVE record's CISA ADP KEV
+  marker as KEV and publish did not (SPEC §0.4 row 189; fixed: draft reads the catalog alone). The PR also
+  adds `npm run calibrate` (row 191), `regions.json` version 4 with `review_due` 2027-01-08 and no rule
+  change (row 190), a STYLE.md sentence on "strongest evidence against", and two RUNBOOK notes. The AI-finder
+  list is unchanged (no `backfill --credits --push`). Report: `docs/reports/2026-12-11-calibration.md`, with
+  v1.1 candidates (EUVD first; ransomware.live and Shadowserver need their terms read on Kobol). The
+  design pass of §10 was PR #10. After JL merges: fast-forward the main checkout (rule 4, no `npm ci`).
 - **Decisions by JL (do not reopen):**
   - The name CyberTracker; one public repo for code and content (2026-11-08).
   - The morning run is a Claude desktop scheduled task on Kobol, "CyberTracker morning", at 04:30
@@ -193,7 +204,7 @@ faster?
 | P4 Site | `p4-site` | #6 | Merged 2026-11-12, 10:13 Taipei (02:13 UTC) |
 | P5 Supervised go-live | `p5-golive`, then `p5-fix-<topic>` and `p5-report` | #7, #8, `p5-report` | `p5-golive` merged 2026-11-12, about 19:36 Taipei; first brief 2026-11-13; `p5-fix-early-run` (#8) merged 2026-11-14, 07:46 Taipei; three supervised mornings 2026-11-14 to 16; unattended from 2026-11-17; `p5-report` ready for review |
 | Site layout: news first, Gap charts on paper cards | `site-layout` | #10 | Opened 2026-12-03, ready for review |
-| Calibration, about four weeks after go-live | `calibration` | | Not started |
+| Calibration, about four weeks after go-live | `calibration` | | Opened 2026-12-11 |
 
 - **Kobol workspace (2026-11-08):** repo cloned at `/Users/kobol/Projects/CyberTracker`; Claude Code CLI
   2.1.316 (arm64, the version Europe uses) in `/Users/kobol/.cybertracker/cli`; config dir
@@ -279,6 +290,7 @@ faster?
 | Capture a feed fixture | After `sources:check`: `npm exec -- tsx fixtures/src/scrub-feed.ts <kind> cache/check/feeds/<file> fixtures/feeds/rss/<registry id>.xml` (kinds in SPEC §4.12; live captures go to `fixtures/feeds/live/`); it refuses a feed with an unknown XML namespace or a link in another scheme. Read the output before committing it; `tests/fixture-safety.test.ts` and `tests/captures.test.ts` check it (from P2) |
 | Metrics for a date | `npm run metrics -- --date D` stages `metrics/D.json`, its inputs manifest and the changed state in `cache/staged/D/`; `-- --recompute` checks a committed file reproduces from `cache/`; `--out DIR` writes elsewhere (from P2) |
 | Backfill | `npm run backfill -- --check-reference` (Appendix D from `fixtures/reference/`, offline; add `--commit 67c39b124fe4a56018212b4e6f62bd078058e76c --kev-commit e5b3a9b25050a8da26c96266c5bfe438ee0bdebc --cutoff 2026-11-06` to check the clone too); after `npm run collect -- --date D`, `npm run backfill -- --out content` builds `content/state/` and D's metrics (P2 only, before go-live); `-- --catch-up` and `-- --credits` rebuild state, with `--push` after go-live (from P3). Needs 10 GiB free for the CVE List clone in `cache/cvelistV5` (SPEC §5.9, §8.4) |
+| Calibration report | `npm run calibrate -- --from D --to D` prints the read-only report over `content/` and `config/` (the mornings' times, usage, repairs and tokens; region levels; items against ranking); `--out FILE` writes it; exit 0 or 2 (SPEC §0.4 row 191; from calibration) |
 | Agent sandbox | `npm run agent:check` runs the smoke tests; `-- --sandbox` adds the sandbox tests, `-- --canary` the planted-instruction test, `-- --all` all three, `-- --json` JSON instead of the table. Needs the keychain token; exit 0 every test passed, 1 a failure, 2 the CLI or token missing or a usage error (SPEC §8.12; from P3) |
 | Recover a morning | `docs/RUNBOOK.md`: every error code with its next step, where to look, the lock, `needs-review/`, token renewal (from P3) |
 | Preview the site | `npm run dev:sample`, or `npm run dev`; Vercel builds a preview of every pushed branch with the sample data (from P4) |
