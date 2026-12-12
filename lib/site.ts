@@ -12,8 +12,10 @@ export const SITE_NAME: string = run.site.name;
 export const SITE_TAGLINE: string = run.site.tagline;
 /** run.json repos.repo, "owner/name": the audit trail, the issue form and the About page's repo link. */
 export const SITE_REPO: string = run.repos.repo;
-/** run.json siblings: the family tab bar's ME and Europe links, and ActorChips' cross-links. */
-export const SIBLINGS: { readonly me: string; readonly europe: string } = { me: run.siblings.me, europe: run.siblings.europe };
+/** run.json siblings: the family tab bar's ME, Europe and Unveiling links, and ActorChips' ME and Europe cross-links. */
+export const SIBLINGS: { readonly me: string; readonly europe: string; readonly unveiling: string } = {
+  me: run.siblings.me, europe: run.siblings.europe, unveiling: run.siblings.unveiling,
+};
 /** run.json schedule.stale_after ("08:00", Taipei): StaleBanner's staleAfter (§7). */
 export const STALE_AFTER: string = run.schedule.stale_after;
 

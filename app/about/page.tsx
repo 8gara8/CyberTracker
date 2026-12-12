@@ -55,8 +55,9 @@ export default function AboutPage() {
 
       <Section id="siblings" title="Siblings">
         <p className="text-[15px]">
-          Two sibling briefs share the paper look and the tab bar: <a href={SIBLINGS.me}>ME Tracker</a>, on the Middle East, and the{" "}
-          <a href={SIBLINGS.europe}>Europe tracker</a>.
+          Three sibling briefs share the paper look and the tab bar: <a href={SIBLINGS.me}>ME Tracker</a>, on the Middle East, the{" "}
+          <a href={SIBLINGS.europe}>Europe tracker</a> and the <a href={SIBLINGS.unveiling}>Unveiling Tracker</a>, on what AI is helping
+          us discover.
         </p>
       </Section>
 

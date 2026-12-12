@@ -185,7 +185,7 @@ export const RunFile = z.strictObject({
   schema_version: z.literal(1),
   site: z.strictObject({ name: z.string().min(1), tagline: z.string().min(1), url: z.url({ protocol: /^https$/ }) }),
   repos: z.strictObject({ repo: z.string().regex(/^[\w.-]+\/[\w.-]+$/, { error: 'Expected "owner/name"' }), branch: z.literal("main") }),
-  siblings: z.strictObject({ europe: z.url({ protocol: /^https$/ }), me: z.url({ protocol: /^https$/ }) }),
+  siblings: z.strictObject({ europe: z.url({ protocol: /^https$/ }), me: z.url({ protocol: /^https$/ }), unveiling: z.url({ protocol: /^https$/ }) }),
   schedule: z.strictObject({
     timezone: z.literal("Asia/Taipei"),
     start: Clock,

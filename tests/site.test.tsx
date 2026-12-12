@@ -1905,7 +1905,7 @@ describe("Routes", () => {
         "if it still fails, Claude writes one fresh draft with its own 2 rounds when there is time before 05:00 Taipei; if no draft passes, the data-only edition stands.");
       expect(t).toContain(DATA_CREDITS.join(" · "));
       expect(DATA_CREDITS.join(" · ")).toBe("CISA Known Exploited Vulnerabilities catalog · CVE List (CVE.org) · FIRST EPSS · GitHub Advisory Database");
-      expect(hrefs(out)).toEqual(expect.arrayContaining([sourcesDocUrl(), SIBLINGS.me, SIBLINGS.europe]));
+      expect(hrefs(out)).toEqual(expect.arrayContaining([sourcesDocUrl(), SIBLINGS.me, SIBLINGS.europe, SIBLINGS.unveiling]));
       expect(t).toContain("the audit trail");
       expect(t).toContain("never reads free text");
     });
@@ -1992,10 +1992,10 @@ describe("Routes", () => {
       expect(current(html(<PathnameContext.Provider value={route}><TabBar variant="main" /></PathnameContext.Provider>))).toEqual(want);
     });
 
-    it("TabBar family links the siblings and marks Cyber aria-current=true", () => {
+    it("TabBar family links the siblings (ME, Europe, Cyber, Unveiling) and marks Cyber aria-current=true", () => {
       const out = html(<TabBar variant="family" siblings={SIBLINGS} />);
       expect(out).toContain('<nav aria-label="Trackers"');
-      expect(hrefs(out)).toEqual([SIBLINGS.me, SIBLINGS.europe, "/"]);
+      expect(hrefs(out)).toEqual([SIBLINGS.me, SIBLINGS.europe, "/", SIBLINGS.unveiling]);
       expect([...out.matchAll(/<a [^>]*aria-current="true"[^>]*>([^<]*)<\/a>/g)].map((m) => m[1])).toEqual(["Cyber"]);
       expect(out).not.toContain('aria-current="page"');
     });
