@@ -7,8 +7,8 @@
       "trigger": "schedule",
       "attempt": 1,
       "started_at": "2026-12-14T04:30:49+08:00",
-      "finished_at": null,
-      "outcome": null,
+      "finished_at": "2026-12-14T04:34:44+08:00",
+      "outcome": "published_full",
       "edition": "full",
       "error_code": null,
       "code_commit": "b0b1b71d3f2ded4b2b23c2b5fecd0a0fa7936b91",
@@ -63,14 +63,14 @@
           "id": "publish",
           "status": "ok",
           "started_at": "2026-12-14T04:33:56+08:00",
-          "ended_at": null,
+          "ended_at": "2026-12-14T04:34:00+08:00",
           "note": null
         },
         {
           "id": "deploy",
-          "status": "skipped",
-          "started_at": null,
-          "ended_at": null,
+          "status": "ok",
+          "started_at": "2026-12-14T04:34:00+08:00",
+          "ended_at": "2026-12-14T04:34:44+08:00",
           "note": null
         },
         {
@@ -82,9 +82,9 @@
         },
         {
           "id": "links",
-          "status": "skipped",
-          "started_at": null,
-          "ended_at": null,
+          "status": "ok",
+          "started_at": "2026-12-14T04:34:00+08:00",
+          "ended_at": "2026-12-14T04:34:21+08:00",
           "note": null
         }
       ],
@@ -551,10 +551,10 @@
         "by_code": {}
       },
       "deploy": {
-        "triggered": false,
-        "ready_at": null,
-        "shows_date": null,
-        "shows_edition": null
+        "triggered": true,
+        "ready_at": "2026-12-14T04:34:44+08:00",
+        "shows_date": "2026-12-14",
+        "shows_edition": "full"
       },
       "recheck": {
         "from": "2026-11-30",
@@ -626,7 +626,84 @@
           }
         ]
       },
-      "links": null
+      "links": {
+        "checked_at": "2026-12-14T04:34:21+08:00",
+        "checked": 210,
+        "ok": 162,
+        "unknown": 38,
+        "broken": [
+          {
+            "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748",
+            "item_id": "cve-2026-142748",
+            "edition_date": "2026-12-13",
+            "result": "changed",
+            "http": 200
+          },
+          {
+            "url": "https://microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519",
+            "item_id": "cve-2026-105519",
+            "edition_date": "2026-12-12",
+            "result": "changed",
+            "http": 200
+          },
+          {
+            "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+            "item_id": "cve-2026-0342",
+            "edition_date": "2026-12-12",
+            "result": "changed",
+            "http": 200
+          },
+          {
+            "url": "https://cert.europa.eu/publications/security-advisories/2026-024",
+            "item_id": "cve-2026-142748",
+            "edition_date": "2026-12-10",
+            "result": "changed",
+            "http": 200
+          },
+          {
+            "url": "https://microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent",
+            "item_id": "camp-clickfix-global-2026-12",
+            "edition_date": "2026-12-09",
+            "result": "changed",
+            "http": 200
+          },
+          {
+            "url": "https://bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261203_Umstieg_quantensichere_Kryptografie.html",
+            "item_id": "ai-pqc-cryptanalysis-global-2026-12",
+            "edition_date": "2026-12-04",
+            "result": "changed",
+            "http": 200
+          },
+          {
+            "url": "https://microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike",
+            "item_id": "sources",
+            "edition_date": "2026-12-03",
+            "result": "changed",
+            "http": 200
+          },
+          {
+            "url": "https://jpcert.or.jp/at/2026/at260036.html",
+            "item_id": "cve-2026-125615",
+            "edition_date": "2026-12-02",
+            "result": "broken",
+            "http": null
+          },
+          {
+            "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000184.html",
+            "item_id": "cve-2026-125615",
+            "edition_date": "2026-12-02",
+            "result": "broken",
+            "http": 404
+          },
+          {
+            "url": "https://cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+            "item_id": "ai-agentic-offensive-global-2026-12",
+            "edition_date": "2026-12-02",
+            "result": "changed",
+            "http": 200
+          }
+        ]
+      }
     }
   ]
 }
