@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-14",
   "claims_version": 1,
   "claims": [
     {
@@ -28,9 +28,9 @@
       "text": "The flood of new flaws is lasting, not a passing wave: at the end of 2028 the 13-week count of new CVE records is still at least 300% above (4 times) its 2023 to 2024 average (+432.6% on 8 Nov 2026).",
       "status": "open",
       "zone": "support",
-      "reading": 526.7,
-      "reading_text": "+526.7%",
-      "reading_as_of": "2026-12-11",
+      "reading": 527.9,
+      "reading_text": "+527.9%",
+      "reading_as_of": "2026-12-12",
       "last_entry_id": "SE-0002"
     },
     {
@@ -40,7 +40,7 @@
       "zone": "support",
       "reading": 526,
       "reading_text": "526",
-      "reading_as_of": "2026-12-11",
+      "reading_as_of": "2026-12-12",
       "last_entry_id": "SE-0006"
     },
     {
@@ -50,7 +50,7 @@
       "zone": "between",
       "reading": 14,
       "reading_text": "14 (80% range 10 to 19)",
-      "reading_as_of": "2026-12-11",
+      "reading_as_of": "2026-12-12",
       "last_entry_id": "SE-0004"
     },
     {
