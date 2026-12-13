@@ -1,14 +1,39 @@
 {
   "schema_version": 1,
   "date": "2026-12-14",
-  "edition": "data_only",
-  "generated_at": "2026-12-14T04:30:57+08:00",
-  "published_at": "2026-12-14T04:31:14+08:00",
+  "edition": "full",
+  "generated_at": "2026-12-14T04:50:00+08:00",
+  "published_at": "2026-12-14T04:33:56+08:00",
   "data_only_published_at": "2026-12-14T04:31:14+08:00",
   "late": false,
   "data_cutoff_utc": "2026-12-12",
-  "lead": [],
-  "angle": null,
+  "lead": [
+    {
+      "text": "The UK Atomic Energy Authority says a disruptive cyber incident is contained and recovery is under way in stages.",
+      "item_ids": [
+        "inc-government-gb-2026-12"
+      ],
+      "gap": false
+    },
+    {
+      "text": "Two D-Link router flaws with command-injection risk were published, one with a public exploit reported, and neither is confirmed exploited.",
+      "item_ids": [
+        "cve-2026-150724",
+        "cve-2026-151073"
+      ],
+      "gap": false
+    }
+  ],
+  "angle": {
+    "text": "CISA took a median 14 days to list exploited flaws that were not already exploited at disclosure, in the 26 weeks to 12 Dec.",
+    "source_id": null,
+    "metric_path": "window.w26.after_disclosure_median_days",
+    "as_of": "2026-12-12",
+    "counterpoint": "none found",
+    "counterpoint_source_ids": [],
+    "claim_id": "SB-05",
+    "claim_text": "Exploitation speeds up: at the end of 2027 the whole 80% range of the 26-week median days from disclosure to CISA's exploited list is under 15 days (13 to 22 on 8 Nov 2026; 2023 to 2024: 15 to 36)."
+  },
   "regions": {
     "rows": [
       {
@@ -94,7 +119,7 @@
       }
     ],
     "global": {
-      "item_count": 0
+      "item_count": 2
     },
     "signals": [
       {
@@ -175,11 +200,341 @@
     "metrics_sha256": "8b184ead6154d49414b0679d09f55a9b0494590fb526953c42ebb3735ba86625",
     "as_of": "2026-12-12"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "inc-government-gb-2026-12",
+      "kind": "breach",
+      "headline": "UKAEA says cyber incident contained; recovery in phases",
+      "summary": "Taiwan's Central News Agency, relaying foreign wire reports, says UKAEA reports that a cyber incident that disrupted operations is under control, with recovery in stages. Cause and data loss are not yet known.",
+      "why_it_matters": "A disruption at a nuclear research body tests how fast UK public bodies contain attacks; no AI role is reported.",
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [
+        "government"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "UK Atomic Energy Authority",
+        "description": "a UK government nuclear research body",
+        "sector": "energy",
+        "country": "GB",
+        "impact": "Operations disrupted; incident contained, recovery in phases",
+        "disruption": true,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s1"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s1"
+      ],
+      "first_seen": "2026-12-14",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-150724",
+      "kind": "critical_flaw",
+      "headline": "D-Link E15 router flaw rated 9.4, public exploit reported; no vendor advisory seen",
+      "summary": "A CVE record describes a remotely reachable operating-system command injection in the web service of the D-Link E15, scored 9.4 by the record's assigner. The record says an exploit is public. A second E15 crash flaw was published the same day.",
+      "why_it_matters": "A Taiwanese vendor's router bug with a public exploit adds to the flood of router flaws, but exploitation is not confirmed.",
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "TW"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-150724",
+        "CVE-2026-150725"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": true,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s2",
+        "s7"
+      ],
+      "first_seen": "2026-12-14",
+      "vendor": {
+        "id": "d-link",
+        "name": "D-Link",
+        "country": "TW"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-150724",
+          "date_published": "2026-12-13",
+          "date_updated": "2026-12-13",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "E15",
+          "title": "D-Link E15 DHMAPI httpd nf_handle_time os command injection",
+          "cvss": {
+            "score": 9.4,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": null,
+          "ssvc": null,
+          "kev": null,
+          "credits": [
+            "vlun-1 (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-14T04:33:56+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-150725",
+          "date_published": "2026-12-13",
+          "date_updated": "2026-12-13",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "E15",
+          "title": "D-Link E15 DHMAPI Login Action httpd null pointer dereference",
+          "cvss": {
+            "score": 8.7,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:P",
+            "scorer": "cna"
+          },
+          "epss": null,
+          "ssvc": null,
+          "kev": null,
+          "credits": [
+            "vlun-1 (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-14T04:33:56+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "yes",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-151073",
+      "kind": "critical_flaw",
+      "headline": "D-Link DIR-820LW command-injection flaw rated 9.3; model is past end of support",
+      "summary": "A CVE record says unauthenticated attackers can run commands as root on D-Link DIR-820LW firmware through 1.01ALB12. D-Link's page, which lists no CVE ids, says the DIR-820L/LW reached end of support in 2017 and will not be patched.",
+      "why_it_matters": "Routers that will never be patched stay exposed, which weakens any hope that fixes keep pace with discovery.",
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "TW"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-151073"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "first_seen": "2026-12-14",
+      "vendor": {
+        "id": "d-link",
+        "name": "D-Link",
+        "country": "TW"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-151073",
+          "date_published": "2026-12-13",
+          "date_updated": "2026-12-13",
+          "assigner": "VulnCheck",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DIR-820LW",
+          "title": "D-Link DIR-820LW through 1.01ALB12 OS Command Injection via api_page",
+          "cvss": {
+            "score": 9.3,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+            "scorer": "cna"
+          },
+          "epss": null,
+          "ssvc": null,
+          "kev": null,
+          "credits": [
+            "Zhou Ao"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-14T04:33:56+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "camp-espionage-global-2026-12",
+      "kind": "campaign",
+      "headline": "Espionage group uses Nepal-Tibet flood lures against Tibetan groups, press says",
+      "summary": "The Hacker News reports, citing Volexity, that an espionage group sent flood-themed phishing to Tibetan organisations to deliver the Sliver implant.",
+      "why_it_matters": null,
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s5"
+      ],
+      "first_seen": "2026-12-14",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "pol-dns-blocking-be-2026-12",
+      "kind": "policy",
+      "headline": "Cloudflare to pull 1[.]1[.]1[.]1 DNS resolver from Belgium on 2 Jan after court order",
+      "summary": "BleepingComputer says Cloudflare will pull its public resolver from Belgium on 2 January 2027 after a court ordered it to block copyright-infringing sites.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "EU"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s6"
+      ],
+      "first_seen": "2026-12-14",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    }
+  ],
   "actors_seen": [],
   "taiwan_lens": {
-    "analysis": "",
-    "item_ids": [],
+    "analysis": "Two D-Link router flaws, from a Taiwanese vendor, were published with command-injection risk. None is confirmed exploited, and one model will not be patched.",
+    "item_ids": [
+      "cve-2026-150724",
+      "cve-2026-151073"
+    ],
     "source_ids": [],
     "rows": [
       {
@@ -190,8 +545,11 @@
       },
       {
         "row": "home_vendors",
-        "text": null,
-        "item_ids": [],
+        "text": "D-Link E15 has a public exploit reported; the DIR-820LW is past end of support. Neither is reported exploited.",
+        "item_ids": [
+          "cve-2026-150724",
+          "cve-2026-151073"
+        ],
         "source_ids": []
       },
       {
@@ -214,8 +572,10 @@
       },
       {
         "row": "china_axis",
-        "text": null,
-        "item_ids": [],
+        "text": "The Hacker News reports, citing Volexity, an espionage group phishing Tibetan organisations; no Taiwan target is reported.",
+        "item_ids": [
+          "camp-espionage-global-2026-12"
+        ],
         "source_ids": []
       }
     ],
@@ -248,52 +608,239 @@
       "claim_text": "AI flaw-finding keeps scaling beyond Anthropic: at the end of 2027 the 13-week count of AI-credited flaws excluding Anthropic is at least 450 (224 in the 13 weeks to 8 Nov 2026)."
     }
   },
-  "week_in_review": null,
+  "week_in_review": {
+    "text": "The week to 13 Dec centred on exploitation and AI-linked intrusions. Microsoft and the UK NCSC said the NemesIIS ASP.NET flaw was under attack, and Microsoft said attackers used the ARTEX AI framework against it. CISA and the FBI warned of agentic attack frameworks. The metrics show listing speed, not exploitation at disclosure, moving: 35% of the 187 recently disclosed flaws on CISA's list in the 26 weeks to 12 Dec were already exploited when disclosed (2023–24: 37%), and the median to listing for the rest was 14 days (2023–24: 21). Whether defenders patch faster is not measurable day to day.",
+    "strongest_against": {
+      "text": "BleepingComputer reported an experiment in which AI agents assessing an AWS environment were sidetracked by video games, spending time and resources on them. It suggests AI-driven attacks can be slowed.",
+      "claim_id": null,
+      "source_ids": [
+        "s8"
+      ]
+    },
+    "from": "2026-12-07",
+    "to": "2026-12-13",
+    "table": [
+      {
+        "claim_id": "SB-01",
+        "text": "AI-credited flaws reach CISA's exploited list no more often than other flaws.",
+        "status": "open",
+        "zone": "no_reading",
+        "reading_text": null,
+        "reading_as_of": null
+      },
+      {
+        "claim_id": "SB-02",
+        "text": "By the end of 2028, AI-powered malware is used in a ransomware attack on UK critical national infrastructure, as the UK government or the NCSC publicly confirms.",
+        "status": "open",
+        "zone": "no_reading",
+        "reading_text": null,
+        "reading_as_of": null
+      },
+      {
+        "claim_id": "SB-03",
+        "text": "The flood of new flaws is lasting, not a passing wave: at the end of 2028 the 13-week count of new CVE records is still at least 300% above (4 times) its 2023 to 2024 average (+432.6% on 8 Nov 2026).",
+        "status": "open",
+        "zone": "support",
+        "reading_text": "+527.9%",
+        "reading_as_of": "2026-12-12"
+      },
+      {
+        "claim_id": "SB-04",
+        "text": "AI flaw-finding keeps scaling beyond Anthropic: at the end of 2027 the 13-week count of AI-credited flaws excluding Anthropic is at least 450 (224 in the 13 weeks to 8 Nov 2026).",
+        "status": "open",
+        "zone": "support",
+        "reading_text": "526",
+        "reading_as_of": "2026-12-12"
+      },
+      {
+        "claim_id": "SB-05",
+        "text": "Exploitation speeds up: at the end of 2027 the whole 80% range of the 26-week median days from disclosure to CISA's exploited list is under 15 days (13 to 22 on 8 Nov 2026; 2023 to 2024: 15 to 36).",
+        "status": "open",
+        "zone": "between",
+        "reading_text": "14 (80% range 10 to 19)",
+        "reading_as_of": "2026-12-12"
+      },
+      {
+        "claim_id": "SB-06",
+        "text": "AI agents prove hard to control: by the end of 2028 an authority in the US, UK, EU, Japan or Taiwan reports a new case of an AI agent causing a breach without its owner's consent.",
+        "status": "open",
+        "zone": "no_reading",
+        "reading_text": null,
+        "reading_as_of": null
+      },
+      {
+        "claim_id": "SB-07",
+        "text": "Unpatched holes get exploited more: Verizon's 2028 Data Breach Investigations Report puts exploited vulnerabilities above 31% of breaches with a known way in (2026 report: 31%).",
+        "status": "open",
+        "zone": "no_reading",
+        "reading_text": null,
+        "reading_as_of": null
+      },
+      {
+        "claim_id": "SB-08",
+        "text": "Geopolitics turns AI flaw-finding into a state weapon: by the end of 2028 the US, UK, Japan, Taiwan, the EU or an EU state blames a foreign state for a new intrusion using AI to find or exploit flaws.",
+        "status": "open",
+        "zone": "no_reading",
+        "reading_text": null,
+        "reading_as_of": null
+      }
+    ]
+  },
   "corrections": [],
-  "elsewhere": [],
-  "epss_movers": [
+  "elsewhere": [
     {
-      "cve_id": "CVE-2026-136716",
-      "score": 0.55343,
-      "delta_7d": 0.49784,
-      "percentile": 0.99099
-    },
-    {
-      "cve_id": "CVE-2026-125812",
-      "score": 0.47223,
-      "delta_7d": 0.399,
-      "percentile": 0.98919
-    },
-    {
-      "cve_id": "CVE-2015-2294",
-      "score": 0.61808,
-      "delta_7d": 0.37799,
-      "percentile": 0.99231
-    },
-    {
-      "cve_id": "CVE-2019-9848",
-      "score": 0.65998,
-      "delta_7d": 0.37128,
-      "percentile": 0.99323
-    },
-    {
-      "cve_id": "CVE-2019-1936",
-      "score": 0.75139,
-      "delta_7d": 0.35664,
-      "percentile": 0.99541
+      "title": "Bill Gates warns AI-enabled hackers could mean weekly cyberattacks over the next year",
+      "source_id": "s9"
     }
   ],
+  "epss_movers": [],
   "feeds_stale": [],
-  "sources": [],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "英國資安事件頻傳 核能所稱已控制並分階段復原",
+      "title_en": "UK security incidents mount; nuclear body says it is contained and recovering in phases",
+      "language": "zh-Hant-TW",
+      "outlet": "中央社",
+      "url": "https://cna.com.tw/news/ait/202612130086.aspx",
+      "source_type": "press",
+      "published_at": "2026-12-13T14:10:00+08:00",
+      "publisher": "cna",
+      "publisher_name": "中央社 Central News Agency and Focus Taiwan (CNA English)",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s2",
+      "title": "CVE-2026-150724: D-Link E15 DHMAPI httpd nf_handle_time os command injection",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-150724",
+      "source_type": "cve_record",
+      "published_at": "2026-12-13",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s3",
+      "title": "CVE-2026-151073: D-Link DIR-820LW through 1.01ALB12 OS Command Injection via api_page",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-151073",
+      "source_type": "cve_record",
+      "published_at": "2026-12-13",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s4",
+      "title": "D-Link Security Announcement SAP10264",
+      "title_en": null,
+      "language": "en",
+      "outlet": "D-Link",
+      "url": "https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10264",
+      "source_type": "vendor_advisory",
+      "published_at": "2021-12-19",
+      "publisher": "vendor:d-link",
+      "publisher_name": "D-Link",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s5",
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "source_type": "press",
+      "published_at": "2026-12-13T14:14:00+08:00",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s6",
+      "title": "Cloudflare to stop its 1[.]1[.]1[.]1 DNS service in Belgium on January 2",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2",
+      "source_type": "press",
+      "published_at": "2026-12-13T23:26:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s7",
+      "title": "CVE-2026-150725: D-Link E15 DHMAPI Login Action httpd null pointer dereference",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-150725",
+      "source_type": "cve_record",
+      "published_at": "2026-12-13",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s8",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout",
+      "source_type": "press",
+      "published_at": "2026-12-12T23:16:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s9",
+      "title": "AI模型日新月異 比爾蓋茲警告未來1年恐週週有網攻",
+      "title_en": "As AI models advance, Bill Gates warns of weekly cyberattacks over the next year",
+      "language": "zh-Hant-TW",
+      "outlet": "中央社",
+      "url": "https://cna.com.tw/news/ait/202612130157.aspx",
+      "source_type": "press",
+      "published_at": "2026-12-13T20:51:00+08:00",
+      "publisher": "cna",
+      "publisher_name": "中央社 Central News Agency and Focus Taiwan (CNA English)",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    }
+  ],
   "computed": {
-    "word_count": 437,
-    "reading_minutes": 2,
-    "item_count": 0,
+    "word_count": 863,
+    "reading_minutes": 4,
+    "item_count": 5,
     "ai_linked": {
       "linked": 0,
-      "total": 0
+      "total": 5
     },
-    "source_count": 0,
-    "publisher_count": 0
+    "source_count": 9,
+    "publisher_count": 5
   }
 }

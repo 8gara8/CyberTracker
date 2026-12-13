@@ -3,9 +3,9 @@
   "editions": [
     {
       "date": "2026-12-14",
-      "edition": "data_only",
-      "published_at": "2026-12-14T04:31:14+08:00",
-      "item_count": 0,
+      "edition": "full",
+      "published_at": "2026-12-14T04:33:56+08:00",
+      "item_count": 5,
       "corrected": false
     },
     {
@@ -5379,6 +5379,76 @@
         "result": "ok",
         "http": 200
       }
+    },
+    "https://cna.com.tw/news/ait/202612130086.aspx": {
+      "first_cited": "2026-12-14",
+      "item_ids": [
+        "2026-12-14/inc-government-gb-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-150724": {
+      "first_cited": "2026-12-14",
+      "item_ids": [
+        "2026-12-14/cve-2026-150724"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-151073": {
+      "first_cited": "2026-12-14",
+      "item_ids": [
+        "2026-12-14/cve-2026-151073"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10264": {
+      "first_cited": "2026-12-14",
+      "item_ids": [
+        "2026-12-14/cve-2026-151073"
+      ],
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "hashed_at": "2026-12-14T04:33:56+08:00",
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html": {
+      "first_cited": "2026-12-14",
+      "item_ids": [
+        "2026-12-14/camp-espionage-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2": {
+      "first_cited": "2026-12-14",
+      "item_ids": [
+        "2026-12-14/pol-dns-blocking-be-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-150725": {
+      "first_cited": "2026-12-14",
+      "item_ids": [
+        "2026-12-14/cve-2026-150724"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cna.com.tw/news/ait/202612130157.aspx": {
+      "first_cited": "2026-12-14",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
     }
   }
 }
