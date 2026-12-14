@@ -3,9 +3,9 @@
   "editions": [
     {
       "date": "2026-12-15",
-      "edition": "data_only",
-      "published_at": "2026-12-15T04:31:19+08:00",
-      "item_count": 0,
+      "edition": "full",
+      "published_at": "2026-12-15T04:35:01+08:00",
+      "item_count": 8,
       "corrected": false
     },
     {
@@ -4861,7 +4861,8 @@
     "https://cve.org/CVERecord?id=CVE-2026-142748": {
       "first_cited": "2026-12-11",
       "item_ids": [
-        "2026-12-11/cve-2026-142748"
+        "2026-12-11/cve-2026-142748",
+        "2026-12-15/cve-2026-142748"
       ],
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-12-11T04:35:01+08:00",
@@ -5188,7 +5189,8 @@
     "https://cve.org/CVERecord?id=CVE-2026-140097": {
       "first_cited": "2026-12-13",
       "item_ids": [
-        "2026-12-13/cve-2026-140097"
+        "2026-12-13/cve-2026-140097",
+        "2026-12-15/cve-2026-140097"
       ],
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-12-13T04:35:46+08:00",
@@ -5488,6 +5490,211 @@
         "result": "ok",
         "http": 200
       }
+    },
+    "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites": {
+      "first_cited": "2026-12-15",
+      "item_ids": [
+        "2026-12-15/cve-2026-142748"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks": {
+      "first_cited": "2026-12-15",
+      "item_ids": [
+        "2026-12-15/cve-2026-142748"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748": {
+      "first_cited": "2026-12-15",
+      "item_ids": [
+        "2026-12-15/cve-2026-142748"
+      ],
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "hashed_at": "2026-12-15T04:35:00+08:00",
+      "last_check": null
+    },
+    "https://securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication": {
+      "first_cited": "2026-12-15",
+      "item_ids": [
+        "2026-12-15/cve-2026-140097"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html": {
+      "first_cited": "2026-12-15",
+      "item_ids": [
+        "2026-12-15/cve-2026-140097"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181273": {
+      "first_cited": "2026-12-15",
+      "item_ids": [
+        "2026-12-15/cve-2026-140097"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states": {
+      "first_cited": "2026-12-15",
+      "item_ids": [
+        "2026-12-15/inc-government-us-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/social-security-cuts-links-to-state-systems-unemployment": {
+      "first_cited": "2026-12-15",
+      "item_ids": [
+        "2026-12-15/inc-government-us-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181280": {
+      "first_cited": "2026-12-15",
+      "item_ids": [
+        "2026-12-15/inc-government-us-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181276": {
+      "first_cited": "2026-12-15",
+      "item_ids": [
+        "2026-12-15/camp-netscaler-bootkit-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181290": {
+      "first_cited": "2026-12-15",
+      "item_ids": [
+        "2026-12-15/inc-manufacturing-tw-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181277": {
+      "first_cited": "2026-12-15",
+      "item_ids": [
+        "2026-12-15/ai-gov-vuln-discovery-tw-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/iran-cyberattacks-france-eu": {
+      "first_cited": "2026-12-15",
+      "item_ids": [
+        "2026-12-15/pol-iran-sanctions-eu-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains": {
+      "first_cited": "2026-12-15",
+      "item_ids": [
+        "2026-12-15/pol-akira-takedown-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/akira-ransomware-takedown": {
+      "first_cited": "2026-12-15",
+      "item_ids": [
+        "2026-12-15/pol-akira-takedown-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181286": {
+      "first_cited": "2026-12-15",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181288": {
+      "first_cited": "2026-12-15",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-150794": {
+      "first_cited": "2026-12-15",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-151108": {
+      "first_cited": "2026-12-15",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://security-next.com/194161": {
+      "first_cited": "2026-12-15",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html": {
+      "first_cited": "2026-12-15",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html": {
+      "first_cited": "2026-12-15",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach": {
+      "first_cited": "2026-12-15",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181268": {
+      "first_cited": "2026-12-15",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html": {
+      "first_cited": "2026-12-15",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
     }
   }
 }

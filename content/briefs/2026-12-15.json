@@ -1,26 +1,68 @@
 {
   "schema_version": 1,
   "date": "2026-12-15",
-  "edition": "data_only",
-  "generated_at": "2026-12-15T04:31:02+08:00",
-  "published_at": "2026-12-15T04:31:19+08:00",
+  "edition": "full",
+  "generated_at": "2026-12-15T04:40:00+08:00",
+  "published_at": "2026-12-15T04:35:01+08:00",
   "data_only_published_at": "2026-12-15T04:31:19+08:00",
   "late": false,
   "data_cutoff_utc": "2026-12-13",
-  "lead": [],
-  "angle": null,
+  "lead": [
+    {
+      "text": "Attackers are exploiting a Microsoft .NET flaw against US government servers, and an AI attack tool is reported in use.",
+      "item_ids": [
+        "cve-2026-142748"
+      ],
+      "gap": false
+    },
+    {
+      "text": "The US Social Security Administration has cut links to state unemployment systems amid cyberattacks.",
+      "item_ids": [
+        "inc-government-us-2026-12"
+      ],
+      "gap": false
+    },
+    {
+      "text": "Taiwan says AI models have found critical or high-risk flaws in government systems.",
+      "item_ids": [
+        "ai-gov-vuln-discovery-tw-2026-12"
+      ],
+      "gap": false
+    }
+  ],
+  "angle": {
+    "text": "CISA confirmed exploitation after a median 14 days for the flaws it listed in the 26 weeks to 13 Dec.",
+    "source_id": null,
+    "metric_path": "window.w26.after_disclosure_median_days",
+    "as_of": "2026-12-13",
+    "counterpoint": "none found",
+    "counterpoint_source_ids": [],
+    "claim_id": "SB-05",
+    "claim_text": "Exploitation speeds up: at the end of 2027 the whole 80% range of the 26-week median days from disclosure to CISA's exploited list is under 15 days (13 to 22 on 8 Nov 2026; 2023 to 2024: 15 to 36)."
+  },
   "regions": {
     "rows": [
       {
         "code": "US",
-        "level": "baseline",
-        "computed_level": "baseline",
+        "level": "elevated",
+        "computed_level": "elevated",
         "previous_level": "baseline",
-        "change": "same",
-        "rule_id": null,
-        "reason": "No rule fired.",
-        "item_ids": [],
-        "fired": [],
+        "change": "up",
+        "rule_id": "campaign-target",
+        "reason": "Campaign naming the region: Espionage group plants bootkit in network appliances in US and Europe, iThome…",
+        "item_ids": [
+          "camp-netscaler-bootkit-global-2026-12"
+        ],
+        "fired": [
+          {
+            "rule_id": "campaign-target",
+            "level": "elevated",
+            "item_ids": [
+              "camp-netscaler-bootkit-global-2026-12"
+            ],
+            "signal_ids": []
+          }
+        ],
         "raised": null
       },
       {
@@ -41,6 +83,14 @@
               "sig-20261211-1",
               "sig-20261210-1"
             ]
+          },
+          {
+            "rule_id": "campaign-target",
+            "level": "elevated",
+            "item_ids": [
+              "camp-netscaler-bootkit-global-2026-12"
+            ],
+            "signal_ids": []
           }
         ],
         "raised": null
@@ -93,7 +143,7 @@
       }
     ],
     "global": {
-      "item_count": 0
+      "item_count": 3
     },
     "signals": [
       {
@@ -162,24 +212,613 @@
     "metrics_sha256": "de5c373ac91c4a1b6afb7eff3cf1f957934381aef6b2cc05ae55647ef2819523",
     "as_of": "2026-12-13"
   },
-  "items": [],
-  "actors_seen": [],
+  "items": [
+    {
+      "id": "cve-2026-142748",
+      "kind": "exploited_flaw",
+      "headline": "Microsoft .NET flaw exploited against US government sites; AI tool Artex reported",
+      "summary": "Attackers are exploiting CVE-2026-142748, a .NET Framework code-injection flaw Microsoft patched on 8 December. TechCrunch reports security firms SOCRadar and InfraWatch detected attacks on dozens of government systems. SecurityWeek says ransomware groups have started using it too.",
+      "why_it_matters": "A fix existed, yet exploitation still reached government servers within a week.",
+      "severity": "critical",
+      "landmark": false,
+      "ai_role": "ai_weapon",
+      "ai_role_secondary": null,
+      "ai_confidence": "reported",
+      "ai_claimant": null,
+      "ai_evidence": [
+        {
+          "source_id": "s3",
+          "quote": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "independent",
+      "regions": [
+        "US",
+        "GLOBAL"
+      ],
+      "topics": [
+        "government"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-142748"
+      ],
+      "release_id": null,
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-142748",
+          "kind": "exploited",
+          "basis": "news_reported",
+          "date": "2026-12-14",
+          "source_id": "s2"
+        },
+        {
+          "cve_id": "CVE-2026-142748",
+          "kind": "patched",
+          "basis": "vendor_advisory",
+          "date": "2026-12-08",
+          "source_id": "s4"
+        }
+      ],
+      "exploit_reported_in_sources": null,
+      "exposure": {
+        "text": "researcher estimate reported by TechCrunch: at least 1,800 unpatched .gov servers",
+        "source_id": "s2"
+      },
+      "standing_story": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "first_seen": "2026-12-10",
+      "vendor": {
+        "id": "microsoft",
+        "name": "Microsoft",
+        "country": "US"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-142748",
+          "date_published": "2026-12-08",
+          "date_updated": "2026-12-14",
+          "assigner": "microsoft",
+          "vendor": {
+            "id": "microsoft",
+            "name": "Microsoft",
+            "country": "US"
+          },
+          "product": ".NET Framework",
+          "title": "Microsoft .NET Framework Code Injection Vulnerability",
+          "cvss": {
+            "score": 9.8,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.9999,
+            "percentile": 0.99987,
+            "date": "2026-12-14"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-07"
+          },
+          "kev": {
+            "date_added": "2026-12-09",
+            "due_date": "2026-12-12",
+            "ransomware": "known",
+            "catalog_version": "2026.12.11"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": "2026-12-08",
+          "patch": {
+            "date": "2026-12-08",
+            "basis": "vendor_advisory",
+            "source_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+          },
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-09",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142748"
+            },
+            {
+              "date": "2026-12-14",
+              "basis": "news_reported",
+              "source_url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-15T04:35:01+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-140097",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists Vite flaw as exploited; backdoor targets AI coding tool credentials",
+      "summary": "Attackers are exploiting CVE-2026-140097, a Vite flaw that lets an unauthenticated attacker run code on a development server. iThome reports CISA added it to its exploited list. The Hacker News says a new implant steals credentials and tokens for AI coding tools.",
+      "why_it_matters": "Developer machines hold keys to cloud and AI accounts, so a build tool becomes a route to wider access.",
+      "severity": "high",
+      "landmark": false,
+      "ai_role": "ai_target",
+      "ai_role_secondary": null,
+      "ai_confidence": "reported",
+      "ai_claimant": null,
+      "ai_evidence": [
+        {
+          "source_id": "s7",
+          "quote": "a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "independent",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-140097"
+      ],
+      "release_id": null,
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-140097",
+          "kind": "exploited",
+          "basis": "news_reported",
+          "date": "2026-12-14",
+          "source_id": "s6"
+        }
+      ],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s5",
+        "s6",
+        "s7",
+        "s8"
+      ],
+      "first_seen": "2026-12-13",
+      "vendor": {
+        "id": null,
+        "name": "Vite",
+        "country": null
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-140097",
+          "date_published": "2026-11-30",
+          "date_updated": "2026-12-14",
+          "assigner": "GitHub_M",
+          "vendor": {
+            "id": null,
+            "name": "Vite",
+            "country": null
+          },
+          "product": "Vite",
+          "title": "Vite Improper Encoding or Escaping of Output Vulnerability",
+          "cvss": {
+            "score": 9.1,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.04264,
+            "percentile": 0.91569,
+            "date": "2026-12-14"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-12"
+          },
+          "kev": {
+            "date_added": "2026-12-11",
+            "due_date": "2026-12-14",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.11"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-11",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-140097"
+            },
+            {
+              "date": "2026-12-14",
+              "basis": "news_reported",
+              "source_url": "https://securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication"
+            }
+          ],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-15T04:35:01+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "yes",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-government-us-2026-12",
+      "kind": "breach",
+      "headline": "SSA cuts links to state unemployment systems; Trump orders federal cyber review",
+      "summary": "The Social Security Administration says it is temporarily suspending connections with state unemployment insurance systems after cyberattacks. iThome reports several states took unemployment portals offline. SecurityWeek says a presidential memo directs agencies to use advanced AI tools to shore up their own security.",
+      "why_it_matters": "Attacks on benefit systems reach households directly and test how fast agencies can isolate damage.",
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "ai_weapon",
+      "ai_role_secondary": null,
+      "ai_confidence": "reported",
+      "ai_claimant": null,
+      "ai_evidence": [
+        {
+          "source_id": "s9",
+          "quote": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "independent",
+      "regions": [
+        "US"
+      ],
+      "topics": [
+        "government"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": null,
+        "description": "US state unemployment insurance systems",
+        "sector": "government",
+        "country": "US",
+        "impact": "State unemployment portals offline; SSA suspended links",
+        "disruption": true,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s10",
+          "s11"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s9",
+        "s10",
+        "s11"
+      ],
+      "first_seen": "2026-12-13",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-manufacturing-tw-2026-12",
+      "kind": "breach",
+      "headline": "Taiwanese power-electronics maker reports cyberattack, finds no data leak so far",
+      "summary": "iThome reports the company isolated affected systems and restored them after the attack. It has found no data leak, and operations were not materially affected.",
+      "why_it_matters": null,
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "TW"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "盈正 (3628)",
+        "description": "a Taiwanese power-electronics maker",
+        "sector": "manufacturing",
+        "country": "TW",
+        "impact": "Systems isolated and restored; no data leak found yet",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s13"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s13"
+      ],
+      "first_seen": "2026-12-15",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "ai-gov-vuln-discovery-tw-2026-12",
+      "kind": "ai_capability",
+      "headline": "Taiwan reports critical and high-risk flaws found with AI models in government systems",
+      "summary": "Taiwan's digital minister says AI models found critical or high-risk flaws in government systems in recent tests; code scanning widens in January, per iThome.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "ai_found",
+      "ai_role_secondary": null,
+      "ai_confidence": "reported",
+      "ai_claimant": null,
+      "ai_evidence": [
+        {
+          "source_id": "s14",
+          "quote": "資安院截至12月6日已完成64次實測,共發現2,174個嚴重及高風險漏洞",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "government",
+      "regions": [
+        "TW"
+      ],
+      "topics": [
+        "government"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s14"
+      ],
+      "first_seen": "2026-12-15",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "camp-netscaler-bootkit-global-2026-12",
+      "kind": "campaign",
+      "headline": "Espionage group plants bootkit in network appliances in US and Europe, iThome says",
+      "summary": "iThome reports a hacking group planted a bootkit in appliance boot code for persistent access, in espionage activity in North America and Europe.",
+      "why_it_matters": null,
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "US",
+        "EU"
+      ],
+      "topics": [],
+      "attribution": [
+        {
+          "attributed_by": "Google Threat Intelligence Group and Mandiant",
+          "basis": "vendor",
+          "actor_name_as_used": "Plume Castle (UNC6851)",
+          "sponsor_claimed": null,
+          "nexus": "unknown",
+          "confidence_text": null,
+          "confidence_level": "unstated",
+          "date": "2026-12-14",
+          "source_id": "s12"
+        }
+      ],
+      "actor_nexus": "unknown",
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s12"
+      ],
+      "first_seen": "2026-12-15",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "pol-iran-sanctions-eu-2026-12",
+      "kind": "policy",
+      "headline": "EU sanctions a military cyber unit over French supermarket refrigeration attacks",
+      "summary": "The Record says the European Union sanctioned a military cyber unit and three officers over refrigeration attacks on about 700 French supermarkets.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "EU"
+      ],
+      "topics": [
+        "ot_cni"
+      ],
+      "attribution": [
+        {
+          "attributed_by": "European Union",
+          "basis": "government",
+          "actor_name_as_used": "Islamic Revolutionary Guard Corps cyber unit",
+          "sponsor_claimed": "Iran",
+          "nexus": "iran",
+          "confidence_text": null,
+          "confidence_level": "unstated",
+          "date": "2026-12-14",
+          "source_id": "s15"
+        }
+      ],
+      "actor_nexus": "iran",
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s15"
+      ],
+      "first_seen": "2026-12-15",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "pol-akira-takedown-global-2026-12",
+      "kind": "policy",
+      "headline": "Police seize more than 300 Akira ransomware servers and domains in joint takedown",
+      "summary": "BleepingComputer reports a suspect was arrested in Romania, over 300 servers and domains were seized or disrupted, and over €3 million was seized.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [
+        "illicit_finance"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s16",
+        "s17"
+      ],
+      "first_seen": "2026-12-15",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    }
+  ],
+  "actors_seen": [
+    {
+      "name": "Plume Castle (UNC6851)",
+      "actor_id": null,
+      "nexus": "unknown",
+      "item_ids": [
+        "camp-netscaler-bootkit-global-2026-12"
+      ],
+      "cross_link": null
+    },
+    {
+      "name": "Islamic Revolutionary Guard Corps cyber unit",
+      "actor_id": null,
+      "nexus": "iran",
+      "item_ids": [
+        "pol-iran-sanctions-eu-2026-12"
+      ],
+      "cross_link": null
+    }
+  ],
   "taiwan_lens": {
-    "analysis": "",
-    "item_ids": [],
-    "source_ids": [],
+    "analysis": "Taiwan's government says AI models have found critical or high-risk flaws in its systems. Separately, Gogolook reported unauthorised access to its code-management platform, and iThome says a fault on a Cheng Yan Technology order server blocked Hi-Life store transactions, which it preliminarily links to an external attack. A hacking group also claimed data theft from a Taiwanese cooling-parts maker; the company has not said whether data leaked, and the claim is unverified.",
+    "item_ids": [
+      "ai-gov-vuln-discovery-tw-2026-12",
+      "inc-manufacturing-tw-2026-12"
+    ],
+    "source_ids": [
+      "s18",
+      "s19"
+    ],
     "rows": [
       {
         "row": "gov_infra",
-        "text": null,
-        "item_ids": [],
+        "text": "AI-assisted flaw hunting in government systems is reported; wider scanning of government and critical infrastructure code starts in January.",
+        "item_ids": [
+          "ai-gov-vuln-discovery-tw-2026-12"
+        ],
         "source_ids": []
       },
       {
         "row": "home_vendors",
-        "text": null,
+        "text": "New records: a D-Link DIR-X1860 missing-authentication flaw with a public exploit reported, and an MSI Gaming App driver flaw. Neither is reported exploited.",
         "item_ids": [],
-        "source_ids": []
+        "source_ids": [
+          "s20",
+          "s21"
+        ]
       },
       {
         "row": "chips_defence",
@@ -201,15 +840,19 @@
       },
       {
         "row": "china_axis",
-        "text": null,
-        "item_ids": [],
+        "text": "TechCrunch reports it is unclear who is behind the Artex-linked attacks on US government sites; no Taiwan target is named.",
+        "item_ids": [
+          "cve-2026-142748"
+        ],
         "source_ids": []
       }
     ],
     "japan": {
-      "text": null,
+      "text": "NTT West says a certificate-issuing service it offers to universities was probably breached by a third party, and certificates may have leaked, Security NEXT reports.",
       "item_ids": [],
-      "source_ids": []
+      "source_ids": [
+        "s22"
+      ]
     },
     "kev_lines": {
       "tw": {
@@ -237,50 +880,446 @@
   },
   "week_in_review": null,
   "corrections": [],
-  "elsewhere": [],
-  "epss_movers": [
+  "elsewhere": [
     {
-      "cve_id": "CVE-2026-136716",
-      "score": 0.55343,
-      "delta_7d": 0.49784,
-      "percentile": 0.99099
+      "title": "Hackers hijack official zotero-mcp-server release to deliver malware",
+      "source_id": "s23"
     },
     {
-      "cve_id": "CVE-2026-125812",
-      "score": 0.47223,
-      "delta_7d": 0.399,
-      "percentile": 0.9892
+      "title": "Malware found in official Mailbird email client installers and updates",
+      "source_id": "s24"
     },
     {
-      "cve_id": "CVE-2015-2294",
-      "score": 0.61808,
-      "delta_7d": 0.37799,
-      "percentile": 0.99231
+      "title": "Deloitte notifies US employees of payroll data breach",
+      "source_id": "s25"
     },
     {
-      "cve_id": "CVE-2019-9848",
-      "score": 0.65998,
-      "delta_7d": 0.37128,
-      "percentile": 0.99323
+      "title": "Changi Airport cloud breach exposes passport data of about 1.7 million travellers",
+      "source_id": "s26"
     },
     {
-      "cve_id": "CVE-2019-1936",
-      "score": 0.75139,
-      "delta_7d": 0.35664,
-      "percentile": 0.99541
+      "title": "Etherscan says attackers exploited ASP.NET and IIS flaws to breach some servers",
+      "source_id": "s27"
     }
   ],
+  "epss_movers": [],
   "feeds_stale": [],
-  "sources": [],
-  "computed": {
-    "word_count": 437,
-    "reading_minutes": 2,
-    "item_count": 0,
-    "ai_linked": {
-      "linked": 0,
-      "total": 0
+  "sources": [
+    {
+      "id": "s1",
+      "title": "CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-142748",
+      "source_type": "cve_record",
+      "published_at": "2026-12-08",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
     },
-    "source_count": 0,
-    "publisher_count": 0
+    {
+      "id": "s2",
+      "title": "A fresh wave of AI-led hacks hit dozens of US government websites",
+      "title_en": null,
+      "language": "en",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites",
+      "source_type": "press",
+      "published_at": "2026-12-15T00:38:00+08:00",
+      "publisher": "techcrunch",
+      "publisher_name": "TechCrunch",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s3",
+      "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks",
+      "source_type": "press",
+      "published_at": "2026-12-14T19:03:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s4",
+      "title": "Microsoft Security Update Guide: CVE-2026-142748",
+      "title_en": null,
+      "language": "en",
+      "outlet": "Microsoft MSRC",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+      "source_type": "vendor_advisory",
+      "published_at": null,
+      "publisher": "vendor:microsoft",
+      "publisher_name": "Microsoft",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s5",
+      "title": "CVE-2026-140097 Vite: Remote code execution using __vite-browser-external virtual module",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-140097",
+      "source_type": "cve_record",
+      "published_at": "2026-11-30",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s6",
+      "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication",
+      "source_type": "press",
+      "published_at": "2026-12-14T21:30:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s7",
+      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+      "source_type": "press",
+      "published_at": "2026-12-14T15:57:00+08:00",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s8",
+      "title": "前端建置工具Vite重大漏洞遭積極利用",
+      "title_en": "Critical flaw in front-end build tool Vite actively exploited",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181273",
+      "source_type": "press",
+      "published_at": "2026-12-14T11:09:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s9",
+      "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states",
+      "source_type": "press",
+      "published_at": "2026-12-14T17:26:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s10",
+      "title": "Social Security Administration cuts links to state systems",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/social-security-cuts-links-to-state-systems-unemployment",
+      "source_type": "press",
+      "published_at": "2026-12-14T22:24:00+08:00",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s11",
+      "title": "美國17州失業保險系統遭AI輔助網攻,部分州政府薪資與承包款項支付系統亦因服務商資安事件而停擺",
+      "title_en": "Unemployment insurance systems in 17 US states hit by AI-assisted attacks; some state payment systems down after a provider incident",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181280",
+      "source_type": "press",
+      "published_at": "2026-12-14T13:15:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s12",
+      "title": "中國駭客於北美和歐洲從事網路間諜活動,在Citrix NetScaler植入惡意開機啟動工具建立長期存取管道",
+      "title_en": "Hackers run espionage in North America and Europe, planting a malicious bootkit in Citrix NetScaler for long-term access",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181276",
+      "source_type": "press",
+      "published_at": "2026-12-14T11:35:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s13",
+      "title": "盈正遭網路攻擊,已完成系統隔離與復原,暫未發現資料外洩",
+      "title_en": "Yingzheng hit by cyberattack; systems isolated and restored, no data leak found yet",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181290",
+      "source_type": "press",
+      "published_at": "2026-12-14T16:46:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s14",
+      "title": "臺灣政府取得4大先進AI模型,資安院已找出2,174個嚴重及高風險漏洞,明年1月起全面推動政府及關鍵CI原始碼漏洞挖掘",
+      "title_en": "Taiwan government obtains four advanced AI models; cyber institute has found 2,174 critical and high-risk flaws; code scanning of government and critical infrastructure to expand from January",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181277",
+      "source_type": "press",
+      "published_at": "2026-12-14T12:57:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s15",
+      "title": "EU sanctions Iranian cyber unit over fridge sabotage attacks in France",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/iran-cyberattacks-france-eu",
+      "source_type": "press",
+      "published_at": "2026-12-14T22:30:00+08:00",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s16",
+      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains",
+      "source_type": "press",
+      "published_at": "2026-12-15T00:36:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s17",
+      "title": "International law enforcement maneuver takes down Akira ransomware gang",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/akira-ransomware-takedown",
+      "source_type": "press",
+      "published_at": "2026-12-15T01:09:00+08:00",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s18",
+      "title": "Gogolook程式碼管理平臺遭未經授權存取,已啟動資安防禦機制",
+      "title_en": "Gogolook code-management platform accessed without authorisation; defences activated",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181286",
+      "source_type": "press",
+      "published_at": "2026-12-14T16:03:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s19",
+      "title": "誠研立可得系統異常,萊爾富通路交易受阻",
+      "title_en": "Cheng Yan Technology order system fault blocks Hi-Life store transactions",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181288",
+      "source_type": "press",
+      "published_at": "2026-12-14T16:25:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s20",
+      "title": "CVE-2026-150794 D-Link DIR-X1860 anweb missing authentication",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-150794",
+      "source_type": "cve_record",
+      "published_at": "2026-12-14",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s21",
+      "title": "CVE-2026-151108 MSI Gaming App WinRing0 Kernel Driver privileges assignment",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-151108",
+      "source_type": "cve_record",
+      "published_at": "2026-12-14",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s22",
+      "title": "NTT西の大学向け証明書発行サービスで侵害 - 証明書が流出か",
+      "title_en": "NTT West certificate-issuing service for universities compromised; certificates may have leaked",
+      "language": "ja",
+      "outlet": "Security NEXT",
+      "url": "https://security-next.com/194161",
+      "source_type": "press",
+      "published_at": "2026-12-14T22:38:00+08:00",
+      "publisher": "security-next",
+      "publisher_name": "Security NEXT",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s23",
+      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+      "source_type": "press",
+      "published_at": "2026-12-14T21:16:00+08:00",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s24",
+      "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+      "source_type": "press",
+      "published_at": "2026-12-14T18:59:00+08:00",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s25",
+      "title": "Deloitte Notifies US Employees of Payroll Data Breach",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach",
+      "source_type": "press",
+      "published_at": "2026-12-14T20:06:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s26",
+      "title": "新加坡樟宜機場雲端運算環境遭駭,護照資訊外洩波及約170萬旅客",
+      "title_en": "Singapore Changi Airport cloud environment hacked; passport data of about 1.7 million travellers exposed",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181268",
+      "source_type": "press",
+      "published_at": "2026-12-14T10:30:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s27",
+      "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+      "source_type": "press",
+      "published_at": "2026-12-14T18:03:00+08:00",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    }
+  ],
+  "computed": {
+    "word_count": 1141,
+    "reading_minutes": 5,
+    "item_count": 8,
+    "ai_linked": {
+      "linked": 4,
+      "total": 8
+    },
+    "source_count": 27,
+    "publisher_count": 9
   }
 }
