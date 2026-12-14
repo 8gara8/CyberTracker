@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "prefilter_sha256": "4d13c88890d20a99cad542683a02c59381dab4e72378caa5b4f6d116983ee58b",
   "candidates": [
     [
@@ -13414,6 +13414,12 @@
       "Petr Šimeček (AISLE Research); Pavel Kohout (AISLE Research); Stanislav Fort (AISLE Research)"
     ],
     [
+      "CVE-2026-148800",
+      "2026-12-13",
+      "cna.credits",
+      "BlueTech AI Labs | Patchstack Bug Bounty Program"
+    ],
+    [
       "CVE-2026-148924",
       "2026-12-09",
       "cna.credits",
@@ -13526,6 +13532,174 @@
       "2026-12-12",
       "cna.credits",
       "CodeAnt AI Security Research Team"
+    ],
+    [
+      "CVE-2026-151018",
+      "2026-12-13",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-151019",
+      "2026-12-13",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-151020",
+      "2026-12-13",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-151021",
+      "2026-12-13",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-151022",
+      "2026-12-13",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-151023",
+      "2026-12-13",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-151024",
+      "2026-12-13",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-151025",
+      "2026-12-13",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-151026",
+      "2026-12-13",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-151027",
+      "2026-12-13",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-151028",
+      "2026-12-13",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-151029",
+      "2026-12-13",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-151030",
+      "2026-12-13",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-151031",
+      "2026-12-13",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-151032",
+      "2026-12-13",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-151033",
+      "2026-12-13",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-151034",
+      "2026-12-13",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-151035",
+      "2026-12-13",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-151036",
+      "2026-12-13",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-151037",
+      "2026-12-13",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-151038",
+      "2026-12-13",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-151039",
+      "2026-12-13",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-151040",
+      "2026-12-13",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-151041",
+      "2026-12-13",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-151042",
+      "2026-12-13",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-151043",
+      "2026-12-13",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-151044",
+      "2026-12-13",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-151045",
+      "2026-12-13",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
     ]
   ]
 }
