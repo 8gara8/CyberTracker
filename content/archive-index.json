@@ -3,9 +3,9 @@
   "editions": [
     {
       "date": "2026-12-16",
-      "edition": "data_only",
-      "published_at": "2026-12-16T04:31:23+08:00",
-      "item_count": 0,
+      "edition": "full",
+      "published_at": "2026-12-16T04:34:39+08:00",
+      "item_count": 5,
       "corrected": false
     },
     {
@@ -4869,7 +4869,8 @@
       "first_cited": "2026-12-11",
       "item_ids": [
         "2026-12-11/cve-2026-142748",
-        "2026-12-15/cve-2026-142748"
+        "2026-12-15/cve-2026-142748",
+        "2026-12-16/cve-2026-142748"
       ],
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-12-11T04:35:01+08:00",
@@ -5802,6 +5803,111 @@
         "result": "ok",
         "http": 200
       }
+    },
+    "https://jpcert.or.jp/at/2026/at260039.html": {
+      "first_cited": "2026-12-16",
+      "item_ids": [
+        "2026-12-16/cve-2026-142748"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware": {
+      "first_cited": "2026-12-16",
+      "item_ids": [
+        "2026-12-16/cve-2026-142748"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks": {
+      "first_cited": "2026-12-16",
+      "item_ids": [
+        "2026-12-16/inc-technology-jp-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds": {
+      "first_cited": "2026-12-16",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations": {
+      "first_cited": "2026-12-16",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://security-next.com/194244": {
+      "first_cited": "2026-12-16",
+      "item_ids": [
+        "2026-12-16/inc-technology-jp-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/radnet-radiology-company-reports-cyberattacks": {
+      "first_cited": "2026-12-16",
+      "item_ids": [
+        "2026-12-16/inc-health-us-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-152163": {
+      "first_cited": "2026-12-16",
+      "item_ids": [
+        "2026-12-16/cve-2026-152163"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://openai.com/index/dynamic-weird-machine-programming": {
+      "first_cited": "2026-12-16",
+      "item_ids": [
+        "2026-12-16/ai-nginx-exploit-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181319": {
+      "first_cited": "2026-12-16",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181344": {
+      "first_cited": "2026-12-16",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks": {
+      "first_cited": "2026-12-16",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple": {
+      "first_cited": "2026-12-16",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
     }
   }
 }

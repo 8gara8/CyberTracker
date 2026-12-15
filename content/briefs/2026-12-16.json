@@ -1,14 +1,37 @@
 {
   "schema_version": 1,
   "date": "2026-12-16",
-  "edition": "data_only",
-  "generated_at": "2026-12-16T04:31:03+08:00",
-  "published_at": "2026-12-16T04:31:23+08:00",
+  "edition": "full",
+  "generated_at": "2026-12-16T04:40:00+08:00",
+  "published_at": "2026-12-16T04:34:39+08:00",
   "data_only_published_at": "2026-12-16T04:31:23+08:00",
   "late": false,
   "data_cutoff_utc": "2026-12-14",
-  "lead": [],
-  "angle": null,
+  "lead": [
+    {
+      "text": "Microsoft's NemesIIS flaw is now under attack by self-spreading malware, and Trend Micro has disclosed a customer-data breach through it.",
+      "item_ids": [
+        "cve-2026-142748",
+        "inc-technology-jp-2026-12"
+      ],
+      "gap": false
+    },
+    {
+      "text": "For flaws not already exploited at disclosure, CISA confirmed exploitation after a median 14 days, against 21 in 2023–24.",
+      "item_ids": [],
+      "gap": true
+    }
+  ],
+  "angle": {
+    "text": "CISA confirmed exploitation of flaws not already exploited at disclosure after a median 14 days in the 26 weeks to the latest data.",
+    "source_id": null,
+    "metric_path": "window.w26.after_disclosure_median_days",
+    "as_of": "2026-12-14",
+    "counterpoint": "none found",
+    "counterpoint_source_ids": [],
+    "claim_id": "SB-05",
+    "claim_text": "Exploitation speeds up: at the end of 2027 the whole 80% range of the 26-week median days from disclosure to CISA's exploited list is under 15 days (13 to 22 on 8 Nov 2026; 2023 to 2024: 15 to 36)."
+  },
   "regions": {
     "rows": [
       {
@@ -94,25 +117,45 @@
         "previous_level": "high",
         "change": "same",
         "rule_id": "agency-alert",
-        "reason": "JPCERT/CC emergency alert: 注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性(CVE-2026-142748)に関する注意喚起 (公開)",
-        "item_ids": [],
+        "reason": "JPCERT/CC emergency alert: Alert: remote code execution vulnerability in .NET Framework (CVE-2026-142748)…",
+        "item_ids": [
+          "cve-2026-142748"
+        ],
         "fired": [
           {
             "rule_id": "agency-alert",
             "level": "high",
-            "item_ids": [],
+            "item_ids": [
+              "cve-2026-142748"
+            ],
             "signal_ids": [
               "sig-20261211-3",
               "sig-20261210-2",
               "sig-20261210-3"
             ]
+          },
+          {
+            "rule_id": "serious-victim",
+            "level": "elevated",
+            "item_ids": [
+              "inc-technology-jp-2026-12"
+            ],
+            "signal_ids": []
+          },
+          {
+            "rule_id": "home-cert-exploitation",
+            "level": "elevated",
+            "item_ids": [
+              "cve-2026-142748"
+            ],
+            "signal_ids": []
           }
         ],
         "raised": null
       }
     ],
     "global": {
-      "item_count": 0
+      "item_count": 4
     },
     "signals": [
       {
@@ -181,12 +224,421 @@
     "metrics_sha256": "c1687b53b6d437d6d3014fe38cf16a250999be1eeb28c76bbde8029b11098d42",
     "as_of": "2026-12-14"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "cve-2026-142748",
+      "kind": "exploited_flaw",
+      "headline": "NemesIIS flaw in Microsoft .NET now hit by self-spreading malware",
+      "summary": "BleepingComputer reports new attacks use self-spreading malware to scan for and exploit IIS and ASP.NET systems vulnerable to CVE-2026-142748. JPCERT/CC has updated its alert on the flaw, which is on CISA's exploited list.",
+      "why_it_matters": "Automated spread shortens the gap between a patch and mass exploitation of a widely deployed web server stack.",
+      "severity": "high",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "US",
+        "JP",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-142748"
+      ],
+      "release_id": null,
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-142748",
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-12-15",
+          "source_id": "s2"
+        }
+      ],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "first_seen": "2026-12-10",
+      "vendor": {
+        "id": "microsoft",
+        "name": "Microsoft",
+        "country": "US"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-142748",
+          "date_published": "2026-12-08",
+          "date_updated": "2026-12-15",
+          "assigner": "microsoft",
+          "vendor": {
+            "id": "microsoft",
+            "name": "Microsoft",
+            "country": "US"
+          },
+          "product": ".NET Framework",
+          "title": "Microsoft .NET Framework Code Injection Vulnerability",
+          "cvss": {
+            "score": 9.8,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.99992,
+            "percentile": 0.99985,
+            "date": "2026-12-15"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-07"
+          },
+          "kev": {
+            "date_added": "2026-12-09",
+            "due_date": "2026-12-12",
+            "ransomware": "known",
+            "catalog_version": "2026.12.11"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-09",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142748"
+            },
+            {
+              "date": "2026-12-15",
+              "basis": "cert_confirmed",
+              "source_url": "https://jpcert.or.jp/at/2026/at260039.html"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-16T04:34:39+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-technology-jp-2026-12",
+      "kind": "breach",
+      "headline": "Trend Micro reports customer data stolen via NemesIIS flaw",
+      "summary": "BleepingComputer reports Trend Micro warned that attackers exploited NemesIIS to steal customer information, including partner portal credentials. Security NEXT adds that passwords are among the data. It is not yet known how many customers are affected.",
+      "why_it_matters": "A security vendor's own customer data fell to the same flaw its peers are patching.",
+      "severity": "high",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "JP",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "Trend Micro",
+        "description": "a security software vendor",
+        "sector": "technology",
+        "country": "JP",
+        "impact": "Customer data and partner portal credentials taken",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s4",
+          "s7"
+        ]
+      },
+      "cve_ids": [
+        "CVE-2026-142748"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s4",
+        "s7"
+      ],
+      "first_seen": "2026-12-16",
+      "vendor": {
+        "id": "microsoft",
+        "name": "Microsoft",
+        "country": "US"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-142748",
+          "date_published": "2026-12-08",
+          "date_updated": "2026-12-15",
+          "assigner": "microsoft",
+          "vendor": {
+            "id": "microsoft",
+            "name": "Microsoft",
+            "country": "US"
+          },
+          "product": ".NET Framework",
+          "title": "Microsoft .NET Framework Code Injection Vulnerability",
+          "cvss": {
+            "score": 9.8,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.99992,
+            "percentile": 0.99985,
+            "date": "2026-12-15"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-07"
+          },
+          "kev": {
+            "date_added": "2026-12-09",
+            "due_date": "2026-12-12",
+            "ransomware": "known",
+            "catalog_version": "2026.12.11"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-09",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142748"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-16T04:34:39+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-health-us-2026-12",
+      "kind": "breach",
+      "headline": "RadNet tells SEC of three intrusions; patient data exposed in two",
+      "summary": "RadNet's SEC filing lists October, November and December incidents; patient data was exposed in the first two. RadNet cites rising AI-driven attempted intrusions.",
+      "why_it_matters": "Repeated intrusions into a health-imaging supplier show how one vendor's exposure reaches patients' records.",
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "US"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "RadNet",
+        "description": "a US radiology services company",
+        "sector": "health",
+        "country": "US",
+        "impact": "Patient data exposed in two of three incidents",
+        "disruption": true,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s8"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s8"
+      ],
+      "first_seen": "2026-12-16",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-152163",
+      "kind": "critical_flaw",
+      "headline": "D-Link DIR-629 router flaw rated 10.0; public exploit reported",
+      "summary": "A command-injection flaw in D-Link's DIR-629 UPnP service is scored 10.0 by its CNA. A public exploit is reported; no exploitation is confirmed.",
+      "why_it_matters": null,
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "TW",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-152163"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": true,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s9"
+      ],
+      "first_seen": "2026-12-16",
+      "vendor": {
+        "id": "d-link",
+        "name": "D-Link",
+        "country": "TW"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-152163",
+          "date_published": "2026-12-15",
+          "date_updated": "2026-12-15",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DIR-629",
+          "title": "D-Link DIR-629 UPnP SSDP Service cgibin ssdpcgi_main os command injection",
+          "cvss": {
+            "score": 10,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": null,
+          "ssvc": {
+            "exploitation": "poc",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-15"
+          },
+          "kev": null,
+          "credits": [
+            "LiuYijun_JX.SGCC (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-16T04:34:39+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "yes",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "ai-nginx-exploit-global-2026-12",
+      "kind": "ai_capability",
+      "headline": "OpenAI says GPT-6 Cyber built a reliable exploit for a patched NGINX flaw",
+      "summary": "OpenAI says its model-guided exploit of an NGINX HTTP/2 flaw reached code execution in every run, where a fixed exploit failed.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "self_reported",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s10"
+      ],
+      "first_seen": "2026-12-16",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    }
+  ],
   "actors_seen": [],
   "taiwan_lens": {
-    "analysis": "",
-    "item_ids": [],
-    "source_ids": [],
+    "analysis": "A Taiwan-listed IT services firm says attackers tried the new Microsoft IIS flaw on a ticketing system it runs for customers, iThome reports. Zscaler researchers, as iThome summarises, say a hacking group using an AI-agent framework has targeted Taiwanese organisations more than any other country's. Taiwanese vendor flaws continue to appear at high scores but without confirmed exploitation.",
+    "item_ids": [
+      "cve-2026-142748",
+      "cve-2026-152163"
+    ],
+    "source_ids": [
+      "s11",
+      "s12"
+    ],
     "rows": [
       {
         "row": "gov_infra",
@@ -196,8 +648,10 @@
       },
       {
         "row": "home_vendors",
-        "text": null,
-        "item_ids": [],
+        "text": "A D-Link DIR-629 flaw is scored 10.0 and has a public exploit reported; no exploitation is confirmed.",
+        "item_ids": [
+          "cve-2026-152163"
+        ],
         "source_ids": []
       },
       {
@@ -220,15 +674,21 @@
       },
       {
         "row": "china_axis",
-        "text": null,
+        "text": "iThome reports Zscaler found a hacking group using an AI-agent framework, with Taiwan the most targeted country.",
         "item_ids": [],
-        "source_ids": []
+        "source_ids": [
+          "s11"
+        ]
       }
     ],
     "japan": {
-      "text": null,
-      "item_ids": [],
-      "source_ids": []
+      "text": "NTT West says its certificate service for universities was probably breached and certificates may have leaked, Security NEXT reports. JPCERT/CC updated its NemesIIS alert.",
+      "item_ids": [
+        "cve-2026-142748"
+      ],
+      "source_ids": [
+        "s13"
+      ]
     },
     "kev_lines": {
       "tw": {
@@ -256,50 +716,254 @@
   },
   "week_in_review": null,
   "corrections": [],
-  "elsewhere": [],
-  "epss_movers": [
+  "elsewhere": [
     {
-      "cve_id": "CVE-2026-136858",
-      "score": 0.685,
-      "delta_7d": 0.66838,
-      "percentile": 0.99357
+      "title": "Woolworths reports $180 million sales loss after cyberattacks",
+      "source_id": "s14"
     },
     {
-      "cve_id": "CVE-2015-2294",
-      "score": 0.61808,
-      "delta_7d": 0.37799,
-      "percentile": 0.99205
-    },
-    {
-      "cve_id": "CVE-2019-9848",
-      "score": 0.65998,
-      "delta_7d": 0.37128,
-      "percentile": 0.99299
-    },
-    {
-      "cve_id": "CVE-2019-1936",
-      "score": 0.75139,
-      "delta_7d": 0.35664,
-      "percentile": 0.99523
-    },
-    {
-      "cve_id": "CVE-2019-16123",
-      "score": 0.47984,
-      "delta_7d": 0.31793,
-      "percentile": 0.98904
+      "title": "Apple fixes 347 flaws, including one also exploited in Chrome",
+      "source_id": "s15"
     }
   ],
+  "epss_movers": [],
   "feeds_stale": [],
-  "sources": [],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-142748",
+      "source_type": "cve_record",
+      "published_at": "2026-12-08",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s2",
+      "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性(CVE-2026-142748)に関する注意喚起 (更新)",
+      "title_en": "Alert: remote code execution vulnerability in .NET Framework (CVE-2026-142748) (updated)",
+      "language": "ja",
+      "outlet": "JPCERT/CC",
+      "url": "https://jpcert.or.jp/at/2026/at260039.html",
+      "source_type": "government",
+      "published_at": "2026-12-15",
+      "publisher": "jpcert",
+      "publisher_name": "JPCERT/CC",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s3",
+      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware",
+      "source_type": "press",
+      "published_at": "2026-12-15T16:55:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s4",
+      "title": "Trend Micro discloses data breach after NemesIIS attacks",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks",
+      "source_type": "press",
+      "published_at": "2026-12-16T00:00:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s5",
+      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+      "title_en": null,
+      "language": "en",
+      "outlet": "Microsoft Security blog",
+      "url": "https://microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds",
+      "source_type": "research",
+      "published_at": "2026-12-14",
+      "publisher": "microsoft-threat-intel",
+      "publisher_name": "Microsoft Threat Intelligence",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s6",
+      "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations",
+      "source_type": "press",
+      "published_at": "2026-12-15T20:54:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s7",
+      "title": "トレンドマイクロ、顧客情報が流出 - 脆弱性「NemesIIS」悪用で",
+      "title_en": "Trend Micro customer information leaked via NemesIIS vulnerability",
+      "language": "ja",
+      "outlet": "Security NEXT",
+      "url": "https://security-next.com/194244",
+      "source_type": "press",
+      "published_at": "2026-12-15T22:05:00+08:00",
+      "publisher": "security-next",
+      "publisher_name": "Security NEXT",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s8",
+      "title": "Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/radnet-radiology-company-reports-cyberattacks",
+      "source_type": "press",
+      "published_at": "2026-12-16T00:11:00+08:00",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s9",
+      "title": "D-Link DIR-629 UPnP SSDP Service cgibin ssdpcgi_main os command injection",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-152163",
+      "source_type": "cve_record",
+      "published_at": "2026-12-15",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s10",
+      "title": "Dynamic Weird Machine Programming",
+      "title_en": null,
+      "language": "en",
+      "outlet": "OpenAI",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source_type": "research",
+      "published_at": "2026-12-16T02:00:00+08:00",
+      "publisher": "openai",
+      "publisher_name": "OpenAI",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s11",
+      "title": "使用中文的駭客組織以AI代理人竊密、掠財,臺灣遭鎖定組織全球最多",
+      "title_en": "Chinese-speaking hacking group uses AI agents to steal data and money; Taiwan has the most targeted organisations",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181319",
+      "source_type": "press",
+      "published_at": "2026-12-15T12:41:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s12",
+      "title": "宏碁資訊代維運售票系統遭攻擊,駭客利用微軟漏洞試圖入侵",
+      "title_en": "Ticketing system run by Acer's IT services unit attacked using new Microsoft flaw",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181344",
+      "source_type": "press",
+      "published_at": "2026-12-15T17:52:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s13",
+      "title": "NTT西の大学向け証明書発行サービスで侵害 - 証明書が流出か",
+      "title_en": "NTT West certificate issuance service for universities breached; certificates may have leaked",
+      "language": "ja",
+      "outlet": "Security NEXT",
+      "url": "https://security-next.com/194161",
+      "source_type": "press",
+      "published_at": "2026-12-14T22:38:00+08:00",
+      "publisher": "security-next",
+      "publisher_name": "Security NEXT",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s14",
+      "title": "Woolworths reports $180 million sales loss after cyberattacks",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks",
+      "source_type": "press",
+      "published_at": "2026-12-15T19:14:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s15",
+      "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple",
+      "source_type": "press",
+      "published_at": "2026-12-15T20:28:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    }
+  ],
   "computed": {
-    "word_count": 450,
-    "reading_minutes": 2,
-    "item_count": 0,
+    "word_count": 943,
+    "reading_minutes": 4,
+    "item_count": 5,
     "ai_linked": {
       "linked": 0,
-      "total": 0
+      "total": 5
     },
-    "source_count": 0,
-    "publisher_count": 0
+    "source_count": 15,
+    "publisher_count": 9
   }
 }
