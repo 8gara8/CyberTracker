@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "prefilter_sha256": "4d13c88890d20a99cad542683a02c59381dab4e72378caa5b4f6d116983ee58b",
   "candidates": [
     [
@@ -9352,6 +9352,12 @@
       "Fluid Attacks' AI SAST Scanner"
     ],
     [
+      "CVE-2026-118950",
+      "2026-12-14",
+      "cna.credits",
+      "This issue was independently found by Naveed Khan (independent security researcher) and Claude agents to study the security of open-source projects"
+    ],
+    [
       "CVE-2026-119078",
       "2026-11-09",
       "cna.credits",
@@ -10618,6 +10624,12 @@
       "Fluid Attacks' AI SAST Scanner"
     ],
     [
+      "CVE-2026-126696",
+      "2026-12-14",
+      "cna.credits",
+      "This issue was found by Claude agents to study the security of open-source projects"
+    ],
+    [
       "CVE-2026-126983",
       "2026-12-11",
       "cna.credits",
@@ -10846,6 +10858,12 @@
       "Aisle Research"
     ],
     [
+      "CVE-2026-130013",
+      "2026-12-14",
+      "cna.credits",
+      "This issue was found using Claude agents to study the security of open-source projects"
+    ],
+    [
       "CVE-2026-130025",
       "2026-12-01",
       "cna.credits",
@@ -10916,6 +10934,12 @@
       "2026-11-29",
       "cna.credits",
       "Claude Mythos 5.2 (claude-mythos-5-2), with the security-dive analysis tooling"
+    ],
+    [
+      "CVE-2026-130642",
+      "2026-12-14",
+      "cna.credits",
+      "This issue was found using Claude agents to study the security of open-source projects"
     ],
     [
       "CVE-2026-130762",
@@ -11902,6 +11926,12 @@
       "Claude Martino | Patchstack Bug Bounty Program"
     ],
     [
+      "CVE-2026-136121",
+      "2026-12-14",
+      "cna.credits",
+      "MopMonk-AI"
+    ],
+    [
       "CVE-2026-136227",
       "2026-11-24",
       "cna.credits",
@@ -12104,6 +12134,12 @@
       "2026-12-10",
       "cna.credits",
       "Found by Anthropic using Claude to study the security of open-source software, and validated by Ada Logics."
+    ],
+    [
+      "CVE-2026-140277",
+      "2026-12-14",
+      "cna.credits",
+      "Claude Security Scans"
     ],
     [
       "CVE-2026-141125",
@@ -12856,6 +12892,12 @@
       "Joshua Rogers (AISLE Research)"
     ],
     [
+      "CVE-2026-146861",
+      "2026-12-14",
+      "cna.credits",
+      "Claude Security Scans"
+    ],
+    [
       "CVE-2026-146866",
       "2026-12-11",
       "cna.credits",
@@ -13177,7 +13219,7 @@
       "CVE-2026-147048",
       "2026-12-08",
       "cna.credits",
-      "OpenAI Codex Security (sy1vi3)"
+      "OpenAI Codex Security (kylebot)"
     ],
     [
       "CVE-2026-147056",
@@ -13456,6 +13498,18 @@
       "Claude Security Scans"
     ],
     [
+      "CVE-2026-150016",
+      "2026-12-11",
+      "cna.credits",
+      "Stanislav Fort (AISLE Research)"
+    ],
+    [
+      "CVE-2026-150017",
+      "2026-12-11",
+      "cna.credits",
+      "Stanislav Fort (AISLE Research)"
+    ],
+    [
       "CVE-2026-150024",
       "2026-12-11",
       "cna.credits",
@@ -13700,6 +13754,12 @@
       "2026-12-13",
       "cna.credits",
       "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-151902",
+      "2026-12-14",
+      "cna.credits",
+      "countbot-ai"
     ]
   ]
 }
