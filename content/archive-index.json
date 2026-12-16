@@ -3,9 +3,9 @@
   "editions": [
     {
       "date": "2026-12-17",
-      "edition": "data_only",
-      "published_at": "2026-12-17T04:31:29+08:00",
-      "item_count": 10,
+      "edition": "full",
+      "published_at": "2026-12-17T04:33:46+08:00",
+      "item_count": 8,
       "corrected": false
     },
     {
@@ -5995,65 +5995,150 @@
       "hashed_at": null,
       "last_check": null
     },
-    "https://cve.org/CVERecord?id=CVE-2026-86934": {
+    "https://cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog": {
       "first_cited": "2026-12-17",
       "item_ids": [
-        "2026-12-17/cve-2026-86934"
+        "2026-12-17/cve-2026-123903",
+        "2026-12-17/cve-2026-142119"
       ],
       "sha256": null,
       "hashed_at": null,
       "last_check": null
     },
-    "https://cve.org/CVERecord?id=CVE-2026-58073": {
+    "https://securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack": {
       "first_cited": "2026-12-17",
       "item_ids": [
-        "2026-12-17/cve-2026-58073"
+        "2026-12-17/cve-2026-123903"
       ],
       "sha256": null,
       "hashed_at": null,
       "last_check": null
     },
-    "https://cve.org/CVERecord?id=CVE-2026-58072": {
+    "https://cve.org/CVERecord?id=CVE-2026-123903": {
       "first_cited": "2026-12-17",
       "item_ids": [
-        "2026-12-17/cve-2026-58072"
+        "2026-12-17/cve-2026-123903"
       ],
       "sha256": null,
       "hashed_at": null,
       "last_check": null
     },
-    "https://cve.org/CVERecord?id=CVE-2026-41225": {
+    "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV": {
       "first_cited": "2026-12-17",
       "item_ids": [
-        "2026-12-17/cve-2026-41225"
+        "2026-12-17/cve-2026-131524"
+      ],
+      "sha256": "b5c188846b4eab3a9be002a0871512f1fd0e03923b1b05f9f349a12a060512a5",
+      "hashed_at": "2026-12-17T04:33:30+08:00",
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks": {
+      "first_cited": "2026-12-17",
+      "item_ids": [
+        "2026-12-17/cve-2026-131524"
       ],
       "sha256": null,
       "hashed_at": null,
       "last_check": null
     },
-    "https://cve.org/CVERecord?id=CVE-2025-54249": {
+    "https://securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day": {
       "first_cited": "2026-12-17",
       "item_ids": [
-        "2026-12-17/cve-2025-54249"
+        "2026-12-17/cve-2026-142119"
       ],
       "sha256": null,
       "hashed_at": null,
       "last_check": null
     },
-    "https://cve.org/CVERecord?id=CVE-2025-46337": {
+    "https://cve.org/CVERecord?id=CVE-2026-142119": {
       "first_cited": "2026-12-17",
       "item_ids": [
-        "2026-12-17/cve-2025-46337"
+        "2026-12-17/cve-2026-142119"
       ],
       "sha256": null,
       "hashed_at": null,
       "last_check": null
     },
-    "https://cve.org/CVERecord?id=CVE-2025-29927": {
+    "https://cve.org/CVERecord?id=CVE-2022-0342": {
       "first_cited": "2026-12-17",
       "item_ids": [
-        "2026-12-17/cve-2025-29927"
+        "2026-12-17/cve-2022-0342"
       ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack": {
+      "first_cited": "2026-12-17",
+      "item_ids": [
+        "2026-12-17/cve-2026-142383"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks": {
+      "first_cited": "2026-12-17",
+      "item_ids": [
+        "2026-12-17/cve-2026-120017"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html": {
+      "first_cited": "2026-12-17",
+      "item_ids": [
+        "2026-12-17/cve-2026-120017"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed": {
+      "first_cited": "2026-12-17",
+      "item_ids": [
+        "2026-12-17/inc-finance-es-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cna.com.tw/news/aopl/202612150319.aspx": {
+      "first_cited": "2026-12-17",
+      "item_ids": [
+        "2026-12-17/inc-finance-es-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/omaha-and-county-offices-closed-cyberattack": {
+      "first_cited": "2026-12-17",
+      "item_ids": [
+        "2026-12-17/inc-government-us-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://focustaiwan.tw/politics/202612160017": {
+      "first_cited": "2026-12-17",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://focustaiwan.tw/politics/202612150019": {
+      "first_cited": "2026-12-17",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181345": {
+      "first_cited": "2026-12-17",
+      "item_ids": [],
       "sha256": null,
       "hashed_at": null,
       "last_check": null
