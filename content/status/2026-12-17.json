@@ -7,8 +7,8 @@
       "trigger": "schedule",
       "attempt": 1,
       "started_at": "2026-12-17T04:30:59+08:00",
-      "finished_at": null,
-      "outcome": null,
+      "finished_at": "2026-12-17T04:34:34+08:00",
+      "outcome": "published_full",
       "edition": "full",
       "error_code": null,
       "code_commit": "743baef24b916dd389a1abe7280884cdd43378ea",
@@ -63,14 +63,14 @@
           "id": "publish",
           "status": "ok",
           "started_at": "2026-12-17T04:33:45+08:00",
-          "ended_at": null,
+          "ended_at": "2026-12-17T04:33:51+08:00",
           "note": null
         },
         {
           "id": "deploy",
-          "status": "skipped",
-          "started_at": null,
-          "ended_at": null,
+          "status": "ok",
+          "started_at": "2026-12-17T04:33:51+08:00",
+          "ended_at": "2026-12-17T04:34:34+08:00",
           "note": null
         },
         {
@@ -82,9 +82,9 @@
         },
         {
           "id": "links",
-          "status": "skipped",
-          "started_at": null,
-          "ended_at": null,
+          "status": "ok",
+          "started_at": "2026-12-17T04:33:51+08:00",
+          "ended_at": "2026-12-17T04:34:10+08:00",
           "note": null
         }
       ],
@@ -551,10 +551,10 @@
         "by_code": {}
       },
       "deploy": {
-        "triggered": false,
-        "ready_at": null,
-        "shows_date": null,
-        "shows_edition": null
+        "triggered": true,
+        "ready_at": "2026-12-17T04:34:34+08:00",
+        "shows_date": "2026-12-17",
+        "shows_edition": "full"
       },
       "recheck": {
         "from": "2026-12-03",
@@ -654,7 +654,112 @@
           }
         ]
       },
-      "links": null
+      "links": {
+        "checked_at": "2026-12-17T04:34:10+08:00",
+        "checked": 223,
+        "ok": 163,
+        "unknown": 46,
+        "broken": [
+          {
+            "url": "https://jpcert.or.jp/at/2026/at260039.html",
+            "item_id": "cve-2026-142748",
+            "edition_date": "2026-12-16",
+            "result": "broken",
+            "http": null
+          },
+          {
+            "url": "https://microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds",
+            "item_id": "sources",
+            "edition_date": "2026-12-16",
+            "result": "changed",
+            "http": 200
+          },
+          {
+            "url": "https://microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex",
+            "item_id": "cve-2026-142748",
+            "edition_date": "2026-12-13",
+            "result": "changed",
+            "http": 200
+          },
+          {
+            "url": "https://microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance",
+            "item_id": "cve-2026-142748",
+            "edition_date": "2026-12-13",
+            "result": "changed",
+            "http": 200
+          },
+          {
+            "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748",
+            "item_id": "cve-2026-142748",
+            "edition_date": "2026-12-13",
+            "result": "changed",
+            "http": 200
+          },
+          {
+            "url": "https://cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+            "item_id": "cve-2026-105519",
+            "edition_date": "2026-12-12",
+            "result": "changed",
+            "http": 200
+          },
+          {
+            "url": "https://microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519",
+            "item_id": "cve-2026-105519",
+            "edition_date": "2026-12-12",
+            "result": "changed",
+            "http": 200
+          },
+          {
+            "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-290",
+            "item_id": "cve-2026-147577",
+            "edition_date": "2026-12-12",
+            "result": "changed",
+            "http": 200
+          },
+          {
+            "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+            "item_id": "cve-2026-0342",
+            "edition_date": "2026-12-12",
+            "result": "changed",
+            "http": 200
+          },
+          {
+            "url": "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/",
+            "item_id": "camp-artex-global-2026-12",
+            "edition_date": "2026-12-12",
+            "result": "changed",
+            "http": 200
+          },
+          {
+            "url": "https://cert.europa.eu/publications/security-advisories/2026-024",
+            "item_id": "cve-2026-142748",
+            "edition_date": "2026-12-10",
+            "result": "changed",
+            "http": 200
+          },
+          {
+            "url": "https://microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent",
+            "item_id": "camp-clickfix-global-2026-12",
+            "edition_date": "2026-12-09",
+            "result": "changed",
+            "http": 200
+          },
+          {
+            "url": "https://ibm.com/support/pages/node/7298611",
+            "item_id": "cve-2026-119106",
+            "edition_date": "2026-12-07",
+            "result": "changed",
+            "http": 200
+          },
+          {
+            "url": "https://bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261203_Umstieg_quantensichere_Kryptografie.html",
+            "item_id": "ai-pqc-cryptanalysis-global-2026-12",
+            "edition_date": "2026-12-04",
+            "result": "changed",
+            "http": 200
+          }
+        ]
+      }
     }
   ]
 }
