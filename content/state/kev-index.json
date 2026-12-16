@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14",
-  "catalog_version": "2026.12.11",
+  "updated_at": "2026-12-15",
+  "catalog_version": "2026.12.16",
   "entries": [
     [
       "CVE-2010-5326",
@@ -8560,7 +8560,7 @@
       "Tools",
       "2023-06-13",
       "vmware",
-      "unknown"
+      "known"
     ],
     [
       "CVE-2023-27992",
@@ -12493,7 +12493,7 @@
       "CrushFTP",
       "2025-07-18",
       "mitre",
-      "unknown"
+      "known"
     ],
     [
       "CVE-2023-2533",
@@ -16435,6 +16435,213 @@
       "Vite",
       "2026-11-30",
       "GitHub_M",
+      "unknown"
+    ],
+    [
+      "CVE-2026-123903",
+      "2026-12-15",
+      "Broadcom",
+      "VMware vCenter Server",
+      "2026-11-26",
+      "vmware",
+      "unknown"
+    ],
+    [
+      "CVE-2026-142119",
+      "2026-12-15",
+      "ONLYOFFICE",
+      "Workspace",
+      "2026-12-07",
+      "airbus",
+      "unknown"
+    ],
+    [
+      "CVE-2022-0342",
+      "2026-12-16",
+      "Zyxel",
+      "Multiple Firewalls",
+      "2022-03-28",
+      "Zyxel",
+      "unknown"
+    ],
+    [
+      "CVE-2022-26771",
+      "2026-12-16",
+      "Apple",
+      "Multiple Products",
+      "2022-05-26",
+      "apple",
+      "unknown"
+    ],
+    [
+      "CVE-2022-32793",
+      "2026-12-16",
+      "Apple",
+      "Multiple Products",
+      "2022-08-24",
+      "apple",
+      "unknown"
+    ],
+    [
+      "CVE-2023-45648",
+      "2026-12-16",
+      "Apache",
+      "Tomcat",
+      "2023-10-10",
+      "apache",
+      "unknown"
+    ],
+    [
+      "CVE-2024-3157",
+      "2026-12-16",
+      "Google",
+      "Chromium",
+      "2024-04-10",
+      "Chrome",
+      "unknown"
+    ],
+    [
+      "CVE-2024-25608",
+      "2026-12-16",
+      "Liferay",
+      "Portal and DXP",
+      "2024-02-20",
+      "Liferay",
+      "unknown"
+    ],
+    [
+      "CVE-2024-37152",
+      "2026-12-16",
+      "Argo Project",
+      "Argo CD",
+      "2024-06-06",
+      "GitHub_M",
+      "unknown"
+    ],
+    [
+      "CVE-2024-38474",
+      "2026-12-16",
+      "Apache",
+      "HTTP Server",
+      "2024-07-01",
+      "apache",
+      "unknown"
+    ],
+    [
+      "CVE-2025-4123",
+      "2026-12-16",
+      "Grafana",
+      "Grafana",
+      "2025-05-22",
+      "GRAFANA",
+      "unknown"
+    ],
+    [
+      "CVE-2025-4388",
+      "2026-12-16",
+      "Liferay",
+      "Portal and DXP",
+      "2025-05-06",
+      "Liferay",
+      "unknown"
+    ],
+    [
+      "CVE-2025-4576",
+      "2026-12-16",
+      "Liferay",
+      "Portal and DXP",
+      "2025-08-08",
+      "Liferay",
+      "unknown"
+    ],
+    [
+      "CVE-2025-29927",
+      "2026-12-16",
+      "Vercel",
+      "Next.js",
+      "2025-03-21",
+      "GitHub_M",
+      "unknown"
+    ],
+    [
+      "CVE-2025-46337",
+      "2026-12-16",
+      "ADOdb",
+      "ADOdb",
+      "2025-05-01",
+      "GitHub_M",
+      "unknown"
+    ],
+    [
+      "CVE-2025-54249",
+      "2026-12-16",
+      "Adobe",
+      "Experience Manager",
+      "2025-09-09",
+      "adobe",
+      "unknown"
+    ],
+    [
+      "CVE-2026-41225",
+      "2026-12-16",
+      "F5",
+      "BIG-IP",
+      "2026-05-13",
+      "f5",
+      "unknown"
+    ],
+    [
+      "CVE-2026-58072",
+      "2026-12-16",
+      "Veeam",
+      "Service Provider Console",
+      "2026-08-04",
+      "hackerone",
+      "unknown"
+    ],
+    [
+      "CVE-2026-58073",
+      "2026-12-16",
+      "Veeam",
+      "Service Provider Console",
+      "2026-08-04",
+      "hackerone",
+      "unknown"
+    ],
+    [
+      "CVE-2026-86934",
+      "2026-12-16",
+      "Claris",
+      "FileMaker Server",
+      "2026-09-23",
+      "apple",
+      "unknown"
+    ],
+    [
+      "CVE-2026-120017",
+      "2026-12-16",
+      "SAP",
+      "NetWeaver AS ABAP and ABAP Platform",
+      "2026-11-10",
+      "sap",
+      "unknown"
+    ],
+    [
+      "CVE-2026-131524",
+      "2026-12-16",
+      "Cisco",
+      "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+      "2026-12-16",
+      "cisco",
+      "unknown"
+    ],
+    [
+      "CVE-2026-142383",
+      "2026-12-16",
+      "Fortinet",
+      "FortiWeb",
+      "2026-12-09",
+      "fortinet",
       "unknown"
     ]
   ]

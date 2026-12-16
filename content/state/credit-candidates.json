@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "prefilter_sha256": "4d13c88890d20a99cad542683a02c59381dab4e72378caa5b4f6d116983ee58b",
   "candidates": [
     [
@@ -3926,6 +3926,12 @@
       "2026-08-03",
       "cna.credits",
       "Alex Gaynor in collaboration with Claude and Anthropic Research"
+    ],
+    [
+      "CVE-2026-58221",
+      "2026-12-15",
+      "cna.credits",
+      "Red Hat would like to thank OpenAI Security Research for reporting this issue."
     ],
     [
       "CVE-2026-58222",
@@ -7966,6 +7972,24 @@
       "CodeAnt AI Security Research Team"
     ],
     [
+      "CVE-2026-104323",
+      "2026-12-15",
+      "cna.credits",
+      "This issue was discovered by Found by AISLE in partnership with Red Hat."
+    ],
+    [
+      "CVE-2026-104325",
+      "2026-12-15",
+      "cna.credits",
+      "This issue was discovered by Found by AISLE in partnership with Red Hat."
+    ],
+    [
+      "CVE-2026-104326",
+      "2026-12-15",
+      "cna.credits",
+      "This issue was discovered by Found by AISLE in partnership with Red Hat."
+    ],
+    [
       "CVE-2026-104357",
       "2026-11-19",
       "cna.credits",
@@ -11158,6 +11182,12 @@
       "Red Hat would like to thank Bruno Oliveira - abstractj (in collaboration with OpenAI) for reporting this issue."
     ],
     [
+      "CVE-2026-133434",
+      "2026-12-15",
+      "cna.credits",
+      "Red Hat would like to thank Bruno Oliveira - abstractj (in collaboration with OpenAI) for reporting this issue."
+    ],
+    [
       "CVE-2026-133504",
       "2026-12-08",
       "cna.credits",
@@ -11936,6 +11966,12 @@
       "2026-11-24",
       "cna.credits",
       "Jeffrey Crowell - OpenAI Codex Security"
+    ],
+    [
+      "CVE-2026-136450",
+      "2026-12-15",
+      "cna.credits",
+      "Calif.io in collaboration with Anthropic"
     ],
     [
       "CVE-2026-136451",
@@ -13760,6 +13796,18 @@
       "2026-12-14",
       "cna.credits",
       "countbot-ai"
+    ],
+    [
+      "CVE-2026-152619",
+      "2026-12-15",
+      "cna.credits",
+      "Pavel Kohout (AISLE Research)"
+    ],
+    [
+      "CVE-2026-152923",
+      "2026-12-15",
+      "cna.credits",
+      "Qi Qin of depthfirst"
     ]
   ]
 }
