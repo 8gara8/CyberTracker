@@ -3,9 +3,9 @@
   "editions": [
     {
       "date": "2026-12-22",
-      "edition": "data_only",
-      "published_at": "2026-12-22T04:31:22+08:00",
-      "item_count": 10,
+      "edition": "full",
+      "published_at": "2026-12-22T04:34:10+08:00",
+      "item_count": 7,
       "corrected": false
     },
     {
@@ -6230,82 +6230,10 @@
         "http": 200
       }
     },
-    "https://cve.org/CVERecord?id=CVE-2026-155117": {
-      "first_cited": "2026-12-22",
-      "item_ids": [
-        "2026-12-22/cve-2026-155117"
-      ],
-      "sha256": null,
-      "hashed_at": null,
-      "last_check": null
-    },
-    "https://cve.org/CVERecord?id=CVE-2026-155112": {
-      "first_cited": "2026-12-22",
-      "item_ids": [
-        "2026-12-22/cve-2026-155112"
-      ],
-      "sha256": null,
-      "hashed_at": null,
-      "last_check": null
-    },
-    "https://cve.org/CVERecord?id=CVE-2026-155111": {
-      "first_cited": "2026-12-22",
-      "item_ids": [
-        "2026-12-22/cve-2026-155111"
-      ],
-      "sha256": null,
-      "hashed_at": null,
-      "last_check": null
-    },
-    "https://cve.org/CVERecord?id=CVE-2026-152079": {
-      "first_cited": "2026-12-22",
-      "item_ids": [
-        "2026-12-22/cve-2026-152079"
-      ],
-      "sha256": null,
-      "hashed_at": null,
-      "last_check": null
-    },
     "https://cve.org/CVERecord?id=CVE-2026-152070": {
       "first_cited": "2026-12-22",
       "item_ids": [
         "2026-12-22/cve-2026-152070"
-      ],
-      "sha256": null,
-      "hashed_at": null,
-      "last_check": null
-    },
-    "https://cve.org/CVERecord?id=CVE-2026-146888": {
-      "first_cited": "2026-12-22",
-      "item_ids": [
-        "2026-12-22/cve-2026-146888"
-      ],
-      "sha256": null,
-      "hashed_at": null,
-      "last_check": null
-    },
-    "https://cve.org/CVERecord?id=CVE-2026-146879": {
-      "first_cited": "2026-12-22",
-      "item_ids": [
-        "2026-12-22/cve-2026-146879"
-      ],
-      "sha256": null,
-      "hashed_at": null,
-      "last_check": null
-    },
-    "https://cve.org/CVERecord?id=CVE-2026-146868": {
-      "first_cited": "2026-12-22",
-      "item_ids": [
-        "2026-12-22/cve-2026-146868"
-      ],
-      "sha256": null,
-      "hashed_at": null,
-      "last_check": null
-    },
-    "https://cve.org/CVERecord?id=CVE-2026-146859": {
-      "first_cited": "2026-12-22",
-      "item_ids": [
-        "2026-12-22/cve-2026-146859"
       ],
       "sha256": null,
       "hashed_at": null,
@@ -6316,6 +6244,185 @@
       "item_ids": [
         "2026-12-22/cve-2026-146857"
       ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://trust.barracuda.com/security/cve-2026-151754": {
+      "first_cited": "2026-12-22",
+      "item_ids": [
+        "2026-12-22/cve-2026-151754"
+      ],
+      "sha256": "89507de06f80a5f6568518dd5f904dadd3c9b0c16dc634ef9c2319526dc4596b",
+      "hashed_at": "2026-12-22T04:33:52+08:00",
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-151754": {
+      "first_cited": "2026-12-22",
+      "item_ids": [
+        "2026-12-22/cve-2026-151754"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015": {
+      "first_cited": "2026-12-22",
+      "item_ids": [
+        "2026-12-22/cve-2026-146857"
+      ],
+      "sha256": "cec3e605a5988215fe1d7a0c642e1bef83c8880ef70e3728939ebbec8ed586b6",
+      "hashed_at": "2026-12-22T04:33:53+08:00",
+      "last_check": null
+    },
+    "https://securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm": {
+      "first_cited": "2026-12-22",
+      "item_ids": [
+        "2026-12-22/cve-2026-146857"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://security-advisory.acronis.com/advisories/SEC-12765": {
+      "first_cited": "2026-12-22",
+      "item_ids": [
+        "2026-12-22/cve-2026-152070"
+      ],
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "hashed_at": "2026-12-22T04:34:09+08:00",
+      "last_check": null
+    },
+    "https://security-advisory.acronis.com/advisories/SEC-12778": {
+      "first_cited": "2026-12-22",
+      "item_ids": [
+        "2026-12-22/cve-2026-152070"
+      ],
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "hashed_at": "2026-12-22T04:34:09+08:00",
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181504": {
+      "first_cited": "2026-12-22",
+      "item_ids": [
+        "2026-12-22/cve-2026-152070"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/quest-cyberattack-data-sec": {
+      "first_cited": "2026-12-22",
+      "item_ids": [
+        "2026-12-22/inc-health-us-2026-12-lab"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people": {
+      "first_cited": "2026-12-22",
+      "item_ids": [
+        "2026-12-22/inc-health-us-2026-12-lab"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cert.europa.eu/publications/security-advisories/2026-029": {
+      "first_cited": "2026-12-22",
+      "item_ids": [
+        "2026-12-22/cve-2026-127227"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts": {
+      "first_cited": "2026-12-22",
+      "item_ids": [
+        "2026-12-22/cve-2026-127227"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://access.redhat.com/errata/RHSA-2026:115616": {
+      "first_cited": "2026-12-22",
+      "item_ids": [
+        "2026-12-22/cve-2026-127227"
+      ],
+      "sha256": "705a97422fcbe9f96cf3c5a57eb10bf2e71bd7d15da80991d3916640aecd1de0",
+      "hashed_at": "2026-12-22T04:33:52+08:00",
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-127227": {
+      "first_cited": "2026-12-22",
+      "item_ids": [
+        "2026-12-22/cve-2026-127227"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://focustaiwan.tw/business/202612210008": {
+      "first_cited": "2026-12-22",
+      "item_ids": [
+        "2026-12-22/inc-finance-tw-2026-12-bank"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181523": {
+      "first_cited": "2026-12-22",
+      "item_ids": [
+        "2026-12-22/inc-finance-tw-2026-12-bank"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011": {
+      "first_cited": "2026-12-22",
+      "item_ids": [
+        "2026-12-22/ai-agentic-tools-eu-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181531": {
+      "first_cited": "2026-12-22",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181530": {
+      "first_cited": "2026-12-22",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/eurostar-cyberattack-europe-trains": {
+      "first_cited": "2026-12-22",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted": {
+      "first_cited": "2026-12-22",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181526": {
+      "first_cited": "2026-12-22",
+      "item_ids": [],
       "sha256": null,
       "hashed_at": null,
       "last_check": null
