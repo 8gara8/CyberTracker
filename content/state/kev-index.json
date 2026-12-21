@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15",
-  "catalog_version": "2026.12.16",
+  "updated_at": "2026-12-20",
+  "catalog_version": "2026.12.18",
   "entries": [
     [
       "CVE-2010-5326",
@@ -16303,24 +16303,6 @@
       "unknown"
     ],
     [
-      "CVE-2026-80325",
-      "2026-12-04",
-      "Ping Identity",
-      "PingIDM",
-      "2026-12-02",
-      "Ping Identity",
-      "unknown"
-    ],
-    [
-      "CVE-2026-80326",
-      "2026-12-04",
-      "Ping Identity",
-      "PingIDM",
-      "2026-12-02",
-      "Ping Identity",
-      "unknown"
-    ],
-    [
       "CVE-2026-139934",
       "2026-12-04",
       "Microsoft",
@@ -16642,6 +16624,132 @@
       "FortiWeb",
       "2026-12-09",
       "fortinet",
+      "unknown"
+    ],
+    [
+      "CVE-2026-145705",
+      "2026-12-16",
+      "Microsoft",
+      "Windows",
+      "2026-12-08",
+      "microsoft",
+      "unknown"
+    ],
+    [
+      "CVE-2026-133146",
+      "2026-12-17",
+      "Ping Identity",
+      "PingAM",
+      "2026-12-17",
+      "Ping Identity",
+      "unknown"
+    ],
+    [
+      "CVE-2026-151754",
+      "2026-12-17",
+      "Barracuda Networks",
+      "Email Security Gateway (ESG)",
+      "2026-12-16",
+      "Mandiant",
+      "unknown"
+    ],
+    [
+      "CVE-2026-154269",
+      "2026-12-17",
+      "Drupal",
+      "Core",
+      "2026-12-17",
+      "drupal",
+      "unknown"
+    ],
+    [
+      "CVE-2026-146857",
+      "2026-12-18",
+      "Mitel",
+      "MiCollab",
+      "2026-12-18",
+      "mitre",
+      "unknown"
+    ],
+    [
+      "CVE-2026-146859",
+      "2026-12-18",
+      "Mitel",
+      "MiCollab",
+      "2026-12-18",
+      "mitre",
+      "unknown"
+    ],
+    [
+      "CVE-2026-146868",
+      "2026-12-18",
+      "Mitel",
+      "MiCollab and MiVoice",
+      "2026-12-18",
+      "mitre",
+      "unknown"
+    ],
+    [
+      "CVE-2026-146879",
+      "2026-12-18",
+      "Mitel",
+      "MiCollab",
+      "2026-12-18",
+      "mitre",
+      "unknown"
+    ],
+    [
+      "CVE-2026-146888",
+      "2026-12-18",
+      "Mitel",
+      "MiCollab",
+      "2026-12-18",
+      "mitre",
+      "unknown"
+    ],
+    [
+      "CVE-2026-152070",
+      "2026-12-18",
+      "Acronis",
+      "Acronis Backup",
+      "2026-12-17",
+      "Acronis",
+      "unknown"
+    ],
+    [
+      "CVE-2026-152079",
+      "2026-12-18",
+      "Acronis",
+      "Acronis Backup",
+      "2026-12-17",
+      "Acronis",
+      "unknown"
+    ],
+    [
+      "CVE-2026-155111",
+      "2026-12-18",
+      "Mitel",
+      "MiCollab",
+      "2026-12-18",
+      "mitre",
+      "unknown"
+    ],
+    [
+      "CVE-2026-155112",
+      "2026-12-18",
+      "Mitel",
+      "MiCollab",
+      "2026-12-18",
+      "mitre",
+      "unknown"
+    ],
+    [
+      "CVE-2026-155117",
+      "2026-12-18",
+      "Mitel",
+      "MiCollab",
+      "2026-12-18",
+      "mitre",
       "unknown"
     ]
   ]

@@ -1,0 +1,1364 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-22",
+  "edition": "data_only",
+  "generated_at": "2026-12-22T04:30:59+08:00",
+  "published_at": "2026-12-22T04:31:22+08:00",
+  "data_only_published_at": "2026-12-22T04:31:22+08:00",
+  "late": false,
+  "data_cutoff_utc": "2026-12-20",
+  "lead": [],
+  "angle": null,
+  "regions": {
+    "rows": [
+      {
+        "code": "US",
+        "level": "baseline",
+        "computed_level": "baseline",
+        "previous_level": null,
+        "change": "new",
+        "rule_id": null,
+        "reason": "No rule fired.",
+        "item_ids": [],
+        "fired": [],
+        "raised": null
+      },
+      {
+        "code": "EU",
+        "level": "elevated",
+        "computed_level": "elevated",
+        "previous_level": null,
+        "change": "new",
+        "rule_id": "serious-victim",
+        "reason": "Victim in Spain: Spanish payment gateway Redsys reports breach, about 500,000 cards affected",
+        "item_ids": [
+          "inc-finance-es-2026-12"
+        ],
+        "fired": [
+          {
+            "rule_id": "serious-victim",
+            "level": "elevated",
+            "item_ids": [
+              "inc-finance-es-2026-12"
+            ],
+            "signal_ids": []
+          }
+        ],
+        "raised": null
+      },
+      {
+        "code": "TW",
+        "level": "baseline",
+        "computed_level": "baseline",
+        "previous_level": null,
+        "change": "new",
+        "rule_id": null,
+        "reason": "No rule fired.",
+        "item_ids": [],
+        "fired": [],
+        "raised": null
+      },
+      {
+        "code": "JP",
+        "level": "elevated",
+        "computed_level": "elevated",
+        "previous_level": null,
+        "change": "new",
+        "rule_id": "serious-victim",
+        "reason": "Victim in Japan: Trend Micro reports customer data stolen via NemesIIS flaw",
+        "item_ids": [
+          "inc-technology-jp-2026-12"
+        ],
+        "fired": [
+          {
+            "rule_id": "serious-victim",
+            "level": "elevated",
+            "item_ids": [
+              "inc-technology-jp-2026-12"
+            ],
+            "signal_ids": []
+          }
+        ],
+        "raised": null
+      }
+    ],
+    "global": {
+      "item_count": 10
+    },
+    "signals": [
+      {
+        "id": "sig-20261217-1",
+        "type": "home_vendor_kev",
+        "region": "TW",
+        "date": "2026-12-16",
+        "publisher": "cisa-kev",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2022-0342",
+        "title": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+        "cve_ids": [
+          "CVE-2022-0342"
+        ]
+      }
+    ]
+  },
+  "gap": {
+    "headline": "38% of recently disclosed flaws on CISA's exploited list were already being exploited when disclosed (2023–24: 37%, no clear change). For the rest, CISA confirmed exploitation after a median 16.5 days (2023–24: 21, faster). 204 such flaws were listed in 26 weeks, more than twice the 2023–24 pace (all CISA listings: 2.6 times).",
+    "second_line": "Flood: 53,976 new CVE records in 13 weeks, 6.3 times the 2023–24 pace (6.1 times excluding the Linux kernel). AI-credited: 1,184 in 13 weeks, 597 excluding Anthropic (a lower bound).",
+    "status": "ok",
+    "metrics_file": "metrics/2026-12-22.json",
+    "metrics_sha256": "5665b0b69fff2b2485f183867b3d81e36d0492c10475375181d23b0260826d07",
+    "as_of": "2026-12-20"
+  },
+  "items": [
+    {
+      "id": "cve-2026-155117",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists CVE-2026-155117 in Mitel MiCollab as exploited",
+      "summary": "CISA added CVE-2026-155117, a flaw in Mitel MiCollab, to its list of exploited flaws on 18 Dec 2026 (US date). The CVE record was published on 18 Dec 2026.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "unassessed",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-155117"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s1"
+      ],
+      "first_seen": "2026-12-22",
+      "vendor": {
+        "id": "mitel",
+        "name": "Mitel",
+        "country": "CA"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-155117",
+          "date_published": "2026-12-18",
+          "date_updated": "2026-12-19",
+          "assigner": "mitre",
+          "vendor": {
+            "id": "mitel",
+            "name": "Mitel",
+            "country": "CA"
+          },
+          "product": "MiCollab",
+          "title": "Mitel MiCollab Untrusted Search Path Vulnerability",
+          "cvss": {
+            "score": 7.8,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.00642,
+            "percentile": 0.52408,
+            "date": "2026-12-21"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "no",
+            "technical_impact": "total",
+            "date": "2026-12-18"
+          },
+          "kev": {
+            "date_added": "2026-12-18",
+            "due_date": "2026-12-21",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.18"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-18",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155117"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-22T04:31:22+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-155112",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists CVE-2026-155112 in Mitel MiCollab as exploited",
+      "summary": "CISA added CVE-2026-155112, a flaw in Mitel MiCollab, to its list of exploited flaws on 18 Dec 2026 (US date). The CVE record was published on 18 Dec 2026.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "unassessed",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-155112"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s2"
+      ],
+      "first_seen": "2026-12-22",
+      "vendor": {
+        "id": "mitel",
+        "name": "Mitel",
+        "country": "CA"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-155112",
+          "date_published": "2026-12-18",
+          "date_updated": "2026-12-19",
+          "assigner": "mitre",
+          "vendor": {
+            "id": "mitel",
+            "name": "Mitel",
+            "country": "CA"
+          },
+          "product": "MiCollab",
+          "title": "Mitel MiCollab OS Command Injection Vulnerability",
+          "cvss": {
+            "score": 8.8,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.03292,
+            "percentile": 0.89142,
+            "date": "2026-12-21"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "no",
+            "technical_impact": "total",
+            "date": "2026-12-18"
+          },
+          "kev": {
+            "date_added": "2026-12-18",
+            "due_date": "2026-12-21",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.18"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-18",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155112"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-22T04:31:22+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-155111",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists CVE-2026-155111 in Mitel MiCollab as exploited",
+      "summary": "CISA added CVE-2026-155111, a flaw in Mitel MiCollab, to its list of exploited flaws on 18 Dec 2026 (US date). The CVE record was published on 18 Dec 2026.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "unassessed",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-155111"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s3"
+      ],
+      "first_seen": "2026-12-22",
+      "vendor": {
+        "id": "mitel",
+        "name": "Mitel",
+        "country": "CA"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-155111",
+          "date_published": "2026-12-18",
+          "date_updated": "2026-12-19",
+          "assigner": "mitre",
+          "vendor": {
+            "id": "mitel",
+            "name": "Mitel",
+            "country": "CA"
+          },
+          "product": "MiCollab",
+          "title": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+          "cvss": {
+            "score": 8.1,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.01771,
+            "percentile": 0.79372,
+            "date": "2026-12-21"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "no",
+            "technical_impact": "total",
+            "date": "2026-12-18"
+          },
+          "kev": {
+            "date_added": "2026-12-18",
+            "due_date": "2026-12-21",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.18"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-18",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155111"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-22T04:31:22+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-152079",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists CVE-2026-152079 in Acronis Acronis Backup as exploited",
+      "summary": "CISA added CVE-2026-152079, a flaw in Acronis Acronis Backup, to its list of exploited flaws on 18 Dec 2026 (US date). The CVE record was published on 17 Dec 2026.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "unassessed",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-152079"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s4"
+      ],
+      "first_seen": "2026-12-22",
+      "vendor": {
+        "id": "acronis",
+        "name": "Acronis",
+        "country": "CH"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-152079",
+          "date_published": "2026-12-17",
+          "date_updated": "2026-12-19",
+          "assigner": "Acronis",
+          "vendor": {
+            "id": "acronis",
+            "name": "Acronis",
+            "country": "CH"
+          },
+          "product": "Acronis Backup",
+          "title": "Acronis Backup OS Command Injection Vulnerability",
+          "cvss": {
+            "score": 8.8,
+            "version": "3.0",
+            "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.03502,
+            "percentile": 0.89787,
+            "date": "2026-12-21"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "no",
+            "technical_impact": "total",
+            "date": "2026-12-18"
+          },
+          "kev": {
+            "date_added": "2026-12-18",
+            "due_date": "2027-01-01",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.18"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-18",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152079"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-22T04:31:22+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-152070",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists CVE-2026-152070 in Acronis Acronis Backup as exploited",
+      "summary": "CISA added CVE-2026-152070, a flaw in Acronis Acronis Backup, to its list of exploited flaws on 18 Dec 2026 (US date). The CVE record was published on 17 Dec 2026.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "unassessed",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-152070"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s5"
+      ],
+      "first_seen": "2026-12-22",
+      "vendor": {
+        "id": "acronis",
+        "name": "Acronis",
+        "country": "CH"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-152070",
+          "date_published": "2026-12-17",
+          "date_updated": "2026-12-19",
+          "assigner": "Acronis",
+          "vendor": {
+            "id": "acronis",
+            "name": "Acronis",
+            "country": "CH"
+          },
+          "product": "Acronis Backup",
+          "title": "Acronis Backup Improper Authorization Vulnerability",
+          "cvss": {
+            "score": 8.8,
+            "version": "3.0",
+            "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.01124,
+            "percentile": 0.67986,
+            "date": "2026-12-21"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "no",
+            "technical_impact": "total",
+            "date": "2026-12-18"
+          },
+          "kev": {
+            "date_added": "2026-12-18",
+            "due_date": "2027-01-01",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.18"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-18",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152070"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-22T04:31:22+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-146888",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists CVE-2026-146888 in Mitel MiCollab as exploited",
+      "summary": "CISA added CVE-2026-146888, a flaw in Mitel MiCollab, to its list of exploited flaws on 18 Dec 2026 (US date). The CVE record was published on 18 Dec 2026.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "unassessed",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-146888"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s6"
+      ],
+      "first_seen": "2026-12-22",
+      "vendor": {
+        "id": "mitel",
+        "name": "Mitel",
+        "country": "CA"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-146888",
+          "date_published": "2026-12-18",
+          "date_updated": "2026-12-19",
+          "assigner": "mitre",
+          "vendor": {
+            "id": "mitel",
+            "name": "Mitel",
+            "country": "CA"
+          },
+          "product": "MiCollab",
+          "title": "Mitel MiCollab OS Command Injection Vulnerability",
+          "cvss": {
+            "score": 9,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.0408,
+            "percentile": 0.91225,
+            "date": "2026-12-21"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "no",
+            "technical_impact": "total",
+            "date": "2026-12-18"
+          },
+          "kev": {
+            "date_added": "2026-12-18",
+            "due_date": "2026-12-21",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.18"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-18",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146888"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-22T04:31:22+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-146879",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists CVE-2026-146879 in Mitel MiCollab as exploited",
+      "summary": "CISA added CVE-2026-146879, a flaw in Mitel MiCollab, to its list of exploited flaws on 18 Dec 2026 (US date). The CVE record was published on 18 Dec 2026.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "unassessed",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-146879"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s7"
+      ],
+      "first_seen": "2026-12-22",
+      "vendor": {
+        "id": "mitel",
+        "name": "Mitel",
+        "country": "CA"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-146879",
+          "date_published": "2026-12-18",
+          "date_updated": "2026-12-19",
+          "assigner": "mitre",
+          "vendor": {
+            "id": "mitel",
+            "name": "Mitel",
+            "country": "CA"
+          },
+          "product": "MiCollab",
+          "title": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+          "cvss": {
+            "score": 6.5,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.01572,
+            "percentile": 0.76767,
+            "date": "2026-12-21"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "partial",
+            "date": "2026-12-18"
+          },
+          "kev": {
+            "date_added": "2026-12-18",
+            "due_date": "2026-12-21",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.18"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-18",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146879"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-22T04:31:22+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-146868",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists CVE-2026-146868 in Mitel MiCollab and MiVoice as exploited",
+      "summary": "CISA added CVE-2026-146868, a flaw in Mitel MiCollab and MiVoice, to its list of exploited flaws on 18 Dec 2026 (US date). The CVE record was published on 18 Dec 2026.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "unassessed",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-146868"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s8"
+      ],
+      "first_seen": "2026-12-22",
+      "vendor": {
+        "id": "mitel",
+        "name": "Mitel",
+        "country": "CA"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-146868",
+          "date_published": "2026-12-18",
+          "date_updated": "2026-12-19",
+          "assigner": "mitre",
+          "vendor": {
+            "id": "mitel",
+            "name": "Mitel",
+            "country": "CA"
+          },
+          "product": "MiCollab and MiVoice",
+          "title": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+          "cvss": {
+            "score": 9.9,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.02095,
+            "percentile": 0.82689,
+            "date": "2026-12-21"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "no",
+            "technical_impact": "total",
+            "date": "2026-12-18"
+          },
+          "kev": {
+            "date_added": "2026-12-18",
+            "due_date": "2026-12-21",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.18"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-18",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146868"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-22T04:31:22+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-146859",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists CVE-2026-146859 in Mitel MiCollab as exploited",
+      "summary": "CISA added CVE-2026-146859, a flaw in Mitel MiCollab, to its list of exploited flaws on 18 Dec 2026 (US date). The CVE record was published on 18 Dec 2026.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "unassessed",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-146859"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s9"
+      ],
+      "first_seen": "2026-12-22",
+      "vendor": {
+        "id": "mitel",
+        "name": "Mitel",
+        "country": "CA"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-146859",
+          "date_published": "2026-12-18",
+          "date_updated": "2026-12-19",
+          "assigner": "mitre",
+          "vendor": {
+            "id": "mitel",
+            "name": "Mitel",
+            "country": "CA"
+          },
+          "product": "MiCollab",
+          "title": "Mitel MiCollab OS Command Injection Vulnerability",
+          "cvss": {
+            "score": 7.2,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.03403,
+            "percentile": 0.89492,
+            "date": "2026-12-21"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "no",
+            "technical_impact": "total",
+            "date": "2026-12-18"
+          },
+          "kev": {
+            "date_added": "2026-12-18",
+            "due_date": "2026-12-21",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.18"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-18",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146859"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-22T04:31:22+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-146857",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists CVE-2026-146857 in Mitel MiCollab as exploited",
+      "summary": "CISA added CVE-2026-146857, a flaw in Mitel MiCollab, to its list of exploited flaws on 18 Dec 2026 (US date). The CVE record was published on 18 Dec 2026.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "unassessed",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-146857"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s10"
+      ],
+      "first_seen": "2026-12-22",
+      "vendor": {
+        "id": "mitel",
+        "name": "Mitel",
+        "country": "CA"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-146857",
+          "date_published": "2026-12-18",
+          "date_updated": "2026-12-19",
+          "assigner": "mitre",
+          "vendor": {
+            "id": "mitel",
+            "name": "Mitel",
+            "country": "CA"
+          },
+          "product": "MiCollab",
+          "title": "Mitel MiCollab SQL Injection Vulnerability",
+          "cvss": {
+            "score": 7.2,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.01649,
+            "percentile": 0.77842,
+            "date": "2026-12-21"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "no",
+            "technical_impact": "total",
+            "date": "2026-12-18"
+          },
+          "kev": {
+            "date_added": "2026-12-18",
+            "due_date": "2026-12-21",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.18"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-18",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146857"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-22T04:31:22+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    }
+  ],
+  "actors_seen": [],
+  "taiwan_lens": {
+    "analysis": "",
+    "item_ids": [],
+    "source_ids": [],
+    "rows": [
+      {
+        "row": "gov_infra",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "home_vendors",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "chips_defence",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "cables_telecom",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "influence_ops",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "china_axis",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      }
+    ],
+    "japan": {
+      "text": null,
+      "item_ids": [],
+      "source_ids": []
+    },
+    "kev_lines": {
+      "tw": {
+        "d30_n": 1,
+        "d90_n": 2,
+        "text": "KEV additions for Taiwanese vendors: 1 in 30 days, 2 in 90, to 20 Dec (US date)."
+      },
+      "jp": {
+        "d30_n": 0,
+        "d90_n": 0,
+        "text": "KEV additions for Japanese vendors: 0 in 30 days, 0 in 90, to 20 Dec (US date)."
+      }
+    },
+    "kev_note": "Absence from CISA's list does not mean not exploited.",
+    "watch_windows": []
+  },
+  "scoreboard": {
+    "entries": [],
+    "last": {
+      "entry_id": "SE-0006",
+      "date": "2026-12-05",
+      "claim_id": "SB-04",
+      "claim_text": "AI flaw-finding keeps scaling beyond Anthropic: at the end of 2027 the 13-week count of AI-credited flaws excluding Anthropic is at least 450 (224 in the 13 weeks to 8 Nov 2026)."
+    }
+  },
+  "week_in_review": null,
+  "corrections": [],
+  "elsewhere": [],
+  "epss_movers": [
+    {
+      "cve_id": "CVE-2026-142383",
+      "score": 0.75921,
+      "delta_7d": 0.73648,
+      "percentile": 0.99542
+    },
+    {
+      "cve_id": "CVE-2026-123903",
+      "score": 0.86046,
+      "delta_7d": 0.65337,
+      "percentile": 0.99735
+    },
+    {
+      "cve_id": "CVE-2019-14241",
+      "score": 0.7024,
+      "delta_7d": 0.62843,
+      "percentile": 0.99408
+    },
+    {
+      "cve_id": "CVE-2026-132165",
+      "score": 0.77298,
+      "delta_7d": 0.60449,
+      "percentile": 0.99571
+    },
+    {
+      "cve_id": "CVE-2026-123007",
+      "score": 0.9065,
+      "delta_7d": 0.59561,
+      "percentile": 0.99807
+    }
+  ],
+  "feeds_stale": [],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "CVE-2026-155117",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-155117",
+      "source_type": "cve_record",
+      "published_at": "2026-12-18",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s2",
+      "title": "CVE-2026-155112",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-155112",
+      "source_type": "cve_record",
+      "published_at": "2026-12-18",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s3",
+      "title": "CVE-2026-155111",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-155111",
+      "source_type": "cve_record",
+      "published_at": "2026-12-18",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s4",
+      "title": "CVE-2026-152079",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-152079",
+      "source_type": "cve_record",
+      "published_at": "2026-12-17",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s5",
+      "title": "CVE-2026-152070",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-152070",
+      "source_type": "cve_record",
+      "published_at": "2026-12-17",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s6",
+      "title": "CVE-2026-146888",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-146888",
+      "source_type": "cve_record",
+      "published_at": "2026-12-18",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s7",
+      "title": "CVE-2026-146879",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-146879",
+      "source_type": "cve_record",
+      "published_at": "2026-12-18",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s8",
+      "title": "CVE-2026-146868",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-146868",
+      "source_type": "cve_record",
+      "published_at": "2026-12-18",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s9",
+      "title": "CVE-2026-146859",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-146859",
+      "source_type": "cve_record",
+      "published_at": "2026-12-18",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s10",
+      "title": "CVE-2026-146857",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-146857",
+      "source_type": "cve_record",
+      "published_at": "2026-12-18",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    }
+  ],
+  "computed": {
+    "word_count": 1041,
+    "reading_minutes": 5,
+    "item_count": 10,
+    "ai_linked": {
+      "linked": 0,
+      "total": 10
+    },
+    "source_count": 10,
+    "publisher_count": 1
+  }
+}
