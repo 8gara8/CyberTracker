@@ -3,9 +3,9 @@
   "editions": [
     {
       "date": "2026-12-23",
-      "edition": "data_only",
-      "published_at": "2026-12-23T04:31:22+08:00",
-      "item_count": 2,
+      "edition": "partial",
+      "published_at": "2026-12-23T04:35:23+08:00",
+      "item_count": 8,
       "corrected": false
     },
     {
@@ -6540,6 +6540,203 @@
       "item_ids": [
         "2026-12-23/cve-2026-138442"
       ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765": {
+      "first_cited": "2026-12-23",
+      "item_ids": [
+        "2026-12-23/cve-2026-138442"
+      ],
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "hashed_at": "2026-12-23T04:35:22+08:00",
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/critical-servicenow-code-execution-flaw-now-exploited-in-attacks": {
+      "first_cited": "2026-12-23",
+      "item_ids": [
+        "2026-12-23/cve-2026-138442"
+      ],
+      "sha256": "b3bcb579f54a48b7b8106d9100ea7639801911910c596d1d39b9667a974e8ef4",
+      "hashed_at": "2026-12-23T04:34:13+08:00",
+      "last_check": null
+    },
+    "https://support.apple.com/en-us/150281": {
+      "first_cited": "2026-12-23",
+      "item_ids": [
+        "2026-12-23/cve-2026-145459"
+      ],
+      "sha256": "e151bd2e1dda62582213dd8bf2ce13e540c07e64657764b6935a588dba49218c",
+      "hashed_at": "2026-12-23T04:34:12+08:00",
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks": {
+      "first_cited": "2026-12-23",
+      "item_ids": [
+        "2026-12-23/cve-2026-145459"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack": {
+      "first_cited": "2026-12-23",
+      "item_ids": [
+        "2026-12-23/cve-2026-145459"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://security-next.com/194555": {
+      "first_cited": "2026-12-23",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ipa.go.jp/security/security-alert/2026/20261222-jvn.html": {
+      "first_cited": "2026-12-23",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack": {
+      "first_cited": "2026-12-23",
+      "item_ids": [
+        "2026-12-23/sc-itsm-cloud-us-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack": {
+      "first_cited": "2026-12-23",
+      "item_ids": [
+        "2026-12-23/sc-itsm-cloud-us-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181570": {
+      "first_cited": "2026-12-23",
+      "item_ids": [
+        "2026-12-23/sc-itsm-cloud-us-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181575": {
+      "first_cited": "2026-12-23",
+      "item_ids": [
+        "2026-12-23/camp-artex-chipmakers-us-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies": {
+      "first_cited": "2026-12-23",
+      "item_ids": [
+        "2026-12-23/camp-artex-chipmakers-us-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-1151/index.html": {
+      "first_cited": "2026-12-23",
+      "item_ids": [
+        "2026-12-23/cve-2026-140457"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-140457": {
+      "first_cited": "2026-12-23",
+      "item_ids": [
+        "2026-12-23/cve-2026-140457"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-156911": {
+      "first_cited": "2026-12-23",
+      "item_ids": [
+        "2026-12-23/cve-2026-156911"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-156590": {
+      "first_cited": "2026-12-23",
+      "item_ids": [
+        "2026-12-23/cve-2026-156911"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-156354": {
+      "first_cited": "2026-12-23",
+      "item_ids": [
+        "2026-12-23/cve-2026-156911"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code": {
+      "first_cited": "2026-12-23",
+      "item_ids": [
+        "2026-12-23/ai-gpt-cyber-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181555": {
+      "first_cited": "2026-12-23",
+      "item_ids": [
+        "2026-12-23/ai-gpt-cyber-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181550": {
+      "first_cited": "2026-12-23",
+      "item_ids": [
+        "2026-12-23/pol-holiday-guidance-jp-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users": {
+      "first_cited": "2026-12-23",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach": {
+      "first_cited": "2026-12-23",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft": {
+      "first_cited": "2026-12-23",
+      "item_ids": [],
       "sha256": null,
       "hashed_at": null,
       "last_check": null

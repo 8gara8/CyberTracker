@@ -1,14 +1,44 @@
 {
   "schema_version": 1,
   "date": "2026-12-23",
-  "edition": "data_only",
-  "generated_at": "2026-12-23T04:31:01+08:00",
-  "published_at": "2026-12-23T04:31:22+08:00",
+  "edition": "partial",
+  "generated_at": "2026-12-23T04:40:00+08:00",
+  "published_at": "2026-12-23T04:35:23+08:00",
   "data_only_published_at": "2026-12-23T04:31:22+08:00",
   "late": false,
   "data_cutoff_utc": "2026-12-21",
-  "lead": [],
-  "angle": null,
+  "lead": [
+    {
+      "text": "CISA added a ServiceNow AI Platform flaw and an Apple iOS flaw to its exploited list on 22 Dec (US date).",
+      "item_ids": [
+        "cve-2026-138442",
+        "cve-2026-145459"
+      ],
+      "gap": false
+    },
+    {
+      "text": "Ivanti suspended its cloud IT service management after what newsrooms call an AI-assisted attack.",
+      "item_ids": [
+        "sc-itsm-cloud-us-2026-12"
+      ],
+      "gap": false
+    },
+    {
+      "text": "38% of recently disclosed flaws on CISA's exploited list were already being exploited when disclosed (2023–24: 37%, no clear change).",
+      "item_ids": [],
+      "gap": true
+    }
+  ],
+  "angle": {
+    "text": "CISA listed flaws it did not find exploited at disclosure after a median 16.5 days, in the 26 weeks to 21 Dec.",
+    "source_id": null,
+    "metric_path": "window.w26.after_disclosure_median_days",
+    "as_of": "2026-12-21",
+    "counterpoint": "none found",
+    "counterpoint_source_ids": [],
+    "claim_id": "SB-05",
+    "claim_text": "Exploitation speeds up: at the end of 2027 the whole 80% range of the 26-week median days from disclosure to CISA's exploited list is under 15 days (13 to 22 on 8 Nov 2026; 2023 to 2024: 15 to 36)."
+  },
   "regions": {
     "rows": [
       {
@@ -18,8 +48,9 @@
         "previous_level": "elevated",
         "change": "same",
         "rule_id": "serious-victim",
-        "reason": "Victim in United States: Quest Diagnostics says data on more than 2.4 million people was stolen",
+        "reason": "Victim in United States: Ivanti halts ITSM cloud after AI-assisted attack; stolen credentials hit a…",
         "item_ids": [
+          "sc-itsm-cloud-us-2026-12",
           "inc-health-us-2026-12-lab"
         ],
         "fired": [
@@ -27,7 +58,16 @@
             "rule_id": "serious-victim",
             "level": "elevated",
             "item_ids": [
+              "sc-itsm-cloud-us-2026-12",
               "inc-health-us-2026-12-lab"
+            ],
+            "signal_ids": []
+          },
+          {
+            "rule_id": "campaign-target",
+            "level": "elevated",
+            "item_ids": [
+              "camp-artex-chipmakers-us-2026-12"
             ],
             "signal_ids": []
           }
@@ -92,7 +132,7 @@
       }
     ],
     "global": {
-      "item_count": 2
+      "item_count": 6
     },
     "signals": [
       {
@@ -134,118 +174,21 @@
   },
   "items": [
     {
-      "id": "cve-2026-145459",
-      "kind": "exploited_flaw",
-      "headline": "CISA lists CVE-2026-145459 in Apple iOS and iPadOS as exploited",
-      "summary": "CISA added CVE-2026-145459, a flaw in Apple iOS and iPadOS, to its list of exploited flaws on 22 Dec 2026 (US date). The CVE record was published on 21 Dec 2026.",
-      "why_it_matters": null,
-      "severity": null,
-      "landmark": false,
-      "ai_role": "unassessed",
-      "ai_role_secondary": null,
-      "ai_confidence": null,
-      "ai_claimant": null,
-      "ai_evidence": [],
-      "claim_type": "government",
-      "regions": [
-        "GLOBAL"
-      ],
-      "topics": [],
-      "attribution": [],
-      "actor_nexus": null,
-      "incident": null,
-      "cve_ids": [
-        "CVE-2026-145459"
-      ],
-      "release_id": null,
-      "flaw_evidence": [],
-      "exploit_reported_in_sources": null,
-      "exposure": null,
-      "standing_story": null,
-      "source_ids": [
-        "s1"
-      ],
-      "first_seen": "2026-12-23",
-      "vendor": {
-        "id": "apple",
-        "name": "Apple",
-        "country": "US"
-      },
-      "cves": [
-        {
-          "cve_id": "CVE-2026-145459",
-          "date_published": "2026-12-21",
-          "date_updated": "2026-12-22",
-          "assigner": "apple",
-          "vendor": {
-            "id": "apple",
-            "name": "Apple",
-            "country": "US"
-          },
-          "product": "iOS and iPadOS",
-          "title": "Apple iOS and iPadOS SQL Injection Vulnerability",
-          "cvss": {
-            "score": 7,
-            "version": "3.1",
-            "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
-            "scorer": "cisa_adp"
-          },
-          "epss": {
-            "score": 0.00355,
-            "percentile": 0.30893,
-            "date": "2026-12-22"
-          },
-          "ssvc": {
-            "exploitation": "active",
-            "automatable": "no",
-            "technical_impact": "total",
-            "date": "2026-12-22"
-          },
-          "kev": {
-            "date_added": "2026-12-22",
-            "due_date": "2026-12-25",
-            "ransomware": "unknown",
-            "catalog_version": "2026.12.22"
-          },
-          "credits": [],
-          "ai_credit": null,
-          "discovery_credit": "unknown",
-          "advisory_date": null,
-          "patch": null,
-          "exploitation_evidence": [
-            {
-              "date": "2026-12-22",
-              "basis": "kev_listed",
-              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145459"
-            }
-          ],
-          "exploit_reference": false,
-          "vendor_confirmed": true,
-          "vendor_confirmed_by": "vendor_cna",
-          "ghsa_ids": [],
-          "captured_at": "2026-12-23T04:31:22+08:00"
-        }
-      ],
-      "release": null,
-      "public_exploit": "no",
-      "anthropic_disclosure": false,
-      "withheld": null
-    },
-    {
       "id": "cve-2026-138442",
       "kind": "exploited_flaw",
-      "headline": "CISA lists CVE-2026-138442 in ServiceNow ServiceNow AI Platform as exploited",
-      "summary": "CISA added CVE-2026-138442, a flaw in ServiceNow ServiceNow AI Platform, to its list of exploited flaws on 22 Dec 2026 (US date). The CVE record was published on 17 Dec 2026.",
-      "why_it_matters": null,
-      "severity": null,
+      "headline": "ServiceNow AI Platform sandbox flaw rated 9.3 is on CISA's exploited list",
+      "summary": "CISA listed the flaw on 22 Dec (US date). The flaw lets an unauthenticated attacker escape a script sandbox and run code. ServiceNow's advisory says it saw limited exploitation before the fix.",
+      "why_it_matters": "An enterprise workflow platform was exploited within days of disclosure, and the vendor's own advisory confirms it.",
+      "severity": "high",
       "landmark": false,
-      "ai_role": "unassessed",
+      "ai_role": "none",
       "ai_role_secondary": null,
       "ai_confidence": null,
       "ai_claimant": null,
       "ai_evidence": [],
-      "claim_type": "government",
+      "claim_type": "independent",
       "regions": [
+        "US",
         "GLOBAL"
       ],
       "topics": [],
@@ -256,12 +199,29 @@
         "CVE-2026-138442"
       ],
       "release_id": null,
-      "flaw_evidence": [],
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-138442",
+          "kind": "exploited",
+          "basis": "vendor_confirmed",
+          "date": "2026-12-17",
+          "source_id": "s2"
+        },
+        {
+          "cve_id": "CVE-2026-138442",
+          "kind": "patched",
+          "basis": "vendor_advisory",
+          "date": "2026-12-17",
+          "source_id": "s2"
+        }
+      ],
       "exploit_reported_in_sources": null,
       "exposure": null,
       "standing_story": null,
       "source_ids": [
-        "s2"
+        "s1",
+        "s2",
+        "s3"
       ],
       "first_seen": "2026-12-23",
       "vendor": {
@@ -308,9 +268,18 @@
           "credits": [],
           "ai_credit": null,
           "discovery_credit": "unknown",
-          "advisory_date": null,
-          "patch": null,
+          "advisory_date": "2026-12-17",
+          "patch": {
+            "date": "2026-12-17",
+            "basis": "vendor_advisory",
+            "source_url": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
+          },
           "exploitation_evidence": [
+            {
+              "date": "2026-12-17",
+              "basis": "vendor_confirmed",
+              "source_url": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
+            },
             {
               "date": "2026-12-22",
               "basis": "kev_listed",
@@ -321,19 +290,932 @@
           "vendor_confirmed": true,
           "vendor_confirmed_by": "vendor_cna",
           "ghsa_ids": [],
-          "captured_at": "2026-12-23T04:31:22+08:00"
+          "captured_at": "2026-12-23T04:35:23+08:00"
         }
       ],
       "release": null,
       "public_exploit": "no",
       "anthropic_disclosure": false,
       "withheld": null
+    },
+    {
+      "id": "cve-2026-145459",
+      "kind": "exploited_flaw",
+      "headline": "Apple patches iOS MobileBackup flaw that CISA lists as exploited",
+      "summary": "Apple fixed CVE-2026-145459 in iOS and iPadOS 27.3.1, saying it was used in extremely sophisticated targeted attacks. CISA listed it on 22 Dec (US date). SecurityWeek reports OpenAI's GPT-6.2 Cyber model assisted the investigation.",
+      "why_it_matters": "A targeted phone zero-day is fixed, and a lab's AI model is credited with helping to analyse it.",
+      "severity": "high",
+      "landmark": false,
+      "ai_role": "ai_defend",
+      "ai_role_secondary": null,
+      "ai_confidence": "reported",
+      "ai_claimant": null,
+      "ai_evidence": [
+        {
+          "source_id": "s7",
+          "quote": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution.",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "independent",
+      "regions": [
+        "US",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-145459"
+      ],
+      "release_id": null,
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-145459",
+          "kind": "patched",
+          "basis": "vendor_advisory",
+          "date": "2026-12-21",
+          "source_id": "s5"
+        },
+        {
+          "cve_id": "CVE-2026-145459",
+          "kind": "exploited",
+          "basis": "news_reported",
+          "date": "2026-12-22",
+          "source_id": "s6"
+        }
+      ],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s4",
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "first_seen": "2026-12-23",
+      "vendor": {
+        "id": "apple",
+        "name": "Apple",
+        "country": "US"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-145459",
+          "date_published": "2026-12-21",
+          "date_updated": "2026-12-22",
+          "assigner": "apple",
+          "vendor": {
+            "id": "apple",
+            "name": "Apple",
+            "country": "US"
+          },
+          "product": "iOS and iPadOS",
+          "title": "Apple iOS and iPadOS SQL Injection Vulnerability",
+          "cvss": {
+            "score": 7,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+            "scorer": "cisa_adp"
+          },
+          "epss": {
+            "score": 0.00355,
+            "percentile": 0.30893,
+            "date": "2026-12-22"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "no",
+            "technical_impact": "total",
+            "date": "2026-12-22"
+          },
+          "kev": {
+            "date_added": "2026-12-22",
+            "due_date": "2026-12-25",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.22"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": "2026-12-21",
+          "patch": {
+            "date": "2026-12-21",
+            "basis": "vendor_advisory",
+            "source_url": "https://support.apple.com/en-us/150281"
+          },
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-22",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145459"
+            },
+            {
+              "date": "2026-12-22",
+              "basis": "news_reported",
+              "source_url": "https://bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-23T04:35:23+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "sc-itsm-cloud-us-2026-12",
+      "kind": "supply_chain",
+      "headline": "Ivanti halts ITSM cloud after AI-assisted attack; stolen credentials hit a customer",
+      "summary": "Ivanti suspended its cloud ITSM environments on 22 Dec. SecurityWeek reports stolen credentials were used against customer environments at least once.",
+      "why_it_matters": "A vendor's cloud service was used to reach its customers, so customers must treat integration credentials held there as exposed.",
+      "severity": "high",
+      "landmark": false,
+      "ai_role": "ai_weapon",
+      "ai_role_secondary": null,
+      "ai_confidence": "reported",
+      "ai_claimant": null,
+      "ai_evidence": [
+        {
+          "source_id": "s11",
+          "quote": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+          "from_claimant": false
+        },
+        {
+          "source_id": "s10",
+          "quote": "to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region.",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "independent",
+      "regions": [
+        "US",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "Ivanti",
+        "description": "a US software vendor's cloud ITSM service",
+        "sector": "technology",
+        "country": "US",
+        "impact": "Cloud ITSM suspended; stolen credentials used against customers",
+        "disruption": true,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s11",
+          "s10"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s10",
+        "s11",
+        "s12"
+      ],
+      "first_seen": "2026-12-23",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-140457",
+      "kind": "critical_flaw",
+      "headline": "Hitachi Replication Manager has eight flaws scored 9.1 to 9.8",
+      "summary": "Hitachi lists eight flaws in Replication Manager, scored 9.1 to 9.8 by Hitachi itself, including OS command injection and missing authentication. No exploitation reported.",
+      "why_it_matters": null,
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "JP",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-140457",
+        "CVE-2026-140456",
+        "CVE-2026-140455",
+        "CVE-2026-140454",
+        "CVE-2026-140453",
+        "CVE-2026-140452",
+        "CVE-2026-140451",
+        "CVE-2026-140450"
+      ],
+      "release_id": null,
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-140457",
+          "kind": "patched",
+          "basis": "vendor_advisory",
+          "date": "2026-12-22",
+          "source_id": "s15"
+        }
+      ],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s15",
+        "s16"
+      ],
+      "first_seen": "2026-12-23",
+      "vendor": {
+        "id": "hitachi",
+        "name": "Hitachi",
+        "country": "JP"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-140457",
+          "date_published": "2026-12-22",
+          "date_updated": "2026-12-22",
+          "assigner": "Hitachi",
+          "vendor": {
+            "id": "hitachi",
+            "name": "Hitachi",
+            "country": "JP"
+          },
+          "product": "Hitachi Replication Manager",
+          "title": "Missing Authentication for Critical Functionality Vulnerability in Hitachi Replication Manager",
+          "cvss": {
+            "score": 9.8,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.0087,
+            "percentile": 0.60655,
+            "date": "2026-12-22"
+          },
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-22"
+          },
+          "kev": null,
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": "2026-12-22",
+          "patch": {
+            "date": "2026-12-22",
+            "basis": "vendor_advisory",
+            "source_url": "https://hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-1151/index.html"
+          },
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-23T04:35:23+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-140456",
+          "date_published": "2026-12-22",
+          "date_updated": "2026-12-22",
+          "assigner": "Hitachi",
+          "vendor": {
+            "id": "hitachi",
+            "name": "Hitachi",
+            "country": "JP"
+          },
+          "product": "Hitachi Replication Manager",
+          "title": "Heap-based Buffer Overflow Vulnerability in Hitachi Replication Manager",
+          "cvss": {
+            "score": 9.8,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.00789,
+            "percentile": 0.5807,
+            "date": "2026-12-22"
+          },
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-22"
+          },
+          "kev": null,
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-23T04:35:23+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-140455",
+          "date_published": "2026-12-22",
+          "date_updated": "2026-12-22",
+          "assigner": "Hitachi",
+          "vendor": {
+            "id": "hitachi",
+            "name": "Hitachi",
+            "country": "JP"
+          },
+          "product": "Hitachi Replication Manager",
+          "title": "Stack-based Buffer Overflow Vulnerability in Hitachi Replication Manager",
+          "cvss": {
+            "score": 9.8,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.00805,
+            "percentile": 0.58613,
+            "date": "2026-12-22"
+          },
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-22"
+          },
+          "kev": null,
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-23T04:35:23+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-140454",
+          "date_published": "2026-12-22",
+          "date_updated": "2026-12-22",
+          "assigner": "Hitachi",
+          "vendor": {
+            "id": "hitachi",
+            "name": "Hitachi",
+            "country": "JP"
+          },
+          "product": "Hitachi Replication Manager",
+          "title": "Improper Neutralization of Special Elements used in an OS Command Vulnerability in Hitachi Replication Manager",
+          "cvss": {
+            "score": 9.8,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.00881,
+            "percentile": 0.6099,
+            "date": "2026-12-22"
+          },
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-22"
+          },
+          "kev": null,
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-23T04:35:23+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-140453",
+          "date_published": "2026-12-22",
+          "date_updated": "2026-12-22",
+          "assigner": "Hitachi",
+          "vendor": {
+            "id": "hitachi",
+            "name": "Hitachi",
+            "country": "JP"
+          },
+          "product": "Hitachi Replication Manager",
+          "title": "External Control of File Name Vulnerability in Hitachi Replication Manager",
+          "cvss": {
+            "score": 9.8,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.00799,
+            "percentile": 0.58384,
+            "date": "2026-12-22"
+          },
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-22"
+          },
+          "kev": null,
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-23T04:35:23+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-140452",
+          "date_published": "2026-12-22",
+          "date_updated": "2026-12-22",
+          "assigner": "Hitachi",
+          "vendor": {
+            "id": "hitachi",
+            "name": "Hitachi",
+            "country": "JP"
+          },
+          "product": "Hitachi Replication Manager",
+          "title": "External Control of File Name Vulnerability in Hitachi Replication Manager",
+          "cvss": {
+            "score": 9.4,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.00671,
+            "percentile": 0.53706,
+            "date": "2026-12-22"
+          },
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-22"
+          },
+          "kev": null,
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-23T04:35:23+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-140451",
+          "date_published": "2026-12-22",
+          "date_updated": "2026-12-22",
+          "assigner": "Hitachi",
+          "vendor": {
+            "id": "hitachi",
+            "name": "Hitachi",
+            "country": "JP"
+          },
+          "product": "Hitachi Replication Manager",
+          "title": "External Control of File Name Vulnerability in Hitachi Replication Manager",
+          "cvss": {
+            "score": 9.1,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.00723,
+            "percentile": 0.55785,
+            "date": "2026-12-22"
+          },
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-22"
+          },
+          "kev": null,
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-23T04:35:23+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-140450",
+          "date_published": "2026-12-22",
+          "date_updated": "2026-12-22",
+          "assigner": "Hitachi",
+          "vendor": {
+            "id": "hitachi",
+            "name": "Hitachi",
+            "country": "JP"
+          },
+          "product": "Hitachi Replication Manager",
+          "title": "Improper Limitation of a Pathname to a Restricted Directory Vulnerability in Hitachi Replication Manager",
+          "cvss": {
+            "score": 9.8,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.00917,
+            "percentile": 0.62038,
+            "date": "2026-12-22"
+          },
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-22"
+          },
+          "kev": null,
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-23T04:35:23+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-156911",
+      "kind": "critical_flaw",
+      "headline": "Edimax and D-Link flaws rated 10.0 have public exploits; no vendor fix seen",
+      "summary": "CVE records score Edimax router and D-Link router and camera flaws at 10.0, with public exploits reported. No vendor advisory or exploitation report seen.",
+      "why_it_matters": null,
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "TW",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-156911",
+        "CVE-2026-156590",
+        "CVE-2026-156354"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": true,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s17",
+        "s18",
+        "s19"
+      ],
+      "first_seen": "2026-12-23",
+      "vendor": {
+        "id": "edimax",
+        "name": "Edimax",
+        "country": "TW"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-156911",
+          "date_published": "2026-12-22",
+          "date_updated": "2026-12-22",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "edimax",
+            "name": "Edimax",
+            "country": "TW"
+          },
+          "product": "BR-6428nS",
+          "title": "Edimax BR-6428nS Web Server webs formUpload signature verification",
+          "cvss": {
+            "score": 10,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": null,
+          "ssvc": {
+            "exploitation": "poc",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-22"
+          },
+          "kev": null,
+          "credits": [
+            "ruanyi (VulDB User)",
+            "VulDB CNA Team"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-23T04:35:23+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-156590",
+          "date_published": "2026-12-22",
+          "date_updated": "2026-12-22",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DIR-868L",
+          "title": "D-Link DIR-868L DS-Lite DHCPv6 AFTR Configuration Scripts IPV4.DSLITE.php os command injection",
+          "cvss": {
+            "score": 10,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.03322,
+            "percentile": 0.89255,
+            "date": "2026-12-22"
+          },
+          "ssvc": {
+            "exploitation": "poc",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-22"
+          },
+          "kev": null,
+          "credits": [
+            "liuyingqi (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-23T04:35:23+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-156354",
+          "date_published": "2026-12-21",
+          "date_updated": "2026-12-22",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DCS-933L",
+          "title": "D-Link DCS-933L lanconfig landap_change_idpassword os command injection",
+          "cvss": {
+            "score": 10,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.04195,
+            "percentile": 0.91458,
+            "date": "2026-12-22"
+          },
+          "ssvc": {
+            "exploitation": "poc",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-22"
+          },
+          "kev": null,
+          "credits": [
+            "liuyingqi (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-23T04:35:23+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "yes",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "ai-gpt-cyber-global-2026-12",
+      "kind": "ai_capability",
+      "headline": "OpenAI says GPT-6.2 Cyber finds and patches flaws without source code",
+      "summary": "OpenAI says GPT-6.2 Cyber can reverse engineer compiled code and firmware to find flaws, build exploits and write patches. No independent test seen.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "ai_defend",
+      "ai_role_secondary": null,
+      "ai_confidence": "claimed",
+      "ai_claimant": "OpenAI",
+      "ai_evidence": [
+        {
+          "source_id": "s20",
+          "quote": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches.",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "self_reported",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s20",
+        "s21"
+      ],
+      "first_seen": "2026-12-23",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "camp-artex-chipmakers-us-2026-12",
+      "kind": "campaign",
+      "headline": "AI-driven ARTEX operation targets US chipmakers and media firms, iThome reports",
+      "summary": "An operation using AI attack frameworks such as ARTEX and stolen privileged credentials targets US chip, data-centre and media firms, iThome reports.",
+      "why_it_matters": null,
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "ai_weapon",
+      "ai_role_secondary": null,
+      "ai_confidence": "reported",
+      "ai_claimant": null,
+      "ai_evidence": [
+        {
+          "source_id": "s14",
+          "quote": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities.",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "independent",
+      "regions": [
+        "US"
+      ],
+      "topics": [
+        "semiconductor"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s13",
+        "s14"
+      ],
+      "first_seen": "2026-12-23",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "pol-holiday-guidance-jp-2026-12",
+      "kind": "policy",
+      "headline": "Japan's NCO and IPA issue New Year holiday cyber guidance citing AI-aided attacks",
+      "summary": "NCO and IPA advise firms to review holiday response and consider pausing non-essential systems if flaws cannot be fixed in time, iThome reports.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "JP"
+      ],
+      "topics": [
+        "government"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s22"
+      ],
+      "first_seen": "2026-12-23",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
     }
   ],
   "actors_seen": [],
   "taiwan_lens": {
-    "analysis": "",
-    "item_ids": [],
+    "analysis": "Taiwanese vendors D-Link and Edimax again have flaws rated 10.0 with public exploits, though no vendor advisory or exploitation report was seen. Reports of the ARTEX operation against US chipmakers bear on the shared semiconductor supply chain.",
+    "item_ids": [
+      "cve-2026-156911",
+      "camp-artex-chipmakers-us-2026-12"
+    ],
     "source_ids": [],
     "rows": [
       {
@@ -344,14 +1226,18 @@
       },
       {
         "row": "home_vendors",
-        "text": null,
-        "item_ids": [],
+        "text": "D-Link and Edimax flaws rated 10.0 with public exploits reported; exploitation is not reported.",
+        "item_ids": [
+          "cve-2026-156911"
+        ],
         "source_ids": []
       },
       {
         "row": "chips_defence",
-        "text": null,
-        "item_ids": [],
+        "text": "iThome reports an AI-driven operation against US chipmakers and data-centre suppliers.",
+        "item_ids": [
+          "camp-artex-chipmakers-us-2026-12"
+        ],
         "source_ids": []
       },
       {
@@ -374,8 +1260,11 @@
       }
     ],
     "japan": {
-      "text": null,
-      "item_ids": [],
+      "text": "Hitachi lists eight flaws in Replication Manager scored 9.1 to 9.8, and NCO and IPA issued New Year holiday guidance.",
+      "item_ids": [
+        "cve-2026-140457",
+        "pol-holiday-guidance-jp-2026-12"
+      ],
       "source_ids": []
     },
     "kev_lines": {
@@ -404,39 +1293,21 @@
   },
   "week_in_review": null,
   "corrections": [],
-  "elsewhere": [],
-  "epss_movers": [
+  "elsewhere": [
     {
-      "cve_id": "CVE-2026-142383",
-      "score": 0.75921,
-      "delta_7d": 0.73452,
-      "percentile": 0.99543
+      "title": "Hackers accessed data of 26.5 million Yazio users",
+      "source_id": "s23"
     },
     {
-      "cve_id": "CVE-2026-123903",
-      "score": 0.86046,
-      "delta_7d": 0.65337,
-      "percentile": 0.99736
+      "title": "Guitar Center says 4.3 million had payment card info stolen",
+      "source_id": "s24"
     },
     {
-      "cve_id": "CVE-2026-132165",
-      "score": 0.77298,
-      "delta_7d": 0.60449,
-      "percentile": 0.99572
-    },
-    {
-      "cve_id": "CVE-2026-140097",
-      "score": 0.59478,
-      "delta_7d": 0.54699,
-      "percentile": 0.99164
-    },
-    {
-      "cve_id": "CVE-2026-123007",
-      "score": 0.9065,
-      "delta_7d": 0.4181,
-      "percentile": 0.99807
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "source_id": "s25"
     }
   ],
+  "epss_movers": [],
   "feeds_stale": [
     {
       "id": "cvelist",
@@ -449,11 +1320,56 @@
   "sources": [
     {
       "id": "s1",
+      "title": "CVE-2026-138442",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-138442",
+      "source_type": "cve_record",
+      "published_at": null,
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s2",
+      "title": "ServiceNow AI Platform advisory KB3241765",
+      "title_en": null,
+      "language": "en",
+      "outlet": "ServiceNow",
+      "url": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765",
+      "source_type": "vendor_advisory",
+      "published_at": null,
+      "publisher": "vendor:servicenow",
+      "publisher_name": "ServiceNow",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s3",
+      "title": "Critical ServiceNow code execution flaw now exploited in attacks",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-servicenow-code-execution-flaw-now-exploited-in-attacks/",
+      "source_type": "press",
+      "published_at": null,
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "search"
+    },
+    {
+      "id": "s4",
       "title": "CVE-2026-145459",
       "title_en": null,
       "language": "en",
       "outlet": "CVE Program",
-      "url": "https://www.cve.org/CVERecord?id=CVE-2026-145459",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-145459",
       "source_type": "cve_record",
       "published_at": "2026-12-21",
       "publisher": "cve-org",
@@ -463,30 +1379,330 @@
       "seen_as": "pack"
     },
     {
-      "id": "s2",
-      "title": "CVE-2026-138442",
+      "id": "s5",
+      "title": "Apple security update for iOS and iPadOS 27.3.1",
+      "title_en": null,
+      "language": "en",
+      "outlet": "Apple",
+      "url": "https://support.apple.com/en-us/150281",
+      "source_type": "vendor_advisory",
+      "published_at": null,
+      "publisher": "vendor:apple",
+      "publisher_name": "Apple",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s6",
+      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks",
+      "source_type": "press",
+      "published_at": "2026-12-22T18:05:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s7",
+      "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack",
+      "source_type": "press",
+      "published_at": "2026-12-22T15:06:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s8",
+      "title": "「Movable Type」に悪用確認済みの脆弱性 - 今月2度目",
+      "title_en": "Movable Type vulnerability with confirmed exploitation, second this month",
+      "language": "ja",
+      "outlet": "Security NEXT",
+      "url": "https://security-next.com/194555",
+      "source_type": "press",
+      "published_at": "2026-12-22T16:49:00+08:00",
+      "publisher": "security-next",
+      "publisher_name": "Security NEXT",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s9",
+      "title": "「Movable Type」における複数の脆弱性について(JVN#87281170)",
+      "title_en": "Multiple vulnerabilities in Movable Type (JVN#87281170)",
+      "language": "ja",
+      "outlet": "IPA",
+      "url": "https://ipa.go.jp/security/security-alert/2026/20261222-jvn.html",
+      "source_type": "government",
+      "published_at": "2026-12-21T23:00:00+08:00",
+      "publisher": "ipa",
+      "publisher_name": "IPA",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s10",
+      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack",
+      "source_type": "press",
+      "published_at": "2026-12-22T19:11:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s11",
+      "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack",
+      "source_type": "press",
+      "published_at": "2026-12-22T17:44:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s12",
+      "title": "Ivanti ITSM雲端服務遭AI攻擊全面停擺,部分遭竊憑證已被用於入侵客戶環境",
+      "title_en": "Ivanti ITSM cloud halted by AI attack; some stolen credentials used to enter customer environments",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181570",
+      "source_type": "press",
+      "published_at": "2026-12-22T16:06:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s13",
+      "title": "疑似與中國利益一致的ARTEX攻擊行動鎖定美國半導體與媒體機構,濫用高權限帳密滲透企業",
+      "title_en": "ARTEX operation possibly aligned with Chinese interests targets US semiconductor and media firms",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181575",
+      "source_type": "press",
+      "published_at": "2026-12-22T17:25:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s14",
+      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies",
+      "source_type": "press",
+      "published_at": "2026-12-22T03:02:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s15",
+      "title": "Hitachi security information hitachi-sec-2026-1151",
+      "title_en": null,
+      "language": "en",
+      "outlet": "Hitachi",
+      "url": "https://hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-1151/index.html",
+      "source_type": "vendor_advisory",
+      "published_at": null,
+      "publisher": "vendor:hitachi",
+      "publisher_name": "Hitachi",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s16",
+      "title": "CVE-2026-140457",
       "title_en": null,
       "language": "en",
       "outlet": "CVE Program",
-      "url": "https://www.cve.org/CVERecord?id=CVE-2026-138442",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-140457",
       "source_type": "cve_record",
-      "published_at": "2026-12-17",
+      "published_at": "2026-12-22",
       "publisher": "cve-org",
       "publisher_name": "CVE Program",
       "tier": 1,
       "state_label": null,
       "seen_as": "pack"
+    },
+    {
+      "id": "s17",
+      "title": "CVE-2026-156911",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-156911",
+      "source_type": "cve_record",
+      "published_at": "2026-12-22",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s18",
+      "title": "CVE-2026-156590",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-156590",
+      "source_type": "cve_record",
+      "published_at": "2026-12-22",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s19",
+      "title": "CVE-2026-156354",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-156354",
+      "source_type": "cve_record",
+      "published_at": "2026-12-22",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s20",
+      "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code",
+      "source_type": "press",
+      "published_at": "2026-12-22T21:47:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s21",
+      "title": "OpenAI推出GPT-6.2 Cyber,強化自主漏洞探索及修補能力",
+      "title_en": "OpenAI launches GPT-6.2 Cyber, strengthening autonomous flaw discovery and patching",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181555",
+      "source_type": "press",
+      "published_at": "2026-12-22T12:47:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s22",
+      "title": "日本政府示警2027新年長假資安風險,若無法及時因應漏洞,可預防性暫停非必要系統運作",
+      "title_en": "Japan's government warns of 2027 New Year holiday security risks; non-essential systems may be paused if flaws cannot be handled in time",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181550",
+      "source_type": "press",
+      "published_at": "2026-12-22T12:04:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s23",
+      "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users",
+      "source_type": "press",
+      "published_at": "2026-12-23T00:33:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s24",
+      "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+      "source_type": "press",
+      "published_at": "2026-12-23T02:51:00+08:00",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s25",
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft",
+      "source_type": "press",
+      "published_at": "2026-12-22T23:36:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
     }
   ],
   "computed": {
-    "word_count": 596,
-    "reading_minutes": 3,
-    "item_count": 2,
+    "word_count": 1087,
+    "reading_minutes": 5,
+    "item_count": 8,
     "ai_linked": {
-      "linked": 0,
-      "total": 2
+      "linked": 4,
+      "total": 8
     },
-    "source_count": 2,
-    "publisher_count": 1
+    "source_count": 25,
+    "publisher_count": 10
   }
 }
