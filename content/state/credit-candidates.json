@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "prefilter_sha256": "4d13c88890d20a99cad542683a02c59381dab4e72378caa5b4f6d116983ee58b",
   "candidates": [
     [
@@ -15110,6 +15110,36 @@
       "2026-12-20",
       "cna.credits",
       "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-156667",
+      "2026-12-21",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-156668",
+      "2026-12-21",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-156669",
+      "2026-12-21",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-156670",
+      "2026-12-21",
+      "cna.credits",
+      "Joshua Rogers (AISLE Research)"
+    ],
+    [
+      "CVE-2026-156671",
+      "2026-12-21",
+      "cna.credits",
+      "Stanislav Fort (AISLE Research)"
     ]
   ]
 }

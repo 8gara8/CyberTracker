@@ -1,0 +1,492 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-23",
+  "edition": "data_only",
+  "generated_at": "2026-12-23T04:31:01+08:00",
+  "published_at": "2026-12-23T04:31:22+08:00",
+  "data_only_published_at": "2026-12-23T04:31:22+08:00",
+  "late": false,
+  "data_cutoff_utc": "2026-12-21",
+  "lead": [],
+  "angle": null,
+  "regions": {
+    "rows": [
+      {
+        "code": "US",
+        "level": "elevated",
+        "computed_level": "elevated",
+        "previous_level": "elevated",
+        "change": "same",
+        "rule_id": "serious-victim",
+        "reason": "Victim in United States: Quest Diagnostics says data on more than 2.4 million people was stolen",
+        "item_ids": [
+          "inc-health-us-2026-12-lab"
+        ],
+        "fired": [
+          {
+            "rule_id": "serious-victim",
+            "level": "elevated",
+            "item_ids": [
+              "inc-health-us-2026-12-lab"
+            ],
+            "signal_ids": []
+          }
+        ],
+        "raised": null
+      },
+      {
+        "code": "EU",
+        "level": "elevated",
+        "computed_level": "elevated",
+        "previous_level": "elevated",
+        "change": "same",
+        "rule_id": "serious-victim",
+        "reason": "Victim in Spain: Spanish payment gateway Redsys reports breach, about 500,000 cards affected",
+        "item_ids": [
+          "inc-finance-es-2026-12"
+        ],
+        "fired": [
+          {
+            "rule_id": "serious-victim",
+            "level": "elevated",
+            "item_ids": [
+              "inc-finance-es-2026-12"
+            ],
+            "signal_ids": []
+          }
+        ],
+        "raised": null
+      },
+      {
+        "code": "TW",
+        "level": "baseline",
+        "computed_level": "baseline",
+        "previous_level": "baseline",
+        "change": "same",
+        "rule_id": null,
+        "reason": "No rule fired.",
+        "item_ids": [],
+        "fired": [],
+        "raised": null
+      },
+      {
+        "code": "JP",
+        "level": "high",
+        "computed_level": "high",
+        "previous_level": "elevated",
+        "change": "up",
+        "rule_id": "agency-alert",
+        "reason": "JPCERT/CC emergency alert: 注意喚起: Movable…",
+        "item_ids": [],
+        "fired": [
+          {
+            "rule_id": "agency-alert",
+            "level": "high",
+            "item_ids": [],
+            "signal_ids": [
+              "sig-20261223-1"
+            ]
+          }
+        ],
+        "raised": null
+      }
+    ],
+    "global": {
+      "item_count": 2
+    },
+    "signals": [
+      {
+        "id": "sig-20261217-1",
+        "type": "home_vendor_kev",
+        "region": "TW",
+        "date": "2026-12-16",
+        "publisher": "cisa-kev",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2022-0342",
+        "title": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+        "cve_ids": [
+          "CVE-2022-0342"
+        ]
+      },
+      {
+        "id": "sig-20261223-1",
+        "type": "agency_alert",
+        "region": "JP",
+        "date": "2026-12-22",
+        "publisher": "jpcert",
+        "url": "https://jpcert.or.jp/at/2026/at260042.html",
+        "title": "注意喚起: Movable Typeにおける複数の脆弱性(CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040)に関する注意喚起 (公開)",
+        "cve_ids": [
+          "CVE-2026-139968",
+          "CVE-2026-144980",
+          "CVE-2026-150519",
+          "CVE-2026-154040"
+        ]
+      }
+    ]
+  },
+  "gap": {
+    "headline": "38% of recently disclosed flaws on CISA's exploited list were already being exploited when disclosed (2023–24: 37%, no clear change). For the rest, CISA confirmed exploitation after a median 16.5 days (2023–24: 21, faster). 204 such flaws were listed in 26 weeks, more than twice the 2023–24 pace (all CISA listings: 2.6 times).",
+    "second_line": "Flood: 54,367 new CVE records in 13 weeks, 6.4 times the 2023–24 pace (6.2 times excluding the Linux kernel). AI-credited: 1,174 in 13 weeks, 601 excluding Anthropic (a lower bound).",
+    "status": "ok",
+    "metrics_file": "metrics/2026-12-23.json",
+    "metrics_sha256": "a9300e8779721e7d20088416f956df92869a81738151f948dc7eafdb52be90ed",
+    "as_of": "2026-12-21"
+  },
+  "items": [
+    {
+      "id": "cve-2026-145459",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists CVE-2026-145459 in Apple iOS and iPadOS as exploited",
+      "summary": "CISA added CVE-2026-145459, a flaw in Apple iOS and iPadOS, to its list of exploited flaws on 22 Dec 2026 (US date). The CVE record was published on 21 Dec 2026.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "unassessed",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-145459"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s1"
+      ],
+      "first_seen": "2026-12-23",
+      "vendor": {
+        "id": "apple",
+        "name": "Apple",
+        "country": "US"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-145459",
+          "date_published": "2026-12-21",
+          "date_updated": "2026-12-22",
+          "assigner": "apple",
+          "vendor": {
+            "id": "apple",
+            "name": "Apple",
+            "country": "US"
+          },
+          "product": "iOS and iPadOS",
+          "title": "Apple iOS and iPadOS SQL Injection Vulnerability",
+          "cvss": {
+            "score": 7,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+            "scorer": "cisa_adp"
+          },
+          "epss": {
+            "score": 0.00355,
+            "percentile": 0.30893,
+            "date": "2026-12-22"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "no",
+            "technical_impact": "total",
+            "date": "2026-12-22"
+          },
+          "kev": {
+            "date_added": "2026-12-22",
+            "due_date": "2026-12-25",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.22"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-22",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145459"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-23T04:31:22+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-138442",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists CVE-2026-138442 in ServiceNow ServiceNow AI Platform as exploited",
+      "summary": "CISA added CVE-2026-138442, a flaw in ServiceNow ServiceNow AI Platform, to its list of exploited flaws on 22 Dec 2026 (US date). The CVE record was published on 17 Dec 2026.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "unassessed",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-138442"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s2"
+      ],
+      "first_seen": "2026-12-23",
+      "vendor": {
+        "id": "servicenow",
+        "name": "ServiceNow",
+        "country": "US"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-138442",
+          "date_published": "2026-12-17",
+          "date_updated": "2026-12-22",
+          "assigner": "SN",
+          "vendor": {
+            "id": "servicenow",
+            "name": "ServiceNow",
+            "country": "US"
+          },
+          "product": "ServiceNow AI Platform",
+          "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+          "cvss": {
+            "score": 9.3,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.01582,
+            "percentile": 0.7693,
+            "date": "2026-12-22"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-22"
+          },
+          "kev": {
+            "date_added": "2026-12-22",
+            "due_date": "2026-12-25",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.22"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-22",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-138442"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-23T04:31:22+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    }
+  ],
+  "actors_seen": [],
+  "taiwan_lens": {
+    "analysis": "",
+    "item_ids": [],
+    "source_ids": [],
+    "rows": [
+      {
+        "row": "gov_infra",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "home_vendors",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "chips_defence",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "cables_telecom",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "influence_ops",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "china_axis",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      }
+    ],
+    "japan": {
+      "text": null,
+      "item_ids": [],
+      "source_ids": []
+    },
+    "kev_lines": {
+      "tw": {
+        "d30_n": 1,
+        "d90_n": 2,
+        "text": "KEV additions for Taiwanese vendors: 1 in 30 days, 2 in 90, to 21 Dec (US date)."
+      },
+      "jp": {
+        "d30_n": 0,
+        "d90_n": 0,
+        "text": "KEV additions for Japanese vendors: 0 in 30 days, 0 in 90, to 21 Dec (US date)."
+      }
+    },
+    "kev_note": "Absence from CISA's list does not mean not exploited.",
+    "watch_windows": []
+  },
+  "scoreboard": {
+    "entries": [],
+    "last": {
+      "entry_id": "SE-0006",
+      "date": "2026-12-05",
+      "claim_id": "SB-04",
+      "claim_text": "AI flaw-finding keeps scaling beyond Anthropic: at the end of 2027 the 13-week count of AI-credited flaws excluding Anthropic is at least 450 (224 in the 13 weeks to 8 Nov 2026)."
+    }
+  },
+  "week_in_review": null,
+  "corrections": [],
+  "elsewhere": [],
+  "epss_movers": [
+    {
+      "cve_id": "CVE-2026-142383",
+      "score": 0.75921,
+      "delta_7d": 0.73452,
+      "percentile": 0.99543
+    },
+    {
+      "cve_id": "CVE-2026-123903",
+      "score": 0.86046,
+      "delta_7d": 0.65337,
+      "percentile": 0.99736
+    },
+    {
+      "cve_id": "CVE-2026-132165",
+      "score": 0.77298,
+      "delta_7d": 0.60449,
+      "percentile": 0.99572
+    },
+    {
+      "cve_id": "CVE-2026-140097",
+      "score": 0.59478,
+      "delta_7d": 0.54699,
+      "percentile": 0.99164
+    },
+    {
+      "cve_id": "CVE-2026-123007",
+      "score": 0.9065,
+      "delta_7d": 0.4181,
+      "percentile": 0.99807
+    }
+  ],
+  "feeds_stale": [
+    {
+      "id": "cvelist",
+      "name": "CVE List V5 (CVEProject/cvelistV5)",
+      "status": "stale",
+      "newest": "2026-12-22T20:25:40Z",
+      "stale_since": "2026-12-23"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "CVE-2026-145459",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-145459",
+      "source_type": "cve_record",
+      "published_at": "2026-12-21",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s2",
+      "title": "CVE-2026-138442",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-138442",
+      "source_type": "cve_record",
+      "published_at": "2026-12-17",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    }
+  ],
+  "computed": {
+    "word_count": 596,
+    "reading_minutes": 3,
+    "item_count": 2,
+    "ai_linked": {
+      "linked": 0,
+      "total": 2
+    },
+    "source_count": 2,
+    "publisher_count": 1
+  }
+}

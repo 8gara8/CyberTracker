@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20",
-  "catalog_version": "2026.12.18",
+  "updated_at": "2026-12-21",
+  "catalog_version": "2026.12.22",
   "entries": [
     [
       "CVE-2010-5326",
@@ -331,7 +331,7 @@
       "CVE-2018-7600",
       "2021-11-03",
       "Drupal",
-      "Drupal Core",
+      "Drupal core",
       "2018-03-29",
       "drupal",
       "known"
@@ -3148,7 +3148,7 @@
       "CVE-2021-20038",
       "2022-01-28",
       "SonicWall",
-      "SMA 100 Appliances",
+      "SMA100 Appliances",
       "2021-12-08",
       "sonicwall",
       "known"
@@ -3949,7 +3949,7 @@
       "CVE-2017-6744",
       "2022-03-03",
       "Cisco",
-      "IOS software",
+      "IOS Software",
       "2017-07-17",
       "cisco",
       "unknown"
@@ -3985,7 +3985,7 @@
       "CVE-2017-12231",
       "2022-03-03",
       "Cisco",
-      "IOS software",
+      "IOS Software",
       "2017-09-28",
       "cisco",
       "unknown"
@@ -12580,7 +12580,7 @@
       "CVE-2025-8875",
       "2025-08-13",
       "N-able",
-      "N-Central",
+      "N-central",
       "2025-08-14",
       "N-able",
       "unknown"
@@ -12589,7 +12589,7 @@
       "CVE-2025-8876",
       "2025-08-13",
       "N-able",
-      "N-Central",
+      "N-central",
       "2025-08-14",
       "N-able",
       "unknown"
@@ -14173,7 +14173,7 @@
       "CVE-2026-20122",
       "2026-04-20",
       "Cisco",
-      "Catalyst SD-WAN Manger",
+      "Catalyst SD-WAN Manager",
       "2026-02-25",
       "cisco",
       "unknown"
@@ -16750,6 +16750,24 @@
       "MiCollab",
       "2026-12-18",
       "mitre",
+      "unknown"
+    ],
+    [
+      "CVE-2026-138442",
+      "2026-12-22",
+      "ServiceNow",
+      "ServiceNow AI Platform",
+      "2026-12-17",
+      "SN",
+      "unknown"
+    ],
+    [
+      "CVE-2026-145459",
+      "2026-12-22",
+      "Apple",
+      "iOS and iPadOS",
+      "2026-12-21",
+      "apple",
       "unknown"
     ]
   ]
