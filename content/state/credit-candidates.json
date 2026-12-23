@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "prefilter_sha256": "4d13c88890d20a99cad542683a02c59381dab4e72378caa5b4f6d116983ee58b",
   "candidates": [
     [
@@ -5122,6 +5122,36 @@
       "Claude (Anthropic)"
     ],
     [
+      "CVE-2026-77208",
+      "2026-12-22",
+      "cna.credits",
+      "CodeAnt AI Security Research Team"
+    ],
+    [
+      "CVE-2026-77209",
+      "2026-12-22",
+      "cna.credits",
+      "CodeAnt AI Security Research Team"
+    ],
+    [
+      "CVE-2026-77210",
+      "2026-12-22",
+      "cna.credits",
+      "CodeAnt AI Security Research Team"
+    ],
+    [
+      "CVE-2026-77211",
+      "2026-12-22",
+      "cna.credits",
+      "CodeAnt AI Security Research Team"
+    ],
+    [
+      "CVE-2026-77212",
+      "2026-12-22",
+      "cna.credits",
+      "CodeAnt AI Security Research Team"
+    ],
+    [
       "CVE-2026-77220",
       "2026-08-21",
       "cna.credits",
@@ -5140,8 +5170,26 @@
       "CodeAnt AI Security Research Team"
     ],
     [
+      "CVE-2026-77229",
+      "2026-12-22",
+      "cna.credits",
+      "CodeAnt AI Security Research Team"
+    ],
+    [
       "CVE-2026-77230",
       "2026-11-25",
+      "cna.credits",
+      "CodeAnt AI Security Research Team"
+    ],
+    [
+      "CVE-2026-77231",
+      "2026-12-22",
+      "cna.credits",
+      "CodeAnt AI Security Research Team"
+    ],
+    [
+      "CVE-2026-77232",
+      "2026-12-22",
       "cna.credits",
       "CodeAnt AI Security Research Team"
     ],
@@ -6751,7 +6799,7 @@
       "CVE-2026-92728",
       "2026-12-04",
       "cna.credits",
-      "Red Hat would like to thank Aisle Research, Andrew Hamilton, Dickson Wu, Shubham Antil (Octane Security), Yasuaki Torimaru, and aniziki for reporting this issue."
+      "Red Hat would like to thank Aisle Research, Andrew Hamilton, Dickson Wu, Ranas Mukminov, Shubham Antil (Octane Security), Yasuaki Torimaru, and aniziki for reporting this issue."
     ],
     [
       "CVE-2026-92729",
@@ -8860,6 +8908,18 @@
       "Claude Security Scans"
     ],
     [
+      "CVE-2026-113623",
+      "2026-12-22",
+      "cna.credits",
+      "This issue was discovered by Found by AISLE in partnership with Red Hat."
+    ],
+    [
+      "CVE-2026-113626",
+      "2026-12-22",
+      "cna.credits",
+      "This issue was discovered by Found by AISLE in partnership with Red Hat."
+    ],
+    [
       "CVE-2026-113747",
       "2026-12-10",
       "cna.credits",
@@ -9584,6 +9644,12 @@
       "2026-12-08",
       "cna.credits",
       "Thank you to Alexis Challande of Trail of Bits [email] and OpenAI researchers for independently discovering and reporting these vulnerabilities through agentic research using AI"
+    ],
+    [
+      "CVE-2026-120664",
+      "2026-12-22",
+      "cna.credits",
+      "Anthropic's OSS Scanner."
     ],
     [
       "CVE-2026-120665",
@@ -10742,6 +10808,12 @@
       "2026-11-09",
       "cna.credits",
       "Paulos Yibelo and pwn.ai"
+    ],
+    [
+      "CVE-2026-125632",
+      "2026-12-22",
+      "cna.credits",
+      "Red Hat would like to thank David Korczynski (Ada Logics), Hung Nguyen (Calif.io), James Burton, Milad Nasr, OpenAI Security Research, Ozgun Kultekin (Wakefield), and Vulness Security Research for reporting this issue."
     ],
     [
       "CVE-2026-125639",
@@ -12776,6 +12848,12 @@
       "2026-12-08",
       "cna.credits",
       "WatchGuard AI Security Research"
+    ],
+    [
+      "CVE-2026-142621",
+      "2026-12-22",
+      "cna.credits",
+      "OpenAI"
     ],
     [
       "CVE-2026-142627",
@@ -15140,6 +15218,66 @@
       "2026-12-21",
       "cna.credits",
       "Stanislav Fort (AISLE Research)"
+    ],
+    [
+      "CVE-2026-157019",
+      "2026-12-22",
+      "cna.credits",
+      "Claude Opus 5.6"
+    ],
+    [
+      "CVE-2026-157019",
+      "2026-12-22",
+      "cna.credits",
+      "Claude Opus 5.6"
+    ],
+    [
+      "CVE-2026-157021",
+      "2026-12-22",
+      "cna.credits",
+      "Claude Opus 5.6"
+    ],
+    [
+      "CVE-2026-157021",
+      "2026-12-22",
+      "cna.credits",
+      "Claude Opus 5.6"
+    ],
+    [
+      "CVE-2026-157899",
+      "2026-12-22",
+      "cna.credits",
+      "jasperfordesq-ai"
+    ],
+    [
+      "CVE-2026-157900",
+      "2026-12-22",
+      "cna.credits",
+      "jasperfordesq-ai"
+    ],
+    [
+      "CVE-2026-157901",
+      "2026-12-22",
+      "cna.credits",
+      "jasperfordesq-ai"
+    ],
+    [
+      "CVE-2026-157902",
+      "2026-12-22",
+      "cna.credits",
+      "jasperfordesq-ai"
+    ],
+    [
+      "CVE-2026-157903",
+      "2026-12-22",
+      "cna.credits",
+      "jasperfordesq-ai"
+    ],
+    [
+      "CVE-2026-158239",
+      "2026-12-22",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
     ]
   ]
 }

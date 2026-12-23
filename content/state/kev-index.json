@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21",
-  "catalog_version": "2026.12.22",
+  "updated_at": "2026-12-22",
+  "catalog_version": "2026.12.23",
   "entries": [
     [
       "CVE-2010-5326",
@@ -16768,6 +16768,42 @@
       "iOS and iPadOS",
       "2026-12-21",
       "apple",
+      "unknown"
+    ],
+    [
+      "CVE-2026-125615",
+      "2026-12-23",
+      "Six Apart",
+      "Movable Type",
+      "2026-12-01",
+      "jpcert",
+      "unknown"
+    ],
+    [
+      "CVE-2026-144980",
+      "2026-12-23",
+      "Six Apart",
+      "Movable Type",
+      "2026-12-23",
+      "jpcert",
+      "unknown"
+    ],
+    [
+      "CVE-2026-156441",
+      "2026-12-23",
+      "Quantum",
+      "CatDV",
+      "2026-12-21",
+      "mitre",
+      "unknown"
+    ],
+    [
+      "CVE-2026-156442",
+      "2026-12-23",
+      "Quantum",
+      "CatDV",
+      "2026-12-21",
+      "mitre",
       "unknown"
     ]
   ]
