@@ -1,14 +1,44 @@
 {
   "schema_version": 1,
   "date": "2026-12-24",
-  "edition": "data_only",
-  "generated_at": "2026-12-24T04:31:09+08:00",
-  "published_at": "2026-12-24T04:31:32+08:00",
+  "edition": "full",
+  "generated_at": "2026-12-24T04:50:00+08:00",
+  "published_at": "2026-12-24T04:34:16+08:00",
   "data_only_published_at": "2026-12-24T04:31:32+08:00",
   "late": false,
   "data_cutoff_utc": "2026-12-22",
-  "lead": [],
-  "angle": null,
+  "lead": [
+    {
+      "text": "CISA added Six Apart Movable Type and Quantum CatDV flaws to its exploited list on 23 Dec (US date).",
+      "item_ids": [
+        "cve-2026-125615",
+        "cve-2026-156441"
+      ],
+      "gap": false
+    },
+    {
+      "text": "Omaha says hackers stole city data in an extortion attack.",
+      "item_ids": [
+        "inc-government-us-2026-12-city"
+      ],
+      "gap": false
+    },
+    {
+      "text": "39% of recently disclosed flaws on CISA's exploited list were already being exploited when disclosed (2023–24: 37%, no clear change).",
+      "item_ids": [],
+      "gap": true
+    }
+  ],
+  "angle": {
+    "text": "39% of recently disclosed flaws on CISA's list in the 26 weeks to 22 Dec were already exploited at disclosure.",
+    "source_id": null,
+    "metric_path": "window.w26.at_disclosure_share",
+    "as_of": "2026-12-22",
+    "counterpoint": "none found",
+    "counterpoint_source_ids": [],
+    "claim_id": null,
+    "claim_text": null
+  },
   "regions": {
     "rows": [
       {
@@ -18,8 +48,9 @@
         "previous_level": "elevated",
         "change": "same",
         "rule_id": "serious-victim",
-        "reason": "Victim in United States: Ivanti halts ITSM cloud after AI-assisted attack; stolen credentials hit a…",
+        "reason": "Victim in United States: Omaha says it is being extorted after hackers stole city data",
         "item_ids": [
+          "inc-government-us-2026-12-city",
           "sc-itsm-cloud-us-2026-12",
           "inc-health-us-2026-12-lab"
         ],
@@ -28,6 +59,7 @@
             "rule_id": "serious-victim",
             "level": "elevated",
             "item_ids": [
+              "inc-government-us-2026-12-city",
               "sc-itsm-cloud-us-2026-12",
               "inc-health-us-2026-12-lab"
             ],
@@ -91,7 +123,7 @@
       }
     ],
     "global": {
-      "item_count": 4
+      "item_count": 5
     },
     "signals": [
       {
@@ -121,20 +153,21 @@
   },
   "items": [
     {
-      "id": "cve-2026-156442",
+      "id": "cve-2026-125615",
       "kind": "exploited_flaw",
-      "headline": "CISA lists CVE-2026-156442 in Quantum CatDV as exploited",
-      "summary": "CISA added CVE-2026-156442, a flaw in Quantum CatDV, to its list of exploited flaws on 23 Dec 2026 (US date). The CVE record was published on 21 Dec 2026.",
-      "why_it_matters": null,
-      "severity": null,
+      "headline": "CISA lists two exploited Movable Type flaws, including unauthenticated command injection",
+      "summary": "CISA added two Six Apart Movable Type flaws to its exploited list on 23 Dec (US date): an unauthenticated OS command injection and a Data API bug that leaks sensitive information to remote attackers.",
+      "why_it_matters": "An unauthenticated command-injection flaw in a Japanese-made publishing system is already used in attacks, so defenders have no grace period.",
+      "severity": "high",
       "landmark": false,
-      "ai_role": "unassessed",
+      "ai_role": "none",
       "ai_role_secondary": null,
       "ai_confidence": null,
       "ai_claimant": null,
       "ai_evidence": [],
-      "claim_type": "government",
+      "claim_type": "independent",
       "regions": [
+        "JP",
         "GLOBAL"
       ],
       "topics": [],
@@ -142,308 +175,33 @@
       "actor_nexus": null,
       "incident": null,
       "cve_ids": [
-        "CVE-2026-156442"
-      ],
-      "release_id": null,
-      "flaw_evidence": [],
-      "exploit_reported_in_sources": null,
-      "exposure": null,
-      "standing_story": null,
-      "source_ids": [
-        "s1"
-      ],
-      "first_seen": "2026-12-24",
-      "vendor": {
-        "id": null,
-        "name": "Quantum",
-        "country": null
-      },
-      "cves": [
-        {
-          "cve_id": "CVE-2026-156442",
-          "date_published": "2026-12-21",
-          "date_updated": "2026-12-23",
-          "assigner": "mitre",
-          "vendor": {
-            "id": null,
-            "name": "Quantum",
-            "country": null
-          },
-          "product": "CatDV",
-          "title": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
-          "cvss": {
-            "score": 7.7,
-            "version": "3.1",
-            "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:N",
-            "scorer": "cna"
-          },
-          "epss": {
-            "score": 0.00457,
-            "percentile": 0.41259,
-            "date": "2026-12-23"
-          },
-          "ssvc": {
-            "exploitation": "active",
-            "automatable": "no",
-            "technical_impact": "total",
-            "date": "2026-12-23"
-          },
-          "kev": {
-            "date_added": "2026-12-23",
-            "due_date": "2026-12-26",
-            "ransomware": "unknown",
-            "catalog_version": "2026.12.23"
-          },
-          "credits": [],
-          "ai_credit": null,
-          "discovery_credit": "unknown",
-          "advisory_date": null,
-          "patch": null,
-          "exploitation_evidence": [
-            {
-              "date": "2026-12-23",
-              "basis": "kev_listed",
-              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-156442"
-            }
-          ],
-          "exploit_reference": false,
-          "vendor_confirmed": false,
-          "vendor_confirmed_by": null,
-          "ghsa_ids": [],
-          "captured_at": "2026-12-24T04:31:32+08:00"
-        }
-      ],
-      "release": null,
-      "public_exploit": "no",
-      "anthropic_disclosure": false,
-      "withheld": null
-    },
-    {
-      "id": "cve-2026-156441",
-      "kind": "exploited_flaw",
-      "headline": "CISA lists CVE-2026-156441 in Quantum CatDV as exploited",
-      "summary": "CISA added CVE-2026-156441, a flaw in Quantum CatDV, to its list of exploited flaws on 23 Dec 2026 (US date). The CVE record was published on 21 Dec 2026.",
-      "why_it_matters": null,
-      "severity": null,
-      "landmark": false,
-      "ai_role": "unassessed",
-      "ai_role_secondary": null,
-      "ai_confidence": null,
-      "ai_claimant": null,
-      "ai_evidence": [],
-      "claim_type": "government",
-      "regions": [
-        "GLOBAL"
-      ],
-      "topics": [],
-      "attribution": [],
-      "actor_nexus": null,
-      "incident": null,
-      "cve_ids": [
-        "CVE-2026-156441"
-      ],
-      "release_id": null,
-      "flaw_evidence": [],
-      "exploit_reported_in_sources": null,
-      "exposure": null,
-      "standing_story": null,
-      "source_ids": [
-        "s2"
-      ],
-      "first_seen": "2026-12-24",
-      "vendor": {
-        "id": null,
-        "name": "Quantum",
-        "country": null
-      },
-      "cves": [
-        {
-          "cve_id": "CVE-2026-156441",
-          "date_published": "2026-12-21",
-          "date_updated": "2026-12-23",
-          "assigner": "mitre",
-          "vendor": {
-            "id": null,
-            "name": "Quantum",
-            "country": null
-          },
-          "product": "CatDV",
-          "title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
-          "cvss": {
-            "score": 9.1,
-            "version": "3.1",
-            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-            "scorer": "cna"
-          },
-          "epss": {
-            "score": 0.00817,
-            "percentile": 0.59096,
-            "date": "2026-12-23"
-          },
-          "ssvc": {
-            "exploitation": "active",
-            "automatable": "yes",
-            "technical_impact": "total",
-            "date": "2026-12-23"
-          },
-          "kev": {
-            "date_added": "2026-12-23",
-            "due_date": "2026-12-26",
-            "ransomware": "unknown",
-            "catalog_version": "2026.12.23"
-          },
-          "credits": [],
-          "ai_credit": null,
-          "discovery_credit": "unknown",
-          "advisory_date": null,
-          "patch": null,
-          "exploitation_evidence": [
-            {
-              "date": "2026-12-23",
-              "basis": "kev_listed",
-              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-156441"
-            }
-          ],
-          "exploit_reference": false,
-          "vendor_confirmed": false,
-          "vendor_confirmed_by": null,
-          "ghsa_ids": [],
-          "captured_at": "2026-12-24T04:31:32+08:00"
-        }
-      ],
-      "release": null,
-      "public_exploit": "no",
-      "anthropic_disclosure": false,
-      "withheld": null
-    },
-    {
-      "id": "cve-2026-144980",
-      "kind": "exploited_flaw",
-      "headline": "CISA lists CVE-2026-144980 in Six Apart Movable Type as exploited",
-      "summary": "CISA added CVE-2026-144980, a flaw in Six Apart Movable Type, to its list of exploited flaws on 23 Dec 2026 (US date). The CVE record was published on 23 Dec 2026.",
-      "why_it_matters": null,
-      "severity": null,
-      "landmark": false,
-      "ai_role": "unassessed",
-      "ai_role_secondary": null,
-      "ai_confidence": null,
-      "ai_claimant": null,
-      "ai_evidence": [],
-      "claim_type": "government",
-      "regions": [
-        "GLOBAL"
-      ],
-      "topics": [],
-      "attribution": [],
-      "actor_nexus": null,
-      "incident": null,
-      "cve_ids": [
+        "CVE-2026-125615",
         "CVE-2026-144980"
       ],
       "release_id": null,
-      "flaw_evidence": [],
-      "exploit_reported_in_sources": null,
-      "exposure": null,
-      "standing_story": null,
-      "source_ids": [
-        "s3"
-      ],
-      "first_seen": "2026-12-24",
-      "vendor": {
-        "id": null,
-        "name": "Six Apart",
-        "country": null
-      },
-      "cves": [
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-125615",
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-12-23",
+          "source_id": "s1"
+        },
         {
           "cve_id": "CVE-2026-144980",
-          "date_published": "2026-12-23",
-          "date_updated": "2026-12-23",
-          "assigner": "jpcert",
-          "vendor": {
-            "id": null,
-            "name": "Six Apart",
-            "country": null
-          },
-          "product": "Movable Type",
-          "title": "Six Apart Movable Type Observable Discrepancy Vulnerability",
-          "cvss": {
-            "score": 8.7,
-            "version": "4.0",
-            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
-            "scorer": "cna"
-          },
-          "epss": {
-            "score": 0.00759,
-            "percentile": 0.5719,
-            "date": "2026-12-23"
-          },
-          "ssvc": {
-            "exploitation": "active",
-            "automatable": "yes",
-            "technical_impact": "partial",
-            "date": "2026-12-23"
-          },
-          "kev": {
-            "date_added": "2026-12-23",
-            "due_date": "2026-12-26",
-            "ransomware": "unknown",
-            "catalog_version": "2026.12.23"
-          },
-          "credits": [],
-          "ai_credit": null,
-          "discovery_credit": "unknown",
-          "advisory_date": null,
-          "patch": null,
-          "exploitation_evidence": [
-            {
-              "date": "2026-12-23",
-              "basis": "kev_listed",
-              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-144980"
-            }
-          ],
-          "exploit_reference": false,
-          "vendor_confirmed": false,
-          "vendor_confirmed_by": null,
-          "ghsa_ids": [],
-          "captured_at": "2026-12-24T04:31:32+08:00"
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-12-23",
+          "source_id": "s1"
         }
       ],
-      "release": null,
-      "public_exploit": "no",
-      "anthropic_disclosure": false,
-      "withheld": null
-    },
-    {
-      "id": "cve-2026-125615",
-      "kind": "exploited_flaw",
-      "headline": "CISA lists CVE-2026-125615 in Six Apart Movable Type as exploited",
-      "summary": "CISA added CVE-2026-125615, a flaw in Six Apart Movable Type, to its list of exploited flaws on 23 Dec 2026 (US date). The CVE record was published on 1 Dec 2026.",
-      "why_it_matters": null,
-      "severity": null,
-      "landmark": false,
-      "ai_role": "unassessed",
-      "ai_role_secondary": null,
-      "ai_confidence": null,
-      "ai_claimant": null,
-      "ai_evidence": [],
-      "claim_type": "government",
-      "regions": [
-        "GLOBAL"
-      ],
-      "topics": [],
-      "attribution": [],
-      "actor_nexus": null,
-      "incident": null,
-      "cve_ids": [
-        "CVE-2026-125615"
-      ],
-      "release_id": null,
-      "flaw_evidence": [],
       "exploit_reported_in_sources": null,
       "exposure": null,
       "standing_story": null,
       "source_ids": [
+        "s1",
+        "s2",
+        "s3",
         "s4"
       ],
       "first_seen": "2026-12-02",
@@ -498,25 +256,856 @@
               "date": "2026-12-23",
               "basis": "kev_listed",
               "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-125615"
+            },
+            {
+              "date": "2026-12-23",
+              "basis": "cert_confirmed",
+              "source_url": "https://cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
             }
           ],
           "exploit_reference": false,
           "vendor_confirmed": false,
           "vendor_confirmed_by": null,
           "ghsa_ids": [],
-          "captured_at": "2026-12-24T04:31:32+08:00"
+          "captured_at": "2026-12-24T04:34:16+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-144980",
+          "date_published": "2026-12-23",
+          "date_updated": "2026-12-23",
+          "assigner": "jpcert",
+          "vendor": {
+            "id": null,
+            "name": "Six Apart",
+            "country": null
+          },
+          "product": "Movable Type",
+          "title": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+          "cvss": {
+            "score": 8.7,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.00759,
+            "percentile": 0.5719,
+            "date": "2026-12-23"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "partial",
+            "date": "2026-12-23"
+          },
+          "kev": {
+            "date_added": "2026-12-23",
+            "due_date": "2026-12-26",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.23"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-23",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-144980"
+            },
+            {
+              "date": "2026-12-23",
+              "basis": "cert_confirmed",
+              "source_url": "https://cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-24T04:34:16+08:00"
         }
       ],
       "release": null,
       "public_exploit": "no",
       "anthropic_disclosure": false,
       "withheld": null
+    },
+    {
+      "id": "cve-2026-156441",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists two exploited Quantum CatDV Server flaws, one with no login needed",
+      "summary": "CISA lists two Quantum CatDV Server flaws as exploited. One lets an unauthenticated remote attacker create an administrator account; the other is an SQL injection that needs a highly privileged user.",
+      "why_it_matters": "A media-asset server that lets strangers create admin accounts invites takeover wherever it faces the internet.",
+      "severity": "high",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "US",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-156441",
+        "CVE-2026-156442"
+      ],
+      "release_id": null,
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-156441",
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-12-23",
+          "source_id": "s1"
+        },
+        {
+          "cve_id": "CVE-2026-156442",
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-12-23",
+          "source_id": "s1"
+        }
+      ],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s1",
+        "s5"
+      ],
+      "first_seen": "2026-12-24",
+      "vendor": {
+        "id": null,
+        "name": "Quantum",
+        "country": null
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-156441",
+          "date_published": "2026-12-21",
+          "date_updated": "2026-12-23",
+          "assigner": "mitre",
+          "vendor": {
+            "id": null,
+            "name": "Quantum",
+            "country": null
+          },
+          "product": "CatDV",
+          "title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+          "cvss": {
+            "score": 9.1,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.00817,
+            "percentile": 0.59096,
+            "date": "2026-12-23"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-23"
+          },
+          "kev": {
+            "date_added": "2026-12-23",
+            "due_date": "2026-12-26",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.23"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-23",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-156441"
+            },
+            {
+              "date": "2026-12-23",
+              "basis": "cert_confirmed",
+              "source_url": "https://cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-24T04:34:16+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-156442",
+          "date_published": "2026-12-21",
+          "date_updated": "2026-12-23",
+          "assigner": "mitre",
+          "vendor": {
+            "id": null,
+            "name": "Quantum",
+            "country": null
+          },
+          "product": "CatDV",
+          "title": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+          "cvss": {
+            "score": 7.7,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.00457,
+            "percentile": 0.41259,
+            "date": "2026-12-23"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "no",
+            "technical_impact": "total",
+            "date": "2026-12-23"
+          },
+          "kev": {
+            "date_added": "2026-12-23",
+            "due_date": "2026-12-26",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.23"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-23",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-156442"
+            },
+            {
+              "date": "2026-12-23",
+              "basis": "cert_confirmed",
+              "source_url": "https://cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-24T04:34:16+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-government-us-2026-12-city",
+      "kind": "breach",
+      "headline": "Omaha says it is being extorted after hackers stole city data",
+      "summary": "Omaha's mayor and the Douglas County board chair said the city faces a ransomware gang and that data was stolen. The Record says the INC ransomware gang claimed the attack. What was taken is undisclosed.",
+      "why_it_matters": "Local governments are absorbing ransomware as Kansas, Missouri and Maryland declare emergencies over attacks on unemployment systems, The Record reports.",
+      "severity": "high",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "US"
+      ],
+      "topics": [
+        "government"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "City of Omaha",
+        "description": "a US city government",
+        "sector": "government",
+        "country": "US",
+        "impact": "Data stolen; city says it is being extorted",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s6"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s6"
+      ],
+      "first_seen": "2026-12-24",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-19495",
+      "kind": "critical_flaw",
+      "headline": "IBM bulletin covers five flaws scored 9.0 or higher in Verify Access products",
+      "summary": "IBM's bulletin covers five flaws scored 9.0 or higher in Verify Access products, including authentication bypass. Fixes exist; IBM does not say any is exploited.",
+      "why_it_matters": "Identity gateways guard other systems, so a bypass here exposes everything behind them.",
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "US",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-19495",
+        "CVE-2026-17205",
+        "CVE-2026-16820",
+        "CVE-2026-16995",
+        "CVE-2026-13261"
+      ],
+      "release_id": null,
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-19495",
+          "kind": "patched",
+          "basis": "vendor_advisory",
+          "date": "2026-12-23",
+          "source_id": "s7"
+        }
+      ],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s7",
+        "s8"
+      ],
+      "first_seen": "2026-12-24",
+      "vendor": {
+        "id": "ibm",
+        "name": "IBM",
+        "country": "US"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-19495",
+          "date_published": "2026-12-23",
+          "date_updated": "2026-12-23",
+          "assigner": "ibm",
+          "vendor": {
+            "id": "ibm",
+            "name": "IBM",
+            "country": "US"
+          },
+          "product": "Security Verify Access",
+          "title": "Security vulnerabilities have been found in IBM Verify Identity Access and IBM Security Verify Access",
+          "cvss": {
+            "score": 9.1,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+            "scorer": "cna"
+          },
+          "epss": null,
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-23"
+          },
+          "kev": null,
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": "2026-12-23",
+          "patch": {
+            "date": "2026-12-23",
+            "basis": "vendor_advisory",
+            "source_url": "https://ibm.com/support/pages/node/7301977"
+          },
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-24T04:34:16+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-17205",
+          "date_published": "2026-12-23",
+          "date_updated": "2026-12-23",
+          "assigner": "ibm",
+          "vendor": {
+            "id": "ibm",
+            "name": "IBM",
+            "country": "US"
+          },
+          "product": "Security Verify Access",
+          "title": "Security vulnerabilities have been found in IBM Verify Identity Access and IBM Security Verify Access",
+          "cvss": {
+            "score": 9.8,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": null,
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-23"
+          },
+          "kev": null,
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-24T04:34:16+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-16820",
+          "date_published": "2026-12-23",
+          "date_updated": "2026-12-23",
+          "assigner": "ibm",
+          "vendor": {
+            "id": "ibm",
+            "name": "IBM",
+            "country": "US"
+          },
+          "product": "Security Verify Access",
+          "title": "Security vulnerabilities have been found in IBM Verify Identity Access and IBM Security Verify Access",
+          "cvss": {
+            "score": 9.1,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+            "scorer": "cna"
+          },
+          "epss": null,
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-23"
+          },
+          "kev": null,
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-24T04:34:16+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-16995",
+          "date_published": "2026-12-23",
+          "date_updated": "2026-12-23",
+          "assigner": "ibm",
+          "vendor": {
+            "id": "ibm",
+            "name": "IBM",
+            "country": "US"
+          },
+          "product": "Security Verify Access",
+          "title": "Security vulnerabilities have been found in IBM Verify Identity Access and IBM Security Verify Access",
+          "cvss": {
+            "score": 9,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": null,
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "no",
+            "technical_impact": "total",
+            "date": "2026-12-23"
+          },
+          "kev": null,
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-24T04:34:16+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-13261",
+          "date_published": "2026-12-23",
+          "date_updated": "2026-12-23",
+          "assigner": "ibm",
+          "vendor": {
+            "id": "ibm",
+            "name": "IBM",
+            "country": "US"
+          },
+          "product": "Security Verify Access",
+          "title": "Security vulnerabilities have been found in IBM Verify Identity Access and IBM Security Verify Access",
+          "cvss": {
+            "score": 9.1,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+            "scorer": "cna"
+          },
+          "epss": null,
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-23"
+          },
+          "kev": null,
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-24T04:34:16+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-158539",
+      "kind": "critical_flaw",
+      "headline": "Three D-Link router and camera flaws rated up to 10.0 have public exploits",
+      "summary": "Three D-Link flaws, in the DIR-823X and DIR-882 routers and the DCS-1100 camera, have public exploits reported. No vendor advisory or fix was seen.",
+      "why_it_matters": null,
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "TW",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-158539",
+        "CVE-2026-156833",
+        "CVE-2026-156591"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": true,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s13"
+      ],
+      "first_seen": "2026-12-24",
+      "vendor": {
+        "id": "d-link",
+        "name": "D-Link",
+        "country": "TW"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-158539",
+          "date_published": "2026-12-23",
+          "date_updated": "2026-12-23",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DIR-823X",
+          "title": "D-Link DIR-823X goahead missing authentication",
+          "cvss": {
+            "score": 10,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": null,
+          "ssvc": {
+            "exploitation": "poc",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-23"
+          },
+          "kev": null,
+          "credits": [
+            "2148001284 (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-24T04:34:16+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-156833",
+          "date_published": "2026-12-22",
+          "date_updated": "2026-12-23",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DIR-882",
+          "title": "D-Link DIR-882 TR-069 CWMP Client tr069 stun_udp_conn_req_handle stack-based overflow",
+          "cvss": {
+            "score": 10,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.01444,
+            "percentile": 0.74811,
+            "date": "2026-12-23"
+          },
+          "ssvc": {
+            "exploitation": "poc",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-23"
+          },
+          "kev": null,
+          "credits": [
+            "yuxin_wang (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-24T04:34:16+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-156591",
+          "date_published": "2026-12-22",
+          "date_updated": "2026-12-23",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DCS-1100",
+          "title": "D-Link DCS-1100/DCS-1130L Web infMain.sh doIt os command injection",
+          "cvss": {
+            "score": 9.4,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.02853,
+            "percentile": 0.87525,
+            "date": "2026-12-23"
+          },
+          "ssvc": {
+            "exploitation": "poc",
+            "automatable": "no",
+            "technical_impact": "total",
+            "date": "2026-12-23"
+          },
+          "kev": null,
+          "credits": [
+            "liuyingqi (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-24T04:34:16+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "yes",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-finance-jp-2026-12-insurer",
+      "kind": "breach",
+      "headline": "Sompo Japan says up to 27.57 million records may be exposed via a vendor",
+      "summary": "Sompo Japan says up to 27.57 million customer records may be exposed after a breach at a survey-system provider, BleepingComputer reports.",
+      "why_it_matters": null,
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "JP"
+      ],
+      "topics": [
+        "illicit_finance"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "Sompo Japan Insurance",
+        "description": "a Japanese insurer",
+        "sector": "finance",
+        "country": "JP",
+        "impact": "Up to 27.57 million records possibly exposed",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s9",
+          "s10"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s9",
+        "s10"
+      ],
+      "first_seen": "2026-12-24",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-technology-global-2026-12-standards",
+      "kind": "breach",
+      "headline": "W3C resets all account passwords after an intrusion",
+      "summary": "W3C disclosed on 21 Dec that attackers used a flaw in its Nu HTML Checker to reach internal systems, iThome reports.",
+      "why_it_matters": null,
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "World Wide Web Consortium (W3C)",
+        "description": "a web standards body",
+        "sector": "technology",
+        "country": null,
+        "impact": "Password hashes, member data, emails and source code taken",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s11",
+          "s12"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s11",
+        "s12"
+      ],
+      "first_seen": "2026-12-24",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
     }
   ],
   "actors_seen": [],
   "taiwan_lens": {
-    "analysis": "",
-    "item_ids": [],
+    "analysis": "Taiwanese vendor D-Link has three router and camera flaws with public exploits and no vendor fix seen; none is reported exploited.",
+    "item_ids": [
+      "cve-2026-158539"
+    ],
     "source_ids": [],
     "rows": [
       {
@@ -527,8 +1116,10 @@
       },
       {
         "row": "home_vendors",
-        "text": null,
-        "item_ids": [],
+        "text": "D-Link has three flaws with public exploits; no source reports exploitation.",
+        "item_ids": [
+          "cve-2026-158539"
+        ],
         "source_ids": []
       },
       {
@@ -557,8 +1148,11 @@
       }
     ],
     "japan": {
-      "text": null,
-      "item_ids": [],
+      "text": "Two exploited Movable Type flaws from Tokyo-based Six Apart reached CISA's list, and Sompo Japan says up to 27.57 million records may be exposed through a vendor.",
+      "item_ids": [
+        "cve-2026-125615",
+        "inc-finance-jp-2026-12-insurer"
+      ],
       "source_ids": []
     },
     "kev_lines": {
@@ -588,64 +1182,33 @@
   "week_in_review": null,
   "corrections": [],
   "elsewhere": [],
-  "epss_movers": [
-    {
-      "cve_id": "CVE-2026-142383",
-      "score": 0.75921,
-      "delta_7d": 0.73452,
-      "percentile": 0.99544
-    },
-    {
-      "cve_id": "CVE-2026-132165",
-      "score": 0.77298,
-      "delta_7d": 0.60449,
-      "percentile": 0.99573
-    },
-    {
-      "cve_id": "CVE-2026-127507",
-      "score": 0.50645,
-      "delta_7d": 0.49722,
-      "percentile": 0.98976
-    },
-    {
-      "cve_id": "CVE-2026-123007",
-      "score": 0.9065,
-      "delta_7d": 0.4181,
-      "percentile": 0.99808
-    },
-    {
-      "cve_id": "CVE-2017-16651",
-      "score": 0.79515,
-      "delta_7d": 0.40193,
-      "percentile": 0.99619
-    }
-  ],
+  "epss_movers": [],
   "feeds_stale": [],
   "sources": [
     {
       "id": "s1",
-      "title": "CVE-2026-156442",
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
       "title_en": null,
       "language": "en",
-      "outlet": "CVE Program",
-      "url": "https://www.cve.org/CVERecord?id=CVE-2026-156442",
-      "source_type": "cve_record",
-      "published_at": "2026-12-21",
-      "publisher": "cve-org",
-      "publisher_name": "CVE Program",
+      "outlet": "CISA",
+      "url": "https://cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "source_type": "government",
+      "published_at": "2026-12-23",
+      "publisher": "cisa",
+      "publisher_name": "CISA",
       "tier": 1,
       "state_label": null,
       "seen_as": "pack"
     },
     {
       "id": "s2",
-      "title": "CVE-2026-156441",
+      "title": "CVE-2026-125615 Movable Type OS command injection",
       "title_en": null,
       "language": "en",
       "outlet": "CVE Program",
-      "url": "https://www.cve.org/CVERecord?id=CVE-2026-156441",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-125615",
       "source_type": "cve_record",
-      "published_at": "2026-12-21",
+      "published_at": null,
       "publisher": "cve-org",
       "publisher_name": "CVE Program",
       "tier": 1,
@@ -654,11 +1217,11 @@
     },
     {
       "id": "s3",
-      "title": "CVE-2026-144980",
+      "title": "CVE-2026-144980 Movable Type observable discrepancy",
       "title_en": null,
       "language": "en",
       "outlet": "CVE Program",
-      "url": "https://www.cve.org/CVERecord?id=CVE-2026-144980",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-144980",
       "source_type": "cve_record",
       "published_at": "2026-12-23",
       "publisher": "cve-org",
@@ -669,13 +1232,148 @@
     },
     {
       "id": "s4",
-      "title": "CVE-2026-125615",
+      "title": "「Movable Type」に悪用確認済みの脆弱性 - 今月2度目",
+      "title_en": "Movable Type flaw with confirmed exploitation, second this month",
+      "language": "ja",
+      "outlet": "Security NEXT",
+      "url": "https://security-next.com/194555",
+      "source_type": "press",
+      "published_at": "2026-12-22T16:49:00+08:00",
+      "publisher": "security-next",
+      "publisher_name": "Security NEXT",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s5",
+      "title": "CVE-2026-156441 Quantum CatDV Server missing authentication",
       "title_en": null,
       "language": "en",
       "outlet": "CVE Program",
-      "url": "https://www.cve.org/CVERecord?id=CVE-2026-125615",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-156441",
       "source_type": "cve_record",
-      "published_at": "2026-12-01",
+      "published_at": null,
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s6",
+      "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+      "source_type": "press",
+      "published_at": "2026-12-24T04:00:00+08:00",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s7",
+      "title": "IBM Security Bulletin: Verify Identity Access and Security Verify Access",
+      "title_en": null,
+      "language": "en",
+      "outlet": "IBM",
+      "url": "https://ibm.com/support/pages/node/7301977",
+      "source_type": "vendor_advisory",
+      "published_at": null,
+      "publisher": "vendor:ibm",
+      "publisher_name": "IBM",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s8",
+      "title": "CVE-2026-19495 IBM Security Verify Access",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-19495",
+      "source_type": "cve_record",
+      "published_at": "2026-12-23",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s9",
+      "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk",
+      "source_type": "press",
+      "published_at": "2026-12-23T19:49:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s10",
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records",
+      "source_type": "press",
+      "published_at": "2026-12-23T06:32:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s11",
+      "title": "W3C網站遭駭客入侵達32小時,帳號密碼雜湊值、內部郵件及原始碼外洩",
+      "title_en": "W3C site breached for 32 hours; password hashes, internal email and source code leaked",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181603",
+      "source_type": "press",
+      "published_at": "2026-12-23T11:33:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s12",
+      "title": "W3C resets all account passwords after hackers breach its systems",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems",
+      "source_type": "press",
+      "published_at": "2026-12-24T02:33:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s13",
+      "title": "CVE-2026-158539 D-Link DIR-823X goahead missing authentication",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-158539",
+      "source_type": "cve_record",
+      "published_at": "2026-12-23",
       "publisher": "cve-org",
       "publisher_name": "CVE Program",
       "tier": 1,
@@ -684,14 +1382,14 @@
     }
   ],
   "computed": {
-    "word_count": 678,
-    "reading_minutes": 3,
-    "item_count": 4,
+    "word_count": 1024,
+    "reading_minutes": 5,
+    "item_count": 7,
     "ai_linked": {
       "linked": 0,
-      "total": 4
+      "total": 7
     },
-    "source_count": 4,
-    "publisher_count": 1
+    "source_count": 13,
+    "publisher_count": 8
   }
 }

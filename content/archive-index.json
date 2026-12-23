@@ -3,9 +3,9 @@
   "editions": [
     {
       "date": "2026-12-24",
-      "edition": "data_only",
-      "published_at": "2026-12-24T04:31:32+08:00",
-      "item_count": 4,
+      "edition": "full",
+      "published_at": "2026-12-24T04:34:16+08:00",
+      "item_count": 7,
       "corrected": false
     },
     {
@@ -6626,7 +6626,9 @@
     },
     "https://security-next.com/194555": {
       "first_cited": "2026-12-23",
-      "item_ids": [],
+      "item_ids": [
+        "2026-12-24/cve-2026-125615"
+      ],
       "sha256": null,
       "hashed_at": null,
       "last_check": {
@@ -6848,15 +6850,6 @@
         "http": 200
       }
     },
-    "https://cve.org/CVERecord?id=CVE-2026-156442": {
-      "first_cited": "2026-12-24",
-      "item_ids": [
-        "2026-12-24/cve-2026-156442"
-      ],
-      "sha256": null,
-      "hashed_at": null,
-      "last_check": null
-    },
     "https://cve.org/CVERecord?id=CVE-2026-156441": {
       "first_cited": "2026-12-24",
       "item_ids": [
@@ -6869,7 +6862,7 @@
     "https://cve.org/CVERecord?id=CVE-2026-144980": {
       "first_cited": "2026-12-24",
       "item_ids": [
-        "2026-12-24/cve-2026-144980"
+        "2026-12-24/cve-2026-125615"
       ],
       "sha256": null,
       "hashed_at": null,
@@ -6879,6 +6872,88 @@
       "first_cited": "2026-12-24",
       "item_ids": [
         "2026-12-24/cve-2026-125615"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog": {
+      "first_cited": "2026-12-24",
+      "item_ids": [
+        "2026-12-24/cve-2026-125615",
+        "2026-12-24/cve-2026-156441"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/omaha-cyberattack-ransomware-nebraska": {
+      "first_cited": "2026-12-24",
+      "item_ids": [
+        "2026-12-24/inc-government-us-2026-12-city"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ibm.com/support/pages/node/7301977": {
+      "first_cited": "2026-12-24",
+      "item_ids": [
+        "2026-12-24/cve-2026-19495"
+      ],
+      "sha256": "c7513b79742a7294d133847b8dd9e8cd799933233455b868edf32d9f81fc5e21",
+      "hashed_at": "2026-12-24T04:33:59+08:00",
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-19495": {
+      "first_cited": "2026-12-24",
+      "item_ids": [
+        "2026-12-24/cve-2026-19495"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk": {
+      "first_cited": "2026-12-24",
+      "item_ids": [
+        "2026-12-24/inc-finance-jp-2026-12-insurer"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records": {
+      "first_cited": "2026-12-24",
+      "item_ids": [
+        "2026-12-24/inc-finance-jp-2026-12-insurer"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181603": {
+      "first_cited": "2026-12-24",
+      "item_ids": [
+        "2026-12-24/inc-technology-global-2026-12-standards"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems": {
+      "first_cited": "2026-12-24",
+      "item_ids": [
+        "2026-12-24/inc-technology-global-2026-12-standards"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-158539": {
+      "first_cited": "2026-12-24",
+      "item_ids": [
+        "2026-12-24/cve-2026-158539"
       ],
       "sha256": null,
       "hashed_at": null,
