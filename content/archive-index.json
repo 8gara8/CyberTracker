@@ -2,6 +2,13 @@
   "schema_version": 1,
   "editions": [
     {
+      "date": "2026-12-25",
+      "edition": "data_only",
+      "published_at": "2026-12-25T04:31:38+08:00",
+      "item_count": 0,
+      "corrected": false
+    },
+    {
       "date": "2026-12-24",
       "edition": "full",
       "published_at": "2026-12-24T04:34:16+08:00",

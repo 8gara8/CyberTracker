@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "prefilter_sha256": "4d13c88890d20a99cad542683a02c59381dab4e72378caa5b4f6d116983ee58b",
   "candidates": [
     [
@@ -5318,6 +5318,12 @@
       "2026-09-15",
       "cna.credits",
       "AISLE in partnership with Red Hat"
+    ],
+    [
+      "CVE-2026-81752",
+      "2026-12-23",
+      "cna.credits",
+      "CodeAnt AI Security Research Team"
     ],
     [
       "CVE-2026-81755",
@@ -10867,7 +10873,7 @@
       "CVE-2026-126983",
       "2026-12-11",
       "cna.credits",
-      "Red Hat would like to thank Ian Bridges, James Burton, and OpenAI Security Research for reporting this issue."
+      "Red Hat would like to thank Ian Bridges, James Burton, Michail Andreas Michalopoulos, and OpenAI Security Research for reporting this issue."
     ],
     [
       "CVE-2026-127039",
