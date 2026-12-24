@@ -3,9 +3,9 @@
   "editions": [
     {
       "date": "2026-12-25",
-      "edition": "data_only",
-      "published_at": "2026-12-25T04:31:38+08:00",
-      "item_count": 0,
+      "edition": "full",
+      "published_at": "2026-12-25T04:39:16+08:00",
+      "item_count": 8,
       "corrected": false
     },
     {
@@ -6860,7 +6860,8 @@
     "https://cve.org/CVERecord?id=CVE-2026-156441": {
       "first_cited": "2026-12-24",
       "item_ids": [
-        "2026-12-24/cve-2026-156441"
+        "2026-12-24/cve-2026-156441",
+        "2026-12-25/cve-2026-156441"
       ],
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-12-24T04:34:22+08:00",
@@ -6886,7 +6887,8 @@
     "https://cve.org/CVERecord?id=CVE-2026-125615": {
       "first_cited": "2026-12-24",
       "item_ids": [
-        "2026-12-24/cve-2026-125615"
+        "2026-12-24/cve-2026-125615",
+        "2026-12-25/cve-2026-125615"
       ],
       "sha256": "7834fedb6efff6635986d274c5dc8ee3ade56b9580f60da889ddabdebf2db72f",
       "hashed_at": "2026-12-24T04:34:22+08:00",
@@ -6900,7 +6902,9 @@
       "first_cited": "2026-12-24",
       "item_ids": [
         "2026-12-24/cve-2026-125615",
-        "2026-12-24/cve-2026-156441"
+        "2026-12-24/cve-2026-156441",
+        "2026-12-25/cve-2026-125615",
+        "2026-12-25/cve-2026-156441"
       ],
       "sha256": "b360c9e1b991f0360c89a4389eadda863233f623988b24f1f40e275f8c6d0046",
       "hashed_at": "2026-12-24T04:34:21+08:00",
@@ -7013,6 +7017,183 @@
         "result": "ok",
         "http": 200
       }
+    },
+    "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025": {
+      "first_cited": "2026-12-25",
+      "item_ids": [
+        "2026-12-25/vuln-papercut-ng-mf-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks": {
+      "first_cited": "2026-12-25",
+      "item_ids": [
+        "2026-12-25/vuln-papercut-ng-mf-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html": {
+      "first_cited": "2026-12-25",
+      "item_ids": [
+        "2026-12-25/vuln-papercut-ng-mf-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks": {
+      "first_cited": "2026-12-25",
+      "item_ids": [
+        "2026-12-25/cve-2026-125615"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://jpcert.or.jp/at/2026/at260042.html": {
+      "first_cited": "2026-12-25",
+      "item_ids": [
+        "2026-12-25/cve-2026-125615"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days": {
+      "first_cited": "2026-12-25",
+      "item_ids": [
+        "2026-12-25/cve-2026-156441"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049700.html": {
+      "first_cited": "2026-12-25",
+      "item_ids": [
+        "2026-12-25/cve-2026-156441"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers": {
+      "first_cited": "2026-12-25",
+      "item_ids": [
+        "2026-12-25/inc-retail-jp-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181634": {
+      "first_cited": "2026-12-25",
+      "item_ids": [
+        "2026-12-25/inc-technology-tw-2026-12-filings"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://focustaiwan.tw/business/202612240017": {
+      "first_cited": "2026-12-25",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181637": {
+      "first_cited": "2026-12-25",
+      "item_ids": [
+        "2026-12-25/camp-aerospace-defence-us-eu-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe": {
+      "first_cited": "2026-12-25",
+      "item_ids": [
+        "2026-12-25/camp-aerospace-defence-us-eu-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181635": {
+      "first_cited": "2026-12-25",
+      "item_ids": [
+        "2026-12-25/ai-cloudflare-attacks-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html": {
+      "first_cited": "2026-12-25",
+      "item_ids": [
+        "2026-12-25/eco-oss-scanner-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner": {
+      "first_cited": "2026-12-25",
+      "item_ids": [
+        "2026-12-25/eco-oss-scanner-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal": {
+      "first_cited": "2026-12-25",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records": {
+      "first_cited": "2026-12-25",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking": {
+      "first_cited": "2026-12-25",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal": {
+      "first_cited": "2026-12-25",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181626": {
+      "first_cited": "2026-12-25",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off": {
+      "first_cited": "2026-12-25",
+      "item_ids": [
+        "2026-12-25/ai-cloudflare-attacks-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
     }
   }
 }

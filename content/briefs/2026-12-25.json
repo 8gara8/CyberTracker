@@ -1,14 +1,46 @@
 {
   "schema_version": 1,
   "date": "2026-12-25",
-  "edition": "data_only",
-  "generated_at": "2026-12-25T04:31:12+08:00",
-  "published_at": "2026-12-25T04:31:38+08:00",
+  "edition": "full",
+  "generated_at": "2026-12-25T04:50:00+08:00",
+  "published_at": "2026-12-25T04:39:16+08:00",
   "data_only_published_at": "2026-12-25T04:31:38+08:00",
   "late": false,
   "data_cutoff_utc": "2026-12-23",
-  "lead": [],
-  "angle": null,
+  "lead": [
+    {
+      "text": "PaperCut says attackers are exploiting several unpatched flaws in its NG and MF print servers, in attacks it describes as AI-generated.",
+      "item_ids": [
+        "vuln-papercut-ng-mf-2026-12"
+      ],
+      "gap": false
+    },
+    {
+      "text": "CISA's exploited list also gained flaws in Six Apart's Movable Type and Quantum's CatDV Server.",
+      "item_ids": [
+        "cve-2026-125615",
+        "cve-2026-156441"
+      ],
+      "gap": false
+    },
+    {
+      "text": "CISA confirmed exploitation after a median 14.5 days for flaws not already exploited at disclosure, against 21 in 2023–24.",
+      "item_ids": [],
+      "gap": true
+    }
+  ],
+  "angle": {
+    "text": "CISA listed flaws not already exploited a median 14.5 days after disclosure, in the 26 weeks to 23 Dec.",
+    "source_id": null,
+    "metric_path": "window.w26.after_disclosure_median_days",
+    "as_of": "2026-12-23",
+    "counterpoint": "Microsoft says attacker-agent conversations show AI attacks are getting cheaper but \"they're not always going according to plan\", so cheaper attacks need not mean faster exploitation.",
+    "counterpoint_source_ids": [
+      "s19"
+    ],
+    "claim_id": "SB-05",
+    "claim_text": "Exploitation speeds up: at the end of 2027 the whole 80% range of the 26-week median days from disclosure to CISA's exploited list is under 15 days (13 to 22 on 8 Nov 2026; 2023 to 2024: 15 to 36)."
+  },
   "regions": {
     "rows": [
       {
@@ -39,6 +71,7 @@
             "rule_id": "campaign-target",
             "level": "elevated",
             "item_ids": [
+              "camp-aerospace-defence-us-eu-2026-12",
               "camp-artex-chipmakers-us-2026-12"
             ],
             "signal_ids": []
@@ -53,16 +86,28 @@
         "previous_level": "baseline",
         "change": "up",
         "rule_id": "agency-alert",
-        "reason": "ANSSI and CERT-FR emergency alert: Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
-        "item_ids": [],
+        "reason": "ANSSI and CERT-FR emergency alert: Multiple vulnerabilities in PaperCut products (24 December 2026)",
+        "item_ids": [
+          "vuln-papercut-ng-mf-2026-12"
+        ],
         "fired": [
           {
             "rule_id": "agency-alert",
             "level": "high",
-            "item_ids": [],
+            "item_ids": [
+              "vuln-papercut-ng-mf-2026-12"
+            ],
             "signal_ids": [
               "sig-20261225-1"
             ]
+          },
+          {
+            "rule_id": "campaign-target",
+            "level": "elevated",
+            "item_ids": [
+              "camp-aerospace-defence-us-eu-2026-12"
+            ],
+            "signal_ids": []
           }
         ],
         "raised": null
@@ -102,7 +147,7 @@
       }
     ],
     "global": {
-      "item_count": 0
+      "item_count": 5
     },
     "signals": [
       {
@@ -140,12 +185,603 @@
     "metrics_sha256": "8462b27b2e2ffc99d20e4c456557f6829ef497daf4f932f56b68fb4e28a4d5a4",
     "as_of": "2026-12-23"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "cve-2026-125615",
+      "kind": "exploited_flaw",
+      "headline": "Movable Type exploited flaws: JPCERT/CC updates alert, SecurityWeek reports attacks",
+      "summary": "CISA added two Six Apart Movable Type flaws to its exploited list on 23 Dec (US date): an OS command injection, CVE-2026-125615, and CVE-2026-144980. The CVE record says the first needs no login. JPCERT/CC updated its alert on 24 Dec.",
+      "why_it_matters": "A Japanese vendor's flaw is exploited, and JPCERT/CC has updated its alert for Japanese users.",
+      "severity": "high",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "JP",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-125615",
+        "CVE-2026-144980"
+      ],
+      "release_id": null,
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-125615",
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-12-23",
+          "source_id": "s4"
+        },
+        {
+          "cve_id": "CVE-2026-144980",
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-12-23",
+          "source_id": "s4"
+        }
+      ],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s4",
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "first_seen": "2026-12-02",
+      "vendor": {
+        "id": null,
+        "name": "Six Apart",
+        "country": null
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-125615",
+          "date_published": "2026-12-01",
+          "date_updated": "2026-12-24",
+          "assigner": "jpcert",
+          "vendor": {
+            "id": null,
+            "name": "Six Apart",
+            "country": null
+          },
+          "product": "Movable Type",
+          "title": "Six Apart Movable Type OS Command Injection Vulnerability",
+          "cvss": {
+            "score": 9.3,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.74634,
+            "percentile": 0.99518,
+            "date": "2026-12-24"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-23"
+          },
+          "kev": {
+            "date_added": "2026-12-23",
+            "due_date": "2026-12-26",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.23"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-23",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-125615"
+            },
+            {
+              "date": "2026-12-23",
+              "basis": "cert_confirmed",
+              "source_url": "https://cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-25T04:39:16+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-144980",
+          "date_published": "2026-12-23",
+          "date_updated": "2026-12-24",
+          "assigner": "jpcert",
+          "vendor": {
+            "id": null,
+            "name": "Six Apart",
+            "country": null
+          },
+          "product": "Movable Type",
+          "title": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+          "cvss": {
+            "score": 8.7,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.01172,
+            "percentile": 0.69279,
+            "date": "2026-12-24"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "partial",
+            "date": "2026-12-22"
+          },
+          "kev": {
+            "date_added": "2026-12-23",
+            "due_date": "2026-12-26",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.23"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-23",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-144980"
+            },
+            {
+              "date": "2026-12-23",
+              "basis": "cert_confirmed",
+              "source_url": "https://cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-25T04:39:16+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-156441",
+      "kind": "exploited_flaw",
+      "headline": "Quantum CatDV Server flaw lets attackers create admin accounts; CISA lists it",
+      "summary": "CISA added a Quantum CatDV Server flaw to its exploited list on 23 Dec (US date). Its CVE record says a remote attacker can create an account, such as an administrator, because creation is not properly restricted. SecurityWeek reports two CatDV zero-days.",
+      "why_it_matters": "Account creation without a login gives an attacker administrator access to a media-asset server, and CISA set a 26 December fix deadline.",
+      "severity": "high",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-156441"
+      ],
+      "release_id": null,
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-156441",
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-12-23",
+          "source_id": "s4"
+        }
+      ],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s4",
+        "s8",
+        "s9",
+        "s10"
+      ],
+      "first_seen": "2026-12-24",
+      "vendor": {
+        "id": null,
+        "name": "Quantum",
+        "country": null
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-156441",
+          "date_published": "2026-12-21",
+          "date_updated": "2026-12-24",
+          "assigner": "mitre",
+          "vendor": {
+            "id": null,
+            "name": "Quantum",
+            "country": null
+          },
+          "product": "CatDV",
+          "title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+          "cvss": {
+            "score": 9.1,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.01404,
+            "percentile": 0.74183,
+            "date": "2026-12-24"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-21"
+          },
+          "kev": {
+            "date_added": "2026-12-23",
+            "due_date": "2026-12-26",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.23"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-23",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-156441"
+            },
+            {
+              "date": "2026-12-23",
+              "basis": "cert_confirmed",
+              "source_url": "https://cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-25T04:39:16+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-retail-jp-2026-12",
+      "kind": "breach",
+      "headline": "KFC Japan warns up to 17.45 million customers hit via third-party analytics service",
+      "summary": "KFC Japan says hackers breached a third-party cloud analytics service it uses, exposing personal data of KFC app users, BleepingComputer reports.",
+      "why_it_matters": "A breach at a third-party analytics vendor exposed a Japanese consumer brand's customers, showing supplier risk.",
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "JP"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "KFC Japan",
+        "description": "a Japanese fast-food chain",
+        "sector": "retail",
+        "country": "JP",
+        "impact": "Up to 17.45 million app users' personal information exposed",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s11"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s11"
+      ],
+      "first_seen": "2026-12-25",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "vuln-papercut-ng-mf-2026-12",
+      "kind": "critical_flaw",
+      "headline": "PaperCut says unpatched NG and MF flaws are exploited in AI-generated attacks",
+      "summary": "PaperCut says attackers exploit unpatched NG and MF print-server flaws in attacks it calls AI-generated. CERT-FR says a major update is due 29 December.",
+      "why_it_matters": "The vendor's AI description is not independently verified, and no CVE ids exist yet, so exposure cannot be sized.",
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "ai_weapon",
+      "ai_role_secondary": null,
+      "ai_confidence": "reported",
+      "ai_claimant": null,
+      "ai_evidence": [
+        {
+          "source_id": "s2",
+          "quote": "hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers",
+          "from_claimant": false
+        },
+        {
+          "source_id": "s3",
+          "quote": "through what it describes as artificial intelligence (AI)-generated, multi-step attacks",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "independent",
+      "regions": [
+        "US",
+        "EU",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "first_seen": "2026-12-25",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-technology-tw-2026-12-filings",
+      "kind": "breach",
+      "headline": "Three Taiwan-listed firms disclose intrusions in MOPS filings",
+      "summary": "Three Taiwan-listed firms filed MOPS notices on 23 Dec: member data accessed, résumés leaked, and one cleared malware, iThome reports.",
+      "why_it_matters": null,
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "TW"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": null,
+        "description": "three Taiwan-listed firms, per MOPS filings",
+        "sector": "technology",
+        "country": "TW",
+        "impact": "Member, résumé and staff data accessed; one firm cleared malware",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s12"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s12"
+      ],
+      "first_seen": "2026-12-25",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "ai-cloudflare-attacks-global-2026-12",
+      "kind": "ai_capability",
+      "headline": "Cloudflare says incident-response calls rose 3,000% since 1 Dec as AI attacks grow",
+      "summary": "Cloudflare says calls to its incident-response team rose 3,000% since 1 Dec as attackers use AI agents to exploit flaws.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "ai_weapon",
+      "ai_role_secondary": null,
+      "ai_confidence": "claimed",
+      "ai_claimant": "Cloudflare",
+      "ai_evidence": [
+        {
+          "source_id": "s16",
+          "quote": "駭客利用AI代理自動探索及利用漏洞",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "self_reported",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s16",
+        "s24"
+      ],
+      "first_seen": "2026-12-25",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "eco-oss-scanner-global-2026-12",
+      "kind": "ecosystem",
+      "headline": "Anthropic says maintainers fixed 21,337 flaws its AI scanner found",
+      "summary": "Anthropic says maintainers fixed 21,337 of an estimated 85,077 reports from its OSS Scanner since October 2026, roughly a quarter, SecurityWeek says.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "ai_found",
+      "ai_role_secondary": null,
+      "ai_confidence": "claimed",
+      "ai_claimant": "Anthropic",
+      "ai_evidence": [
+        {
+          "source_id": "s18",
+          "quote": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October.",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "self_reported",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s17",
+        "s18"
+      ],
+      "first_seen": "2026-12-25",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": true,
+      "withheld": null
+    },
+    {
+      "id": "camp-aerospace-defence-us-eu-2026-12",
+      "kind": "campaign",
+      "headline": "Hunt.io says AI-driven scanning targeted 130-plus US and European defence suppliers",
+      "summary": "Hunt.io says AI agents and automated testing tools, Hermes and ARTEX, targeted more than 130 US and European aerospace and defence organisations.",
+      "why_it_matters": null,
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "ai_weapon",
+      "ai_role_secondary": null,
+      "ai_confidence": "reported",
+      "ai_claimant": null,
+      "ai_evidence": [
+        {
+          "source_id": "s14",
+          "quote": "駭客利用AI代理及自動化滲透測試框架",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "independent",
+      "regions": [
+        "US",
+        "EU"
+      ],
+      "topics": [
+        "defence_industry"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s14",
+        "s15"
+      ],
+      "first_seen": "2026-12-25",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    }
+  ],
   "actors_seen": [],
   "taiwan_lens": {
-    "analysis": "",
-    "item_ids": [],
-    "source_ids": [],
+    "analysis": "Three Taiwan-listed firms disclosed intrusions through MOPS filings on 23 Dec, and Costco Taiwan said 870 members' records were accessed. No Taiwanese vendor flaw reached CISA's exploited list in today's items. Taiwan's own cases here involve stolen member and staff data, not disruption.",
+    "item_ids": [
+      "inc-technology-tw-2026-12-filings"
+    ],
+    "source_ids": [
+      "s13"
+    ],
     "rows": [
       {
         "row": "gov_infra",
@@ -185,8 +821,11 @@
       }
     ],
     "japan": {
-      "text": null,
-      "item_ids": [],
+      "text": "JPCERT/CC updated its alert on Six Apart's Movable Type flaws, two of them on CISA's exploited list. KFC Japan reported up to 17.45 million app users' data exposed through a third-party service.",
+      "item_ids": [
+        "cve-2026-125615",
+        "inc-retail-jp-2026-12"
+      ],
       "source_ids": []
     },
     "kev_lines": {
@@ -215,50 +854,397 @@
   },
   "week_in_review": null,
   "corrections": [],
-  "elsewhere": [],
-  "epss_movers": [
+  "elsewhere": [
     {
-      "cve_id": "CVE-2026-142383",
-      "score": 0.71915,
-      "delta_7d": 0.6712,
-      "percentile": 0.99451
+      "title": "Casio says a Yotpo breach exposed 1.35 million customer records",
+      "source_id": "s20"
     },
     {
-      "cve_id": "CVE-2026-127507",
-      "score": 0.50645,
-      "delta_7d": 0.49143,
-      "percentile": 0.98977
+      "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+      "source_id": "s21"
     },
     {
-      "cve_id": "CVE-2026-125615",
-      "score": 0.74634,
-      "delta_7d": 0.48221,
-      "percentile": 0.99518
+      "title": "Palo Alto Networks to acquire AI penetration-testing firm Terra Security",
+      "source_id": "s22"
     },
     {
-      "cve_id": "CVE-2026-123007",
-      "score": 0.9065,
-      "delta_7d": 0.4181,
-      "percentile": 0.99808
-    },
-    {
-      "cve_id": "CVE-2017-16651",
-      "score": 0.79515,
-      "delta_7d": 0.40193,
-      "percentile": 0.99619
+      "title": "Portuguese state bank CGD's online banking stays down after cyberattack",
+      "source_id": "s23"
     }
   ],
+  "epss_movers": [],
   "feeds_stale": [],
-  "sources": [],
-  "computed": {
-    "word_count": 457,
-    "reading_minutes": 2,
-    "item_count": 0,
-    "ai_linked": {
-      "linked": 0,
-      "total": 0
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+      "title_en": "Multiple vulnerabilities in PaperCut products (24 December 2026)",
+      "language": "fr",
+      "outlet": "CERT-FR",
+      "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025",
+      "source_type": "government",
+      "published_at": "2026-12-24",
+      "publisher": "anssi",
+      "publisher_name": "ANSSI and CERT-FR",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
     },
-    "source_count": 0,
-    "publisher_count": 0
+    {
+      "id": "s2",
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks",
+      "source_type": "press",
+      "published_at": "2026-12-24T21:02:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s3",
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "source_type": "press",
+      "published_at": "2026-12-25T00:02:00+08:00",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s4",
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CISA",
+      "url": "https://cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "source_type": "government",
+      "published_at": "2026-12-23T20:00:00+08:00",
+      "publisher": "cisa",
+      "publisher_name": "CISA",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s5",
+      "title": "CVE-2026-125615: Movable Type and PowerCMS OS command injection",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-125615",
+      "source_type": "cve_record",
+      "published_at": "2026-12-01",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s6",
+      "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks",
+      "source_type": "press",
+      "published_at": "2026-12-24T20:25:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s7",
+      "title": "注意喚起: Movable Typeにおける複数の脆弱性(CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040)に関する注意喚起 (更新)",
+      "title_en": "Alert: multiple vulnerabilities in Movable Type (updated)",
+      "language": "ja",
+      "outlet": "JPCERT/CC",
+      "url": "https://jpcert.or.jp/at/2026/at260042.html",
+      "source_type": "government",
+      "published_at": "2026-12-24",
+      "publisher": "jpcert",
+      "publisher_name": "JPCERT/CC",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s8",
+      "title": "CVE-2026-156441: Quantum CatDV Server missing authentication",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-156441",
+      "source_type": "cve_record",
+      "published_at": "2026-12-21",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s9",
+      "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days",
+      "source_type": "press",
+      "published_at": "2026-12-24T20:34:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s10",
+      "title": "クアンタムのCatDV Serverにおける重要な機能に対する認証の欠如に関する脆弱性",
+      "title_en": "Missing authentication for a critical function in Quantum CatDV Server",
+      "language": "ja",
+      "outlet": "JVN iPedia",
+      "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049700.html",
+      "source_type": "cve_record",
+      "published_at": "2026-12-24",
+      "publisher": "jvn",
+      "publisher_name": "JVN",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s11",
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers",
+      "source_type": "press",
+      "published_at": "2026-12-24T22:00:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s12",
+      "title": "揚秦、宜鼎、研華揭露資訊系統遭受攻擊",
+      "title_en": "Three Taiwan-listed firms disclose attacks on information systems",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181634",
+      "source_type": "press",
+      "published_at": "2026-12-24T10:13:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s13",
+      "title": "Taiwan Costco says 870 members' records accessed in data breach",
+      "title_en": null,
+      "language": "en",
+      "outlet": "Focus Taiwan (CNA English)",
+      "url": "https://focustaiwan.tw/business/202612240017",
+      "source_type": "press",
+      "published_at": "2026-12-24T20:15:00+08:00",
+      "publisher": "cna",
+      "publisher_name": "中央社 Central News Agency and Focus Taiwan (CNA English)",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s14",
+      "title": "美歐逾130家航太國防供應鏈遭鎖定,駭客透過AI大規模掃描JFrog Artifactory伺服器",
+      "title_en": "More than 130 US and European aerospace and defence supply-chain firms targeted; hackers used AI to scan JFrog Artifactory servers",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181637",
+      "source_type": "press",
+      "published_at": "2026-12-24T10:48:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s15",
+      "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe",
+      "source_type": "press",
+      "published_at": "2026-12-23T21:49:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s16",
+      "title": "Cloudflare揭露AI自動化網攻激增,資安事件應變求助量暴增3,000%",
+      "title_en": "Cloudflare reveals surge in AI-automated attacks; incident-response requests up 3,000%",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181635",
+      "source_type": "press",
+      "published_at": "2026-12-24T10:15:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s17",
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "source_type": "press",
+      "published_at": "2026-12-24T03:36:00+08:00",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s18",
+      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner",
+      "source_type": "press",
+      "published_at": "2026-12-24T14:29:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s19",
+      "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+      "title_en": null,
+      "language": "en",
+      "outlet": "Microsoft Security blog",
+      "url": "https://microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal",
+      "source_type": "research",
+      "published_at": "2026-12-24T06:22:00+08:00",
+      "publisher": "microsoft-threat-intel",
+      "publisher_name": "Microsoft Threat Intelligence",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s20",
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records",
+      "source_type": "press",
+      "published_at": "2026-12-24T04:56:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s21",
+      "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+      "source_type": "press",
+      "published_at": "2026-12-24T23:00:00+08:00",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s22",
+      "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal",
+      "source_type": "press",
+      "published_at": "2026-12-24T16:59:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s23",
+      "title": "葡萄牙國營銀行CGD遭網路攻擊,預防性暫停網銀及App服務已逾兩天,分行臨櫃業務也受波及",
+      "title_en": "Portuguese state bank CGD hit by cyberattack; online banking and app suspended for over two days",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181626",
+      "source_type": "press",
+      "published_at": "2026-12-23T17:33:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s24",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "title_en": null,
+      "language": "en",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
+      "source_type": "press",
+      "published_at": "2026-12-24T00:43:00+08:00",
+      "publisher": "techcrunch",
+      "publisher_name": "TechCrunch",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    }
+  ],
+  "computed": {
+    "word_count": 1094,
+    "reading_minutes": 5,
+    "item_count": 8,
+    "ai_linked": {
+      "linked": 4,
+      "total": 8
+    },
+    "source_count": 24,
+    "publisher_count": 13
   }
 }
