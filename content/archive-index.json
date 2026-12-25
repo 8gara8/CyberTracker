@@ -3,9 +3,9 @@
   "editions": [
     {
       "date": "2026-12-26",
-      "edition": "data_only",
-      "published_at": "2026-12-26T04:31:33+08:00",
-      "item_count": 0,
+      "edition": "full",
+      "published_at": "2026-12-26T04:34:34+08:00",
+      "item_count": 8,
       "corrected": false
     },
     {
@@ -7242,7 +7242,9 @@
     },
     "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking": {
       "first_cited": "2026-12-25",
-      "item_ids": [],
+      "item_ids": [
+        "2026-12-26/pol-cyber-strategy-us-2026-12"
+      ],
       "sha256": null,
       "hashed_at": null,
       "last_check": {
@@ -7285,6 +7287,108 @@
         "result": "ok",
         "http": 200
       }
+    },
+    "https://bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people": {
+      "first_cited": "2026-12-26",
+      "item_ids": [
+        "2026-12-26/inc-health-sg-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux": {
+      "first_cited": "2026-12-26",
+      "item_ids": [
+        "2026-12-26/sc-linux-anacron-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html": {
+      "first_cited": "2026-12-26",
+      "item_ids": [
+        "2026-12-26/sc-linux-anacron-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html": {
+      "first_cited": "2026-12-26",
+      "item_ids": [
+        "2026-12-26/sc-java-adoptium-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://security-next.com/194711": {
+      "first_cited": "2026-12-26",
+      "item_ids": [
+        "2026-12-26/inc-other-jp-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html": {
+      "first_cited": "2026-12-26",
+      "item_ids": [
+        "2026-12-26/inc-finance-us-2026-12-crypto"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html": {
+      "first_cited": "2026-12-26",
+      "item_ids": [
+        "2026-12-26/camp-backdoor-jp-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181673": {
+      "first_cited": "2026-12-26",
+      "item_ids": [
+        "2026-12-26/ai-agent-attacks-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181674": {
+      "first_cited": "2026-12-26",
+      "item_ids": [
+        "2026-12-26/pol-cyber-strategy-us-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-159545": {
+      "first_cited": "2026-12-26",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181677": {
+      "first_cited": "2026-12-26",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181678": {
+      "first_cited": "2026-12-26",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
     }
   }
 }

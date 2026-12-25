@@ -1,14 +1,44 @@
 {
   "schema_version": 1,
   "date": "2026-12-26",
-  "edition": "data_only",
-  "generated_at": "2026-12-26T04:31:15+08:00",
-  "published_at": "2026-12-26T04:31:33+08:00",
+  "edition": "full",
+  "generated_at": "2026-12-26T04:45:00+08:00",
+  "published_at": "2026-12-26T04:34:34+08:00",
   "data_only_published_at": "2026-12-26T04:31:33+08:00",
   "late": false,
   "data_cutoff_utc": "2026-12-24",
-  "lead": [],
-  "angle": null,
+  "lead": [
+    {
+      "text": "NHG Health in Singapore disclosed a breach affecting about 1.1 million people, and the country's health minister indicated that attackers may have used AI tools.",
+      "item_ids": [
+        "inc-health-sg-2026-12"
+      ],
+      "gap": false
+    },
+    {
+      "text": "Google researchers found a backdoor planted a year ago in Debian's anacron package, and a leaked key briefly redirected a Java download listing.",
+      "item_ids": [
+        "sc-linux-anacron-global-2026-12",
+        "sc-java-adoptium-global-2026-12"
+      ],
+      "gap": false
+    },
+    {
+      "text": "CISA confirmed exploitation after a median 14.5 days for flaws not already exploited at disclosure, against 21 in 2023–24.",
+      "item_ids": [],
+      "gap": true
+    }
+  ],
+  "angle": {
+    "text": "39% in the 26 weeks to 24 Dec of recently disclosed flaws on CISA's exploited list were already being exploited when disclosed.",
+    "source_id": null,
+    "metric_path": "window.w26.at_disclosure_share",
+    "as_of": "2026-12-24",
+    "counterpoint": "none found",
+    "counterpoint_source_ids": [],
+    "claim_id": null,
+    "claim_text": null
+  },
   "regions": {
     "rows": [
       {
@@ -109,13 +139,21 @@
             "signal_ids": [
               "sig-20261223-1"
             ]
+          },
+          {
+            "rule_id": "campaign-target",
+            "level": "elevated",
+            "item_ids": [
+              "camp-backdoor-jp-2026-12"
+            ],
+            "signal_ids": []
           }
         ],
         "raised": null
       }
     ],
     "global": {
-      "item_count": 0
+      "item_count": 4
     },
     "signals": [
       {
@@ -153,10 +191,392 @@
     "metrics_sha256": "69b789e244ccb14078e4ddd1b90a56068f4faae84996080be41cd2b6c2183ee4",
     "as_of": "2026-12-24"
   },
-  "items": [],
-  "actors_seen": [],
+  "items": [
+    {
+      "id": "inc-health-sg-2026-12",
+      "kind": "breach",
+      "headline": "NHG Health discloses breach affecting about 1.1 million people in Singapore",
+      "summary": "Singapore's NHG Health disclosed a data breach affecting approximately 1.1 million people, BleepingComputer reports. The country's health minister indicated that threat actors may have used AI tools. It is not yet known how the attackers got in.",
+      "why_it_matters": "If borne out, an official finding of AI-aided intrusion at a health system would bear directly on whether attackers are speeding up.",
+      "severity": "high",
+      "landmark": false,
+      "ai_role": "ai_weapon",
+      "ai_role_secondary": null,
+      "ai_confidence": "reported",
+      "ai_claimant": null,
+      "ai_evidence": [
+        {
+          "source_id": "s1",
+          "quote": "the country's health minister indicating that threat actors may have used AI tools in the attack",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "NHG Health",
+        "description": "Singapore public healthcare group",
+        "sector": "health",
+        "country": "SG",
+        "impact": "About 1.1 million people affected",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s1"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s1"
+      ],
+      "first_seen": "2026-12-26",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "sc-linux-anacron-global-2026-12",
+      "kind": "supply_chain",
+      "headline": "Google finds year-old backdoor in Debian's anacron package",
+      "summary": "Google security researchers disclosed a backdoor inserted into Debian's anacron package in December 2025, affecting versions 2.3-46 through 2.3-53. It lets someone with limited access run a small payload as root. BleepingComputer says Ubuntu and Kali Linux are also affected.",
+      "why_it_matters": "A root backdoor sat in a trusted Linux package for a year, showing how long supply-chain tampering can go unseen.",
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "first_seen": "2026-12-26",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "sc-java-adoptium-global-2026-12",
+      "kind": "supply_chain",
+      "headline": "Leaked Adoptium key signed an altered Temurin 17 download listing",
+      "summary": "A bot account of Eclipse Adoptium pointed the download link for a Linux build of Temurin 17, a free Java kit, at an outside host for just over four minutes. Fresh signatures on the altered listing verify. Whether anyone downloaded it is unknown.",
+      "why_it_matters": "Signed releases protect users only while the signing key stays secret, and this one had leaked.",
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s4"
+      ],
+      "first_seen": "2026-12-26",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-other-jp-2026-12",
+      "kind": "breach",
+      "headline": "Japan's keirin core system hit by cyberattack; races and payments affected",
+      "summary": "Security NEXT reports that servers in the keirin vehicle-information system were attacked, disrupting events and payment processing. Personal data may also have leaked.",
+      "why_it_matters": null,
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "JP"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": null,
+        "description": "Japan's keirin racing core system",
+        "sector": "other",
+        "country": "JP",
+        "impact": "Race operations and payments disrupted; data may have leaked",
+        "disruption": true,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s5"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s5"
+      ],
+      "first_seen": "2026-12-26",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-finance-us-2026-12-crypto",
+      "kind": "breach",
+      "headline": "Coinbase says attackers exploited a deposit bug to take corporate funds",
+      "summary": "Coinbase says attackers exploited a deposit-processing bug to take a small amount of its own cash, and that the bug is patched.",
+      "why_it_matters": null,
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "self_reported",
+      "regions": [
+        "US"
+      ],
+      "topics": [
+        "illicit_finance",
+        "market"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "Coinbase",
+        "description": "US cryptocurrency exchange",
+        "sector": "finance",
+        "country": "US",
+        "impact": "Small amount of corporate cash stolen, per Coinbase",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s6"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s6"
+      ],
+      "first_seen": "2026-12-26",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "ai-agent-attacks-global-2026-12",
+      "kind": "ai_capability",
+      "headline": "Research says attackers delegate attack tasks to AI agents, iThome reports",
+      "summary": "iThome reports research finding attackers letting AI agents decide and run attack tasks, with one agent directing 14 others.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "ai_weapon",
+      "ai_role_secondary": null,
+      "ai_confidence": "claimed",
+      "ai_claimant": "Microsoft",
+      "ai_evidence": [
+        {
+          "source_id": "s8",
+          "quote": "微軟研究發現,駭客已將許多網路攻擊任務交由AI代理人自行判斷及執行",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "self_reported",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s8"
+      ],
+      "first_seen": "2026-12-26",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "camp-backdoor-jp-2026-12",
+      "kind": "campaign",
+      "headline": "Rewritten BLINDINGCAN backdoor tied to Lazarus hit a Japanese machine in November",
+      "summary": "Press reports link a rewritten BLINDINGCAN backdoor to the Lazarus Group; it was found on a machine in Japan in November 2026.",
+      "why_it_matters": null,
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "JP"
+      ],
+      "topics": [],
+      "attribution": [
+        {
+          "attributed_by": "The Hacker News",
+          "basis": "media",
+          "actor_name_as_used": "Lazarus Group",
+          "sponsor_claimed": null,
+          "nexus": "unknown",
+          "confidence_text": null,
+          "confidence_level": "unstated",
+          "date": "2026-12-25",
+          "source_id": "s7"
+        }
+      ],
+      "actor_nexus": "unknown",
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s7"
+      ],
+      "first_seen": "2026-12-26",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "pol-cyber-strategy-us-2026-12",
+      "kind": "policy",
+      "headline": "US 2026 cyber strategy puts AI and private firms into offensive operations",
+      "summary": "iThome reports the US Department of War's 2026 Cyber Strategy will speed use of superintelligence in cyber operations and let private firms join them.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "US"
+      ],
+      "topics": [
+        "government"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s9",
+        "s10"
+      ],
+      "first_seen": "2026-12-26",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    }
+  ],
+  "actors_seen": [
+    {
+      "name": "Lazarus Group",
+      "actor_id": "lazarus",
+      "nexus": "unknown",
+      "item_ids": [
+        "camp-backdoor-jp-2026-12"
+      ],
+      "cross_link": null
+    }
+  ],
   "taiwan_lens": {
-    "analysis": "",
+    "analysis": "No fresh Taiwan-relevant development today; the rows below still apply.",
     "item_ids": [],
     "source_ids": [],
     "rows": [
@@ -168,9 +588,11 @@
       },
       {
         "row": "home_vendors",
-        "text": null,
+        "text": "Public exploits are reported for new D-Link router flaws, including a DIR-X3000Z flaw rated 8.7. No source reports exploitation.",
         "item_ids": [],
-        "source_ids": []
+        "source_ids": [
+          "s11"
+        ]
       },
       {
         "row": "chips_defence",
@@ -198,8 +620,11 @@
       }
     ],
     "japan": {
-      "text": null,
-      "item_ids": [],
+      "text": "Security NEXT reports a keirin core-system intrusion that disrupted races and payments. The Hacker News says a rewritten Lazarus-linked backdoor hit one Japanese machine in November.",
+      "item_ids": [
+        "inc-other-jp-2026-12",
+        "camp-backdoor-jp-2026-12"
+      ],
       "source_ids": []
     },
     "kev_lines": {
@@ -228,50 +653,224 @@
   },
   "week_in_review": null,
   "corrections": [],
-  "elsewhere": [],
-  "epss_movers": [
+  "elsewhere": [
     {
-      "cve_id": "CVE-2026-125615",
-      "score": 0.8246,
-      "delta_7d": 0.56047,
-      "percentile": 0.99676
+      "title": "PaperCut says servers patched under its 10 Dec notice need a further upgrade after AI-chained attacks",
+      "source_id": "s12"
     },
     {
-      "cve_id": "CVE-2026-127507",
-      "score": 0.50645,
-      "delta_7d": 0.44162,
-      "percentile": 0.98977
-    },
-    {
-      "cve_id": "CVE-2026-123007",
-      "score": 0.9065,
-      "delta_7d": 0.4181,
-      "percentile": 0.99808
-    },
-    {
-      "cve_id": "CVE-2017-16651",
-      "score": 0.79515,
-      "delta_7d": 0.40193,
-      "percentile": 0.99619
-    },
-    {
-      "cve_id": "CVE-2026-120705",
-      "score": 0.71814,
-      "delta_7d": 0.32128,
-      "percentile": 0.9945
+      "title": "Google DeepMind describes layered AI oversight it says cuts attack success to a quarter",
+      "source_id": "s13"
     }
   ],
+  "epss_movers": [],
   "feeds_stale": [],
-  "sources": [],
-  "computed": {
-    "word_count": 456,
-    "reading_minutes": 2,
-    "item_count": 0,
-    "ai_linked": {
-      "linked": 0,
-      "total": 0
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people",
+      "source_type": "press",
+      "published_at": "2026-12-25T04:35:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
     },
-    "source_count": 0,
-    "publisher_count": 0
+    {
+      "id": "s2",
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux",
+      "source_type": "press",
+      "published_at": "2026-12-25T23:21:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s3",
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "source_type": "press",
+      "published_at": "2026-12-25T13:46:00+08:00",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s4",
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "source_type": "press",
+      "published_at": "2026-12-25T14:09:00+08:00",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s5",
+      "title": "競輪基幹システムで侵害 - 開催や決済に影響、情報流出のおそれも",
+      "title_en": "Keirin core system breached; events and payments affected, data may have leaked",
+      "language": "ja",
+      "outlet": "Security NEXT",
+      "url": "https://security-next.com/194711",
+      "source_type": "press",
+      "published_at": "2026-12-25T09:50:00+08:00",
+      "publisher": "security-next",
+      "publisher_name": "Security NEXT",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s6",
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "source_type": "press",
+      "published_at": "2026-12-26T01:19:00+08:00",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s7",
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "source_type": "press",
+      "published_at": "2026-12-25T18:01:00+08:00",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s8",
+      "title": "微軟揭露AI代理人網攻手法,5天網攻推論成本僅30美元",
+      "title_en": "Microsoft discloses how attackers use AI agents; five days of attack inference costs only 30 dollars",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome 資安",
+      "url": "https://ithome.com.tw/news/181673",
+      "source_type": "press",
+      "published_at": "2026-12-25T12:55:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s9",
+      "title": "美國公布2026年網路戰略,將借助超級智慧以及民間企業強化網路作戰",
+      "title_en": "US publishes 2026 cyber strategy, will use superintelligence and private firms to strengthen cyber operations",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome 資安",
+      "url": "https://ithome.com.tw/news/181674",
+      "source_type": "press",
+      "published_at": "2026-12-25T13:00:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s10",
+      "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+      "source_type": "press",
+      "published_at": "2026-12-24T23:00:00+08:00",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s11",
+      "title": "D-Link DIR-X3000Z BusyBox backup urldecode algorithmic complexity",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-159545",
+      "source_type": "cve_record",
+      "published_at": "2026-12-25",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s12",
+      "title": "駭客利用AI串連多個漏洞攻擊PaperCut列印管理系統,原廠籲立即封鎖外部存取",
+      "title_en": "Hackers use AI to chain flaws against PaperCut print servers; vendor urges blocking external access",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome 資安",
+      "url": "https://ithome.com.tw/news/181677",
+      "source_type": "press",
+      "published_at": "2026-12-25T17:08:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s13",
+      "title": "Google公布AI代理人行為的多層次監督架構,攻擊成功率降至原本的四分之一",
+      "title_en": "Google publishes layered oversight for AI agent behaviour, cutting attack success to a quarter",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome 資安",
+      "url": "https://ithome.com.tw/news/181678",
+      "source_type": "press",
+      "published_at": "2026-12-25T17:01:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    }
+  ],
+  "computed": {
+    "word_count": 1004,
+    "reading_minutes": 5,
+    "item_count": 8,
+    "ai_linked": {
+      "linked": 2,
+      "total": 8
+    },
+    "source_count": 13,
+    "publisher_count": 6
   }
 }
