@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "prefilter_sha256": "4d13c88890d20a99cad542683a02c59381dab4e72378caa5b4f6d116983ee58b",
   "candidates": [
     [
@@ -15284,6 +15284,12 @@
       "2026-12-22",
       "cna.credits",
       "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-159259",
+      "2026-12-24",
+      "cna.credits",
+      "Claude Opus 5.6"
     ]
   ]
 }
