@@ -3,9 +3,9 @@
   "editions": [
     {
       "date": "2026-12-27",
-      "edition": "data_only",
-      "published_at": "2026-12-27T04:31:35+08:00",
-      "item_count": 0,
+      "edition": "full",
+      "published_at": "2026-12-27T04:32:45+08:00",
+      "item_count": 3,
       "corrected": false
     },
     {
@@ -7444,6 +7444,40 @@
         "result": "ok",
         "http": 200
       }
+    },
+    "https://bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack": {
+      "first_cited": "2026-12-27",
+      "item_ids": [
+        "2026-12-27/inc-health-us-2026-12-ai"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html": {
+      "first_cited": "2026-12-27",
+      "item_ids": [
+        "2026-12-27/inc-finance-it-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html": {
+      "first_cited": "2026-12-27",
+      "item_ids": [
+        "2026-12-27/pol-fraud-takedown-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html": {
+      "first_cited": "2026-12-27",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
     }
   }
 }

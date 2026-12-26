@@ -1,14 +1,43 @@
 {
   "schema_version": 1,
   "date": "2026-12-27",
-  "edition": "data_only",
-  "generated_at": "2026-12-27T04:31:18+08:00",
-  "published_at": "2026-12-27T04:31:35+08:00",
+  "edition": "full",
+  "generated_at": "2026-12-27T04:50:00+08:00",
+  "published_at": "2026-12-27T04:32:45+08:00",
   "data_only_published_at": "2026-12-27T04:31:35+08:00",
   "late": false,
   "data_cutoff_utc": "2026-12-25",
-  "lead": [],
-  "angle": null,
+  "lead": [
+    {
+      "text": "BleepingComputer reports that Orlando Health's disruption was caused by an AI-powered ARTEX cyberattack.",
+      "item_ids": [
+        "inc-health-us-2026-12-ai"
+      ],
+      "gap": false
+    },
+    {
+      "text": "Italian payments group Nexi disclosed a breach that exposed card data from about 42,000 transactions.",
+      "item_ids": [
+        "inc-finance-it-2026-12"
+      ],
+      "gap": false
+    },
+    {
+      "text": "CISA confirmed exploitation after a median 14.5 days for flaws not already exploited at disclosure, against 21 in 2023–24.",
+      "item_ids": [],
+      "gap": true
+    }
+  ],
+  "angle": {
+    "text": "Already exploited when disclosed: 39% of recently disclosed flaws on CISA's list in the 26 weeks to 25 Dec.",
+    "source_id": null,
+    "metric_path": "window.w26.at_disclosure_share",
+    "as_of": "2026-12-25",
+    "counterpoint": "none found",
+    "counterpoint_source_ids": [],
+    "claim_id": null,
+    "claim_text": null
+  },
   "regions": {
     "rows": [
       {
@@ -123,7 +152,7 @@
       }
     ],
     "global": {
-      "item_count": 0
+      "item_count": 1
     },
     "signals": [
       {
@@ -161,10 +190,159 @@
     "metrics_sha256": "0f833c03fe20abc70002d11b1a19d39de271b8b2a0378148b3c2ada92bc1c2ac",
     "as_of": "2026-12-25"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "inc-health-us-2026-12-ai",
+      "kind": "breach",
+      "headline": "Orlando Health outage blamed on AI-powered ARTEX attack, BleepingComputer reports",
+      "summary": "BleepingComputer reports that Orlando Health confirmed its recent disruptions came from an ARTEX attack described as AI-powered, which forced IT systems offline. We could not open the article, so the scope and who is behind it are not known here.",
+      "why_it_matters": "A hospital outage tied to an AI attack framework would be a rare case of AI-assisted attack disrupting patient care.",
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "ai_weapon",
+      "ai_role_secondary": null,
+      "ai_confidence": "reported",
+      "ai_claimant": null,
+      "ai_evidence": [
+        {
+          "source_id": "s1",
+          "quote": "Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "independent",
+      "regions": [
+        "US"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "Orlando Health",
+        "description": "a Florida healthcare system",
+        "sector": "health",
+        "country": "US",
+        "impact": "IT systems taken offline; services disrupted",
+        "disruption": true,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s1"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s1"
+      ],
+      "first_seen": "2026-12-27",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-finance-it-2026-12",
+      "kind": "breach",
+      "headline": "Nexi says attackers took card data from about 42,000 transactions",
+      "summary": "The Hacker News reports that Italian payments group Nexi disclosed unauthorised access, detected on 10 December 2026. Attackers took payment transaction data from a limited number of customers, including some card verification values. Who is responsible is unknown.",
+      "why_it_matters": "Payment processors hold card data for many merchants, so one breach can reach customers far beyond the company itself.",
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "EU"
+      ],
+      "topics": [
+        "illicit_finance"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "Nexi",
+        "description": "an Italian payments group",
+        "sector": "finance",
+        "country": "IT",
+        "impact": "card data from about 42,000 transactions exposed",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s2"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s2"
+      ],
+      "first_seen": "2026-12-27",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "pol-fraud-takedown-global-2026-12",
+      "kind": "policy",
+      "headline": "INTERPOL-led operation seizes about $142 million and identifies 5,760 suspects",
+      "summary": "The Hacker News reports that Operation HAECHI-VII, run from July to November 2026, identified 5,760 suspects and seized about $142 million in assets in a global push against cyber-enabled financial crime.",
+      "why_it_matters": "It shows law enforcement can act on fraud at scale, though the report does not say whether AI was involved.",
+      "severity": null,
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [
+        "illicit_finance"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s3"
+      ],
+      "first_seen": "2026-12-27",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    }
+  ],
   "actors_seen": [],
   "taiwan_lens": {
-    "analysis": "",
+    "analysis": "No fresh Taiwan-relevant development today; the rows below still apply.",
     "item_ids": [],
     "source_ids": [],
     "rows": [
@@ -236,50 +414,85 @@
   },
   "week_in_review": null,
   "corrections": [],
-  "elsewhere": [],
-  "epss_movers": [
+  "elsewhere": [
     {
-      "cve_id": "CVE-2026-123890",
-      "score": 0.74637,
-      "delta_7d": 0.60849,
-      "percentile": 0.99517
-    },
-    {
-      "cve_id": "CVE-2024-37152",
-      "score": 0.80107,
-      "delta_7d": 0.60096,
-      "percentile": 0.99627
-    },
-    {
-      "cve_id": "CVE-2026-125615",
-      "score": 0.8246,
-      "delta_7d": 0.56047,
-      "percentile": 0.99675
-    },
-    {
-      "cve_id": "CVE-2026-127507",
-      "score": 0.50645,
-      "delta_7d": 0.43337,
-      "percentile": 0.98975
-    },
-    {
-      "cve_id": "CVE-2026-123007",
-      "score": 0.9065,
-      "delta_7d": 0.4181,
-      "percentile": 0.99806
+      "title": "WebRTC skimmer may have stolen card data from more than 32,000 Supré customers",
+      "source_id": "s4"
     }
   ],
+  "epss_movers": [],
   "feeds_stale": [],
-  "sources": [],
-  "computed": {
-    "word_count": 456,
-    "reading_minutes": 2,
-    "item_count": 0,
-    "ai_linked": {
-      "linked": 0,
-      "total": 0
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack",
+      "source_type": "press",
+      "published_at": "2026-12-27T00:49:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
     },
-    "source_count": 0,
-    "publisher_count": 0
+    {
+      "id": "s2",
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "source_type": "press",
+      "published_at": "2026-12-26T16:47:00+08:00",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s3",
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "source_type": "press",
+      "published_at": "2026-12-26T06:10:00+08:00",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s4",
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "source_type": "press",
+      "published_at": "2026-12-26T14:46:00+08:00",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    }
+  ],
+  "computed": {
+    "word_count": 742,
+    "reading_minutes": 4,
+    "item_count": 3,
+    "ai_linked": {
+      "linked": 1,
+      "total": 3
+    },
+    "source_count": 4,
+    "publisher_count": 2
   }
 }
