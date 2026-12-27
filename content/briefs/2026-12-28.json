@@ -1,14 +1,45 @@
 {
   "schema_version": 1,
   "date": "2026-12-28",
-  "edition": "data_only",
-  "generated_at": "2026-12-28T04:31:03+08:00",
-  "published_at": "2026-12-28T04:31:21+08:00",
+  "edition": "full",
+  "generated_at": "2026-12-28T04:40:00+08:00",
+  "published_at": "2026-12-28T04:33:39+08:00",
   "data_only_published_at": "2026-12-28T04:31:21+08:00",
   "late": false,
   "data_cutoff_utc": "2026-12-26",
-  "lead": [],
-  "angle": null,
+  "lead": [
+    {
+      "text": "Vodafone says a cyberattack on 22 December exposed limited customer information, TechCrunch reports.",
+      "item_ids": [
+        "inc-telecom-gb-2026-12"
+      ],
+      "gap": false
+    },
+    {
+      "text": "TechCrunch reports that crypto hacks were reportedly powered by AI and social engineering.",
+      "item_ids": [
+        "camp-crypto-theft-global-2026-12"
+      ],
+      "gap": false
+    },
+    {
+      "text": "CISA confirmed exploitation after a median 14.5 days for flaws not already exploited at disclosure, against 21 in 2023–24.",
+      "item_ids": [],
+      "gap": true
+    }
+  ],
+  "angle": {
+    "text": "Share of CISA-listed flaws already exploited at disclosure: 39%, 26 weeks to 26 Dec.",
+    "source_id": null,
+    "metric_path": "window.w26.at_disclosure_share",
+    "as_of": "2026-12-26",
+    "counterpoint": "Today's two lead stories name no exploited flaw, so they say nothing about how fast exploitation follows disclosure.",
+    "counterpoint_source_ids": [
+      "s1"
+    ],
+    "claim_id": null,
+    "claim_text": null
+  },
   "regions": {
     "rows": [
       {
@@ -123,7 +154,7 @@
       }
     ],
     "global": {
-      "item_count": 0
+      "item_count": 5
     },
     "signals": [
       {
@@ -161,11 +192,359 @@
     "metrics_sha256": "e07651727ae376853624fca54f8e96e55e22ca2b36b9e272ef4e793962c0792d",
     "as_of": "2026-12-26"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "inc-telecom-gb-2026-12",
+      "kind": "breach",
+      "headline": "Vodafone says attacker reached limited customer data; bank details may be included",
+      "summary": "Vodafone says an unauthorised third party accessed limited information about some customers in an attack on 22 December, TechCrunch reports. BleepingComputer reports bank account details and partial card data may be exposed for fewer than 25,000 UK customers.",
+      "why_it_matters": "Carriers hold identity and payment data, yet neither source names an attacker, a flaw or any AI role.",
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [
+        "telecom"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "Vodafone",
+        "description": "a UK mobile carrier",
+        "sector": "telecom",
+        "country": "GB",
+        "impact": "Fewer than 25,000 UK customers' details exposed",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s1",
+          "s2"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "first_seen": "2026-12-28",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "camp-crypto-theft-global-2026-12",
+      "kind": "campaign",
+      "headline": "Crypto hacks reportedly powered by AI and social engineering, TechCrunch says",
+      "summary": "TechCrunch reports that crypto hacks were reportedly powered by AI and social engineering. It says hackers had reportedly compromised the computers of at least five workers at a crypto exchange.",
+      "why_it_matters": "If accurate, it shows AI helping attackers target people, not software flaws, which the Gap figures cannot capture.",
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "ai_weapon",
+      "ai_role_secondary": null,
+      "ai_confidence": "reported",
+      "ai_claimant": null,
+      "ai_evidence": [
+        {
+          "source_id": "s3",
+          "quote": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "independent",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [
+        "illicit_finance"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s3"
+      ],
+      "first_seen": "2026-12-28",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-160176",
+      "kind": "critical_flaw",
+      "headline": "Three new D-Link camera flaws have public exploits; no D-Link advisory seen",
+      "summary": "Three new CVE records cover flaws in D-Link DCS-6501LH and DCS-1100/DCS-1130L cameras. One allows OS command injection and is scored at the maximum by its CVE assigner. The records say exploits are public. No D-Link advisory was in the sources reviewed.",
+      "why_it_matters": "Public exploits on a Taiwanese vendor's cameras are a risk, but D-Link has not confirmed the flaws and no exploitation is reported.",
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "TW",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-160176",
+        "CVE-2026-160175",
+        "CVE-2026-160174"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": true,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "first_seen": "2026-12-28",
+      "vendor": {
+        "id": "d-link",
+        "name": "D-Link",
+        "country": "TW"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-160176",
+          "date_published": "2026-12-27",
+          "date_updated": "2026-12-27",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DCS-6501LH",
+          "title": "D-Link DCS-6501LH aoni_ipc mydlink_set_hostname os command injection",
+          "cvss": {
+            "score": 10,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+            "scorer": "cna"
+          },
+          "epss": null,
+          "ssvc": null,
+          "kev": null,
+          "credits": [
+            "qsc19995 (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-28T04:33:39+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-160175",
+          "date_published": "2026-12-27",
+          "date_updated": "2026-12-27",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DCS-6501LH",
+          "title": "D-Link DCS-6501LH mydlink Local-View Server rec missing authentication",
+          "cvss": {
+            "score": 6.9,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P",
+            "scorer": "cna"
+          },
+          "epss": null,
+          "ssvc": null,
+          "kev": null,
+          "credits": [
+            "qsc19995 (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-28T04:33:39+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-160174",
+          "date_published": "2026-12-27",
+          "date_updated": "2026-12-27",
+          "assigner": "VulDB",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DCS-1100",
+          "title": "D-Link DCS-1100/DCS-1130L mydlink Cloud Agent signalc certificate validation",
+          "cvss": {
+            "score": 6.3,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P",
+            "scorer": "cna"
+          },
+          "epss": null,
+          "ssvc": null,
+          "kev": null,
+          "credits": [
+            "qsc19995 (VulDB User)"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-28T04:33:39+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "yes",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-telecom-ca-2026-12",
+      "kind": "breach",
+      "headline": "Rogers warns customers of a breach of an internal customer-information system",
+      "summary": "BleepingComputer reports Rogers is warning internet and TV customers after attackers accessed an internal system holding customer information.",
+      "why_it_matters": null,
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [
+        "telecom"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "Rogers Communications",
+        "description": "a Canadian telecom provider",
+        "sector": "telecom",
+        "country": "CA",
+        "impact": "Internal customer-information system accessed",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s7"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s7"
+      ],
+      "first_seen": "2026-12-28",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "ai-gemini-crypto-guardrails-global-2026-12",
+      "kind": "ai_capability",
+      "headline": "Google says Gemini models will refuse requests to weaken widely used cryptography",
+      "summary": "Google says it is adding safeguards so Gemini models, starting with Carbon and Neon, refuse requests to weaken widely used cryptography.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "self_reported",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s8"
+      ],
+      "first_seen": "2026-12-28",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    }
+  ],
   "actors_seen": [],
   "taiwan_lens": {
-    "analysis": "",
-    "item_ids": [],
+    "analysis": "D-Link, a Taiwanese vendor, has three new camera flaws with public exploits, and no D-Link advisory appears in the sources reviewed. Nothing else in today's items names Taiwan.",
+    "item_ids": [
+      "cve-2026-160176"
+    ],
     "source_ids": [],
     "rows": [
       {
@@ -176,8 +555,10 @@
       },
       {
         "row": "home_vendors",
-        "text": null,
-        "item_ids": [],
+        "text": "Three D-Link camera CVE records report public exploits; exploitation in the wild is not reported.",
+        "item_ids": [
+          "cve-2026-160176"
+        ],
         "source_ids": []
       },
       {
@@ -206,9 +587,11 @@
       }
     ],
     "japan": {
-      "text": null,
+      "text": "Japan's Digital Agency says Mynaportal data of possibly 300,000 people could have been exposed, and Japan Post Bank took its remittance site offline, TechCrunch reports.",
       "item_ids": [],
-      "source_ids": []
+      "source_ids": [
+        "s9"
+      ]
     },
     "kev_lines": {
       "tw": {
@@ -234,52 +617,243 @@
       "claim_text": "AI flaw-finding keeps scaling beyond Anthropic: at the end of 2027 the 13-week count of AI-credited flaws excluding Anthropic is at least 450 (224 in the 13 weeks to 8 Nov 2026)."
     }
   },
-  "week_in_review": null,
+  "week_in_review": {
+    "text": "The week bore mostly on the second question. CISA's exploited list gained flaws in Movable Type, Quantum CatDV, Mitel, Acronis, ServiceNow, Apple and Barracuda products. Several incident reports pointed to AI-assisted attacks, but those links rest on press or vendor claims. On the Gap, CISA confirmed exploitation after a median 14.5 days for flaws not already exploited at disclosure, against 21 in 2023–24, as of 26 Dec. Whether defenders patch faster is still not publicly measurable.",
+    "strongest_against": {
+      "text": "Many AI-attack claims rest on suspicion. TechCrunch's regional round-up says Singapore's health minister said AI may have been involved, with involvement yet to be confirmed, and Korean authorities called theirs suspected.",
+      "claim_id": null,
+      "source_ids": [
+        "s9"
+      ]
+    },
+    "from": "2026-12-21",
+    "to": "2026-12-27",
+    "table": [
+      {
+        "claim_id": "SB-01",
+        "text": "AI-credited flaws reach CISA's exploited list no more often than other flaws.",
+        "status": "open",
+        "zone": "no_reading",
+        "reading_text": null,
+        "reading_as_of": null
+      },
+      {
+        "claim_id": "SB-02",
+        "text": "By the end of 2028, AI-powered malware is used in a ransomware attack on UK critical national infrastructure, as the UK government or the NCSC publicly confirms.",
+        "status": "open",
+        "zone": "no_reading",
+        "reading_text": null,
+        "reading_as_of": null
+      },
+      {
+        "claim_id": "SB-03",
+        "text": "The flood of new flaws is lasting, not a passing wave: at the end of 2028 the 13-week count of new CVE records is still at least 300% above (4 times) its 2023 to 2024 average (+432.6% on 8 Nov 2026).",
+        "status": "open",
+        "zone": "support",
+        "reading_text": "+538.6%",
+        "reading_as_of": "2026-12-26"
+      },
+      {
+        "claim_id": "SB-04",
+        "text": "AI flaw-finding keeps scaling beyond Anthropic: at the end of 2027 the 13-week count of AI-credited flaws excluding Anthropic is at least 450 (224 in the 13 weeks to 8 Nov 2026).",
+        "status": "open",
+        "zone": "support",
+        "reading_text": "589",
+        "reading_as_of": "2026-12-26"
+      },
+      {
+        "claim_id": "SB-05",
+        "text": "Exploitation speeds up: at the end of 2027 the whole 80% range of the 26-week median days from disclosure to CISA's exploited list is under 15 days (13 to 22 on 8 Nov 2026; 2023 to 2024: 15 to 36).",
+        "status": "open",
+        "zone": "between",
+        "reading_text": "14.5 (80% range 10 to 19)",
+        "reading_as_of": "2026-12-26"
+      },
+      {
+        "claim_id": "SB-06",
+        "text": "AI agents prove hard to control: by the end of 2028 an authority in the US, UK, EU, Japan or Taiwan reports a new case of an AI agent causing a breach without its owner's consent.",
+        "status": "open",
+        "zone": "no_reading",
+        "reading_text": null,
+        "reading_as_of": null
+      },
+      {
+        "claim_id": "SB-07",
+        "text": "Unpatched holes get exploited more: Verizon's 2028 Data Breach Investigations Report puts exploited vulnerabilities above 31% of breaches with a known way in (2026 report: 31%).",
+        "status": "open",
+        "zone": "no_reading",
+        "reading_text": null,
+        "reading_as_of": null
+      },
+      {
+        "claim_id": "SB-08",
+        "text": "Geopolitics turns AI flaw-finding into a state weapon: by the end of 2028 the US, UK, Japan, Taiwan, the EU or an EU state blames a foreign state for a new intrusion using AI to find or exploit flaws.",
+        "status": "open",
+        "zone": "no_reading",
+        "reading_text": null,
+        "reading_as_of": null
+      }
+    ]
+  },
   "corrections": [],
-  "elsewhere": [],
-  "epss_movers": [
+  "elsewhere": [
     {
-      "cve_id": "CVE-2026-123890",
-      "score": 0.74637,
-      "delta_7d": 0.60849,
-      "percentile": 0.99517
+      "title": "Caixin reports AI-assisted attacks on more than 50 Chinese third-party payment firms",
+      "source_id": "s9"
     },
     {
-      "cve_id": "CVE-2024-37152",
-      "score": 0.80107,
-      "delta_7d": 0.60096,
-      "percentile": 0.99627
-    },
-    {
-      "cve_id": "CVE-2026-125615",
-      "score": 0.8246,
-      "delta_7d": 0.56047,
-      "percentile": 0.99675
-    },
-    {
-      "cve_id": "CVE-2026-127507",
-      "score": 0.50645,
-      "delta_7d": 0.43337,
-      "percentile": 0.98976
-    },
-    {
-      "cve_id": "CVE-2026-123007",
-      "score": 0.9065,
-      "delta_7d": 0.4181,
-      "percentile": 0.99806
+      "title": "South Korean customs reports suspected AI-linked breach of about 860,000 travelers' data",
+      "source_id": "s9"
     }
   ],
+  "epss_movers": [],
   "feeds_stale": [],
-  "sources": [],
-  "computed": {
-    "word_count": 456,
-    "reading_minutes": 2,
-    "item_count": 0,
-    "ai_linked": {
-      "linked": 0,
-      "total": 0
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+      "title_en": null,
+      "language": "en",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers",
+      "source_type": "press",
+      "published_at": "2026-12-28T01:18:00+08:00",
+      "publisher": "techcrunch",
+      "publisher_name": "TechCrunch",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
     },
-    "source_count": 0,
-    "publisher_count": 0
+    {
+      "id": "s2",
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers",
+      "source_type": "press",
+      "published_at": "2026-12-28T00:40:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s3",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "title_en": null,
+      "language": "en",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "source_type": "press",
+      "published_at": "2026-12-27T05:30:00+08:00",
+      "publisher": "techcrunch",
+      "publisher_name": "TechCrunch",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s4",
+      "title": "CVE-2026-160176 D-Link DCS-6501LH aoni_ipc mydlink_set_hostname os command injection",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-160176",
+      "source_type": "cve_record",
+      "published_at": "2026-12-27",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s5",
+      "title": "CVE-2026-160175 D-Link DCS-6501LH mydlink Local-View Server rec missing authentication",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-160175",
+      "source_type": "cve_record",
+      "published_at": "2026-12-27",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s6",
+      "title": "CVE-2026-160174 D-Link DCS-1100/DCS-1130L mydlink Cloud Agent signalc certificate validation",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-160174",
+      "source_type": "cve_record",
+      "published_at": "2026-12-27",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s7",
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers",
+      "source_type": "press",
+      "published_at": "2026-12-27T23:37:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s8",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "title_en": null,
+      "language": "en",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "source_type": "press",
+      "published_at": "2026-12-28T03:32:00+08:00",
+      "publisher": "techcrunch",
+      "publisher_name": "TechCrunch",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s9",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "title_en": null,
+      "language": "en",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+      "source_type": "press",
+      "published_at": "2026-12-28T01:00:00+08:00",
+      "publisher": "techcrunch",
+      "publisher_name": "TechCrunch",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    }
+  ],
+  "computed": {
+    "word_count": 888,
+    "reading_minutes": 4,
+    "item_count": 5,
+    "ai_linked": {
+      "linked": 1,
+      "total": 5
+    },
+    "source_count": 9,
+    "publisher_count": 3
   }
 }
