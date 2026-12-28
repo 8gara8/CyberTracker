@@ -1,14 +1,55 @@
 {
   "schema_version": 1,
   "date": "2026-12-29",
-  "edition": "data_only",
-  "generated_at": "2026-12-29T04:30:40+08:00",
-  "published_at": "2026-12-29T04:31:00+08:00",
+  "edition": "partial",
+  "generated_at": "2026-12-29T04:52:00+08:00",
+  "published_at": "2026-12-29T04:34:39+08:00",
   "data_only_published_at": "2026-12-29T04:31:00+08:00",
   "late": false,
   "data_cutoff_utc": "2026-12-27",
-  "lead": [],
-  "angle": null,
+  "lead": [
+    {
+      "text": "SecurityWeek reports that PaperCut zero-days are being exploited in AI-assisted attacks.",
+      "item_ids": [
+        "vuln-papercut-ng-mf-2026-12-patch"
+      ],
+      "gap": false
+    },
+    {
+      "text": "CISA added three flaws to its exploited list on 28 December, US date.",
+      "item_ids": [
+        "cve-2026-139968"
+      ],
+      "gap": false
+    },
+    {
+      "text": "Exploitation of three Trellix HX flaws is reported in Europe, though CISA had not listed them.",
+      "item_ids": [
+        "cve-2026-13403"
+      ],
+      "gap": false
+    },
+    {
+      "text": "Springer Nature and Blackboard both suffered disruptive cyberattacks.",
+      "item_ids": [
+        "inc-media-global-2026-12",
+        "inc-education-global-2026-12"
+      ],
+      "gap": false
+    }
+  ],
+  "angle": {
+    "text": "39% of recently disclosed flaws on CISA's list were already exploited at disclosure, over the past 26 weeks.",
+    "source_id": null,
+    "metric_path": "window.w26.at_disclosure_share",
+    "as_of": "2026-12-27",
+    "counterpoint": "Exploitation of the Trellix flaws is reported in Europe before CISA lists them, so CISA-based shares can understate exploitation.",
+    "counterpoint_source_ids": [
+      "s3"
+    ],
+    "claim_id": null,
+    "claim_text": null
+  },
   "regions": {
     "rows": [
       {
@@ -121,7 +162,7 @@
       }
     ],
     "global": {
-      "item_count": 0
+      "item_count": 6
     },
     "signals": [
       {
@@ -159,12 +200,630 @@
     "metrics_sha256": "2de747520eca123f0e2c90da846cf510aa09ddd686760c5fb23e3976e767db8b",
     "as_of": "2026-12-27"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "cve-2026-139968",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists exploited Movable Type, SonicWall SMA1000 and Rocket Software flaws",
+      "summary": "CISA added three flaws to its exploited list on 28 December (US date): a Six Apart Movable Type code injection, a SonicWall SMA1000 authentication bypass, and a Rocket Software Rocket Terminal Emulator missing-authentication flaw.",
+      "why_it_matters": "SonicWall's SMA1000 is a remote-access appliance, so an authentication bypass there can open a route into internal networks.",
+      "severity": "high",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "US",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-139968",
+        "CVE-2026-152654",
+        "CVE-2026-155261"
+      ],
+      "release_id": null,
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-139968",
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-12-28",
+          "source_id": "s1"
+        },
+        {
+          "cve_id": "CVE-2026-152654",
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-12-28",
+          "source_id": "s1"
+        },
+        {
+          "cve_id": "CVE-2026-155261",
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-12-28",
+          "source_id": "s1"
+        }
+      ],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s1"
+      ],
+      "first_seen": "2026-12-29",
+      "vendor": {
+        "id": null,
+        "name": "Six Apart Ltd.",
+        "country": null
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-139968",
+          "date_published": "2026-12-23",
+          "date_updated": "2026-12-28",
+          "assigner": "jpcert",
+          "vendor": {
+            "id": null,
+            "name": "Six Apart Ltd.",
+            "country": null
+          },
+          "product": "Movable Type",
+          "title": "Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+          "cvss": {
+            "score": 9.3,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.02231,
+            "percentile": 0.83826,
+            "date": "2026-12-28"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-28"
+          },
+          "kev": null,
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-28",
+              "basis": "cert_confirmed",
+              "source_url": "https://cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-29T04:34:39+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-152654",
+          "date_published": "2026-12-17",
+          "date_updated": "2026-12-28",
+          "assigner": "sonicwall",
+          "vendor": {
+            "id": "sonicwall",
+            "name": "SonicWall",
+            "country": "US"
+          },
+          "product": "SMA1000",
+          "title": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach th…",
+          "cvss": {
+            "score": 9.8,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "scorer": "cisa_adp"
+          },
+          "epss": {
+            "score": 0.01991,
+            "percentile": 0.81857,
+            "date": "2026-12-28"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-28"
+          },
+          "kev": null,
+          "credits": [
+            "Vlad Stolyarov, Defense Threats at Anthropic"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-28",
+              "basis": "cert_confirmed",
+              "source_url": "https://cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-29T04:34:39+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-155261",
+          "date_published": "2026-12-18",
+          "date_updated": "2026-12-28",
+          "assigner": "cisa-cg",
+          "vendor": {
+            "id": null,
+            "name": "Rocket Software",
+            "country": null
+          },
+          "product": "Rocket Terminal Emulator Web Edition (RTE Web)",
+          "title": "Rocket Terminal Emulator Web Edition (RTE Web) unauthenticated WebSocket",
+          "cvss": {
+            "score": 6.9,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:L/SI:L/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.00584,
+            "percentile": 0.49252,
+            "date": "2026-12-28"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "partial",
+            "date": "2026-12-28"
+          },
+          "kev": null,
+          "credits": [
+            "Andrew Ridings, Principal"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-28",
+              "basis": "cert_confirmed",
+              "source_url": "https://cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-29T04:34:39+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-media-global-2026-12",
+      "kind": "breach",
+      "headline": "Springer Nature takes systems offline after cyberattack; journals disrupted",
+      "summary": "Springer Nature took systems offline after a cyberattack found on Christmas Eve, disrupting hundreds of journals. It says no research records appear affected.",
+      "why_it_matters": "Disruption at a single publisher shows how one provider's outage can cut researchers off from large parts of the scientific record.",
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "Springer Nature",
+        "description": "an academic publisher",
+        "sector": "media",
+        "country": null,
+        "impact": "Hundreds of journals disrupted; no evidence records affected.",
+        "disruption": true,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s5",
+          "s6"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "first_seen": "2026-12-29",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-education-global-2026-12",
+      "kind": "breach",
+      "headline": "Blackboard breach causes a global learning-platform outage",
+      "summary": "SecurityWeek reports a breach triggered a global Blackboard outage; iThome says an SSO configuration issue allowed unauthorised access, and some customers had to change settings to restore use.",
+      "why_it_matters": "A single sign-on misconfiguration at one cloud vendor took a service offline across several regions at once.",
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "Blackboard",
+        "description": "a cloud learning platform",
+        "sector": "education",
+        "country": null,
+        "impact": "Global learning platform outage",
+        "disruption": true,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s7",
+          "s8"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s7",
+        "s8"
+      ],
+      "first_seen": "2026-12-29",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "vuln-papercut-ng-mf-2026-12-patch",
+      "kind": "critical_flaw",
+      "headline": "PaperCut NG/MF zero-days reportedly exploited in AI-assisted attacks, SecurityWeek says",
+      "summary": "SecurityWeek reports PaperCut NG and MF zero-days are exploited in AI-assisted attacks. PaperCut urged disconnecting servers until patches arrived on 28 December.",
+      "why_it_matters": null,
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "ai_weapon",
+      "ai_role_secondary": null,
+      "ai_confidence": "reported",
+      "ai_claimant": null,
+      "ai_evidence": [
+        {
+          "source_id": "s2",
+          "quote": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "independent",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s2"
+      ],
+      "first_seen": "2026-12-29",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-13403",
+      "kind": "critical_flaw",
+      "headline": "Trellix HX flaws, one rated CVSS 10, reported exploited; not on CISA's list",
+      "summary": "iThome reports Trellix patched three critical HX flaws; the Dutch NCSC says they are exploited and the EU lists them. CISA had not.",
+      "why_it_matters": null,
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "EU",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-13403"
+      ],
+      "release_id": null,
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-13403",
+          "kind": "exploited",
+          "basis": "news_reported",
+          "date": "2026-12-28",
+          "source_id": "s3"
+        }
+      ],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s3"
+      ],
+      "first_seen": "2026-12-29",
+      "vendor": {
+        "id": "trellix",
+        "name": "Trellix",
+        "country": "US"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-13403",
+          "date_published": "2026-12-14",
+          "date_updated": "2026-12-15",
+          "assigner": "trellix",
+          "vendor": {
+            "id": "trellix",
+            "name": "Trellix",
+            "country": "US"
+          },
+          "product": "Trellix HX Console",
+          "title": "An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary co…",
+          "cvss": {
+            "score": 10,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.00679,
+            "percentile": 0.53984,
+            "date": "2026-12-28"
+          },
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-15"
+          },
+          "kev": null,
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-28",
+              "basis": "news_reported",
+              "source_url": "https://ithome.com.tw/news/181706"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-29T04:34:39+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "vuln-halopsa-2026-12",
+      "kind": "critical_flaw",
+      "headline": "HaloPSA urges self-hosted users offline as a critical flaw is reportedly exploited",
+      "summary": "BleepingComputer reports attackers exploit a critical flaw in unpatched self-hosted HaloPSA after exploit code went public. The vendor urges taking servers offline.",
+      "why_it_matters": null,
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": true,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s4"
+      ],
+      "first_seen": "2026-12-29",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": "yes",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-technology-fr-2026-12-ai",
+      "kind": "breach",
+      "headline": "Mistral AI says an intruder reached some Vibe sandboxes in November",
+      "summary": "An intruder reached some Mistral AI Vibe sandboxes in early November, possibly exposing customer code and files. Mistral asks users to rotate credentials.",
+      "why_it_matters": null,
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "ai_target",
+      "ai_role_secondary": null,
+      "ai_confidence": "reported",
+      "ai_claimant": null,
+      "ai_evidence": [
+        {
+          "source_id": "s9",
+          "quote": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories.",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "independent",
+      "regions": [
+        "EU"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "Mistral AI",
+        "description": "a French AI company",
+        "sector": "technology",
+        "country": "FR",
+        "impact": "Customer code, files and session histories possibly exposed",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s9",
+          "s10"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s9",
+        "s10"
+      ],
+      "first_seen": "2026-12-29",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-retail-jp-2026-12-vendor",
+      "kind": "breach",
+      "headline": "Japanese watchmaker's shop data possibly exposed in Yotpo marketing-platform breach",
+      "summary": "iThome reports a breach at marketing platform Yotpo may have exposed user records from a Japanese watchmaker's online shops in Japan, US and UK.",
+      "why_it_matters": null,
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "US",
+        "JP"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": null,
+        "description": "a Japanese watchmaker's online shops",
+        "sector": "retail",
+        "country": "JP",
+        "impact": "User records possibly exposed",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s11"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s11"
+      ],
+      "first_seen": "2026-12-29",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    }
+  ],
   "actors_seen": [],
   "taiwan_lens": {
-    "analysis": "",
+    "analysis": "Costco Taiwan disclosed on 24 December that 870 member records were accessed without authorisation, 511 including national ID numbers, iThome reports. No Taiwanese vendor flaw and no state operation against Taiwan cleared our bar today.",
     "item_ids": [],
-    "source_ids": [],
+    "source_ids": [
+      "s12"
+    ],
     "rows": [
       {
         "row": "gov_infra",
@@ -204,8 +863,10 @@
       }
     ],
     "japan": {
-      "text": null,
-      "item_ids": [],
+      "text": "iThome reports a Japanese watchmaker's online shops may have had user records exposed through a breach at the Yotpo marketing platform.",
+      "item_ids": [
+        "inc-retail-jp-2026-12-vendor"
+      ],
       "source_ids": []
     },
     "kev_lines": {
@@ -235,38 +896,7 @@
   "week_in_review": null,
   "corrections": [],
   "elsewhere": [],
-  "epss_movers": [
-    {
-      "cve_id": "CVE-2026-123890",
-      "score": 0.74637,
-      "delta_7d": 0.60849,
-      "percentile": 0.99517
-    },
-    {
-      "cve_id": "CVE-2024-37152",
-      "score": 0.80107,
-      "delta_7d": 0.60096,
-      "percentile": 0.99627
-    },
-    {
-      "cve_id": "CVE-2026-125615",
-      "score": 0.8246,
-      "delta_7d": 0.56047,
-      "percentile": 0.99675
-    },
-    {
-      "cve_id": "CVE-2004-1366",
-      "score": 0.65606,
-      "delta_7d": 0.50111,
-      "percentile": 0.99301
-    },
-    {
-      "cve_id": "CVE-2026-127507",
-      "score": 0.50645,
-      "delta_7d": 0.43337,
-      "percentile": 0.98977
-    }
-  ],
+  "epss_movers": [],
   "feeds_stale": [
     {
       "id": "cvelist",
@@ -276,16 +906,197 @@
       "stale_since": "2026-12-29"
     }
   ],
-  "sources": [],
-  "computed": {
-    "word_count": 475,
-    "reading_minutes": 2,
-    "item_count": 0,
-    "ai_linked": {
-      "linked": 0,
-      "total": 0
+  "sources": [
+    {
+      "id": "s1",
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CISA",
+      "url": "https://cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "source_type": "government",
+      "published_at": "2026-12-28",
+      "publisher": "cisa",
+      "publisher_name": "CISA",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
     },
-    "source_count": 0,
-    "publisher_count": 0
+    {
+      "id": "s2",
+      "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks",
+      "source_type": "press",
+      "published_at": "2026-12-28T15:27:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s3",
+      "title": "Trellix EDR管理設備3項重大漏洞遭利用,已列入歐盟KEV清單",
+      "title_en": "Three critical flaws in Trellix EDR management appliance exploited, listed in EU KEV",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181706",
+      "source_type": "press",
+      "published_at": "2026-12-28T14:47:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s4",
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks",
+      "source_type": "press",
+      "published_at": "2026-12-29T03:59:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s5",
+      "title": "Cyberattack disrupts access to hundreds of scientific journals",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+      "source_type": "press",
+      "published_at": "2026-12-29T02:59:00+08:00",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s6",
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack",
+      "source_type": "press",
+      "published_at": "2026-12-28T20:23:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s7",
+      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/blackboard-breach-triggers-global-learning-platform-outage",
+      "source_type": "press",
+      "published_at": "2026-12-28T17:04:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s8",
+      "title": "雲端學習管理平臺Blackboard LMS遭未經授權存取,全球服務中斷約40小時",
+      "title_en": "Cloud learning platform Blackboard LMS accessed without authorisation, global outage of about 40 hours",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181733",
+      "source_type": "press",
+      "published_at": "2026-12-28T20:30:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s9",
+      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users",
+      "source_type": "press",
+      "published_at": "2026-12-28T20:15:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s10",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+      "source_type": "press",
+      "published_at": "2026-12-28T23:45:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s11",
+      "title": "Casio受行銷平臺Yotpo遭駭事件波及,日、美、英線上商店逾135萬筆用戶資料可能外洩",
+      "title_en": "Casio hit by Yotpo marketing platform breach; over 1.35 million user records at Japan, US, UK online shops possibly exposed",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181685",
+      "source_type": "press",
+      "published_at": "2026-12-28T09:54:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s12",
+      "title": "臺灣好市多870筆會員資料遭未經授權存取,其中511筆涉及身分證字號",
+      "title_en": "Costco Taiwan: 870 member records accessed without authorisation, 511 including national ID numbers",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181727",
+      "source_type": "press",
+      "published_at": "2026-12-28T17:58:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    }
+  ],
+  "computed": {
+    "word_count": 1027,
+    "reading_minutes": 5,
+    "item_count": 8,
+    "ai_linked": {
+      "linked": 2,
+      "total": 8
+    },
+    "source_count": 12,
+    "publisher_count": 5
   }
 }
