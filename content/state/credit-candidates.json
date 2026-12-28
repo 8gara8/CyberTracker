@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "prefilter_sha256": "4d13c88890d20a99cad542683a02c59381dab4e72378caa5b4f6d116983ee58b",
   "candidates": [
     [
@@ -13288,6 +13288,30 @@
       "Claude Security Scans"
     ],
     [
+      "CVE-2026-146869",
+      "2026-12-27",
+      "cna.credits",
+      "Claude Security Scans"
+    ],
+    [
+      "CVE-2026-146871",
+      "2026-12-27",
+      "cna.credits",
+      "Claude Security Scans"
+    ],
+    [
+      "CVE-2026-146883",
+      "2026-12-27",
+      "cna.credits",
+      "Claude Security Scans"
+    ],
+    [
+      "CVE-2026-146884",
+      "2026-12-27",
+      "cna.credits",
+      "Claude Security Scans"
+    ],
+    [
       "CVE-2026-146939",
       "2026-12-08",
       "cna.credits",
@@ -13884,6 +13908,36 @@
     [
       "CVE-2026-149052",
       "2026-12-11",
+      "cna.credits",
+      "Claude Security Scans"
+    ],
+    [
+      "CVE-2026-149146",
+      "2026-12-27",
+      "cna.credits",
+      "Found by Tomas Pavelka [email] Broadcom, with Claude Opus 5.5 (Anthropic), a coding agent."
+    ],
+    [
+      "CVE-2026-149383",
+      "2026-12-27",
+      "cna.credits",
+      "Claude Security Scans"
+    ],
+    [
+      "CVE-2026-149384",
+      "2026-12-27",
+      "cna.credits",
+      "Claude Security Scans"
+    ],
+    [
+      "CVE-2026-149385",
+      "2026-12-27",
+      "cna.credits",
+      "Claude Security Scans"
+    ],
+    [
+      "CVE-2026-149386",
+      "2026-12-27",
       "cna.credits",
       "Claude Security Scans"
     ],
@@ -15290,6 +15344,42 @@
       "2026-12-24",
       "cna.credits",
       "Claude Opus 5.6"
+    ],
+    [
+      "CVE-2026-160141",
+      "2026-12-27",
+      "cna.credits",
+      "ZAST.AI (VulDB User)"
+    ],
+    [
+      "CVE-2026-160142",
+      "2026-12-27",
+      "cna.credits",
+      "ZAST.AI (VulDB User)"
+    ],
+    [
+      "CVE-2026-160143",
+      "2026-12-27",
+      "cna.credits",
+      "ZAST.AI (VulDB User)"
+    ],
+    [
+      "CVE-2026-160144",
+      "2026-12-27",
+      "cna.credits",
+      "ZAST.AI (VulDB User)"
+    ],
+    [
+      "CVE-2026-160145",
+      "2026-12-27",
+      "cna.credits",
+      "ZAST.AI (VulDB User)"
+    ],
+    [
+      "CVE-2026-160146",
+      "2026-12-27",
+      "cna.credits",
+      "ZAST.AI (VulDB User)"
     ]
   ]
 }

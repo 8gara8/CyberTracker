@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "finders_version": 2,
   "finders_sha256": "11ec6fdba9ed5b9980d4ebcae3e08f6791f286a6843b980a3a2d0b94a29409bb",
   "matches": [
@@ -18769,6 +18769,105 @@
       "Claude",
       "pattern",
       "2026-12-24"
+    ],
+    [
+      "CVE-2026-146869",
+      "2026-12-27",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cna.credits",
+      "Claude",
+      "pattern",
+      "2026-12-27"
+    ],
+    [
+      "CVE-2026-146871",
+      "2026-12-27",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cna.credits",
+      "Claude",
+      "pattern",
+      "2026-12-27"
+    ],
+    [
+      "CVE-2026-146883",
+      "2026-12-27",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cna.credits",
+      "Claude",
+      "pattern",
+      "2026-12-27"
+    ],
+    [
+      "CVE-2026-146884",
+      "2026-12-27",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cna.credits",
+      "Claude",
+      "pattern",
+      "2026-12-27"
+    ],
+    [
+      "CVE-2026-149146",
+      "2026-12-27",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cna.credits",
+      "Claude",
+      "pattern",
+      "2026-12-27"
+    ],
+    [
+      "CVE-2026-149383",
+      "2026-12-27",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cna.credits",
+      "Claude",
+      "pattern",
+      "2026-12-27"
+    ],
+    [
+      "CVE-2026-149384",
+      "2026-12-27",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cna.credits",
+      "Claude",
+      "pattern",
+      "2026-12-27"
+    ],
+    [
+      "CVE-2026-149385",
+      "2026-12-27",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cna.credits",
+      "Claude",
+      "pattern",
+      "2026-12-27"
+    ],
+    [
+      "CVE-2026-149386",
+      "2026-12-27",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cna.credits",
+      "Claude",
+      "pattern",
+      "2026-12-27"
     ]
   ]
 }
