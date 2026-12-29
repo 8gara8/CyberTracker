@@ -7,8 +7,8 @@
       "trigger": "schedule",
       "attempt": 1,
       "started_at": "2026-12-30T04:30:38+08:00",
-      "finished_at": null,
-      "outcome": null,
+      "finished_at": "2026-12-30T04:35:23+08:00",
+      "outcome": "published_partial",
       "edition": "partial",
       "error_code": null,
       "code_commit": "901b21baaa0970ae4a844c7cb64338b027061885",
@@ -63,14 +63,14 @@
           "id": "publish",
           "status": "ok",
           "started_at": "2026-12-30T04:34:32+08:00",
-          "ended_at": null,
+          "ended_at": "2026-12-30T04:34:40+08:00",
           "note": null
         },
         {
           "id": "deploy",
-          "status": "skipped",
-          "started_at": null,
-          "ended_at": null,
+          "status": "ok",
+          "started_at": "2026-12-30T04:34:40+08:00",
+          "ended_at": "2026-12-30T04:35:23+08:00",
           "note": null
         },
         {
@@ -82,9 +82,9 @@
         },
         {
           "id": "links",
-          "status": "skipped",
-          "started_at": null,
-          "ended_at": null,
+          "status": "ok",
+          "started_at": "2026-12-30T04:34:40+08:00",
+          "ended_at": "2026-12-30T04:34:56+08:00",
           "note": null
         }
       ],
@@ -553,10 +553,10 @@
         "by_code": {}
       },
       "deploy": {
-        "triggered": false,
-        "ready_at": null,
-        "shows_date": null,
-        "shows_edition": null
+        "triggered": true,
+        "ready_at": "2026-12-30T04:35:23+08:00",
+        "shows_date": "2026-12-30",
+        "shows_edition": "partial"
       },
       "recheck": {
         "from": "2026-12-16",
@@ -586,7 +586,35 @@
           }
         ]
       },
-      "links": null
+      "links": {
+        "checked_at": "2026-12-30T04:34:56+08:00",
+        "checked": 157,
+        "ok": 136,
+        "unknown": 18,
+        "broken": [
+          {
+            "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025",
+            "item_id": "vuln-papercut-ng-mf-2026-12",
+            "edition_date": "2026-12-25",
+            "result": "changed",
+            "http": 200
+          },
+          {
+            "url": "https://jpcert.or.jp/at/2026/at260042.html",
+            "item_id": "cve-2026-125615",
+            "edition_date": "2026-12-25",
+            "result": "broken",
+            "http": null
+          },
+          {
+            "url": "https://ipa.go.jp/security/security-alert/2026/20261222-jvn.html",
+            "item_id": "sources",
+            "edition_date": "2026-12-23",
+            "result": "broken",
+            "http": null
+          }
+        ]
+      }
     }
   ]
 }
