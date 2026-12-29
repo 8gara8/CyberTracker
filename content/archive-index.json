@@ -3,9 +3,9 @@
   "editions": [
     {
       "date": "2026-12-30",
-      "edition": "data_only",
-      "published_at": "2026-12-30T04:31:11+08:00",
-      "item_count": 6,
+      "edition": "partial",
+      "published_at": "2026-12-30T04:34:33+08:00",
+      "item_count": 7,
       "corrected": false
     },
     {
@@ -7794,47 +7794,158 @@
       "hashed_at": null,
       "last_check": null
     },
-    "https://cve.org/CVERecord?id=CVE-2026-52728": {
+    "https://cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog": {
       "first_cited": "2026-12-30",
       "item_ids": [
-        "2026-12-30/cve-2026-52728"
+        "2026-12-30/cve-2026-161211"
       ],
       "sha256": null,
       "hashed_at": null,
       "last_check": null
     },
-    "https://cve.org/CVERecord?id=CVE-2020-15175": {
+    "https://github.com/advisories/GHSA-h42g-x9f9-rgvr": {
       "first_cited": "2026-12-30",
       "item_ids": [
-        "2026-12-30/cve-2020-15175"
+        "2026-12-30/cve-2026-161211"
       ],
       "sha256": null,
       "hashed_at": null,
       "last_check": null
     },
-    "https://cve.org/CVERecord?id=CVE-2026-155261": {
+    "https://cve.org/CVERecord?id=CVE-2026-149358": {
+      "first_cited": "2026-12-30",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/citrix-cyberattack-breach-cloud": {
       "first_cited": "2026-12-30",
       "item_ids": [
-        "2026-12-30/cve-2026-155261"
+        "2026-12-30/inc-technology-us-2026-12-device-mgmt"
       ],
       "sha256": null,
       "hashed_at": null,
       "last_check": null
     },
-    "https://cve.org/CVERecord?id=CVE-2026-152654": {
+    "https://bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach": {
       "first_cited": "2026-12-30",
       "item_ids": [
-        "2026-12-30/cve-2026-152654"
+        "2026-12-30/inc-technology-us-2026-12-device-mgmt"
       ],
       "sha256": null,
       "hashed_at": null,
       "last_check": null
     },
-    "https://cve.org/CVERecord?id=CVE-2026-139968": {
+    "https://securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability": {
       "first_cited": "2026-12-30",
       "item_ids": [
-        "2026-12-30/cve-2026-139968"
+        "2026-12-30/inc-technology-us-2026-12-device-mgmt"
       ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/red-hat-investigating-ansible-galaxy-hack": {
+      "first_cited": "2026-12-30",
+      "item_ids": [
+        "2026-12-30/sc-open-source-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach": {
+      "first_cited": "2026-12-30",
+      "item_ids": [
+        "2026-12-30/sc-open-source-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181739": {
+      "first_cited": "2026-12-30",
+      "item_ids": [
+        "2026-12-30/sc-open-source-global-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/google-gemini-cyberattack-ai": {
+      "first_cited": "2026-12-30",
+      "item_ids": [
+        "2026-12-30/inc-technology-us-2026-12-ai-models"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html": {
+      "first_cited": "2026-12-30",
+      "item_ids": [
+        "2026-12-30/inc-technology-us-2026-12-ai-models"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cna.com.tw/news/ait/202612300006.aspx": {
+      "first_cited": "2026-12-30",
+      "item_ids": [
+        "2026-12-30/inc-technology-us-2026-12-ai-models"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181788": {
+      "first_cited": "2026-12-30",
+      "item_ids": [
+        "2026-12-30/inc-government-tw-2026-12-ai"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach": {
+      "first_cited": "2026-12-30",
+      "item_ids": [
+        "2026-12-30/inc-government-jp-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html": {
+      "first_cited": "2026-12-30",
+      "item_ids": [
+        "2026-12-30/cve-2026-81735"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent": {
+      "first_cited": "2026-12-30",
+      "item_ids": [
+        "2026-12-30/cve-2026-81735"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks": {
+      "first_cited": "2026-12-30",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181747": {
+      "first_cited": "2026-12-30",
+      "item_ids": [],
       "sha256": null,
       "hashed_at": null,
       "last_check": null

@@ -1,14 +1,46 @@
 {
   "schema_version": 1,
   "date": "2026-12-30",
-  "edition": "data_only",
-  "generated_at": "2026-12-30T04:30:47+08:00",
-  "published_at": "2026-12-30T04:31:11+08:00",
+  "edition": "partial",
+  "generated_at": "2026-12-30T04:45:00+08:00",
+  "published_at": "2026-12-30T04:34:33+08:00",
   "data_only_published_at": "2026-12-30T04:31:11+08:00",
   "late": false,
   "data_cutoff_utc": "2026-12-28",
-  "lead": [],
-  "angle": null,
+  "lead": [
+    {
+      "text": "CISA added an exploited flaw in Nu.Validator to its list on 29 December, US date.",
+      "item_ids": [
+        "cve-2026-161211"
+      ],
+      "gap": false
+    },
+    {
+      "text": "Citrix says an attacker stole customer data from its cloud device-management service, and Google says an intruder copied two Gemini 4 models.",
+      "item_ids": [
+        "inc-technology-us-2026-12-device-mgmt",
+        "inc-technology-us-2026-12-ai-models"
+      ],
+      "gap": false
+    },
+    {
+      "text": "Taiwan's digital ministry judges hackers used AI tools against its MyData platform.",
+      "item_ids": [
+        "inc-government-tw-2026-12-ai"
+      ],
+      "gap": false
+    }
+  ],
+  "angle": {
+    "text": "CISA listed the rest after a median of 13.5 days, 26 weeks to 28 Dec.",
+    "source_id": null,
+    "metric_path": "window.w26.after_disclosure_median_days",
+    "as_of": "2026-12-28",
+    "counterpoint": "none found",
+    "counterpoint_source_ids": [],
+    "claim_id": "SB-05",
+    "claim_text": "Exploitation speeds up: at the end of 2027 the whole 80% range of the 26-week median days from disclosure to CISA's exploited list is under 15 days (13 to 22 on 8 Nov 2026; 2023 to 2024: 15 to 36)."
+  },
   "regions": {
     "rows": [
       {
@@ -18,8 +50,9 @@
         "previous_level": "elevated",
         "change": "same",
         "rule_id": "serious-victim",
-        "reason": "Victim in United States: Omaha says it is being extorted after hackers stole city data",
+        "reason": "Victim in United States: Citrix says attacker stole customer data from its Endpoint Management cloud…",
         "item_ids": [
+          "inc-technology-us-2026-12-device-mgmt",
           "inc-government-us-2026-12-city"
         ],
         "fired": [
@@ -27,6 +60,7 @@
             "rule_id": "serious-victim",
             "level": "elevated",
             "item_ids": [
+              "inc-technology-us-2026-12-device-mgmt",
               "inc-government-us-2026-12-city"
             ],
             "signal_ids": []
@@ -112,7 +146,7 @@
       }
     ],
     "global": {
-      "item_count": 6
+      "item_count": 4
     },
     "signals": [
       {
@@ -139,12 +173,12 @@
     {
       "id": "cve-2026-161211",
       "kind": "exploited_flaw",
-      "headline": "CISA lists CVE-2026-161211 in Validator Nu.Validator as exploited",
-      "summary": "CISA added CVE-2026-161211, a flaw in Validator Nu.Validator, to its list of exploited flaws on 29 Dec 2026 (US date). The CVE record was published on 28 Dec 2026.",
-      "why_it_matters": null,
-      "severity": null,
+      "headline": "CISA lists exploited Nu.Validator flaw that allows remote command execution",
+      "summary": "CISA added a flaw in Nu.Validator, an HTML checker service, to its exploited list on 29 December, US date. An unauthenticated attacker can supply a malicious schema to the checker service and run commands as the user running it.",
+      "why_it_matters": "It was listed a day after its public advisory, an example of the short disclosure-to-exploitation gap.",
+      "severity": "high",
       "landmark": false,
-      "ai_role": "unassessed",
+      "ai_role": "none",
       "ai_role_secondary": null,
       "ai_confidence": null,
       "ai_claimant": null,
@@ -161,12 +195,22 @@
         "CVE-2026-161211"
       ],
       "release_id": null,
-      "flaw_evidence": [],
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-161211",
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-12-29",
+          "source_id": "s1"
+        }
+      ],
       "exploit_reported_in_sources": null,
       "exposure": null,
       "standing_story": null,
       "source_ids": [
-        "s1"
+        "s1",
+        "s2",
+        "s3"
       ],
       "first_seen": "2026-12-30",
       "vendor": {
@@ -224,6 +268,11 @@
               "date": "2026-12-29",
               "basis": "kev_listed",
               "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-161211"
+            },
+            {
+              "date": "2026-12-29",
+              "basis": "cert_confirmed",
+              "source_url": "https://cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
             }
           ],
           "exploit_reference": false,
@@ -232,7 +281,7 @@
           "ghsa_ids": [
             "GHSA-h42g-x9f9-rgvr"
           ],
-          "captured_at": "2026-12-30T04:31:11+08:00"
+          "captured_at": "2026-12-30T04:34:33+08:00"
         }
       ],
       "release": null,
@@ -241,19 +290,132 @@
       "withheld": null
     },
     {
-      "id": "cve-2026-52728",
-      "kind": "exploited_flaw",
-      "headline": "CISA lists CVE-2026-52728 in pluginsGLPI GenericObject as exploited",
-      "summary": "CISA added CVE-2026-52728, a flaw in pluginsGLPI GenericObject, to its list of exploited flaws on 29 Dec 2026 (US date). The CVE record was published on 23 Dec 2026.",
-      "why_it_matters": null,
-      "severity": null,
+      "id": "inc-technology-us-2026-12-device-mgmt",
+      "kind": "breach",
+      "headline": "Citrix says attacker stole customer data from its Endpoint Management cloud service",
+      "summary": "Citrix says an attacker broke into its Endpoint Management cloud service on Christmas Eve and stole customer data. SecurityWeek reports the attacker used a known Apache Axis flaw. Citrix tells customers to treat stored credentials and keys as exposed.",
+      "why_it_matters": "A device-management breach exposes the credentials customers use to run their phones and laptops, and the entry point was an old, known flaw.",
+      "severity": "high",
       "landmark": false,
-      "ai_role": "unassessed",
+      "ai_role": "none",
       "ai_role_secondary": null,
       "ai_confidence": null,
       "ai_claimant": null,
       "ai_evidence": [],
-      "claim_type": "government",
+      "claim_type": "independent",
+      "regions": [
+        "US",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "Citrix",
+        "description": "a US cloud device-management vendor",
+        "sector": "technology",
+        "country": "US",
+        "impact": "Customer device-management credentials and keys potentially exposed",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s5",
+          "s6"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "first_seen": "2026-12-30",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "sc-open-source-global-2026-12",
+      "kind": "supply_chain",
+      "headline": "Red Hat takes Ansible Galaxy offline after a breach that exposed tokens",
+      "summary": "Red Hat took Ansible Galaxy offline after a breach. SecurityWeek says a zero-day exposed API and GitHub tokens in public logs.",
+      "why_it_matters": "A shared package hub leaking tokens puts every project that trusts it at risk, though no downstream compromise is reported.",
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "Red Hat",
+        "description": "an open-source automation package hub",
+        "sector": "technology",
+        "country": "US",
+        "impact": "Platform offline; tokens and credentials exposed in public logs",
+        "disruption": true,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s8",
+          "s9"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s8",
+        "s9",
+        "s10"
+      ],
+      "first_seen": "2026-12-30",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-81735",
+      "kind": "critical_flaw",
+      "headline": "Newsrooms report attacks on CVSS 10.0 flaw in ByteDance's UI-TARS AI agent",
+      "summary": "Newsrooms report exploitation of CVE-2026-81735, a CVSS 10.0 missing-authentication flaw in ByteDance's UI-TARS AI agent; three npm packages are reportedly unpatched.",
+      "why_it_matters": null,
+      "severity": "watch",
+      "landmark": false,
+      "ai_role": "ai_target",
+      "ai_role_secondary": null,
+      "ai_confidence": "reported",
+      "ai_claimant": null,
+      "ai_evidence": [
+        {
+          "source_id": "s17",
+          "quote": "is being exploited in attacks to execute commands without authentication",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "independent",
       "regions": [
         "GLOBAL"
       ],
@@ -262,256 +424,64 @@
       "actor_nexus": null,
       "incident": null,
       "cve_ids": [
-        "CVE-2026-52728"
+        "CVE-2026-81735"
       ],
       "release_id": null,
-      "flaw_evidence": [],
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-81735",
+          "kind": "exploited",
+          "basis": "news_reported",
+          "date": "2026-12-29",
+          "source_id": "s16"
+        }
+      ],
       "exploit_reported_in_sources": null,
       "exposure": null,
       "standing_story": null,
       "source_ids": [
-        "s2"
+        "s16",
+        "s17"
       ],
       "first_seen": "2026-12-30",
       "vendor": {
         "id": null,
-        "name": "pluginsGLPI",
+        "name": "bytedance",
         "country": null
       },
       "cves": [
         {
-          "cve_id": "CVE-2026-52728",
-          "date_published": "2026-12-23",
-          "date_updated": "2026-12-29",
-          "assigner": "GitHub_M",
+          "cve_id": "CVE-2026-81735",
+          "date_published": "2026-08-27",
+          "date_updated": "2026-09-24",
+          "assigner": "VulnCheck",
           "vendor": {
             "id": null,
-            "name": "pluginsGLPI",
+            "name": "bytedance",
             "country": null
           },
-          "product": "GenericObject",
-          "title": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+          "product": "UI-TARS-desktop",
+          "title": "UI-TARS-desktop @agent-infra MCP Servers Bind Every Interface Without Authentication, Exposing Arbitrary Command Execution",
           "cvss": {
-            "score": 8.9,
+            "score": 10,
             "version": "4.0",
-            "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
             "scorer": "cna"
           },
           "epss": {
-            "score": 0.00685,
-            "percentile": 0.54233,
-            "date": "2026-12-29"
-          },
-          "ssvc": {
-            "exploitation": "active",
-            "automatable": "no",
-            "technical_impact": "total",
-            "date": "2026-12-29"
-          },
-          "kev": {
-            "date_added": "2026-12-29",
-            "due_date": "2027-01-01",
-            "ransomware": "unknown",
-            "catalog_version": "2026.12.29"
-          },
-          "credits": [],
-          "ai_credit": null,
-          "discovery_credit": "unknown",
-          "advisory_date": null,
-          "patch": null,
-          "exploitation_evidence": [
-            {
-              "date": "2026-12-29",
-              "basis": "kev_listed",
-              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-52728"
-            }
-          ],
-          "exploit_reference": false,
-          "vendor_confirmed": false,
-          "vendor_confirmed_by": null,
-          "ghsa_ids": [],
-          "captured_at": "2026-12-30T04:31:11+08:00"
-        }
-      ],
-      "release": null,
-      "public_exploit": "no",
-      "anthropic_disclosure": false,
-      "withheld": null
-    },
-    {
-      "id": "cve-2020-15175",
-      "kind": "exploited_flaw",
-      "headline": "CISA lists CVE-2020-15175 in GLPI Project / Teclib GLPI as exploited",
-      "summary": "CISA added CVE-2020-15175, a flaw in GLPI Project / Teclib GLPI, to its list of exploited flaws on 29 Dec 2026 (US date). The CVE record was published on 7 Oct 2020.",
-      "why_it_matters": null,
-      "severity": null,
-      "landmark": false,
-      "ai_role": "unassessed",
-      "ai_role_secondary": null,
-      "ai_confidence": null,
-      "ai_claimant": null,
-      "ai_evidence": [],
-      "claim_type": "government",
-      "regions": [
-        "GLOBAL"
-      ],
-      "topics": [],
-      "attribution": [],
-      "actor_nexus": null,
-      "incident": null,
-      "cve_ids": [
-        "CVE-2020-15175"
-      ],
-      "release_id": null,
-      "flaw_evidence": [],
-      "exploit_reported_in_sources": null,
-      "exposure": null,
-      "standing_story": null,
-      "source_ids": [
-        "s3"
-      ],
-      "first_seen": "2026-12-30",
-      "vendor": {
-        "id": null,
-        "name": "GLPI Project / Teclib",
-        "country": null
-      },
-      "cves": [
-        {
-          "cve_id": "CVE-2020-15175",
-          "date_published": "2020-10-07",
-          "date_updated": "2026-12-29",
-          "assigner": "GitHub_M",
-          "vendor": {
-            "id": null,
-            "name": "GLPI Project / Teclib",
-            "country": null
-          },
-          "product": "GLPI",
-          "title": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
-          "cvss": {
-            "score": 7.4,
-            "version": "3.1",
-            "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
-            "scorer": "cna"
-          },
-          "epss": {
-            "score": 0.69859,
-            "percentile": 0.99401,
-            "date": "2026-12-29"
-          },
-          "ssvc": {
-            "exploitation": "active",
-            "automatable": "no",
-            "technical_impact": "total",
-            "date": "2026-12-29"
-          },
-          "kev": {
-            "date_added": "2026-12-29",
-            "due_date": "2027-01-01",
-            "ransomware": "unknown",
-            "catalog_version": "2026.12.29"
-          },
-          "credits": [],
-          "ai_credit": null,
-          "discovery_credit": "unknown",
-          "advisory_date": null,
-          "patch": null,
-          "exploitation_evidence": [
-            {
-              "date": "2026-12-29",
-              "basis": "kev_listed",
-              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2020-15175"
-            }
-          ],
-          "exploit_reference": false,
-          "vendor_confirmed": false,
-          "vendor_confirmed_by": null,
-          "ghsa_ids": [],
-          "captured_at": "2026-12-30T04:31:11+08:00"
-        }
-      ],
-      "release": null,
-      "public_exploit": "no",
-      "anthropic_disclosure": false,
-      "withheld": null
-    },
-    {
-      "id": "cve-2026-155261",
-      "kind": "exploited_flaw",
-      "headline": "CISA lists CVE-2026-155261 in Rocket Software Rocket Terminal Emulator as exploited",
-      "summary": "CISA added CVE-2026-155261, a flaw in Rocket Software Rocket Terminal Emulator, to its list of exploited flaws on 28 Dec 2026 (US date). The CVE record was published on 18 Dec 2026.",
-      "why_it_matters": null,
-      "severity": null,
-      "landmark": false,
-      "ai_role": "unassessed",
-      "ai_role_secondary": null,
-      "ai_confidence": null,
-      "ai_claimant": null,
-      "ai_evidence": [],
-      "claim_type": "government",
-      "regions": [
-        "GLOBAL"
-      ],
-      "topics": [],
-      "attribution": [],
-      "actor_nexus": null,
-      "incident": null,
-      "cve_ids": [
-        "CVE-2026-155261"
-      ],
-      "release_id": null,
-      "flaw_evidence": [],
-      "exploit_reported_in_sources": null,
-      "exposure": null,
-      "standing_story": null,
-      "source_ids": [
-        "s4"
-      ],
-      "first_seen": "2026-12-30",
-      "vendor": {
-        "id": null,
-        "name": "Rocket Software",
-        "country": null
-      },
-      "cves": [
-        {
-          "cve_id": "CVE-2026-155261",
-          "date_published": "2026-12-18",
-          "date_updated": "2026-12-29",
-          "assigner": "cisa-cg",
-          "vendor": {
-            "id": null,
-            "name": "Rocket Software",
-            "country": null
-          },
-          "product": "Rocket Terminal Emulator",
-          "title": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
-          "cvss": {
-            "score": 6.9,
-            "version": "4.0",
-            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:L/SI:L/SA:N",
-            "scorer": "cna"
-          },
-          "epss": {
-            "score": 0.01396,
-            "percentile": 0.74061,
+            "score": 0.00547,
+            "percentile": 0.47142,
             "date": "2026-12-29"
           },
           "ssvc": {
             "exploitation": "none",
             "automatable": "yes",
-            "technical_impact": "partial",
-            "date": "2026-12-28"
+            "technical_impact": "total",
+            "date": "2026-08-31"
           },
-          "kev": {
-            "date_added": "2026-12-28",
-            "due_date": "2026-12-31",
-            "ransomware": "unknown",
-            "catalog_version": "2026.12.29"
-          },
+          "kev": null,
           "credits": [
-            "Andrew Ridings, Principal"
+            "Avishai Gonen (Pluto Security)"
           ],
           "ai_credit": null,
           "discovery_credit": "human",
@@ -519,16 +489,16 @@
           "patch": null,
           "exploitation_evidence": [
             {
-              "date": "2026-12-28",
-              "basis": "kev_listed",
-              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155261"
+              "date": "2026-12-29",
+              "basis": "news_reported",
+              "source_url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
             }
           ],
           "exploit_reference": false,
           "vendor_confirmed": false,
           "vendor_confirmed_by": null,
           "ghsa_ids": [],
-          "captured_at": "2026-12-30T04:31:11+08:00"
+          "captured_at": "2026-12-30T04:34:33+08:00"
         }
       ],
       "release": null,
@@ -537,214 +507,183 @@
       "withheld": null
     },
     {
-      "id": "cve-2026-152654",
-      "kind": "exploited_flaw",
-      "headline": "CISA lists CVE-2026-152654 in SonicWall SMA1000 Appliances as exploited",
-      "summary": "CISA added CVE-2026-152654, a flaw in SonicWall SMA1000 Appliances, to its list of exploited flaws on 28 Dec 2026 (US date). The CVE record was published on 17 Dec 2026.",
+      "id": "inc-technology-us-2026-12-ai-models",
+      "kind": "breach",
+      "headline": "Google says an intruder copied two Gemini 4 models from a testing environment",
+      "summary": "Google says an attacker used an employee credential to copy two Gemini 4 models from a testing environment on 24 and 25 December.",
       "why_it_matters": null,
-      "severity": null,
+      "severity": "elevated",
       "landmark": false,
-      "ai_role": "unassessed",
+      "ai_role": "none",
       "ai_role_secondary": null,
       "ai_confidence": null,
       "ai_claimant": null,
       "ai_evidence": [],
-      "claim_type": "government",
+      "claim_type": "independent",
       "regions": [
-        "GLOBAL"
+        "US"
       ],
       "topics": [],
       "attribution": [],
       "actor_nexus": null,
-      "incident": null,
-      "cve_ids": [
-        "CVE-2026-152654"
-      ],
+      "incident": {
+        "victim": "Google",
+        "description": "a US technology company's AI testing environment",
+        "sector": "technology",
+        "country": "US",
+        "impact": "Code for two Gemini 4 models stolen",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s11",
+          "s12"
+        ]
+      },
+      "cve_ids": [],
       "release_id": null,
       "flaw_evidence": [],
       "exploit_reported_in_sources": null,
       "exposure": null,
       "standing_story": null,
       "source_ids": [
-        "s5"
+        "s11",
+        "s12",
+        "s13"
       ],
       "first_seen": "2026-12-30",
-      "vendor": {
-        "id": "sonicwall",
-        "name": "SonicWall",
-        "country": "US"
-      },
-      "cves": [
-        {
-          "cve_id": "CVE-2026-152654",
-          "date_published": "2026-12-17",
-          "date_updated": "2026-12-29",
-          "assigner": "sonicwall",
-          "vendor": {
-            "id": "sonicwall",
-            "name": "SonicWall",
-            "country": "US"
-          },
-          "product": "SMA1000 Appliances",
-          "title": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-          "cvss": {
-            "score": 9.8,
-            "version": "3.1",
-            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-            "scorer": "cisa_adp"
-          },
-          "epss": {
-            "score": 0.02665,
-            "percentile": 0.86638,
-            "date": "2026-12-29"
-          },
-          "ssvc": {
-            "exploitation": "active",
-            "automatable": "yes",
-            "technical_impact": "total",
-            "date": "2026-12-17"
-          },
-          "kev": {
-            "date_added": "2026-12-28",
-            "due_date": "2026-12-31",
-            "ransomware": "unknown",
-            "catalog_version": "2026.12.29"
-          },
-          "credits": [
-            "Vlad Stolyarov, Defense Threats at Anthropic"
-          ],
-          "ai_credit": null,
-          "discovery_credit": "human",
-          "advisory_date": null,
-          "patch": null,
-          "exploitation_evidence": [
-            {
-              "date": "2026-12-28",
-              "basis": "kev_listed",
-              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152654"
-            }
-          ],
-          "exploit_reference": false,
-          "vendor_confirmed": true,
-          "vendor_confirmed_by": "vendor_cna",
-          "ghsa_ids": [],
-          "captured_at": "2026-12-30T04:31:11+08:00"
-        }
-      ],
+      "vendor": null,
+      "cves": [],
       "release": null,
-      "public_exploit": "no",
+      "public_exploit": null,
       "anthropic_disclosure": false,
       "withheld": null
     },
     {
-      "id": "cve-2026-139968",
-      "kind": "exploited_flaw",
-      "headline": "CISA lists CVE-2026-139968 in Six Apart Movable Type as exploited",
-      "summary": "CISA added CVE-2026-139968, a flaw in Six Apart Movable Type, to its list of exploited flaws on 28 Dec 2026 (US date). The CVE record was published on 23 Dec 2026.",
+      "id": "inc-government-tw-2026-12-ai",
+      "kind": "breach",
+      "headline": "Taiwan says hackers used AI tools to bypass MyData sign-in and pull registry data",
+      "summary": "Taiwan's Ministry of Digital Affairs judges hackers used AI tools to bypass MyData identity checks and pull household registry data in small, repeated API requests.",
       "why_it_matters": null,
-      "severity": null,
+      "severity": "elevated",
       "landmark": false,
-      "ai_role": "unassessed",
+      "ai_role": "ai_weapon",
       "ai_role_secondary": null,
-      "ai_confidence": null,
+      "ai_confidence": "reported",
       "ai_claimant": null,
-      "ai_evidence": [],
+      "ai_evidence": [
+        {
+          "source_id": "s14",
+          "quote": "數發部研判駭客利用AI工具繞過MyData身分驗證機制",
+          "from_claimant": false
+        }
+      ],
       "claim_type": "government",
       "regions": [
-        "GLOBAL"
+        "TW"
       ],
-      "topics": [],
+      "topics": [
+        "government"
+      ],
       "attribution": [],
       "actor_nexus": null,
-      "incident": null,
-      "cve_ids": [
-        "CVE-2026-139968"
-      ],
+      "incident": {
+        "victim": "MyData platform, Taiwan Ministry of Digital Affairs",
+        "description": "a Taiwanese government data-sharing platform",
+        "sector": "government",
+        "country": "TW",
+        "impact": "Household registry data suspected leaked",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s14"
+        ]
+      },
+      "cve_ids": [],
       "release_id": null,
       "flaw_evidence": [],
       "exploit_reported_in_sources": null,
       "exposure": null,
       "standing_story": null,
       "source_ids": [
-        "s6"
+        "s14"
       ],
-      "first_seen": "2026-12-29",
-      "vendor": {
-        "id": null,
-        "name": "Six Apart",
-        "country": null
-      },
-      "cves": [
-        {
-          "cve_id": "CVE-2026-139968",
-          "date_published": "2026-12-23",
-          "date_updated": "2026-12-29",
-          "assigner": "jpcert",
-          "vendor": {
-            "id": null,
-            "name": "Six Apart",
-            "country": null
-          },
-          "product": "Movable Type",
-          "title": "Six Apart Movable Type Code Injection Vulnerability",
-          "cvss": {
-            "score": 9.3,
-            "version": "4.0",
-            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-            "scorer": "cna"
-          },
-          "epss": {
-            "score": 0.08812,
-            "percentile": 0.95464,
-            "date": "2026-12-29"
-          },
-          "ssvc": {
-            "exploitation": "active",
-            "automatable": "yes",
-            "technical_impact": "total",
-            "date": "2026-12-28"
-          },
-          "kev": {
-            "date_added": "2026-12-28",
-            "due_date": "2026-12-31",
-            "ransomware": "unknown",
-            "catalog_version": "2026.12.29"
-          },
-          "credits": [],
-          "ai_credit": null,
-          "discovery_credit": "unknown",
-          "advisory_date": null,
-          "patch": null,
-          "exploitation_evidence": [
-            {
-              "date": "2026-12-28",
-              "basis": "kev_listed",
-              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139968"
-            }
-          ],
-          "exploit_reference": false,
-          "vendor_confirmed": false,
-          "vendor_confirmed_by": null,
-          "ghsa_ids": [],
-          "captured_at": "2026-12-30T04:31:11+08:00"
-        }
-      ],
+      "first_seen": "2026-12-30",
+      "vendor": null,
+      "cves": [],
       "release": null,
-      "public_exploit": "no",
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-government-jp-2026-12",
+      "kind": "breach",
+      "headline": "Japan suspends some online services after My Number Portal breach",
+      "summary": "Japan's Digital Agency disclosed unauthorised access to government application systems, potentially exposing data of 300,000 people, BleepingComputer reports. Some online services are suspended.",
+      "why_it_matters": null,
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "JP"
+      ],
+      "topics": [
+        "government"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "Japan's Digital Agency",
+        "description": "a Japanese government application system",
+        "sector": "government",
+        "country": "JP",
+        "impact": "Data of up to 300,000 people potentially exposed",
+        "disruption": true,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s15"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s15"
+      ],
+      "first_seen": "2026-12-30",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
       "anthropic_disclosure": false,
       "withheld": null
     }
   ],
   "actors_seen": [],
   "taiwan_lens": {
-    "analysis": "",
-    "item_ids": [],
+    "analysis": "Taiwan's digital ministry says hackers used AI tools to get past MyData identity checks. The only Taiwan-specific development in today's window is that government platform incident.",
+    "item_ids": [
+      "inc-government-tw-2026-12-ai"
+    ],
     "source_ids": [],
     "rows": [
       {
         "row": "gov_infra",
-        "text": null,
-        "item_ids": [],
+        "text": "The Ministry of Digital Affairs judges AI tools were used against MyData; household registry data is suspected leaked.",
+        "item_ids": [
+          "inc-government-tw-2026-12-ai"
+        ],
         "source_ids": []
       },
       {
@@ -779,8 +718,10 @@
       }
     ],
     "japan": {
-      "text": null,
-      "item_ids": [],
+      "text": "Japan's Digital Agency disclosed unauthorised access to government application systems and suspended some online services, BleepingComputer reports.",
+      "item_ids": [
+        "inc-government-jp-2026-12"
+      ],
       "source_ids": []
     },
     "kev_lines": {
@@ -809,39 +750,17 @@
   },
   "week_in_review": null,
   "corrections": [],
-  "elsewhere": [],
-  "epss_movers": [
+  "elsewhere": [
     {
-      "cve_id": "CVE-2026-123890",
-      "score": 0.74637,
-      "delta_7d": 0.60849,
-      "percentile": 0.99517
+      "title": "Wyoming declares a state of emergency after a run of cyberattacks",
+      "source_id": "s18"
     },
     {
-      "cve_id": "CVE-2024-37152",
-      "score": 0.80107,
-      "delta_7d": 0.60096,
-      "percentile": 0.99627
-    },
-    {
-      "cve_id": "CVE-2026-125615",
-      "score": 0.8246,
-      "delta_7d": 0.56047,
-      "percentile": 0.99675
-    },
-    {
-      "cve_id": "CVE-2004-1366",
-      "score": 0.65606,
-      "delta_7d": 0.50111,
-      "percentile": 0.99302
-    },
-    {
-      "cve_id": "CVE-2026-107328",
-      "score": 0.42475,
-      "delta_7d": 0.39314,
-      "percentile": 0.98778
+      "title": "Naver Cloud managed Kubernetes service attacked; about 200 public-sector customers affected",
+      "source_id": "s19"
     }
   ],
+  "epss_movers": [],
   "feeds_stale": [
     {
       "id": "cvelist",
@@ -854,11 +773,26 @@
   "sources": [
     {
       "id": "s1",
-      "title": "CVE-2026-161211",
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CISA",
+      "url": "https://cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "source_type": "government",
+      "published_at": "2026-12-29T20:00:00+08:00",
+      "publisher": "cisa",
+      "publisher_name": "CISA",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s2",
+      "title": "CVE-2026-161211 Nu Html Checker: Remote code execution in the checker service through request-supplied schemas",
       "title_en": null,
       "language": "en",
       "outlet": "CVE Program",
-      "url": "https://www.cve.org/CVERecord?id=CVE-2026-161211",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-161211",
       "source_type": "cve_record",
       "published_at": "2026-12-28",
       "publisher": "cve-org",
@@ -868,44 +802,29 @@
       "seen_as": "pack"
     },
     {
-      "id": "s2",
-      "title": "CVE-2026-52728",
-      "title_en": null,
-      "language": "en",
-      "outlet": "CVE Program",
-      "url": "https://www.cve.org/CVERecord?id=CVE-2026-52728",
-      "source_type": "cve_record",
-      "published_at": "2026-12-23",
-      "publisher": "cve-org",
-      "publisher_name": "CVE Program",
-      "tier": 1,
-      "state_label": null,
-      "seen_as": "pack"
-    },
-    {
       "id": "s3",
-      "title": "CVE-2020-15175",
+      "title": "Validator has remote code execution in the checker service through request-supplied schemas",
       "title_en": null,
       "language": "en",
-      "outlet": "CVE Program",
-      "url": "https://www.cve.org/CVERecord?id=CVE-2020-15175",
+      "outlet": "GitHub Advisory Database",
+      "url": "https://github.com/advisories/GHSA-h42g-x9f9-rgvr",
       "source_type": "cve_record",
-      "published_at": "2020-10-07",
-      "publisher": "cve-org",
-      "publisher_name": "CVE Program",
+      "published_at": "2026-12-28",
+      "publisher": "github-advisories",
+      "publisher_name": "GitHub Advisory Database",
       "tier": 1,
       "state_label": null,
       "seen_as": "pack"
     },
     {
       "id": "s4",
-      "title": "CVE-2026-155261",
+      "title": "CVE-2026-149358 CAREL boss Supervisors Use of Weak Credentials Vulnerability",
       "title_en": null,
       "language": "en",
       "outlet": "CVE Program",
-      "url": "https://www.cve.org/CVERecord?id=CVE-2026-155261",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-149358",
       "source_type": "cve_record",
-      "published_at": "2026-12-18",
+      "published_at": "2026-12-29",
       "publisher": "cve-org",
       "publisher_name": "CVE Program",
       "tier": 1,
@@ -914,44 +833,239 @@
     },
     {
       "id": "s5",
-      "title": "CVE-2026-152654",
+      "title": "Citrix says breach exposed customers’ device management credentials",
       "title_en": null,
       "language": "en",
-      "outlet": "CVE Program",
-      "url": "https://www.cve.org/CVERecord?id=CVE-2026-152654",
-      "source_type": "cve_record",
-      "published_at": "2026-12-17",
-      "publisher": "cve-org",
-      "publisher_name": "CVE Program",
-      "tier": 1,
+      "outlet": "The Record",
+      "url": "https://therecord.media/citrix-cyberattack-breach-cloud",
+      "source_type": "press",
+      "published_at": "2026-12-29T21:30:00+08:00",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
       "state_label": null,
       "seen_as": "pack"
     },
     {
       "id": "s6",
-      "title": "CVE-2026-139968",
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
       "title_en": null,
       "language": "en",
-      "outlet": "CVE Program",
-      "url": "https://www.cve.org/CVERecord?id=CVE-2026-139968",
-      "source_type": "cve_record",
-      "published_at": "2026-12-23",
-      "publisher": "cve-org",
-      "publisher_name": "CVE Program",
-      "tier": 1,
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach",
+      "source_type": "press",
+      "published_at": "2026-12-29T16:14:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s7",
+      "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability",
+      "source_type": "press",
+      "published_at": "2026-12-29T18:50:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s8",
+      "title": "Red Hat Investigating Ansible Galaxy Hack",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/red-hat-investigating-ansible-galaxy-hack",
+      "source_type": "press",
+      "published_at": "2026-12-29T21:00:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s9",
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach",
+      "source_type": "press",
+      "published_at": "2026-12-29T20:28:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s10",
+      "title": "Ansible Galaxy遭零時差漏洞攻擊,官方緊急關閉套件分享平臺",
+      "title_en": "Ansible Galaxy hit by zero-day attack; operator shuts the package-sharing platform",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181739",
+      "source_type": "press",
+      "published_at": "2026-12-29T10:39:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s11",
+      "title": "Testing environment for two AI models penetrated by attacker, Google says",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/google-gemini-cyberattack-ai",
+      "source_type": "press",
+      "published_at": "2026-12-29T23:45:00+08:00",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s12",
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "source_type": "press",
+      "published_at": "2026-12-30T00:11:00+08:00",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s13",
+      "title": "Google資料外洩 駭客竊取兩款Gemini模型程式碼",
+      "title_en": "Google data leak: hacker steals code for two Gemini models",
+      "language": "zh-Hant-TW",
+      "outlet": "中央社",
+      "url": "https://cna.com.tw/news/ait/202612300006.aspx",
+      "source_type": "press",
+      "published_at": "2026-12-30T02:04:00+08:00",
+      "publisher": "cna",
+      "publisher_name": "中央社 Central News Agency and Focus Taiwan (CNA English)",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s14",
+      "title": "MyData近46萬戶戶籍資料疑外洩,多次資安檢測未能發現弱點,數發部將強化API安全",
+      "title_en": "MyData: registry data of nearly 460,000 households suspected leaked; repeated security tests missed the weakness",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181788",
+      "source_type": "press",
+      "published_at": "2026-12-29T19:43:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s15",
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach",
+      "source_type": "press",
+      "published_at": "2026-12-29T06:51:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s16",
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "source_type": "press",
+      "published_at": "2026-12-29T15:50:00+08:00",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s17",
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent",
+      "source_type": "press",
+      "published_at": "2026-12-30T03:17:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s18",
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks",
+      "source_type": "press",
+      "published_at": "2026-12-30T00:32:00+08:00",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s19",
+      "title": "韓國Naver Cloud代管Kubernetes服務遭網攻,約200家公部門客戶受影響,部分管理員資訊外洩",
+      "title_en": "Korea's Naver Cloud managed Kubernetes service attacked; about 200 public-sector customers affected",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181747",
+      "source_type": "press",
+      "published_at": "2026-12-29T12:15:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
       "state_label": null,
       "seen_as": "pack"
     }
   ],
   "computed": {
-    "word_count": 848,
-    "reading_minutes": 4,
-    "item_count": 6,
+    "word_count": 1029,
+    "reading_minutes": 5,
+    "item_count": 7,
     "ai_linked": {
-      "linked": 0,
-      "total": 6
+      "linked": 2,
+      "total": 7
     },
-    "source_count": 6,
-    "publisher_count": 1
+    "source_count": 19,
+    "publisher_count": 9
   }
 }
