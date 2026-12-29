@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "prefilter_sha256": "4d13c88890d20a99cad542683a02c59381dab4e72378caa5b4f6d116983ee58b",
   "candidates": [
     [
@@ -9544,6 +9544,12 @@
       "This issue was discovered by AISLE Research and Found by AISLE in partnership with Red Hat."
     ],
     [
+      "CVE-2026-119128",
+      "2026-10-29",
+      "cna.credits",
+      "CodeAnt AI Security Research Team"
+    ],
+    [
       "CVE-2026-119129",
       "2026-10-29",
       "cna.credits",
@@ -14770,6 +14776,12 @@
       "Anthropic OSS Scanner"
     ],
     [
+      "CVE-2026-152841",
+      "2026-12-28",
+      "cna.credits",
+      "Aisle Research (Dmitrijs Trizna, Luigino Camastra, Ze Sheng (O2Lab & TAMU), Igor Morgenstern)"
+    ],
+    [
       "CVE-2026-152923",
       "2026-12-15",
       "cna.credits",
@@ -15076,10 +15088,268 @@
       "Anthropic's OSS Scanner"
     ],
     [
+      "CVE-2026-155543",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155544",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155545",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155546",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155547",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155548",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155549",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155550",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155551",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155552",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155553",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155554",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155555",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155556",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155557",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155560",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155561",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155563",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155564",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155567",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
       "CVE-2026-155593",
       "2026-12-18",
       "cna.credits",
       "CodeAnt AI Security Research Team"
+    ],
+    [
+      "CVE-2026-155600",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155601",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155602",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155603",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155605",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155606",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155607",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155608",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155609",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155610",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155611",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155612",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155613",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155614",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155615",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155616",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155617",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155618",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155619",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155621",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155623",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155624",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-155684",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic's OSS Scanner"
     ],
     [
       "CVE-2026-156183",
@@ -15380,6 +15650,72 @@
       "2026-12-27",
       "cna.credits",
       "ZAST.AI (VulDB User)"
+    ],
+    [
+      "CVE-2026-160469",
+      "2026-12-28",
+      "cna.credits",
+      "ZAST.AI (VulDB User)"
+    ],
+    [
+      "CVE-2026-160470",
+      "2026-12-28",
+      "cna.credits",
+      "ZAST.AI (VulDB User)"
+    ],
+    [
+      "CVE-2026-160471",
+      "2026-12-28",
+      "cna.credits",
+      "ZAST.AI (VulDB User)"
+    ],
+    [
+      "CVE-2026-160472",
+      "2026-12-28",
+      "cna.credits",
+      "ZAST.AI (VulDB User)"
+    ],
+    [
+      "CVE-2026-160473",
+      "2026-12-28",
+      "cna.credits",
+      "ZAST.AI (VulDB User)"
+    ],
+    [
+      "CVE-2026-160617",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic Threats team, assisted by Claude"
+    ],
+    [
+      "CVE-2026-160620",
+      "2026-12-28",
+      "cna.credits",
+      "Anthropic Threats team, assisted by Claude"
+    ],
+    [
+      "CVE-2026-160841",
+      "2026-12-28",
+      "cna.credits",
+      "SLIME (slime.iftodo.ai), viftode4"
+    ],
+    [
+      "CVE-2026-160842",
+      "2026-12-28",
+      "cna.credits",
+      "SLIME (slime.iftodo.ai), viftode4"
+    ],
+    [
+      "CVE-2026-160843",
+      "2026-12-28",
+      "cna.credits",
+      "SLIME (slime.iftodo.ai), viftode4"
+    ],
+    [
+      "CVE-2026-160844",
+      "2026-12-28",
+      "cna.credits",
+      "SLIME (slime.iftodo.ai), viftode4"
     ]
   ]
 }

@@ -1,0 +1,957 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-30",
+  "edition": "data_only",
+  "generated_at": "2026-12-30T04:30:47+08:00",
+  "published_at": "2026-12-30T04:31:11+08:00",
+  "data_only_published_at": "2026-12-30T04:31:11+08:00",
+  "late": false,
+  "data_cutoff_utc": "2026-12-28",
+  "lead": [],
+  "angle": null,
+  "regions": {
+    "rows": [
+      {
+        "code": "US",
+        "level": "elevated",
+        "computed_level": "elevated",
+        "previous_level": "elevated",
+        "change": "same",
+        "rule_id": "serious-victim",
+        "reason": "Victim in United States: Omaha says it is being extorted after hackers stole city data",
+        "item_ids": [
+          "inc-government-us-2026-12-city"
+        ],
+        "fired": [
+          {
+            "rule_id": "serious-victim",
+            "level": "elevated",
+            "item_ids": [
+              "inc-government-us-2026-12-city"
+            ],
+            "signal_ids": []
+          },
+          {
+            "rule_id": "campaign-target",
+            "level": "elevated",
+            "item_ids": [
+              "camp-aerospace-defence-us-eu-2026-12"
+            ],
+            "signal_ids": []
+          }
+        ],
+        "raised": null
+      },
+      {
+        "code": "EU",
+        "level": "high",
+        "computed_level": "high",
+        "previous_level": "high",
+        "change": "same",
+        "rule_id": "agency-alert",
+        "reason": "ANSSI and CERT-FR emergency alert: Multiple vulnerabilities in PaperCut products (24 December 2026)",
+        "item_ids": [
+          "vuln-papercut-ng-mf-2026-12"
+        ],
+        "fired": [
+          {
+            "rule_id": "agency-alert",
+            "level": "high",
+            "item_ids": [
+              "vuln-papercut-ng-mf-2026-12"
+            ],
+            "signal_ids": [
+              "sig-20261225-1"
+            ]
+          },
+          {
+            "rule_id": "campaign-target",
+            "level": "elevated",
+            "item_ids": [
+              "camp-aerospace-defence-us-eu-2026-12"
+            ],
+            "signal_ids": []
+          }
+        ],
+        "raised": null
+      },
+      {
+        "code": "TW",
+        "level": "baseline",
+        "computed_level": "baseline",
+        "previous_level": "baseline",
+        "change": "same",
+        "rule_id": null,
+        "reason": "No rule fired.",
+        "item_ids": [],
+        "fired": [],
+        "raised": null
+      },
+      {
+        "code": "JP",
+        "level": "elevated",
+        "computed_level": "elevated",
+        "previous_level": "high",
+        "change": "down",
+        "rule_id": "campaign-target",
+        "reason": "Campaign naming the region: Rewritten BLINDINGCAN backdoor tied to Lazarus hit a Japanese machine in…",
+        "item_ids": [
+          "camp-backdoor-jp-2026-12"
+        ],
+        "fired": [
+          {
+            "rule_id": "campaign-target",
+            "level": "elevated",
+            "item_ids": [
+              "camp-backdoor-jp-2026-12"
+            ],
+            "signal_ids": []
+          }
+        ],
+        "raised": null
+      }
+    ],
+    "global": {
+      "item_count": 6
+    },
+    "signals": [
+      {
+        "id": "sig-20261225-1",
+        "type": "agency_alert",
+        "region": "EU",
+        "date": "2026-12-24",
+        "publisher": "anssi",
+        "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025",
+        "title": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+        "cve_ids": []
+      }
+    ]
+  },
+  "gap": {
+    "headline": "39% of recently disclosed flaws on CISA's exploited list were already being exploited when disclosed (2023–24: 37%, no clear change). For the rest, CISA confirmed exploitation after a median 13.5 days (2023–24: 21, faster). 206 such flaws were listed in 26 weeks, more than twice the 2023–24 pace (all CISA listings: 2.6 times).",
+    "second_line": "Flood: 55,098 new CVE records in 13 weeks, 6.4 times the 2023–24 pace (6.3 times excluding the Linux kernel). AI-credited: 1,179 in 13 weeks, 580 excluding Anthropic (a lower bound).",
+    "status": "ok",
+    "metrics_file": "metrics/2026-12-30.json",
+    "metrics_sha256": "6cfab07e43467b796309a158e516bddd1e712c37db021b729464801292ea4f5a",
+    "as_of": "2026-12-28"
+  },
+  "items": [
+    {
+      "id": "cve-2026-161211",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists CVE-2026-161211 in Validator Nu.Validator as exploited",
+      "summary": "CISA added CVE-2026-161211, a flaw in Validator Nu.Validator, to its list of exploited flaws on 29 Dec 2026 (US date). The CVE record was published on 28 Dec 2026.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "unassessed",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-161211"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s1"
+      ],
+      "first_seen": "2026-12-30",
+      "vendor": {
+        "id": null,
+        "name": "Validator",
+        "country": null
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-161211",
+          "date_published": "2026-12-28",
+          "date_updated": "2026-12-29",
+          "assigner": "GitHub_M",
+          "vendor": {
+            "id": null,
+            "name": "Validator",
+            "country": null
+          },
+          "product": "Nu.Validator",
+          "title": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+          "cvss": {
+            "score": 9.8,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.02955,
+            "percentile": 0.87987,
+            "date": "2026-12-29"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-29"
+          },
+          "kev": {
+            "date_added": "2026-12-29",
+            "due_date": "2027-01-01",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.29"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": "2026-12-28",
+          "patch": {
+            "date": "2026-12-28",
+            "basis": "ghsa_fixed_version",
+            "source_url": "https://github.com/advisories/GHSA-h42g-x9f9-rgvr"
+          },
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-29",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-161211"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "ghsa_reviewed",
+          "ghsa_ids": [
+            "GHSA-h42g-x9f9-rgvr"
+          ],
+          "captured_at": "2026-12-30T04:31:11+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-52728",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists CVE-2026-52728 in pluginsGLPI GenericObject as exploited",
+      "summary": "CISA added CVE-2026-52728, a flaw in pluginsGLPI GenericObject, to its list of exploited flaws on 29 Dec 2026 (US date). The CVE record was published on 23 Dec 2026.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "unassessed",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-52728"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s2"
+      ],
+      "first_seen": "2026-12-30",
+      "vendor": {
+        "id": null,
+        "name": "pluginsGLPI",
+        "country": null
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-52728",
+          "date_published": "2026-12-23",
+          "date_updated": "2026-12-29",
+          "assigner": "GitHub_M",
+          "vendor": {
+            "id": null,
+            "name": "pluginsGLPI",
+            "country": null
+          },
+          "product": "GenericObject",
+          "title": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+          "cvss": {
+            "score": 8.9,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.00685,
+            "percentile": 0.54233,
+            "date": "2026-12-29"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "no",
+            "technical_impact": "total",
+            "date": "2026-12-29"
+          },
+          "kev": {
+            "date_added": "2026-12-29",
+            "due_date": "2027-01-01",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.29"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-29",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-52728"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-30T04:31:11+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2020-15175",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists CVE-2020-15175 in GLPI Project / Teclib GLPI as exploited",
+      "summary": "CISA added CVE-2020-15175, a flaw in GLPI Project / Teclib GLPI, to its list of exploited flaws on 29 Dec 2026 (US date). The CVE record was published on 7 Oct 2020.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "unassessed",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2020-15175"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s3"
+      ],
+      "first_seen": "2026-12-30",
+      "vendor": {
+        "id": null,
+        "name": "GLPI Project / Teclib",
+        "country": null
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2020-15175",
+          "date_published": "2020-10-07",
+          "date_updated": "2026-12-29",
+          "assigner": "GitHub_M",
+          "vendor": {
+            "id": null,
+            "name": "GLPI Project / Teclib",
+            "country": null
+          },
+          "product": "GLPI",
+          "title": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+          "cvss": {
+            "score": 7.4,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.69859,
+            "percentile": 0.99401,
+            "date": "2026-12-29"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "no",
+            "technical_impact": "total",
+            "date": "2026-12-29"
+          },
+          "kev": {
+            "date_added": "2026-12-29",
+            "due_date": "2027-01-01",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.29"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-29",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2020-15175"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-30T04:31:11+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-155261",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists CVE-2026-155261 in Rocket Software Rocket Terminal Emulator as exploited",
+      "summary": "CISA added CVE-2026-155261, a flaw in Rocket Software Rocket Terminal Emulator, to its list of exploited flaws on 28 Dec 2026 (US date). The CVE record was published on 18 Dec 2026.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "unassessed",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-155261"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s4"
+      ],
+      "first_seen": "2026-12-30",
+      "vendor": {
+        "id": null,
+        "name": "Rocket Software",
+        "country": null
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-155261",
+          "date_published": "2026-12-18",
+          "date_updated": "2026-12-29",
+          "assigner": "cisa-cg",
+          "vendor": {
+            "id": null,
+            "name": "Rocket Software",
+            "country": null
+          },
+          "product": "Rocket Terminal Emulator",
+          "title": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+          "cvss": {
+            "score": 6.9,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:L/SI:L/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.01396,
+            "percentile": 0.74061,
+            "date": "2026-12-29"
+          },
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "yes",
+            "technical_impact": "partial",
+            "date": "2026-12-28"
+          },
+          "kev": {
+            "date_added": "2026-12-28",
+            "due_date": "2026-12-31",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.29"
+          },
+          "credits": [
+            "Andrew Ridings, Principal"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-28",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155261"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-30T04:31:11+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-152654",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists CVE-2026-152654 in SonicWall SMA1000 Appliances as exploited",
+      "summary": "CISA added CVE-2026-152654, a flaw in SonicWall SMA1000 Appliances, to its list of exploited flaws on 28 Dec 2026 (US date). The CVE record was published on 17 Dec 2026.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "unassessed",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-152654"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s5"
+      ],
+      "first_seen": "2026-12-30",
+      "vendor": {
+        "id": "sonicwall",
+        "name": "SonicWall",
+        "country": "US"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-152654",
+          "date_published": "2026-12-17",
+          "date_updated": "2026-12-29",
+          "assigner": "sonicwall",
+          "vendor": {
+            "id": "sonicwall",
+            "name": "SonicWall",
+            "country": "US"
+          },
+          "product": "SMA1000 Appliances",
+          "title": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+          "cvss": {
+            "score": 9.8,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "scorer": "cisa_adp"
+          },
+          "epss": {
+            "score": 0.02665,
+            "percentile": 0.86638,
+            "date": "2026-12-29"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-17"
+          },
+          "kev": {
+            "date_added": "2026-12-28",
+            "due_date": "2026-12-31",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.29"
+          },
+          "credits": [
+            "Vlad Stolyarov, Defense Threats at Anthropic"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-28",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152654"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-30T04:31:11+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-139968",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists CVE-2026-139968 in Six Apart Movable Type as exploited",
+      "summary": "CISA added CVE-2026-139968, a flaw in Six Apart Movable Type, to its list of exploited flaws on 28 Dec 2026 (US date). The CVE record was published on 23 Dec 2026.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "unassessed",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-139968"
+      ],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s6"
+      ],
+      "first_seen": "2026-12-29",
+      "vendor": {
+        "id": null,
+        "name": "Six Apart",
+        "country": null
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-139968",
+          "date_published": "2026-12-23",
+          "date_updated": "2026-12-29",
+          "assigner": "jpcert",
+          "vendor": {
+            "id": null,
+            "name": "Six Apart",
+            "country": null
+          },
+          "product": "Movable Type",
+          "title": "Six Apart Movable Type Code Injection Vulnerability",
+          "cvss": {
+            "score": 9.3,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.08812,
+            "percentile": 0.95464,
+            "date": "2026-12-29"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-28"
+          },
+          "kev": {
+            "date_added": "2026-12-28",
+            "due_date": "2026-12-31",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.29"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-28",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139968"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-30T04:31:11+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    }
+  ],
+  "actors_seen": [],
+  "taiwan_lens": {
+    "analysis": "",
+    "item_ids": [],
+    "source_ids": [],
+    "rows": [
+      {
+        "row": "gov_infra",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "home_vendors",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "chips_defence",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "cables_telecom",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "influence_ops",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "china_axis",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      }
+    ],
+    "japan": {
+      "text": null,
+      "item_ids": [],
+      "source_ids": []
+    },
+    "kev_lines": {
+      "tw": {
+        "d30_n": 1,
+        "d90_n": 2,
+        "text": "KEV additions for Taiwanese vendors: 1 in 30 days, 2 in 90, to 28 Dec (US date)."
+      },
+      "jp": {
+        "d30_n": 0,
+        "d90_n": 0,
+        "text": "KEV additions for Japanese vendors: 0 in 30 days, 0 in 90, to 28 Dec (US date)."
+      }
+    },
+    "kev_note": "Absence from CISA's list does not mean not exploited.",
+    "watch_windows": []
+  },
+  "scoreboard": {
+    "entries": [],
+    "last": {
+      "entry_id": "SE-0006",
+      "date": "2026-12-05",
+      "claim_id": "SB-04",
+      "claim_text": "AI flaw-finding keeps scaling beyond Anthropic: at the end of 2027 the 13-week count of AI-credited flaws excluding Anthropic is at least 450 (224 in the 13 weeks to 8 Nov 2026)."
+    }
+  },
+  "week_in_review": null,
+  "corrections": [],
+  "elsewhere": [],
+  "epss_movers": [
+    {
+      "cve_id": "CVE-2026-123890",
+      "score": 0.74637,
+      "delta_7d": 0.60849,
+      "percentile": 0.99517
+    },
+    {
+      "cve_id": "CVE-2024-37152",
+      "score": 0.80107,
+      "delta_7d": 0.60096,
+      "percentile": 0.99627
+    },
+    {
+      "cve_id": "CVE-2026-125615",
+      "score": 0.8246,
+      "delta_7d": 0.56047,
+      "percentile": 0.99675
+    },
+    {
+      "cve_id": "CVE-2004-1366",
+      "score": 0.65606,
+      "delta_7d": 0.50111,
+      "percentile": 0.99302
+    },
+    {
+      "cve_id": "CVE-2026-107328",
+      "score": 0.42475,
+      "delta_7d": 0.39314,
+      "percentile": 0.98778
+    }
+  ],
+  "feeds_stale": [
+    {
+      "id": "cvelist",
+      "name": "CVE List V5 (CVEProject/cvelistV5)",
+      "status": "stale",
+      "newest": "2026-12-29T20:26:14Z",
+      "stale_since": "2026-12-29"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "CVE-2026-161211",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-161211",
+      "source_type": "cve_record",
+      "published_at": "2026-12-28",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s2",
+      "title": "CVE-2026-52728",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-52728",
+      "source_type": "cve_record",
+      "published_at": "2026-12-23",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s3",
+      "title": "CVE-2020-15175",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2020-15175",
+      "source_type": "cve_record",
+      "published_at": "2020-10-07",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s4",
+      "title": "CVE-2026-155261",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-155261",
+      "source_type": "cve_record",
+      "published_at": "2026-12-18",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s5",
+      "title": "CVE-2026-152654",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-152654",
+      "source_type": "cve_record",
+      "published_at": "2026-12-17",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s6",
+      "title": "CVE-2026-139968",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-139968",
+      "source_type": "cve_record",
+      "published_at": "2026-12-23",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    }
+  ],
+  "computed": {
+    "word_count": 848,
+    "reading_minutes": 4,
+    "item_count": 6,
+    "ai_linked": {
+      "linked": 0,
+      "total": 6
+    },
+    "source_count": 6,
+    "publisher_count": 1
+  }
+}

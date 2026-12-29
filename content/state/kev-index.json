@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27",
-  "catalog_version": "2026.12.23",
+  "updated_at": "2026-12-28",
+  "catalog_version": "2026.12.29",
   "entries": [
     [
       "CVE-2010-5326",
@@ -16804,6 +16804,69 @@
       "CatDV",
       "2026-12-21",
       "mitre",
+      "unknown"
+    ],
+    [
+      "CVE-2026-139968",
+      "2026-12-28",
+      "Six Apart",
+      "Movable Type",
+      "2026-12-23",
+      "jpcert",
+      "unknown"
+    ],
+    [
+      "CVE-2026-152654",
+      "2026-12-28",
+      "SonicWall",
+      "SMA1000 Appliances",
+      "2026-12-17",
+      "sonicwall",
+      "unknown"
+    ],
+    [
+      "CVE-2026-155261",
+      "2026-12-28",
+      "Rocket Software",
+      "Rocket Terminal Emulator",
+      "2026-12-18",
+      "cisa-cg",
+      "unknown"
+    ],
+    [
+      "CVE-2020-15175",
+      "2026-12-29",
+      "GLPI Project / Teclib",
+      "GLPI",
+      "2020-10-07",
+      "GitHub_M",
+      "unknown"
+    ],
+    [
+      "CVE-2026-52728",
+      "2026-12-29",
+      "pluginsGLPI",
+      "GenericObject",
+      "2026-12-23",
+      "GitHub_M",
+      "unknown"
+    ],
+    [
+      "CVE-2026-149358",
+      "2026-12-29",
+      "CAREL",
+      "boss Supervisors",
+      null,
+      null,
+      "unknown"
+    ],
+    [
+      "CVE-2026-161211",
+      "2026-12-29",
+      "Validator",
+      "Nu.Validator",
+      "2026-12-28",
+      "GitHub_M",
       "unknown"
     ]
   ]
