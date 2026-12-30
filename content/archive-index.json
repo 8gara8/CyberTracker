@@ -3,9 +3,9 @@
   "editions": [
     {
       "date": "2026-12-31",
-      "edition": "data_only",
-      "published_at": "2026-12-31T04:31:47+08:00",
-      "item_count": 0,
+      "edition": "full",
+      "published_at": "2026-12-31T04:37:45+08:00",
+      "item_count": 3,
       "corrected": false
     },
     {
@@ -8032,6 +8032,111 @@
         "result": "ok",
         "http": 200
       }
+    },
+    "https://cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog": {
+      "first_cited": "2026-12-31",
+      "item_ids": [
+        "2026-12-31/cve-2026-94182"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-94182": {
+      "first_cited": "2026-12-31",
+      "item_ids": [
+        "2026-12-31/cve-2026-94182"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://focustaiwan.tw/society/202612300015": {
+      "first_cited": "2026-12-31",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181792": {
+      "first_cited": "2026-12-31",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/wyoming-state-government-cyberattacks": {
+      "first_cited": "2026-12-31",
+      "item_ids": [
+        "2026-12-31/inc-government-us-2026-12-state"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december": {
+      "first_cited": "2026-12-31",
+      "item_ids": [
+        "2026-12-31/inc-government-us-2026-12-state"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181785": {
+      "first_cited": "2026-12-31",
+      "item_ids": [
+        "2026-12-31/inc-government-us-2026-12-state"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://supportannouncement.us.dlink.com/security/publication.aspx?name=SAP10512": {
+      "first_cited": "2026-12-31",
+      "item_ids": [
+        "2026-12-31/cve-2026-71958"
+      ],
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "hashed_at": "2026-12-31T04:37:45+08:00",
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-71958": {
+      "first_cited": "2026-12-31",
+      "item_ids": [
+        "2026-12-31/cve-2026-71958"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan": {
+      "first_cited": "2026-12-31",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/rhode-island-cancels-court-dates-after-incident": {
+      "first_cited": "2026-12-31",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/slovakia-cyberattack-government-office": {
+      "first_cited": "2026-12-31",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/singapore-cyberattacks-hiv-ai": {
+      "first_cited": "2026-12-31",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
     }
   }
 }

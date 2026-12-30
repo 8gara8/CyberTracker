@@ -1,14 +1,40 @@
 {
   "schema_version": 1,
   "date": "2026-12-31",
-  "edition": "data_only",
-  "generated_at": "2026-12-31T04:31:22+08:00",
-  "published_at": "2026-12-31T04:31:47+08:00",
+  "edition": "full",
+  "generated_at": "2026-12-31T04:50:00+08:00",
+  "published_at": "2026-12-31T04:37:45+08:00",
   "data_only_published_at": "2026-12-31T04:31:47+08:00",
   "late": false,
   "data_cutoff_utc": "2026-12-29",
-  "lead": [],
-  "angle": null,
+  "lead": [
+    {
+      "text": "CISA added four exploited PaperCut NG/MF flaws to its list on 30 December, US date.",
+      "item_ids": [
+        "cve-2026-94182"
+      ],
+      "gap": false
+    },
+    {
+      "text": "Wyoming declared a state emergency after four December cyberattacks.",
+      "item_ids": [
+        "inc-government-us-2026-12-state"
+      ],
+      "gap": false
+    }
+  ],
+  "angle": {
+    "text": "Exploited flaws reached CISA's list after a median 13 days in the 26 weeks to 29 Dec.",
+    "source_id": null,
+    "metric_path": "window.w26.after_disclosure_median_days",
+    "as_of": "2026-12-29",
+    "counterpoint": "CISA's listing date lags first exploitation, so the median measures confirmation speed, not how fast attackers moved.",
+    "counterpoint_source_ids": [
+      "s1"
+    ],
+    "claim_id": "SB-05",
+    "claim_text": "Exploitation speeds up: at the end of 2027 the whole 80% range of the 26-week median days from disclosure to CISA's exploited list is under 15 days (13 to 22 on 8 Nov 2026; 2023 to 2024: 15 to 36)."
+  },
   "regions": {
     "rows": [
       {
@@ -18,8 +44,9 @@
         "previous_level": "elevated",
         "change": "same",
         "rule_id": "serious-victim",
-        "reason": "Victim in United States: Citrix says attacker stole customer data from its Endpoint Management cloud…",
+        "reason": "Victim in United States: Wyoming declares a cyber emergency after four December attacks on state systems",
         "item_ids": [
+          "inc-government-us-2026-12-state",
           "inc-technology-us-2026-12-device-mgmt"
         ],
         "fired": [
@@ -27,6 +54,7 @@
             "rule_id": "serious-victim",
             "level": "elevated",
             "item_ids": [
+              "inc-government-us-2026-12-state",
               "inc-technology-us-2026-12-device-mgmt"
             ],
             "signal_ids": []
@@ -112,7 +140,7 @@
       }
     ],
     "global": {
-      "item_count": 0
+      "item_count": 2
     },
     "signals": [
       {
@@ -135,23 +163,1106 @@
     "metrics_sha256": "71e1162937191e5ddcb2bf70e74e0f1f76e04c761c8523ff8f41831f064961ad",
     "as_of": "2026-12-29"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "cve-2026-94182",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists four exploited PaperCut NG/MF flaws",
+      "summary": "CISA added four PaperCut NG/MF flaws to its exploited list on 30 December, US date. One is a weak authentication flaw in the XML-RPC system; another deserializes untrusted data. The alert also lists three Trellix HX Console flaws.",
+      "why_it_matters": "CISA's listing confirms exploitation, which earlier newsroom reports of attacks on PaperCut had not settled.",
+      "severity": "high",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "US",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-94182",
+        "CVE-2026-160616",
+        "CVE-2026-160618",
+        "CVE-2026-160619"
+      ],
+      "release_id": null,
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-94182",
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-12-30",
+          "source_id": "s1"
+        },
+        {
+          "cve_id": "CVE-2026-160616",
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-12-30",
+          "source_id": "s1"
+        },
+        {
+          "cve_id": "CVE-2026-160618",
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-12-30",
+          "source_id": "s1"
+        },
+        {
+          "cve_id": "CVE-2026-160619",
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-12-30",
+          "source_id": "s1"
+        }
+      ],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "first_seen": "2026-12-31",
+      "vendor": {
+        "id": "papercut",
+        "name": "PaperCut",
+        "country": "AU"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-94182",
+          "date_published": "2026-12-10",
+          "date_updated": "2026-12-30",
+          "assigner": "PaperCut",
+          "vendor": {
+            "id": "papercut",
+            "name": "PaperCut",
+            "country": "AU"
+          },
+          "product": "PaperCut NG/MF",
+          "title": "PaperCut NG/MF: Improper authorization in XMLRPC endpoint",
+          "cvss": {
+            "score": 9.3,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:L/SI:N/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.0076,
+            "percentile": 0.5711,
+            "date": "2026-12-30"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-30"
+          },
+          "kev": null,
+          "credits": [
+            "Thanh Bui from Forcepoint X-Labs"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-30",
+              "basis": "cert_confirmed",
+              "source_url": "https://cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-31T04:37:45+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-160616",
+          "date_published": "2026-12-28",
+          "date_updated": "2026-12-30",
+          "assigner": "PaperCut",
+          "vendor": {
+            "id": "papercut",
+            "name": "PaperCut",
+            "country": "AU"
+          },
+          "product": "NG, MF",
+          "title": "Configuration can be changed by non-privileged users",
+          "cvss": {
+            "score": 7.1,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.0054,
+            "percentile": 0.46749,
+            "date": "2026-12-30"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "no",
+            "technical_impact": "partial",
+            "date": "2026-12-30"
+          },
+          "kev": null,
+          "credits": [
+            "Aharon Shuvax"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-30",
+              "basis": "cert_confirmed",
+              "source_url": "https://cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-31T04:37:45+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-160618",
+          "date_published": "2026-12-28",
+          "date_updated": "2026-12-30",
+          "assigner": "PaperCut",
+          "vendor": {
+            "id": "papercut",
+            "name": "PaperCut",
+            "country": "AU"
+          },
+          "product": "NG, MF",
+          "title": "Scan destination validation",
+          "cvss": {
+            "score": 5.9,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.00613,
+            "percentile": 0.5077,
+            "date": "2026-12-30"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "no",
+            "technical_impact": "partial",
+            "date": "2026-12-30"
+          },
+          "kev": null,
+          "credits": [
+            "Aharon Shuvax"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-30",
+              "basis": "cert_confirmed",
+              "source_url": "https://cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-31T04:37:45+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-160619",
+          "date_published": "2026-12-28",
+          "date_updated": "2026-12-30",
+          "assigner": "PaperCut",
+          "vendor": {
+            "id": "papercut",
+            "name": "PaperCut",
+            "country": "AU"
+          },
+          "product": "NG, MF",
+          "title": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data. This allows an unauthenticated attacker with network access and the ability to write a crafted file into a…",
+          "cvss": {
+            "score": 9.2,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.01479,
+            "percentile": 0.75516,
+            "date": "2026-12-30"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-30"
+          },
+          "kev": null,
+          "credits": [
+            "Aharon Shuvax"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-30",
+              "basis": "cert_confirmed",
+              "source_url": "https://cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-31T04:37:45+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-government-us-2026-12-state",
+      "kind": "breach",
+      "headline": "Wyoming declares a cyber emergency after four December attacks on state systems",
+      "summary": "Wyoming declared a state of emergency after four December attacks on state websites and infrastructure, and mobilised the National Guard. Personal data of residents and state employees was taken, iThome reports. SecurityWeek says two of the attacks are believed to be AI-assisted.",
+      "why_it_matters": "SecurityWeek calls Wyoming the fourth US state to declare a cyber emergency in December, so public services are bearing the strain.",
+      "severity": "high",
+      "landmark": false,
+      "ai_role": "ai_weapon",
+      "ai_role_secondary": null,
+      "ai_confidence": "reported",
+      "ai_claimant": null,
+      "ai_evidence": [
+        {
+          "source_id": "s6",
+          "quote": "Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information.",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "independent",
+      "regions": [
+        "US"
+      ],
+      "topics": [
+        "government"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "State of Wyoming",
+        "description": "Wyoming state government",
+        "sector": "government",
+        "country": "US",
+        "impact": "State websites and services disrupted; personal data stolen",
+        "disruption": true,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s5",
+          "s7"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "first_seen": "2026-12-31",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-71958",
+      "kind": "critical_flaw",
+      "headline": "D-Link DWR-M961 router has 15 flaws rated 9.3; vendor says firmware fixes them",
+      "summary": "CVE records published 30 December cover command-injection and buffer-overflow flaws in a D-Link router. D-Link's advisory says fixed firmware exists.",
+      "why_it_matters": "Home-router firmware often goes unpatched, so a vendor fix does not mean exposed devices are safe.",
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "TW",
+        "GLOBAL"
+      ],
+      "topics": [
+        "telecom"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-71958",
+        "CVE-2026-71957",
+        "CVE-2026-71956",
+        "CVE-2026-71955",
+        "CVE-2026-71954",
+        "CVE-2026-71953",
+        "CVE-2026-71952",
+        "CVE-2026-71951",
+        "CVE-2026-71950",
+        "CVE-2026-71949",
+        "CVE-2026-71948",
+        "CVE-2026-71947",
+        "CVE-2026-71946",
+        "CVE-2026-71945",
+        "CVE-2026-71944"
+      ],
+      "release_id": null,
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-71958",
+          "kind": "patched",
+          "basis": "vendor_advisory",
+          "date": "2026-08-03",
+          "source_id": "s8"
+        }
+      ],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s8",
+        "s9"
+      ],
+      "first_seen": "2026-12-31",
+      "vendor": {
+        "id": "d-link",
+        "name": "D-Link",
+        "country": "TW"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-71958",
+          "date_published": "2026-08-08",
+          "date_updated": "2026-12-30",
+          "assigner": "VulnCheck",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DWR-M961",
+          "title": "D-Link DWR-M961 Buffer Overflow via quicksetup.cgi",
+          "cvss": {
+            "score": 9.3,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.00562,
+            "percentile": 0.48041,
+            "date": "2026-12-30"
+          },
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-08-10"
+          },
+          "kev": null,
+          "credits": [
+            "Jincheng Wang (@winmt), Professor Le Yu of Nanjing University of Posts and Telecommunications, and Professor Xiapu Luo of The Hong Kong Polytechnic University"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": "2026-08-03",
+          "patch": {
+            "date": "2026-08-03",
+            "basis": "vendor_advisory",
+            "source_url": "https://supportannouncement.us.dlink.com/security/publication.aspx?name=SAP10512"
+          },
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_advisory",
+          "ghsa_ids": [],
+          "captured_at": "2026-12-31T04:37:45+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-71957",
+          "date_published": "2026-08-08",
+          "date_updated": "2026-12-30",
+          "assigner": "VulnCheck",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DWR-M961",
+          "title": "D-Link DWR-M961 Buffer Overflow via app.cgi",
+          "cvss": {
+            "score": 9.3,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.00594,
+            "percentile": 0.49802,
+            "date": "2026-12-30"
+          },
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-08-17"
+          },
+          "kev": null,
+          "credits": [
+            "Jincheng Wang (@winmt), Professor Le Yu of Nanjing University of Posts and Telecommunications, and Professor Xiapu Luo of The Hong Kong Polytechnic University"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-31T04:37:45+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-71956",
+          "date_published": "2026-08-08",
+          "date_updated": "2026-12-30",
+          "assigner": "VulnCheck",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DWR-M961",
+          "title": "D-Link DWR-M961 Command Injection via app.cgi",
+          "cvss": {
+            "score": 9.3,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.01695,
+            "percentile": 0.78598,
+            "date": "2026-12-30"
+          },
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-08-11"
+          },
+          "kev": null,
+          "credits": [
+            "Jincheng Wang (@winmt), Professor Le Yu of Nanjing University of Posts and Telecommunications, and Professor Xiapu Luo of The Hong Kong Polytechnic University"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-31T04:37:45+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-71955",
+          "date_published": "2026-08-08",
+          "date_updated": "2026-12-30",
+          "assigner": "VulnCheck",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DWR-M961",
+          "title": "D-Link DWR-M961 Command Injection via /boafrm/formWsc",
+          "cvss": {
+            "score": 9.3,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.02078,
+            "percentile": 0.82661,
+            "date": "2026-12-30"
+          },
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-08-10"
+          },
+          "kev": null,
+          "credits": [
+            "Jincheng Wang (@winmt), Professor Le Yu of Nanjing University of Posts and Telecommunications, and Professor Xiapu Luo of The Hong Kong Polytechnic University"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-31T04:37:45+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-71954",
+          "date_published": "2026-08-08",
+          "date_updated": "2026-12-30",
+          "assigner": "VulnCheck",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DWR-M961",
+          "title": "D-Link DWR-M961 Command Injection via /boafrm/formL2tpv3ConfigSetup",
+          "cvss": {
+            "score": 9.3,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.02078,
+            "percentile": 0.82661,
+            "date": "2026-12-30"
+          },
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-08-11"
+          },
+          "kev": null,
+          "credits": [
+            "Jincheng Wang (@winmt), Professor Le Yu of Nanjing University of Posts and Telecommunications, and Professor Xiapu Luo of The Hong Kong Polytechnic University"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-31T04:37:45+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-71953",
+          "date_published": "2026-08-08",
+          "date_updated": "2026-12-30",
+          "assigner": "VulnCheck",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DWR-M961",
+          "title": "D-Link DWR-M961 Command Injection via /boafrm/formNtp",
+          "cvss": {
+            "score": 9.3,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.02035,
+            "percentile": 0.82282,
+            "date": "2026-12-30"
+          },
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-08-10"
+          },
+          "kev": null,
+          "credits": [
+            "Jincheng Wang (@winmt), Professor Le Yu of Nanjing University of Posts and Telecommunications, and Professor Xiapu Luo of The Hong Kong Polytechnic University"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-31T04:37:45+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-71952",
+          "date_published": "2026-08-08",
+          "date_updated": "2026-12-30",
+          "assigner": "VulnCheck",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DWR-M961",
+          "title": "D-Link DWR-M961 Command Injection via /boafrm/formPinManageSetup",
+          "cvss": {
+            "score": 9.3,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.02035,
+            "percentile": 0.82282,
+            "date": "2026-12-30"
+          },
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-08-17"
+          },
+          "kev": null,
+          "credits": [
+            "Jincheng Wang (@winmt), Professor Le Yu of Nanjing University of Posts and Telecommunications, and Professor Xiapu Luo of The Hong Kong Polytechnic University"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-31T04:37:45+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-71951",
+          "date_published": "2026-08-08",
+          "date_updated": "2026-12-30",
+          "assigner": "VulnCheck",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DWR-M961",
+          "title": "D-Link DWR-M961 Command Injection via /boafrm/formIMEISetup",
+          "cvss": {
+            "score": 9.3,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.02084,
+            "percentile": 0.82728,
+            "date": "2026-12-30"
+          },
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-08-11"
+          },
+          "kev": null,
+          "credits": [
+            "Jincheng Wang (@winmt), Professor Le Yu of Nanjing University of Posts and Telecommunications, and Professor Xiapu Luo of The Hong Kong Polytechnic University"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-31T04:37:45+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-71950",
+          "date_published": "2026-08-08",
+          "date_updated": "2026-12-30",
+          "assigner": "VulnCheck",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DWR-M961",
+          "title": "D-Link DWR-M961 Command Injection via /boafrm/formSmsManage",
+          "cvss": {
+            "score": 9.3,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.02084,
+            "percentile": 0.82727,
+            "date": "2026-12-30"
+          },
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-08-10"
+          },
+          "kev": null,
+          "credits": [
+            "Jincheng Wang (@winmt), Professor Le Yu of Nanjing University of Posts and Telecommunications, and Professor Xiapu Luo of The Hong Kong Polytechnic University"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-31T04:37:45+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-71949",
+          "date_published": "2026-08-08",
+          "date_updated": "2026-12-30",
+          "assigner": "VulnCheck",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DWR-M961",
+          "title": "D-Link DWR-M961 Command Injection via /boafrm/formUSSDSetup",
+          "cvss": {
+            "score": 9.3,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.02084,
+            "percentile": 0.82727,
+            "date": "2026-12-30"
+          },
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-08-11"
+          },
+          "kev": null,
+          "credits": [
+            "Jincheng Wang (@winmt), Professor Le Yu of Nanjing University of Posts and Telecommunications, and Professor Xiapu Luo of The Hong Kong Polytechnic University"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-31T04:37:45+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-71948",
+          "date_published": "2026-08-08",
+          "date_updated": "2026-12-30",
+          "assigner": "VulnCheck",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DWR-M961",
+          "title": "D-Link DWR-M961 Command Injection via /boafrm/formDebugDiagnosticRun",
+          "cvss": {
+            "score": 9.3,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.02084,
+            "percentile": 0.82728,
+            "date": "2026-12-30"
+          },
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-08-10"
+          },
+          "kev": null,
+          "credits": [
+            "Jincheng Wang (@winmt), Professor Le Yu of Nanjing University of Posts and Telecommunications, and Professor Xiapu Luo of The Hong Kong Polytechnic University"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-31T04:37:45+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-71947",
+          "date_published": "2026-08-08",
+          "date_updated": "2026-12-30",
+          "assigner": "VulnCheck",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DWR-M961",
+          "title": "D-Link DWR-M961 Command Injection via /boafrm/formTracerouteDiagnosticRun",
+          "cvss": {
+            "score": 9.3,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.02084,
+            "percentile": 0.82728,
+            "date": "2026-12-30"
+          },
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-08-17"
+          },
+          "kev": null,
+          "credits": [
+            "Jincheng Wang (@winmt), Professor Le Yu of Nanjing University of Posts and Telecommunications, and Professor Xiapu Luo of The Hong Kong Polytechnic University"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-31T04:37:45+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-71946",
+          "date_published": "2026-08-08",
+          "date_updated": "2026-12-30",
+          "assigner": "VulnCheck",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DWR-M961",
+          "title": "D-Link DWR-M961 Command Injection via /boafrm/formPingDiagnosticRun",
+          "cvss": {
+            "score": 9.3,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.02084,
+            "percentile": 0.82727,
+            "date": "2026-12-30"
+          },
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-08-11"
+          },
+          "kev": null,
+          "credits": [
+            "Jincheng Wang (@winmt), Professor Le Yu of Nanjing University of Posts and Telecommunications, and Professor Xiapu Luo of The Hong Kong Polytechnic University"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-31T04:37:45+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-71945",
+          "date_published": "2026-08-08",
+          "date_updated": "2026-12-30",
+          "assigner": "VulnCheck",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DWR-M961",
+          "title": "D-Link DWR-M961 Command Injection via /boafrm/formLtefotaUpgradeFibocom",
+          "cvss": {
+            "score": 9.3,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.02084,
+            "percentile": 0.82726,
+            "date": "2026-12-30"
+          },
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-08-10"
+          },
+          "kev": null,
+          "credits": [
+            "Jincheng Wang (@winmt), Professor Le Yu of Nanjing University of Posts and Telecommunications, and Professor Xiapu Luo of The Hong Kong Polytechnic University"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-31T04:37:45+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-71944",
+          "date_published": "2026-08-08",
+          "date_updated": "2026-12-30",
+          "assigner": "VulnCheck",
+          "vendor": {
+            "id": "d-link",
+            "name": "D-Link",
+            "country": "TW"
+          },
+          "product": "DWR-M961",
+          "title": "D-Link DWR-M961 Command Injection via /boafrm/formLtefotaUpgradeQuectel",
+          "cvss": {
+            "score": 9.3,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.02084,
+            "percentile": 0.82727,
+            "date": "2026-12-30"
+          },
+          "ssvc": {
+            "exploitation": "none",
+            "automatable": "no",
+            "technical_impact": "total",
+            "date": "2026-08-11"
+          },
+          "kev": null,
+          "credits": [
+            "Jincheng Wang (@winmt), Professor Le Yu of Nanjing University of Posts and Telecommunications, and Professor Xiapu Luo of The Hong Kong Polytechnic University"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2026-12-31T04:37:45+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    }
+  ],
   "actors_seen": [],
   "taiwan_lens": {
-    "analysis": "",
-    "item_ids": [],
+    "analysis": "Taiwan's digital ministry says hackers used AI tools to reach household registry data through MyData. D-Link, a Taiwanese vendor, has a 15-flaw router advisory; its advisory does not report exploitation.",
+    "item_ids": [
+      "cve-2026-71958"
+    ],
     "source_ids": [],
     "rows": [
       {
         "row": "gov_infra",
-        "text": null,
+        "text": "Taiwan's digital ministry says household registry data was improperly accessed through MyData; a lookup service opened 30 December.",
         "item_ids": [],
-        "source_ids": []
+        "source_ids": [
+          "s3",
+          "s4"
+        ]
       },
       {
         "row": "home_vendors",
-        "text": null,
-        "item_ids": [],
+        "text": "D-Link's DWR-M961 router has 15 flaws rated 9.3 in new CVE records; the vendor says firmware fixes them.",
+        "item_ids": [
+          "cve-2026-71958"
+        ],
         "source_ids": []
       },
       {
@@ -210,50 +1321,228 @@
   },
   "week_in_review": null,
   "corrections": [],
-  "elsewhere": [],
-  "epss_movers": [
+  "elsewhere": [
     {
-      "cve_id": "CVE-2026-123890",
-      "score": 0.74637,
-      "delta_7d": 0.60849,
-      "percentile": 0.99518
+      "title": "Rhode Island suspends court dates until 6 January after a cyberattack",
+      "source_id": "s11"
     },
     {
-      "cve_id": "CVE-2024-37152",
-      "score": 0.80107,
-      "delta_7d": 0.60096,
-      "percentile": 0.99628
+      "title": "Slovakia's Government Office takes some services offline after a cyberattack",
+      "source_id": "s12"
     },
     {
-      "cve_id": "CVE-2026-125615",
-      "score": 0.8246,
-      "delta_7d": 0.56047,
-      "percentile": 0.99675
-    },
-    {
-      "cve_id": "CVE-2004-1366",
-      "score": 0.65606,
-      "delta_7d": 0.50111,
-      "percentile": 0.99303
-    },
-    {
-      "cve_id": "CVE-2026-107328",
-      "score": 0.42475,
-      "delta_7d": 0.39314,
-      "percentile": 0.98781
+      "title": "Singapore HIV nonprofit says a hacker demanded ransom over its testing registry",
+      "source_id": "s13"
     }
   ],
+  "epss_movers": [],
   "feeds_stale": [],
-  "sources": [],
-  "computed": {
-    "word_count": 466,
-    "reading_minutes": 2,
-    "item_count": 0,
-    "ai_linked": {
-      "linked": 0,
-      "total": 0
+  "sources": [
+    {
+      "id": "s1",
+      "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CISA",
+      "url": "https://cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+      "source_type": "government",
+      "published_at": "2026-12-30",
+      "publisher": "cisa",
+      "publisher_name": "CISA",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
     },
-    "source_count": 0,
-    "publisher_count": 0
+    {
+      "id": "s2",
+      "title": "CVE-2026-94182 PaperCut NG/MF: Improper authorization in XMLRPC endpoint",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-94182",
+      "source_type": "cve_record",
+      "published_at": "2026-12-10",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s3",
+      "title": "Ministry launches lookup service after MyData data breach",
+      "title_en": null,
+      "language": "en",
+      "outlet": "Focus Taiwan (CNA English)",
+      "url": "https://focustaiwan.tw/society/202612300015",
+      "source_type": "press",
+      "published_at": "2026-12-30T17:16:00+08:00",
+      "publisher": "cna",
+      "publisher_name": "中央社 Central News Agency and Focus Taiwan (CNA English)",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s4",
+      "title": "數發部開放MyData個資影響查詢服務,民眾可上網確認是否受影響",
+      "title_en": "Ministry of Digital Affairs opens MyData impact lookup service for the public",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181792",
+      "source_type": "press",
+      "published_at": "2026-12-30T11:08:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s5",
+      "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/wyoming-state-government-cyberattacks",
+      "source_type": "press",
+      "published_at": "2026-12-30T05:19:00+08:00",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s6",
+      "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december",
+      "source_type": "press",
+      "published_at": "2026-12-30T17:03:00+08:00",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s7",
+      "title": "美國懷俄明州接連遭網攻宣布進入緊急狀態,證實部分個資遭竊",
+      "title_en": "Wyoming declares emergency after successive cyberattacks, confirms some personal data stolen",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181785",
+      "source_type": "press",
+      "published_at": "2026-12-29T19:18:00+08:00",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s8",
+      "title": "D-Link Security Announcement SAP10512: DWR-M961",
+      "title_en": null,
+      "language": "en",
+      "outlet": "D-Link",
+      "url": "https://supportannouncement.us.dlink.com/security/publication.aspx?name=SAP10512",
+      "source_type": "vendor_advisory",
+      "published_at": "2026-08-03",
+      "publisher": "vendor:d-link",
+      "publisher_name": "D-Link",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s9",
+      "title": "CVE-2026-71958 D-Link DWR-M961 Buffer Overflow via quicksetup.cgi",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-71958",
+      "source_type": "cve_record",
+      "published_at": null,
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s10",
+      "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+      "source_type": "press",
+      "published_at": "2026-12-30T21:00:00+08:00",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s11",
+      "title": "Rhode Island cancels New Year court dates after cyberattack",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+      "source_type": "press",
+      "published_at": "2026-12-31T03:55:00+08:00",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s12",
+      "title": "Slovakia confirms cyberattack on government systems",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/slovakia-cyberattack-government-office",
+      "source_type": "press",
+      "published_at": "2026-12-30T21:15:00+08:00",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s13",
+      "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+      "source_type": "press",
+      "published_at": "2026-12-31T02:30:00+08:00",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    }
+  ],
+  "computed": {
+    "word_count": 816,
+    "reading_minutes": 4,
+    "item_count": 3,
+    "ai_linked": {
+      "linked": 1,
+      "total": 3
+    },
+    "source_count": 13,
+    "publisher_count": 7
   }
 }

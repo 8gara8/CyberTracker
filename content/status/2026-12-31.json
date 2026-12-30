@@ -588,12 +588,12 @@
       "started_at": "2026-12-31T04:34:29+08:00",
       "finished_at": null,
       "outcome": null,
-      "edition": null,
+      "edition": "full",
       "error_code": null,
       "code_commit": "7a5c5697359f0a18a3526dc7eb6fc6d97c1f26f2",
       "data_cutoff_utc": "2026-12-29",
       "data_only_published_at": null,
-      "full_published_at": null,
+      "full_published_at": "2026-12-31T04:37:45+08:00",
       "late": false,
       "stages": [
         {
@@ -626,22 +626,22 @@
         },
         {
           "id": "draft",
-          "status": "skipped",
-          "started_at": null,
-          "ended_at": null,
+          "status": "ok",
+          "started_at": "2026-12-31T04:34:33+08:00",
+          "ended_at": "2026-12-31T04:37:03+08:00",
           "note": null
         },
         {
           "id": "validate",
-          "status": "skipped",
-          "started_at": null,
-          "ended_at": null,
+          "status": "ok",
+          "started_at": "2026-12-31T04:37:03+08:00",
+          "ended_at": "2026-12-31T04:37:45+08:00",
           "note": null
         },
         {
           "id": "publish",
-          "status": "skipped",
-          "started_at": null,
+          "status": "ok",
+          "started_at": "2026-12-31T04:37:45+08:00",
           "ended_at": null,
           "note": null
         },
@@ -1102,13 +1102,16 @@
         }
       ],
       "budgets": {
-        "agent_seconds": 0,
-        "web_fetches": 0,
-        "web_searches": 0,
-        "repair_rounds": 0,
-        "tokens_in": null,
-        "tokens_out": null,
-        "usage": null,
+        "agent_seconds": 188,
+        "web_fetches": 9,
+        "web_searches": 2,
+        "repair_rounds": 2,
+        "tokens_in": 2067544,
+        "tokens_out": 24229,
+        "usage": {
+          "window": "seven_day",
+          "utilization": 0.1
+        },
         "safety_stops": 0
       },
       "candidates": {
@@ -1116,8 +1119,20 @@
         "kept": 40,
         "deep_read": 15
       },
-      "validation": null,
-      "soft_gates": null,
+      "validation": {
+        "errors": 0,
+        "warnings": 1,
+        "codes": [
+          "SOURCE_ORPHAN"
+        ]
+      },
+      "soft_gates": {
+        "checked": 5,
+        "dropped": 2,
+        "by_code": {
+          "SNAP_QUOTE": 2
+        }
+      },
       "deploy": {
         "triggered": false,
         "ready_at": null,
