@@ -1,0 +1,259 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-31",
+  "edition": "data_only",
+  "generated_at": "2026-12-31T04:31:22+08:00",
+  "published_at": "2026-12-31T04:31:47+08:00",
+  "data_only_published_at": "2026-12-31T04:31:47+08:00",
+  "late": false,
+  "data_cutoff_utc": "2026-12-29",
+  "lead": [],
+  "angle": null,
+  "regions": {
+    "rows": [
+      {
+        "code": "US",
+        "level": "elevated",
+        "computed_level": "elevated",
+        "previous_level": "elevated",
+        "change": "same",
+        "rule_id": "serious-victim",
+        "reason": "Victim in United States: Citrix says attacker stole customer data from its Endpoint Management cloud…",
+        "item_ids": [
+          "inc-technology-us-2026-12-device-mgmt"
+        ],
+        "fired": [
+          {
+            "rule_id": "serious-victim",
+            "level": "elevated",
+            "item_ids": [
+              "inc-technology-us-2026-12-device-mgmt"
+            ],
+            "signal_ids": []
+          },
+          {
+            "rule_id": "campaign-target",
+            "level": "elevated",
+            "item_ids": [
+              "camp-aerospace-defence-us-eu-2026-12"
+            ],
+            "signal_ids": []
+          }
+        ],
+        "raised": null
+      },
+      {
+        "code": "EU",
+        "level": "high",
+        "computed_level": "high",
+        "previous_level": "high",
+        "change": "same",
+        "rule_id": "agency-alert",
+        "reason": "ANSSI and CERT-FR emergency alert: Multiple vulnerabilities in PaperCut products (24 December 2026)",
+        "item_ids": [
+          "vuln-papercut-ng-mf-2026-12"
+        ],
+        "fired": [
+          {
+            "rule_id": "agency-alert",
+            "level": "high",
+            "item_ids": [
+              "vuln-papercut-ng-mf-2026-12"
+            ],
+            "signal_ids": [
+              "sig-20261225-1"
+            ]
+          },
+          {
+            "rule_id": "campaign-target",
+            "level": "elevated",
+            "item_ids": [
+              "camp-aerospace-defence-us-eu-2026-12"
+            ],
+            "signal_ids": []
+          }
+        ],
+        "raised": null
+      },
+      {
+        "code": "TW",
+        "level": "baseline",
+        "computed_level": "baseline",
+        "previous_level": "baseline",
+        "change": "same",
+        "rule_id": null,
+        "reason": "No rule fired.",
+        "item_ids": [],
+        "fired": [],
+        "raised": null
+      },
+      {
+        "code": "JP",
+        "level": "elevated",
+        "computed_level": "elevated",
+        "previous_level": "elevated",
+        "change": "same",
+        "rule_id": "campaign-target",
+        "reason": "Campaign naming the region: Rewritten BLINDINGCAN backdoor tied to Lazarus hit a Japanese machine in…",
+        "item_ids": [
+          "camp-backdoor-jp-2026-12"
+        ],
+        "fired": [
+          {
+            "rule_id": "campaign-target",
+            "level": "elevated",
+            "item_ids": [
+              "camp-backdoor-jp-2026-12"
+            ],
+            "signal_ids": []
+          }
+        ],
+        "raised": null
+      }
+    ],
+    "global": {
+      "item_count": 0
+    },
+    "signals": [
+      {
+        "id": "sig-20261225-1",
+        "type": "agency_alert",
+        "region": "EU",
+        "date": "2026-12-24",
+        "publisher": "anssi",
+        "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025",
+        "title": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+        "cve_ids": []
+      }
+    ]
+  },
+  "gap": {
+    "headline": "39% of recently disclosed flaws on CISA's exploited list were already being exploited when disclosed (2023–24: 37%, no clear change). For the rest, CISA confirmed exploitation after a median 13 days (2023–24: 21, faster). 208 such flaws were listed in 26 weeks, more than twice the 2023–24 pace (all CISA listings: 2.6 times).",
+    "second_line": "Flood: 55,269 new CVE records in 13 weeks, 6.5 times the 2023–24 pace (6.2 times excluding the Linux kernel). AI-credited: 1,175 in 13 weeks, 580 excluding Anthropic (a lower bound).",
+    "status": "ok",
+    "metrics_file": "metrics/2026-12-31.json",
+    "metrics_sha256": "71e1162937191e5ddcb2bf70e74e0f1f76e04c761c8523ff8f41831f064961ad",
+    "as_of": "2026-12-29"
+  },
+  "items": [],
+  "actors_seen": [],
+  "taiwan_lens": {
+    "analysis": "",
+    "item_ids": [],
+    "source_ids": [],
+    "rows": [
+      {
+        "row": "gov_infra",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "home_vendors",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "chips_defence",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "cables_telecom",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "influence_ops",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "china_axis",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      }
+    ],
+    "japan": {
+      "text": null,
+      "item_ids": [],
+      "source_ids": []
+    },
+    "kev_lines": {
+      "tw": {
+        "d30_n": 1,
+        "d90_n": 2,
+        "text": "KEV additions for Taiwanese vendors: 1 in 30 days, 2 in 90, to 29 Dec (US date)."
+      },
+      "jp": {
+        "d30_n": 0,
+        "d90_n": 0,
+        "text": "KEV additions for Japanese vendors: 0 in 30 days, 0 in 90, to 29 Dec (US date)."
+      }
+    },
+    "kev_note": "Absence from CISA's list does not mean not exploited.",
+    "watch_windows": []
+  },
+  "scoreboard": {
+    "entries": [],
+    "last": {
+      "entry_id": "SE-0006",
+      "date": "2026-12-05",
+      "claim_id": "SB-04",
+      "claim_text": "AI flaw-finding keeps scaling beyond Anthropic: at the end of 2027 the 13-week count of AI-credited flaws excluding Anthropic is at least 450 (224 in the 13 weeks to 8 Nov 2026)."
+    }
+  },
+  "week_in_review": null,
+  "corrections": [],
+  "elsewhere": [],
+  "epss_movers": [
+    {
+      "cve_id": "CVE-2026-123890",
+      "score": 0.74637,
+      "delta_7d": 0.60849,
+      "percentile": 0.99518
+    },
+    {
+      "cve_id": "CVE-2024-37152",
+      "score": 0.80107,
+      "delta_7d": 0.60096,
+      "percentile": 0.99628
+    },
+    {
+      "cve_id": "CVE-2026-125615",
+      "score": 0.8246,
+      "delta_7d": 0.56047,
+      "percentile": 0.99675
+    },
+    {
+      "cve_id": "CVE-2004-1366",
+      "score": 0.65606,
+      "delta_7d": 0.50111,
+      "percentile": 0.99303
+    },
+    {
+      "cve_id": "CVE-2026-107328",
+      "score": 0.42475,
+      "delta_7d": 0.39314,
+      "percentile": 0.98781
+    }
+  ],
+  "feeds_stale": [],
+  "sources": [],
+  "computed": {
+    "word_count": 466,
+    "reading_minutes": 2,
+    "item_count": 0,
+    "ai_linked": {
+      "linked": 0,
+      "total": 0
+    },
+    "source_count": 0,
+    "publisher_count": 0
+  }
+}
