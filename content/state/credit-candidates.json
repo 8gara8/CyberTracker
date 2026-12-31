@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "prefilter_sha256": "4d13c88890d20a99cad542683a02c59381dab4e72378caa5b4f6d116983ee58b",
   "candidates": [
     [
@@ -15676,6 +15676,18 @@
       "ZAST.AI (VulDB User)"
     ],
     [
+      "CVE-2026-160199",
+      "2026-12-30",
+      "cna.credits",
+      "Claude, Anthropic's AI assistant"
+    ],
+    [
+      "CVE-2026-160199",
+      "2026-12-30",
+      "cna.credits",
+      "Anthropic"
+    ],
+    [
       "CVE-2026-160469",
       "2026-12-28",
       "cna.credits",
@@ -15818,6 +15830,60 @@
       "2026-12-29",
       "cna.credits",
       "Joshua Rogers (AISLE Research), Anthropic's OSS Scanner"
+    ],
+    [
+      "CVE-2026-162305",
+      "2026-12-30",
+      "cna.credits",
+      "Qi Qin of depthfirst"
+    ],
+    [
+      "CVE-2026-162306",
+      "2026-12-30",
+      "cna.credits",
+      "Qi Qin of depthfirst"
+    ],
+    [
+      "CVE-2026-162307",
+      "2026-12-30",
+      "cna.credits",
+      "Qi Qin of depthfirst"
+    ],
+    [
+      "CVE-2026-162312",
+      "2026-12-30",
+      "cna.credits",
+      "Qi Qin of depthfirst"
+    ],
+    [
+      "CVE-2026-162344",
+      "2026-12-30",
+      "cna.credits",
+      "Red Hat would like to thank Claude OSS Scan, ANT-2026-7I5WPM1T (Anthropic), Hyeonseok-Good (Claude Code), Ievgen Bondarenko (ibondarenko1), Rainer Gerhards (Adiscon), VVolFYe (Claude Code), enclave.ai, and sandragutierrez16540321-art (Antigravity) for reporting this issue."
+    ],
+    [
+      "CVE-2026-162345",
+      "2026-12-30",
+      "cna.credits",
+      "Red Hat would like to thank Claude OSS Scan, ANT-2026-QSORLNXT (Anthropic), Hyeonseok-Good (Claude Code), Rainer Gerhards (Adiscon), and VVolFYe (Claude Code) for reporting this issue."
+    ],
+    [
+      "CVE-2026-162346",
+      "2026-12-30",
+      "cna.credits",
+      "Red Hat would like to thank Claude OSS Scan, ANT-2026-C6J6UK95 (Anthropic), Hyeonseok-Good (Claude Code), Rainer Gerhards (Adiscon), and VVolFYe (Claude Code) for reporting this issue."
+    ],
+    [
+      "CVE-2026-162530",
+      "2026-12-30",
+      "cna.credits",
+      "Omer Ben Simon, Adversa AI"
+    ],
+    [
+      "CVE-2026-162672",
+      "2026-12-30",
+      "cna.credits",
+      "Qi Qin of depthfirst"
     ]
   ]
 }

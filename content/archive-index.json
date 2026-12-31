@@ -2,6 +2,13 @@
   "schema_version": 1,
   "editions": [
     {
+      "date": "2027-01-01",
+      "edition": "full",
+      "published_at": "2027-01-01T04:34:47+08:00",
+      "item_count": 8,
+      "corrected": false
+    },
+    {
       "date": "2026-12-31",
       "edition": "full",
       "published_at": "2026-12-31T04:37:45+08:00",
@@ -8036,7 +8043,9 @@
     "https://cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog": {
       "first_cited": "2026-12-31",
       "item_ids": [
-        "2026-12-31/cve-2026-94182"
+        "2026-12-31/cve-2026-94182",
+        "2027-01-01/cve-2026-107101",
+        "2027-01-01/cve-2026-149566"
       ],
       "sha256": "97837449bb5bdb32e74e575b892fdd75221a54118d35f59fa903d415d616815b",
       "hashed_at": "2026-12-31T04:37:52+08:00",
@@ -8061,7 +8070,9 @@
     },
     "https://focustaiwan.tw/society/202612300015": {
       "first_cited": "2026-12-31",
-      "item_ids": [],
+      "item_ids": [
+        "2027-01-01/inc-government-tw-2026-12-ai"
+      ],
       "sha256": null,
       "hashed_at": null,
       "last_check": {
@@ -8189,6 +8200,176 @@
         "result": "ok",
         "http": 200
       }
+    },
+    "https://cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog": {
+      "first_cited": "2027-01-01",
+      "item_ids": [
+        "2027-01-01/cve-2026-160777"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-160777": {
+      "first_cited": "2027-01-01",
+      "item_ids": [
+        "2027-01-01/cve-2026-160777"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html": {
+      "first_cited": "2027-01-01",
+      "item_ids": [
+        "2027-01-01/cve-2026-160777"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html": {
+      "first_cited": "2027-01-01",
+      "item_ids": [
+        "2027-01-01/cve-2026-107101"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://trellix.com/trust/security-update-for-trellix-hx-appliances": {
+      "first_cited": "2027-01-01",
+      "item_ids": [
+        "2027-01-01/cve-2026-107101"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-13403": {
+      "first_cited": "2027-01-01",
+      "item_ids": [
+        "2027-01-01/cve-2026-107101"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months": {
+      "first_cited": "2027-01-01",
+      "item_ids": [
+        "2027-01-01/cve-2026-149566"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937": {
+      "first_cited": "2027-01-01",
+      "item_ids": [
+        "2027-01-01/cve-2026-149566"
+      ],
+      "sha256": "290c6ed883fc143761ddf83a94385f7106933d5c6dd94d776cc3ab5a3fd25a46",
+      "hashed_at": "2027-01-01T04:34:19+08:00",
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181838": {
+      "first_cited": "2027-01-01",
+      "item_ids": [
+        "2027-01-01/inc-government-tw-2026-12-ai"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/france-cyberattacks-website-offline": {
+      "first_cited": "2027-01-01",
+      "item_ids": [
+        "2027-01-01/inc-government-fr-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/european-banks-shut-online-services-amid-ai-fears": {
+      "first_cited": "2027-01-01",
+      "item_ids": [
+        "2027-01-01/inc-finance-eu-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181833": {
+      "first_cited": "2027-01-01",
+      "item_ids": [
+        "2027-01-01/inc-government-jp-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography": {
+      "first_cited": "2027-01-01",
+      "item_ids": [
+        "2027-01-01/pol-crypto-algorithms-us-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades": {
+      "first_cited": "2027-01-01",
+      "item_ids": [
+        "2027-01-01/pol-crypto-algorithms-us-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries": {
+      "first_cited": "2027-01-01",
+      "item_ids": [
+        "2027-01-01/pol-crypto-algorithms-us-2026-12"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://ithome.com.tw/news/181853": {
+      "first_cited": "2027-01-01",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts": {
+      "first_cited": "2027-01-01",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials": {
+      "first_cited": "2027-01-01",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html": {
+      "first_cited": "2027-01-01",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html": {
+      "first_cited": "2027-01-01",
+      "item_ids": [],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
     }
   }
 }

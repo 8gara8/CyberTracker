@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "finders_version": 2,
   "finders_sha256": "11ec6fdba9ed5b9980d4ebcae3e08f6791f286a6843b980a3a2d0b94a29409bb",
   "matches": [
@@ -19495,6 +19495,105 @@
       "Anthropic",
       "lab_context",
       "2026-12-29"
+    ],
+    [
+      "CVE-2026-160199",
+      "2026-12-30",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cna.credits",
+      "Claude",
+      "pattern",
+      "2026-12-30"
+    ],
+    [
+      "CVE-2026-162305",
+      "2026-12-30",
+      "depthfirst",
+      "other",
+      "ai_system",
+      "cna.credits",
+      "depthfirst",
+      "pattern",
+      "2026-12-30"
+    ],
+    [
+      "CVE-2026-162306",
+      "2026-12-30",
+      "depthfirst",
+      "other",
+      "ai_system",
+      "cna.credits",
+      "depthfirst",
+      "pattern",
+      "2026-12-30"
+    ],
+    [
+      "CVE-2026-162307",
+      "2026-12-30",
+      "depthfirst",
+      "other",
+      "ai_system",
+      "cna.credits",
+      "depthfirst",
+      "pattern",
+      "2026-12-30"
+    ],
+    [
+      "CVE-2026-162312",
+      "2026-12-30",
+      "depthfirst",
+      "other",
+      "ai_system",
+      "cna.credits",
+      "depthfirst",
+      "pattern",
+      "2026-12-30"
+    ],
+    [
+      "CVE-2026-162344",
+      "2026-12-30",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cna.credits",
+      "ANT-2026-7I5WPM1T",
+      "pattern",
+      "2026-12-30"
+    ],
+    [
+      "CVE-2026-162345",
+      "2026-12-30",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cna.credits",
+      "ANT-2026-QSORLNXT",
+      "pattern",
+      "2026-12-30"
+    ],
+    [
+      "CVE-2026-162346",
+      "2026-12-30",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cna.credits",
+      "ANT-2026-C6J6UK95",
+      "pattern",
+      "2026-12-30"
+    ],
+    [
+      "CVE-2026-162672",
+      "2026-12-30",
+      "depthfirst",
+      "other",
+      "ai_system",
+      "cna.credits",
+      "depthfirst",
+      "pattern",
+      "2026-12-30"
     ]
   ]
 }

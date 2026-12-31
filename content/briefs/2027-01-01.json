@@ -1,0 +1,1338 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-01",
+  "edition": "full",
+  "generated_at": "2027-01-01T04:50:00+08:00",
+  "published_at": "2027-01-01T04:34:47+08:00",
+  "data_only_published_at": null,
+  "late": false,
+  "data_cutoff_utc": "2026-12-30",
+  "lead": [
+    {
+      "text": "CISA added HaloPSA, three Trellix HX Console flaws and a VMware vCenter flaw to its exploited list.",
+      "item_ids": [
+        "cve-2026-160777",
+        "cve-2026-107101",
+        "cve-2026-149566"
+      ],
+      "gap": false
+    },
+    {
+      "text": "Taiwan says hackers accessed household registry data through MyData, and France took its tax site offline.",
+      "item_ids": [
+        "inc-government-tw-2026-12-ai",
+        "inc-government-fr-2026-12"
+      ],
+      "gap": false
+    }
+  ],
+  "angle": {
+    "text": "38% of recently disclosed flaws on CISA's exploited list were already exploited at disclosure, in the 26 weeks to 30 Dec.",
+    "source_id": null,
+    "metric_path": "window.w26.at_disclosure_share",
+    "as_of": "2026-12-30",
+    "counterpoint": "none found",
+    "counterpoint_source_ids": [],
+    "claim_id": null,
+    "claim_text": null
+  },
+  "regions": {
+    "rows": [
+      {
+        "code": "US",
+        "level": "elevated",
+        "computed_level": "elevated",
+        "previous_level": "elevated",
+        "change": "same",
+        "rule_id": "serious-victim",
+        "reason": "Victim in United States: Wyoming declares a cyber emergency after four December attacks on state systems",
+        "item_ids": [
+          "inc-government-us-2026-12-state",
+          "inc-technology-us-2026-12-device-mgmt"
+        ],
+        "fired": [
+          {
+            "rule_id": "serious-victim",
+            "level": "elevated",
+            "item_ids": [
+              "inc-government-us-2026-12-state",
+              "inc-technology-us-2026-12-device-mgmt"
+            ],
+            "signal_ids": []
+          }
+        ],
+        "raised": null
+      },
+      {
+        "code": "EU",
+        "level": "elevated",
+        "computed_level": "baseline",
+        "previous_level": "high",
+        "change": "down",
+        "rule_id": null,
+        "reason": "No rule fired.",
+        "item_ids": [],
+        "fired": [],
+        "raised": {
+          "from": "baseline",
+          "to": "elevated",
+          "reason": "French tax site offline until 5 January and at least 18 banks in six countries restricting services.",
+          "trigger_class": "confirmed_disruption",
+          "item_ids": [
+            "inc-government-fr-2026-12",
+            "inc-finance-eu-2026-12"
+          ]
+        }
+      },
+      {
+        "code": "TW",
+        "level": "elevated",
+        "computed_level": "baseline",
+        "previous_level": "baseline",
+        "change": "up",
+        "rule_id": null,
+        "reason": "No rule fired.",
+        "item_ids": [],
+        "fired": [],
+        "raised": {
+          "from": "baseline",
+          "to": "elevated",
+          "reason": "Taiwan's digital ministry says household registry data was accessed through the MyData platform.",
+          "trigger_class": "confirmed_breach",
+          "item_ids": [
+            "inc-government-tw-2026-12-ai"
+          ]
+        }
+      },
+      {
+        "code": "JP",
+        "level": "elevated",
+        "computed_level": "elevated",
+        "previous_level": "elevated",
+        "change": "same",
+        "rule_id": "campaign-target",
+        "reason": "Campaign naming the region: Rewritten BLINDINGCAN backdoor tied to Lazarus hit a Japanese machine in…",
+        "item_ids": [
+          "camp-backdoor-jp-2026-12"
+        ],
+        "fired": [
+          {
+            "rule_id": "campaign-target",
+            "level": "elevated",
+            "item_ids": [
+              "camp-backdoor-jp-2026-12"
+            ],
+            "signal_ids": []
+          }
+        ],
+        "raised": null
+      }
+    ],
+    "global": {
+      "item_count": 3
+    },
+    "signals": []
+  },
+  "gap": {
+    "headline": "38% of recently disclosed flaws on CISA's exploited list were already being exploited when disclosed (2023–24: 37%, no clear change). For the rest, CISA confirmed exploitation after a median 13 days (2023–24: 21, faster). 215 such flaws were listed in 26 weeks, more than three times the 2023–24 pace (all CISA listings: 2.7 times).",
+    "second_line": "Flood: 55,129 new CVE records in 13 weeks, 6.4 times the 2023–24 pace (6.2 times excluding the Linux kernel). AI-credited: 1,177 in 13 weeks, 585 excluding Anthropic (a lower bound).",
+    "status": "ok",
+    "metrics_file": "metrics/2027-01-01.json",
+    "metrics_sha256": "c59a430b8c70384c69690cba1cf2ef62be33dafd41731488668de819d73f6de4",
+    "as_of": "2026-12-30"
+  },
+  "items": [
+    {
+      "id": "cve-2026-160777",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists exploited HaloPSA authentication bypass; AI-assisted abuse reported",
+      "summary": "CISA listed a HaloPSA authentication bypass as exploited on 31 December, US date. An unauthenticated attacker can reach ticket import, create an administrator API application and reset administrator passwords. The Hacker News reports an AI-assisted operation abused the ticket API 24 days before disclosure.",
+      "why_it_matters": "A reported AI-assisted exploit ahead of disclosure would show attackers moving earlier than defenders can patch; only one newsroom reports it so far.",
+      "severity": "high",
+      "landmark": false,
+      "ai_role": "ai_weapon",
+      "ai_role_secondary": null,
+      "ai_confidence": "reported",
+      "ai_claimant": null,
+      "ai_evidence": [
+        {
+          "source_id": "s3",
+          "quote": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public.",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "independent",
+      "regions": [
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-160777"
+      ],
+      "release_id": null,
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-160777",
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-12-31",
+          "source_id": "s1"
+        }
+      ],
+      "exploit_reported_in_sources": true,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "first_seen": "2027-01-01",
+      "vendor": {
+        "id": null,
+        "name": "Halo Service Solutions",
+        "country": null
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-160777",
+          "date_published": "2026-12-28",
+          "date_updated": "2026-12-31",
+          "assigner": "VulnCheck",
+          "vendor": {
+            "id": null,
+            "name": "Halo Service Solutions",
+            "country": null
+          },
+          "product": "HaloPSA",
+          "title": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+          "cvss": {
+            "score": 9.3,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.01446,
+            "percentile": 0.74947,
+            "date": "2026-12-31"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-31"
+          },
+          "kev": {
+            "date_added": "2026-12-31",
+            "due_date": "2027-01-03",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.31"
+          },
+          "credits": [
+            "Sean Bales"
+          ],
+          "ai_credit": null,
+          "discovery_credit": "human",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-31",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160777"
+            },
+            {
+              "date": "2026-12-31",
+              "basis": "cert_confirmed",
+              "source_url": "https://cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog"
+            }
+          ],
+          "exploit_reference": true,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2027-01-01T04:34:47+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "yes",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-107101",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists three exploited Trellix HX Console flaws that can be chained",
+      "summary": "CISA listed three Trellix HX Console flaws as exploited on 30 December, US date. CISA says they can be chained: an unauthenticated attacker can bypass authentication and run commands on the console. The CVE records date from 14 December.",
+      "why_it_matters": "A security-vendor console is a high-value target, and a chained, unauthenticated route in is one defenders cannot work around.",
+      "severity": "high",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "US"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-107101",
+        "CVE-2026-13403",
+        "CVE-2026-107105"
+      ],
+      "release_id": null,
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-13403",
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-12-30",
+          "source_id": "s4"
+        },
+        {
+          "cve_id": "CVE-2026-107101",
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-12-30",
+          "source_id": "s4"
+        },
+        {
+          "cve_id": "CVE-2026-107105",
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-12-30",
+          "source_id": "s4"
+        }
+      ],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s4",
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "first_seen": "2027-01-01",
+      "vendor": {
+        "id": "trellix",
+        "name": "Trellix",
+        "country": "US"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-107101",
+          "date_published": "2026-12-14",
+          "date_updated": "2026-12-31",
+          "assigner": "trellix",
+          "vendor": {
+            "id": "trellix",
+            "name": "Trellix",
+            "country": "US"
+          },
+          "product": "Trellix HX Console",
+          "title": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+          "cvss": {
+            "score": 9.2,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.01346,
+            "percentile": 0.73158,
+            "date": "2026-12-31"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "partial",
+            "date": "2026-12-30"
+          },
+          "kev": {
+            "date_added": "2026-12-30",
+            "due_date": "2027-01-02",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.31"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-30",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107101"
+            },
+            {
+              "date": "2026-12-30",
+              "basis": "cert_confirmed",
+              "source_url": "https://cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2027-01-01T04:34:47+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-13403",
+          "date_published": "2026-12-14",
+          "date_updated": "2026-12-31",
+          "assigner": "trellix",
+          "vendor": {
+            "id": "trellix",
+            "name": "Trellix",
+            "country": "US"
+          },
+          "product": "Trellix HX Console",
+          "title": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+          "cvss": {
+            "score": 10,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.0167,
+            "percentile": 0.78287,
+            "date": "2026-12-31"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "total",
+            "date": "2026-12-30"
+          },
+          "kev": {
+            "date_added": "2026-12-30",
+            "due_date": "2027-01-02",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.31"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-30",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-13403"
+            },
+            {
+              "date": "2026-12-30",
+              "basis": "cert_confirmed",
+              "source_url": "https://cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2027-01-01T04:34:47+08:00"
+        },
+        {
+          "cve_id": "CVE-2026-107105",
+          "date_published": "2026-12-14",
+          "date_updated": "2026-12-31",
+          "assigner": "trellix",
+          "vendor": {
+            "id": "trellix",
+            "name": "Trellix",
+            "country": "US"
+          },
+          "product": "Trellix HX Console",
+          "title": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+          "cvss": {
+            "score": 9.2,
+            "version": "4.0",
+            "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.01399,
+            "percentile": 0.74177,
+            "date": "2026-12-31"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "yes",
+            "technical_impact": "partial",
+            "date": "2026-12-30"
+          },
+          "kev": {
+            "date_added": "2026-12-30",
+            "due_date": "2027-01-02",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.31"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-30",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107105"
+            },
+            {
+              "date": "2026-12-30",
+              "basis": "cert_confirmed",
+              "source_url": "https://cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": true,
+          "vendor_confirmed_by": "vendor_cna",
+          "ghsa_ids": [],
+          "captured_at": "2027-01-01T04:34:47+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "cve-2026-149566",
+      "kind": "exploited_flaw",
+      "headline": "CISA lists exploited VMware vCenter command injection",
+      "summary": "CISA listed a VMware vCenter command injection in the sendmail workflow as exploited on 30 December, US date. It needs an authenticated attacker with administrative privileges. SecurityWeek calls it the third vCenter flaw flagged as exploited in two months.",
+      "why_it_matters": "An administrator foothold on vCenter reaches every virtual machine it manages, so patching this layer matters even for authenticated bugs.",
+      "severity": "high",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "US",
+        "GLOBAL"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [
+        "CVE-2026-149566"
+      ],
+      "release_id": null,
+      "flaw_evidence": [
+        {
+          "cve_id": "CVE-2026-149566",
+          "kind": "exploited",
+          "basis": "cert_confirmed",
+          "date": "2026-12-30",
+          "source_id": "s4"
+        }
+      ],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s4",
+        "s8",
+        "s9"
+      ],
+      "first_seen": "2027-01-01",
+      "vendor": {
+        "id": "broadcom",
+        "name": "Broadcom",
+        "country": "US"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-149566",
+          "date_published": "2026-12-17",
+          "date_updated": "2026-12-31",
+          "assigner": "vmware",
+          "vendor": {
+            "id": "broadcom",
+            "name": "Broadcom",
+            "country": "US"
+          },
+          "product": "VMware vCenter",
+          "title": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+          "cvss": {
+            "score": 7.2,
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+            "scorer": "cna"
+          },
+          "epss": {
+            "score": 0.02206,
+            "percentile": 0.83692,
+            "date": "2026-12-31"
+          },
+          "ssvc": {
+            "exploitation": "active",
+            "automatable": "no",
+            "technical_impact": "total",
+            "date": "2026-12-17"
+          },
+          "kev": {
+            "date_added": "2026-12-30",
+            "due_date": "2027-01-02",
+            "ransomware": "unknown",
+            "catalog_version": "2026.12.31"
+          },
+          "credits": [],
+          "ai_credit": null,
+          "discovery_credit": "unknown",
+          "advisory_date": null,
+          "patch": null,
+          "exploitation_evidence": [
+            {
+              "date": "2026-12-30",
+              "basis": "kev_listed",
+              "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-149566"
+            },
+            {
+              "date": "2026-12-30",
+              "basis": "cert_confirmed",
+              "source_url": "https://cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+            }
+          ],
+          "exploit_reference": false,
+          "vendor_confirmed": false,
+          "vendor_confirmed_by": null,
+          "ghsa_ids": [],
+          "captured_at": "2027-01-01T04:34:47+08:00"
+        }
+      ],
+      "release": null,
+      "public_exploit": "no",
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-government-tw-2026-12-ai",
+      "kind": "breach",
+      "headline": "Taiwan says hackers accessed MyData household registry data",
+      "summary": "Taiwan's digital ministry says hackers accessed household registry data through the MyData platform; the premier ordered a full security review.",
+      "why_it_matters": null,
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "TW"
+      ],
+      "topics": [
+        "government"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "Taiwan's MyData platform",
+        "description": "Taiwan's government MyData platform",
+        "sector": "government",
+        "country": "TW",
+        "impact": "Household registry data accessed",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s10",
+          "s11"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s10",
+        "s11"
+      ],
+      "first_seen": "2026-12-30",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-government-fr-2026-12",
+      "kind": "breach",
+      "headline": "France takes tax site offline and suspends licence applications after intrusions",
+      "summary": "France took its tax site offline until 5 January and suspended driver's licence applications after intrusions, The Record reports.",
+      "why_it_matters": null,
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "government",
+      "regions": [
+        "EU"
+      ],
+      "topics": [
+        "government"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": "French government",
+        "description": "French state tax and licensing services",
+        "sector": "government",
+        "country": "FR",
+        "impact": "Tax site offline until 5 January; licence applications suspended",
+        "disruption": true,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s12"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s12"
+      ],
+      "first_seen": "2027-01-01",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-finance-eu-2026-12",
+      "kind": "breach",
+      "headline": "At least 18 European banks restrict online services as attacks surge",
+      "summary": "The Record says at least 18 banks in six European countries restricted online services in two weeks; Italy's government blames AI-driven attacks.",
+      "why_it_matters": null,
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "ai_weapon",
+      "ai_role_secondary": null,
+      "ai_confidence": "reported",
+      "ai_claimant": null,
+      "ai_evidence": [
+        {
+          "source_id": "s13",
+          "quote": "amid growing concerns that AI-enabled cyberattacks could cause widespread disruption to the financial sector",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "independent",
+      "regions": [
+        "EU"
+      ],
+      "topics": [],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": null,
+        "description": "banks in six European countries",
+        "sector": "finance",
+        "country": null,
+        "impact": "At least 18 banks restricted online services",
+        "disruption": true,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s13"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s13"
+      ],
+      "first_seen": "2027-01-01",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "inc-government-jp-2026-12",
+      "kind": "breach",
+      "headline": "Japan reports two more hacks of government online systems",
+      "summary": "Japan reported two incidents on government online systems, with personal data possibly leaked, iThome reports.",
+      "why_it_matters": null,
+      "severity": "elevated",
+      "landmark": false,
+      "ai_role": "none",
+      "ai_role_secondary": null,
+      "ai_confidence": null,
+      "ai_claimant": null,
+      "ai_evidence": [],
+      "claim_type": "independent",
+      "regions": [
+        "JP"
+      ],
+      "topics": [
+        "government"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": {
+        "victim": null,
+        "description": "Japanese government online systems",
+        "sector": "government",
+        "country": "JP",
+        "impact": "Personal data possibly leaked",
+        "disruption": false,
+        "status": "reported",
+        "claimed_by": null,
+        "status_source_ids": [
+          "s14"
+        ]
+      },
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s14"
+      ],
+      "first_seen": "2026-12-30",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    },
+    {
+      "id": "pol-crypto-algorithms-us-2026-12",
+      "kind": "policy",
+      "headline": "US agencies name four cryptographic algorithms to replace now, citing AI-lab maths",
+      "summary": "US agencies named four cryptographic algorithms needing replacement now, press reports say, citing mathematical discoveries by AI labs.",
+      "why_it_matters": null,
+      "severity": null,
+      "landmark": false,
+      "ai_role": "ai_found",
+      "ai_role_secondary": null,
+      "ai_confidence": "reported",
+      "ai_claimant": null,
+      "ai_evidence": [
+        {
+          "source_id": "s15",
+          "quote": "mathematical discoveries made by AI labs put some widely used encryption algorithms at risk",
+          "from_claimant": false
+        }
+      ],
+      "claim_type": "government",
+      "regions": [
+        "US",
+        "GLOBAL"
+      ],
+      "topics": [
+        "government"
+      ],
+      "attribution": [],
+      "actor_nexus": null,
+      "incident": null,
+      "cve_ids": [],
+      "release_id": null,
+      "flaw_evidence": [],
+      "exploit_reported_in_sources": null,
+      "exposure": null,
+      "standing_story": null,
+      "source_ids": [
+        "s15",
+        "s16",
+        "s17"
+      ],
+      "first_seen": "2027-01-01",
+      "vendor": null,
+      "cves": [],
+      "release": null,
+      "public_exploit": null,
+      "anthropic_disclosure": false,
+      "withheld": null
+    }
+  ],
+  "actors_seen": [],
+  "taiwan_lens": {
+    "analysis": "Taiwan's MyData breach is the day's main Taiwan development: the digital ministry says hackers reached household registry data. The premier ordered a full security review and paper notices to affected people, iThome reports.",
+    "item_ids": [
+      "inc-government-tw-2026-12-ai"
+    ],
+    "source_ids": [],
+    "rows": [
+      {
+        "row": "gov_infra",
+        "text": "MyData: the digital ministry opened a lookup service on 30 December; the premier ordered a full security review.",
+        "item_ids": [
+          "inc-government-tw-2026-12-ai"
+        ],
+        "source_ids": [
+          "s10",
+          "s11"
+        ]
+      },
+      {
+        "row": "home_vendors",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "chips_defence",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "cables_telecom",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "influence_ops",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "china_axis",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      }
+    ],
+    "japan": {
+      "text": "Japan reported two government-system incidents. Separately, Mizuho Bank said it will pause online banking, its app and phone banking for 54 hours over the New Year holiday, iThome reports.",
+      "item_ids": [
+        "inc-government-jp-2026-12"
+      ],
+      "source_ids": [
+        "s18"
+      ]
+    },
+    "kev_lines": {
+      "tw": {
+        "d30_n": 1,
+        "d90_n": 2,
+        "text": "KEV additions for Taiwanese vendors: 1 in 30 days, 2 in 90, to 30 Dec 2026 (US date)."
+      },
+      "jp": {
+        "d30_n": 0,
+        "d90_n": 0,
+        "text": "KEV additions for Japanese vendors: 0 in 30 days, 0 in 90, to 30 Dec 2026 (US date)."
+      }
+    },
+    "kev_note": "Absence from CISA's list does not mean not exploited.",
+    "watch_windows": []
+  },
+  "scoreboard": {
+    "entries": [],
+    "last": {
+      "entry_id": "SE-0006",
+      "date": "2026-12-05",
+      "claim_id": "SB-04",
+      "claim_text": "AI flaw-finding keeps scaling beyond Anthropic: at the end of 2027 the 13-week count of AI-credited flaws excluding Anthropic is at least 450 (224 in the 13 weeks to 8 Nov 2026)."
+    }
+  },
+  "week_in_review": null,
+  "corrections": [],
+  "elsewhere": [
+    {
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "source_id": "s19"
+    },
+    {
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "source_id": "s20"
+    },
+    {
+      "title": "ZeroTier discloses breach linked to suspected zero-day",
+      "source_id": "s21"
+    },
+    {
+      "title": "GitHub rushes to fix flaw that could compromise Actions workflows",
+      "source_id": "s22"
+    }
+  ],
+  "epss_movers": [],
+  "feeds_stale": [],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CISA",
+      "url": "https://cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "source_type": "government",
+      "published_at": "2026-12-31",
+      "publisher": "cisa",
+      "publisher_name": "CISA",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s2",
+      "title": "CVE-2026-160777 HaloPSA authentication bypass via Slack import in /api/Tickets",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-160777",
+      "source_type": "cve_record",
+      "published_at": "2026-12-28",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s3",
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "source_type": "press",
+      "published_at": "2026-12-31",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s4",
+      "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CISA",
+      "url": "https://cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+      "source_type": "government",
+      "published_at": "2026-12-30",
+      "publisher": "cisa",
+      "publisher_name": "CISA",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s5",
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "source_type": "press",
+      "published_at": "2026-12-31",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s6",
+      "title": "Security update for Trellix HX appliances",
+      "title_en": null,
+      "language": "en",
+      "outlet": "Trellix",
+      "url": "https://trellix.com/trust/security-update-for-trellix-hx-appliances",
+      "source_type": "vendor_advisory",
+      "published_at": null,
+      "publisher": "vendor:trellix",
+      "publisher_name": "Trellix",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s7",
+      "title": "CVE-2026-13403 Trellix HX Console unauthenticated command execution",
+      "title_en": null,
+      "language": "en",
+      "outlet": "CVE Program",
+      "url": "https://cve.org/CVERecord?id=CVE-2026-13403",
+      "source_type": "cve_record",
+      "published_at": "2026-12-14",
+      "publisher": "cve-org",
+      "publisher_name": "CVE Program",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s8",
+      "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months",
+      "source_type": "press",
+      "published_at": "2026-12-31",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s9",
+      "title": "Broadcom security advisory for VMware vCenter",
+      "title_en": null,
+      "language": "en",
+      "outlet": "Broadcom",
+      "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937",
+      "source_type": "vendor_advisory",
+      "published_at": null,
+      "publisher": "vendor:broadcom",
+      "publisher_name": "Broadcom",
+      "tier": 1,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s10",
+      "title": "Ministry launches lookup service after MyData data breach",
+      "title_en": null,
+      "language": "en",
+      "outlet": "Focus Taiwan (CNA English)",
+      "url": "https://focustaiwan.tw/society/202612300015",
+      "source_type": "press",
+      "published_at": "2026-12-30",
+      "publisher": "cna",
+      "publisher_name": "中央社 Central News Agency and Focus Taiwan (CNA English)",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s11",
+      "title": "MyData個資外洩將主動寄發紙本通知信,卓榮泰要求全面檢討資安防護",
+      "title_en": "MyData breach: paper notices to be sent proactively; Premier Cho Jung-tai orders a full security review",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181838",
+      "source_type": "press",
+      "published_at": "2026-12-31",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s12",
+      "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/france-cyberattacks-website-offline",
+      "source_type": "press",
+      "published_at": "2026-12-31",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s13",
+      "title": "European banks shut off online services as cyberattacks surge",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+      "source_type": "press",
+      "published_at": "2026-12-31",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s14",
+      "title": "日本數位廳電子申請系統、檔案共享系統接連被駭,恐有大量個資外洩",
+      "title_en": "Japan's Digital Agency e-application and file-sharing systems hacked in succession; large personal data leak feared",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181833",
+      "source_type": "press",
+      "published_at": "2026-12-31",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s15",
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography",
+      "source_type": "press",
+      "published_at": "2026-12-31",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s16",
+      "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Record",
+      "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+      "source_type": "press",
+      "published_at": "2026-12-31",
+      "publisher": "the-record",
+      "publisher_name": "The Record",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s17",
+      "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+      "title_en": null,
+      "language": "en",
+      "outlet": "SecurityWeek",
+      "url": "https://securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries",
+      "source_type": "press",
+      "published_at": "2026-12-31",
+      "publisher": "securityweek",
+      "publisher_name": "SecurityWeek",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s18",
+      "title": "日本瑞穗、仙台及Kirayaka等3家銀行暫停網銀服務,因應新年長假資安風險,另有銀行暫停App或轉帳服務",
+      "title_en": "Japan's Mizuho, Sendai and Kirayaka banks pause online banking over New Year holiday security risk",
+      "language": "zh-Hant-TW",
+      "outlet": "iThome",
+      "url": "https://ithome.com.tw/news/181853",
+      "source_type": "press",
+      "published_at": "2026-12-31",
+      "publisher": "ithome",
+      "publisher_name": "iThome",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s19",
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts",
+      "source_type": "press",
+      "published_at": "2026-12-31",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s20",
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "title_en": null,
+      "language": "en",
+      "outlet": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials",
+      "source_type": "press",
+      "published_at": "2026-12-30",
+      "publisher": "bleepingcomputer",
+      "publisher_name": "BleepingComputer",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s21",
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "source_type": "press",
+      "published_at": "2026-12-31",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    },
+    {
+      "id": "s22",
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "title_en": null,
+      "language": "en",
+      "outlet": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "source_type": "press",
+      "published_at": "2026-12-31",
+      "publisher": "the-hacker-news",
+      "publisher_name": "The Hacker News",
+      "tier": 2,
+      "state_label": null,
+      "seen_as": "pack"
+    }
+  ],
+  "computed": {
+    "word_count": 1105,
+    "reading_minutes": 5,
+    "item_count": 8,
+    "ai_linked": {
+      "linked": 3,
+      "total": 8
+    },
+    "source_count": 22,
+    "publisher_count": 10
+  }
+}

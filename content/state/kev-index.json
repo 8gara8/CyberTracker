@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29",
-  "catalog_version": "2026.12.29",
+  "updated_at": "2026-12-30",
+  "catalog_version": "2026.12.31",
   "entries": [
     [
       "CVE-2010-5326",
@@ -16867,6 +16867,87 @@
       "Nu.Validator",
       "2026-12-28",
       "GitHub_M",
+      "unknown"
+    ],
+    [
+      "CVE-2026-13403",
+      "2026-12-30",
+      "Trellix",
+      "Trellix HX Console",
+      "2026-12-14",
+      "trellix",
+      "unknown"
+    ],
+    [
+      "CVE-2026-94182",
+      "2026-12-30",
+      "PaperCut",
+      "PaperCut NG/MF",
+      "2026-12-10",
+      "PaperCut",
+      "unknown"
+    ],
+    [
+      "CVE-2026-107101",
+      "2026-12-30",
+      "Trellix",
+      "Trellix HX Console",
+      "2026-12-14",
+      "trellix",
+      "unknown"
+    ],
+    [
+      "CVE-2026-107105",
+      "2026-12-30",
+      "Trellix",
+      "Trellix HX Console",
+      "2026-12-14",
+      "trellix",
+      "unknown"
+    ],
+    [
+      "CVE-2026-149566",
+      "2026-12-30",
+      "Broadcom",
+      "VMware vCenter",
+      "2026-12-17",
+      "vmware",
+      "unknown"
+    ],
+    [
+      "CVE-2026-160616",
+      "2026-12-30",
+      "PaperCut",
+      "PaperCut NG/MF",
+      "2026-12-28",
+      "PaperCut",
+      "unknown"
+    ],
+    [
+      "CVE-2026-160618",
+      "2026-12-30",
+      "PaperCut",
+      "NG/MF",
+      "2026-12-28",
+      "PaperCut",
+      "unknown"
+    ],
+    [
+      "CVE-2026-160619",
+      "2026-12-30",
+      "PaperCut",
+      "MF",
+      "2026-12-28",
+      "PaperCut",
+      "unknown"
+    ],
+    [
+      "CVE-2026-160777",
+      "2026-12-31",
+      "Halo Service Solutions",
+      "HaloPSA",
+      "2026-12-28",
+      "VulnCheck",
       "unknown"
     ]
   ]
