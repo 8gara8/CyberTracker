@@ -7,8 +7,8 @@
       "trigger": "schedule",
       "attempt": 1,
       "started_at": "2027-01-01T04:31:04+08:00",
-      "finished_at": null,
-      "outcome": null,
+      "finished_at": "2027-01-01T04:35:36+08:00",
+      "outcome": "published_full",
       "edition": "full",
       "error_code": null,
       "code_commit": "c7e3931d9a887b92e8a5fafa94ee595ba3ba5de8",
@@ -63,14 +63,14 @@
           "id": "publish",
           "status": "ok",
           "started_at": "2027-01-01T04:34:46+08:00",
-          "ended_at": null,
+          "ended_at": "2027-01-01T04:34:53+08:00",
           "note": null
         },
         {
           "id": "deploy",
-          "status": "skipped",
-          "started_at": null,
-          "ended_at": null,
+          "status": "ok",
+          "started_at": "2027-01-01T04:34:53+08:00",
+          "ended_at": "2027-01-01T04:35:36+08:00",
           "note": null
         },
         {
@@ -82,9 +82,9 @@
         },
         {
           "id": "links",
-          "status": "skipped",
-          "started_at": null,
-          "ended_at": null,
+          "status": "ok",
+          "started_at": "2027-01-01T04:34:53+08:00",
+          "ended_at": "2027-01-01T04:35:06+08:00",
           "note": null
         }
       ],
@@ -551,10 +551,10 @@
         "by_code": {}
       },
       "deploy": {
-        "triggered": false,
-        "ready_at": null,
-        "shows_date": null,
-        "shows_edition": null
+        "triggered": true,
+        "ready_at": "2027-01-01T04:35:36+08:00",
+        "shows_date": "2027-01-01",
+        "shows_edition": "full"
       },
       "recheck": {
         "from": "2026-12-18",
@@ -584,7 +584,49 @@
           }
         ]
       },
-      "links": null
+      "links": {
+        "checked_at": "2027-01-01T04:35:06+08:00",
+        "checked": 170,
+        "ok": 140,
+        "unknown": 25,
+        "broken": [
+          {
+            "url": "https://github.com/advisories/GHSA-h42g-x9f9-rgvr",
+            "item_id": "cve-2026-161211",
+            "edition_date": "2026-12-30",
+            "result": "changed",
+            "http": 200
+          },
+          {
+            "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025",
+            "item_id": "vuln-papercut-ng-mf-2026-12",
+            "edition_date": "2026-12-25",
+            "result": "changed",
+            "http": 200
+          },
+          {
+            "url": "https://jpcert.or.jp/at/2026/at260042.html",
+            "item_id": "cve-2026-125615",
+            "edition_date": "2026-12-25",
+            "result": "broken",
+            "http": null
+          },
+          {
+            "url": "https://microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal",
+            "item_id": "angle",
+            "edition_date": "2026-12-25",
+            "result": "changed",
+            "http": 200
+          },
+          {
+            "url": "https://ipa.go.jp/security/security-alert/2026/20261222-jvn.html",
+            "item_id": "sources",
+            "edition_date": "2026-12-23",
+            "result": "broken",
+            "http": null
+          }
+        ]
+      }
     }
   ]
 }
