@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "prefilter_sha256": "4d13c88890d20a99cad542683a02c59381dab4e72378caa5b4f6d116983ee58b",
   "candidates": [
     [
@@ -14824,6 +14824,12 @@
       "Thai Duong of Calif.io in collaboration with Anthropic"
     ],
     [
+      "CVE-2026-154266",
+      "2026-12-31",
+      "cna.credits",
+      "Red Hat would like to thank Anthropic (Claude OSS Scan, ANT-2026-0ALO632L) (Anthropic), VVolFYe (Claude Code), and shoppeeeofshoppeee-png (Antigravity / DeepSeek) for reporting this issue."
+    ],
+    [
       "CVE-2026-154324",
       "2026-12-19",
       "cna.credits",
@@ -14840,6 +14846,12 @@
       "2026-12-19",
       "cna.credits",
       "Anthropic OSS Scanner (finding ANT-2026-99DUO6FL)"
+    ],
+    [
+      "CVE-2026-154486",
+      "2026-12-31",
+      "cna.credits",
+      "Pranjali Thakur (depthfirst)"
     ],
     [
       "CVE-2026-154739",
@@ -15856,6 +15868,12 @@
       "Qi Qin of depthfirst"
     ],
     [
+      "CVE-2026-162343",
+      "2026-12-31",
+      "cna.credits",
+      "Red Hat would like to thank Anthropic (Claude OSS Scan, ANT-2026-0ALO632L) (Anthropic), VVolFYe (Claude Code), and shoppeeeofshoppeee-png (Antigravity / DeepSeek) for reporting this issue."
+    ],
+    [
       "CVE-2026-162344",
       "2026-12-30",
       "cna.credits",
@@ -15880,10 +15898,46 @@
       "Omer Ben Simon, Adversa AI"
     ],
     [
+      "CVE-2026-162557",
+      "2026-12-31",
+      "cna.credits",
+      "ZAST.AI (VulDB User)"
+    ],
+    [
+      "CVE-2026-162558",
+      "2026-12-31",
+      "cna.credits",
+      "ZAST.AI (VulDB User)"
+    ],
+    [
+      "CVE-2026-162559",
+      "2026-12-31",
+      "cna.credits",
+      "ZAST.AI (VulDB User)"
+    ],
+    [
+      "CVE-2026-162560",
+      "2026-12-31",
+      "cna.credits",
+      "ZAST.AI (VulDB User)"
+    ],
+    [
       "CVE-2026-162672",
       "2026-12-30",
       "cna.credits",
       "Qi Qin of depthfirst"
+    ],
+    [
+      "CVE-2026-162881",
+      "2026-12-31",
+      "cna.credits",
+      "旺旺聊AI"
+    ],
+    [
+      "CVE-2026-163645",
+      "2026-12-31",
+      "cna.credits",
+      "Omer Ben Simon, Adversa AI"
     ]
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "catalog_version": "2026.12.31",
   "entries": [
     [
@@ -16856,8 +16856,8 @@
       "2026-12-29",
       "CAREL",
       "boss Supervisors",
-      null,
-      null,
+      "2027-01-01",
+      "ENISA",
       "unknown"
     ],
     [

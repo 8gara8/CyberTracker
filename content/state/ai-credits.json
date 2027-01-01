@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "finders_version": 2,
   "finders_sha256": "11ec6fdba9ed5b9980d4ebcae3e08f6791f286a6843b980a3a2d0b94a29409bb",
   "matches": [
@@ -19594,6 +19594,39 @@
       "depthfirst",
       "pattern",
       "2026-12-30"
+    ],
+    [
+      "CVE-2026-154266",
+      "2026-12-31",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cna.credits",
+      "ANT-2026-0ALO632L",
+      "pattern",
+      "2026-12-31"
+    ],
+    [
+      "CVE-2026-154486",
+      "2026-12-31",
+      "depthfirst",
+      "other",
+      "ai_system",
+      "cna.credits",
+      "depthfirst",
+      "pattern",
+      "2026-12-31"
+    ],
+    [
+      "CVE-2026-162343",
+      "2026-12-31",
+      "anthropic-claude",
+      "anthropic",
+      "ai_system",
+      "cna.credits",
+      "ANT-2026-0ALO632L",
+      "pattern",
+      "2026-12-31"
     ]
   ]
 }

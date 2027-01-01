@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-02",
+  "edition": "data_only",
+  "generated_at": "2027-01-02T04:31:16+08:00",
+  "published_at": "2027-01-02T04:31:35+08:00",
+  "data_only_published_at": "2027-01-02T04:31:35+08:00",
+  "late": false,
+  "data_cutoff_utc": "2026-12-31",
+  "lead": [],
+  "angle": null,
+  "regions": {
+    "rows": [
+      {
+        "code": "US",
+        "level": "elevated",
+        "computed_level": "elevated",
+        "previous_level": "elevated",
+        "change": "same",
+        "rule_id": "serious-victim",
+        "reason": "Victim in United States: Wyoming declares a cyber emergency after four December attacks on state systems",
+        "item_ids": [
+          "inc-government-us-2026-12-state",
+          "inc-technology-us-2026-12-device-mgmt"
+        ],
+        "fired": [
+          {
+            "rule_id": "serious-victim",
+            "level": "elevated",
+            "item_ids": [
+              "inc-government-us-2026-12-state",
+              "inc-technology-us-2026-12-device-mgmt"
+            ],
+            "signal_ids": []
+          }
+        ],
+        "raised": null
+      },
+      {
+        "code": "EU",
+        "level": "baseline",
+        "computed_level": "baseline",
+        "previous_level": "elevated",
+        "change": "down",
+        "rule_id": null,
+        "reason": "No rule fired.",
+        "item_ids": [],
+        "fired": [],
+        "raised": null
+      },
+      {
+        "code": "TW",
+        "level": "baseline",
+        "computed_level": "baseline",
+        "previous_level": "elevated",
+        "change": "down",
+        "rule_id": null,
+        "reason": "No rule fired.",
+        "item_ids": [],
+        "fired": [],
+        "raised": null
+      },
+      {
+        "code": "JP",
+        "level": "baseline",
+        "computed_level": "baseline",
+        "previous_level": "elevated",
+        "change": "down",
+        "rule_id": null,
+        "reason": "No rule fired.",
+        "item_ids": [],
+        "fired": [],
+        "raised": null
+      }
+    ],
+    "global": {
+      "item_count": 0
+    },
+    "signals": []
+  },
+  "gap": {
+    "headline": "38% of recently disclosed flaws on CISA's exploited list were already being exploited when disclosed (2023–24: 37%, no clear change). For the rest, CISA confirmed exploitation after a median 13 days (2023–24: 21, faster). 217 such flaws were listed in 26 weeks, more than three times the 2023–24 pace (all CISA listings: 2.7 times).",
+    "second_line": "Flood: 55,298 new CVE records in 13 weeks, 6.5 times the 2023–24 pace (6.3 times excluding the Linux kernel). AI-credited: 1,172 in 13 weeks, 584 excluding Anthropic (a lower bound).",
+    "status": "ok",
+    "metrics_file": "metrics/2027-01-02.json",
+    "metrics_sha256": "5d214c0263f8e366ae8ad4a2d9206424ea1980a5584d256f904ed1de8f2dada1",
+    "as_of": "2026-12-31"
+  },
+  "items": [],
+  "actors_seen": [],
+  "taiwan_lens": {
+    "analysis": "",
+    "item_ids": [],
+    "source_ids": [],
+    "rows": [
+      {
+        "row": "gov_infra",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "home_vendors",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "chips_defence",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "cables_telecom",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "influence_ops",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      },
+      {
+        "row": "china_axis",
+        "text": null,
+        "item_ids": [],
+        "source_ids": []
+      }
+    ],
+    "japan": {
+      "text": null,
+      "item_ids": [],
+      "source_ids": []
+    },
+    "kev_lines": {
+      "tw": {
+        "d30_n": 1,
+        "d90_n": 2,
+        "text": "KEV additions for Taiwanese vendors: 1 in 30 days, 2 in 90, to 31 Dec 2026 (US date)."
+      },
+      "jp": {
+        "d30_n": 0,
+        "d90_n": 0,
+        "text": "KEV additions for Japanese vendors: 0 in 30 days, 0 in 90, to 31 Dec 2026 (US date)."
+      }
+    },
+    "kev_note": "Absence from CISA's list does not mean not exploited.",
+    "watch_windows": []
+  },
+  "scoreboard": {
+    "entries": [],
+    "last": {
+      "entry_id": "SE-0006",
+      "date": "2026-12-05",
+      "claim_id": "SB-04",
+      "claim_text": "AI flaw-finding keeps scaling beyond Anthropic: at the end of 2027 the 13-week count of AI-credited flaws excluding Anthropic is at least 450 (224 in the 13 weeks to 8 Nov 2026)."
+    }
+  },
+  "week_in_review": null,
+  "corrections": [],
+  "elsewhere": [],
+  "epss_movers": [
+    {
+      "cve_id": "CVE-2026-123890",
+      "score": 0.74637,
+      "delta_7d": 0.60849,
+      "percentile": 0.99519
+    },
+    {
+      "cve_id": "CVE-2024-37152",
+      "score": 0.80107,
+      "delta_7d": 0.60096,
+      "percentile": 0.99629
+    },
+    {
+      "cve_id": "CVE-2004-1366",
+      "score": 0.65606,
+      "delta_7d": 0.50111,
+      "percentile": 0.99304
+    },
+    {
+      "cve_id": "CVE-2026-107328",
+      "score": 0.42475,
+      "delta_7d": 0.39314,
+      "percentile": 0.98783
+    },
+    {
+      "cve_id": "CVE-2004-1365",
+      "score": 0.40565,
+      "delta_7d": 0.33203,
+      "percentile": 0.9873
+    }
+  ],
+  "feeds_stale": [
+    {
+      "id": "cvelist",
+      "name": "CVE List V5 (CVEProject/cvelistV5)",
+      "status": "stale",
+      "newest": "2027-01-01T20:17:12Z",
+      "stale_since": "2027-01-02"
+    }
+  ],
+  "sources": [],
+  "computed": {
+    "word_count": 472,
+    "reading_minutes": 2,
+    "item_count": 0,
+    "ai_linked": {
+      "linked": 0,
+      "total": 0
+    },
+    "source_count": 0,
+    "publisher_count": 0
+  }
+}
