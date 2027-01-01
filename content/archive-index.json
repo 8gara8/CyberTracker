@@ -3,9 +3,9 @@
   "editions": [
     {
       "date": "2027-01-02",
-      "edition": "data_only",
-      "published_at": "2027-01-02T04:31:35+08:00",
-      "item_count": 0,
+      "edition": "partial",
+      "published_at": "2027-01-02T04:33:28+08:00",
+      "item_count": 6,
       "corrected": false
     },
     {
@@ -8457,6 +8457,60 @@
         "result": "ok",
         "http": 200
       }
+    },
+    "https://ithome.com.tw/news/181860": {
+      "first_cited": "2027-01-02",
+      "item_ids": [
+        "2027-01-02/camp-ai-agent-uz-2027-01"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies": {
+      "first_cited": "2027-01-02",
+      "item_ids": [
+        "2027-01-02/camp-ios-exploit-kit-global-2027-01"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://cve.org/CVERecord?id=CVE-2026-162952": {
+      "first_cited": "2027-01-02",
+      "item_ids": [
+        "2027-01-02/cve-2026-162952"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html": {
+      "first_cited": "2027-01-02",
+      "item_ids": [
+        "2027-01-02/sc-scanner-templates-global-2027-01"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html": {
+      "first_cited": "2027-01-02",
+      "item_ids": [
+        "2027-01-02/inc-technology-global-2027-01-pdf-sso"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
+    },
+    "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html": {
+      "first_cited": "2027-01-02",
+      "item_ids": [
+        "2027-01-02/inc-technology-global-2027-01-automation"
+      ],
+      "sha256": null,
+      "hashed_at": null,
+      "last_check": null
     }
   }
 }
